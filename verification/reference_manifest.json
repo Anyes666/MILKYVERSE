@@ -1,0 +1,37 @@
+{
+  "source_files": [
+    "source/reference.jpg"
+  ],
+  "primary_view": "front",
+  "roles": [
+    "front",
+    "back",
+    "left",
+    "right",
+    "top",
+    "bottom"
+  ],
+  "expected_primary_parts": {
+    "count": 5,
+    "labels": [
+      "body",
+      "left_arm",
+      "right_arm",
+      "left_foot",
+      "right_foot"
+    ]
+  },
+  "facial_features": [
+    "two slanted recessed eyes with black pupils",
+    "short frowning mouth"
+  ],
+  "coordinate_contract": "The original FRONT panel defines X and height. The LEFT SIDE panel faces right. The TOP panel faces down. One isotropic scale per printed panel.",
+  "surface_assumption": "Matte yellow vinyl-like finish. Fine surface texture and concealed attachment shapes are inferred.",
+  "validation_thresholds": {
+    "front_iou_min": 0.94,
+    "other_view_iou_min": 0.9,
+    "front_center_tolerance_px": 6,
+    "pupil_center_tolerance_px": 6,
+    "mouth_center_tolerance_px": 4
+  }
+}

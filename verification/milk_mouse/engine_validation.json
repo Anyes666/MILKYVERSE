@@ -1,0 +1,53 @@
+{
+  "engine": "9.38.1",
+  "webGL": 2,
+  "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D19) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "skinnedMeshes": 2,
+  "materials": [
+    "01  •  Buttercream | satin coat",
+    "02  •  Olive | cornea"
+  ],
+  "texturesReady": true,
+  "bones": [
+    32
+  ],
+  "clips": {
+    "Greet": {
+      "seconds": 2.6666667461395264,
+      "matrixMotion": 1.7622160911560059,
+      "matrixLoopDifference": 0,
+      "sampleMorph": {
+        "Blink.L": 0,
+        "LidArc.L": 0,
+        "Blink.R": 0,
+        "LidArc.R": 0
+      },
+      "targets": 100
+    },
+    "Idle": {
+      "seconds": 4,
+      "matrixMotion": 0.14092760905623436,
+      "matrixLoopDifference": 7.053413750992745e-18,
+      "sampleMorph": {
+        "Blink.L": 0.9999996376044555,
+        "LidArc.L": 1.174161559536202e-06,
+        "Blink.R": 0.9737329806211458,
+        "LidArc.R": 0.10230758264908535
+      },
+      "targets": 100
+    },
+    "Walk": {
+      "seconds": 1,
+      "matrixMotion": 0.5897662341594696,
+      "matrixLoopDifference": 0,
+      "sampleMorph": {
+        "Blink.L": 0,
+        "LidArc.L": 0,
+        "Blink.R": 0,
+        "LidArc.R": 0
+      },
+      "targets": 100
+    }
+  },
+  "console_errors": []
+}

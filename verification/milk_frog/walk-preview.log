@@ -1,0 +1,40 @@
+22:21:41 | INFO: Data are loaded, start creating Blender stuff
+22:21:41 | INFO: Blender create Mesh node MilkFrog · eyelids
+22:21:41 | INFO: Blender create Mesh node MilkFrog · eyes
+22:21:41 | INFO: Blender create Mesh node Skin cage · shoulder / wrist / ankle loops
+22:21:42 | INFO: glTF import finished in 0.43s
+00:10.547  render           | Saved: 'D:\Codex\milkwa\verification\milk_frog\motion_frames\Walk\frame_0000.jpg'
+00:10.672  render           | Saved: 'D:\Codex\milkwa\verification\milk_frog\motion_frames\Walk\frame_0001.jpg'
+00:10.812  render           | Saved: 'D:\Codex\milkwa\verification\milk_frog\motion_frames\Walk\frame_0002.jpg'
+00:10.969  render           | Saved: 'D:\Codex\milkwa\verification\milk_frog\motion_frames\Walk\frame_0003.jpg'
+00:11.109  render           | Saved: 'D:\Codex\milkwa\verification\milk_frog\motion_frames\Walk\frame_0004.jpg'
+00:11.234  render           | Saved: 'D:\Codex\milkwa\verification\milk_frog\motion_frames\Walk\frame_0005.jpg'
+00:11.375  render           | Saved: 'D:\Codex\milkwa\verification\milk_frog\motion_frames\Walk\frame_0006.jpg'
+00:11.516  render           | Saved: 'D:\Codex\milkwa\verification\milk_frog\motion_frames\Walk\frame_0007.jpg'
+00:11.656  render           | Saved: 'D:\Codex\milkwa\verification\milk_frog\motion_frames\Walk\frame_0008.jpg'
+00:11.812  render           | Saved: 'D:\Codex\milkwa\verification\milk_frog\motion_frames\Walk\frame_0009.jpg'
+00:11.953  render           | Saved: 'D:\Codex\milkwa\verification\milk_frog\motion_frames\Walk\frame_0010.jpg'
+00:12.125  render           | Saved: 'D:\Codex\milkwa\verification\milk_frog\motion_frames\Walk\frame_0011.jpg'
+00:12.281  render           | Saved: 'D:\Codex\milkwa\verification\milk_frog\motion_frames\Walk\frame_0012.jpg'
+00:12.422  render           | Saved: 'D:\Codex\milkwa\verification\milk_frog\motion_frames\Walk\frame_0013.jpg'
+00:12.562  render           | Saved: 'D:\Codex\milkwa\verification\milk_frog\motion_frames\Walk\frame_0014.jpg'
+00:12.687  render           | Saved: 'D:\Codex\milkwa\verification\milk_frog\motion_frames\Walk\frame_0015.jpg'
+00:12.828  render           | Saved: 'D:\Codex\milkwa\verification\milk_frog\motion_frames\Walk\frame_0016.jpg'
+00:12.984  render           | Saved: 'D:\Codex\milkwa\verification\milk_frog\motion_frames\Walk\frame_0017.jpg'
+00:13.141  render           | Saved: 'D:\Codex\milkwa\verification\milk_frog\motion_frames\Walk\frame_0018.jpg'
+00:13.281  render           | Saved: 'D:\Codex\milkwa\verification\milk_frog\motion_frames\Walk\frame_0019.jpg'
+00:13.422  render           | Saved: 'D:\Codex\milkwa\verification\milk_frog\motion_frames\Walk\frame_0020.jpg'
+00:13.562  render           | Saved: 'D:\Codex\milkwa\verification\milk_frog\motion_frames\Walk\frame_0021.jpg'
+00:13.703  render           | Saved: 'D:\Codex\milkwa\verification\milk_frog\motion_frames\Walk\frame_0022.jpg'
+00:13.844  render           | Saved: 'D:\Codex\milkwa\verification\milk_frog\motion_frames\Walk\frame_0023.jpg'
+00:13.984  render           | Saved: 'D:\Codex\milkwa\verification\milk_frog\motion_frames\Walk\frame_0024.jpg'
+00:14.125  render           | Saved: 'D:\Codex\milkwa\verification\milk_frog\motion_frames\Walk\frame_0025.jpg'
+00:14.250  render           | Saved: 'D:\Codex\milkwa\verification\milk_frog\motion_frames\Walk\frame_0026.jpg'
+00:14.391  render           | Saved: 'D:\Codex\milkwa\verification\milk_frog\motion_frames\Walk\frame_0027.jpg'
+00:14.531  render           | Saved: 'D:\Codex\milkwa\verification\milk_frog\motion_frames\Walk\frame_0028.jpg'
+00:14.672  render           | Saved: 'D:\Codex\milkwa\verification\milk_frog\motion_frames\Walk\frame_0029.jpg'
+00:14.828  render           | Saved: 'D:\Codex\milkwa\verification\milk_frog\motion_frames\Walk\frame_0030.jpg'
+00:14.969  render           | Saved: 'D:\Codex\milkwa\verification\milk_frog\motion_frames\Walk\frame_0031.jpg'
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+
+Blender quit

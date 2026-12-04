@@ -1,0 +1,170 @@
+{
+  "binary_gltf": {
+    "file_bytes": 3301476,
+    "triangles": 28252,
+    "attribute_vertices": 14620,
+    "meshes": 3,
+    "primitives": 5,
+    "materials": 4,
+    "embedded_images": [
+      "Skin-Normal",
+      "Skin-BaseColor"
+    ],
+    "skin_joints": 39,
+    "max_influences": 4,
+    "max_weight_sum_error": 1.7881393432617188e-07,
+    "clips": {
+      "Idle": {
+        "seconds": 4.0,
+        "channels": 117
+      },
+      "Walk": {
+        "seconds": 1.3333,
+        "channels": 117
+      },
+      "Wave": {
+        "seconds": 3.0,
+        "channels": 117
+      }
+    }
+  },
+  "blender_source": {
+    "mesh_count": 3,
+    "bones": 39,
+    "clips": {
+      "Idle": {
+        "sampled_frames": 97,
+        "end_to_start_body_max_m": 1.734723475976807e-18,
+        "lowest_surface_m": 0.0019246026640757918,
+        "max_planted_drift_m": 6.344624381426911e-08,
+        "left_wrist_height_range_m": [
+          0.4259999096393585,
+          0.4270627498626709
+        ],
+        "left_sole_height_range_m": [
+          0.004750675521790981,
+          0.004750759340822697
+        ]
+      },
+      "Walk": {
+        "sampled_frames": 33,
+        "end_to_start_body_max_m": 1.7377590211253846e-07,
+        "lowest_surface_m": 0.001924609299749136,
+        "max_planted_drift_m": 9.640454123882591e-08,
+        "left_wrist_height_range_m": [
+          0.3733610510826111,
+          0.4073876738548279
+        ],
+        "left_sole_height_range_m": [
+          0.00475068436935544,
+          0.05964994803071022
+        ]
+      },
+      "Wave": {
+        "sampled_frames": 73,
+        "end_to_start_body_max_m": 0.0,
+        "lowest_surface_m": 0.0019246067386120558,
+        "max_planted_drift_m": 9.132661205057957e-08,
+        "left_wrist_height_range_m": [
+          0.4189166724681854,
+          0.7711367607116699
+        ],
+        "left_sole_height_range_m": [
+          0.0047506894916296005,
+          0.028596743941307068
+        ]
+      }
+    }
+  },
+  "reimported_game": {
+    "mesh_count": 3,
+    "bones": 39,
+    "clips": {
+      "Idle": {
+        "sampled_frames": 97,
+        "end_to_start_body_max_m": 0.0,
+        "lowest_surface_m": 0.0018992703408002853,
+        "max_planted_drift_m": 1.2554646389162372e-07,
+        "left_wrist_height_range_m": [
+          0.4259997308254242,
+          0.4270625114440918
+        ],
+        "left_sole_height_range_m": [
+          0.005012020468711853,
+          0.00501209357753396
+        ]
+      },
+      "Walk": {
+        "sampled_frames": 33,
+        "end_to_start_body_max_m": 2.190014498637538e-07,
+        "lowest_surface_m": 0.0018992648692801595,
+        "max_planted_drift_m": 1.5598472202782432e-07,
+        "left_wrist_height_range_m": [
+          0.37336114048957825,
+          0.4073876738548279
+        ],
+        "left_sole_height_range_m": [
+          0.005012009758502245,
+          0.06159597635269165
+        ]
+      },
+      "Wave": {
+        "sampled_frames": 73,
+        "end_to_start_body_max_m": 0.0,
+        "lowest_surface_m": 0.0018992725526914,
+        "max_planted_drift_m": 1.3709119173199724e-07,
+        "left_wrist_height_range_m": [
+          0.41891637444496155,
+          0.7711365818977356
+        ],
+        "left_sole_height_range_m": [
+          0.005012022331357002,
+          0.028858032077550888
+        ]
+      }
+    }
+  },
+  "joint_roundtrip_max_delta_m": 5.092622927804769e-07,
+  "reimported_blink_lid_angles_deg": [
+    76.08,
+    63.23
+  ],
+  "walk_hand_to_torso": {
+    "frames": 33,
+    "samples_per_hand_over_clip": [
+      10296,
+      10296
+    ],
+    "minimum_signed_distance_m": [
+      0.016161033883690834,
+      0.01589938811957836
+    ],
+    "samples_deeper_than_2mm": [
+      0,
+      0
+    ]
+  },
+  "pass": true,
+  "native_vs_game_silhouette_iou": {
+    "neutral": {
+      "front": 0.998465,
+      "profile": 0.998357,
+      "three_quarters": 0.998661
+    },
+    "blink": {
+      "front": 0.998509,
+      "profile": 0.998355,
+      "three_quarters": 0.99857
+    },
+    "walk": {
+      "front": 0.998355,
+      "profile": 0.998555,
+      "three_quarters": 0.998433
+    },
+    "wave": {
+      "front": 0.997574,
+      "profile": 0.998429,
+      "three_quarters": 0.998089
+    }
+  }
+}

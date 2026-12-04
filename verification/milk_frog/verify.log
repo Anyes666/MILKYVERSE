@@ -1,0 +1,58 @@
+00:05.312  blend            | Read blend: "D:\Codex\milkwa\model\奶蛙\奶蛙.blend"
+22:30:43 | INFO: Data are loaded, start creating Blender stuff
+22:30:43 | INFO: Blender create Mesh node MilkFrog · eyelids
+22:30:43 | INFO: Blender create Mesh node MilkFrog · eyes
+22:30:43 | INFO: Blender create Mesh node Skin cage · shoulder / wrist / ankle loops
+22:30:43 | INFO: glTF import finished in 0.25s
+{
+ "triangles": 28252,
+ "joints": 39,
+ "roundtrip_m": 5.092622927804769e-07,
+ "clips": {
+  "Idle": {
+   "sampled_frames": 97,
+   "end_to_start_body_max_m": 0.0,
+   "lowest_surface_m": 0.0018992703408002853,
+   "max_planted_drift_m": 1.2554646389162372e-07,
+   "left_wrist_height_range_m": [
+    0.4259997308254242,
+    0.4270625114440918
+   ],
+   "left_sole_height_range_m": [
+    0.005012020468711853,
+    0.00501209357753396
+   ]
+  },
+  "Walk": {
+   "sampled_frames": 33,
+   "end_to_start_body_max_m": 2.190014498637538e-07,
+   "lowest_surface_m": 0.0018992648692801595,
+   "max_planted_drift_m": 1.5598472202782432e-07,
+   "left_wrist_height_range_m": [
+    0.37336114048957825,
+    0.4073876738548279
+   ],
+   "left_sole_height_range_m": [
+    0.005012009758502245,
+    0.06159597635269165
+   ]
+  },
+  "Wave": {
+   "sampled_frames": 73,
+   "end_to_start_body_max_m": 0.0,
+   "lowest_surface_m": 0.0018992725526914,
+   "max_planted_drift_m": 1.3709119173199724e-07,
+   "left_wrist_height_range_m": [
+    0.41891637444496155,
+    0.7711365818977356
+   ],
+   "left_sole_height_range_m": [
+    0.005012022331357002,
+    0.028858032077550888
+   ]
+  }
+ }
+}
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+
+Blender quit
