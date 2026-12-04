@@ -1,0 +1,421 @@
+{
+  "device": "HUAWEI Mate 70 Pro",
+  "system": "HarmonyOS 7.0.0.111",
+  "host": "卓易通",
+  "package": "game.milkwa.echovalley",
+  "version": "2.3",
+  "screenPixels": [
+    2832,
+    1316
+  ],
+  "area": "苔林断桥",
+  "warmupSeconds": 5,
+  "sampleSeconds": 20,
+  "runs": [
+    {
+      "fps": 59.96,
+      "p95Ms": 18.0,
+      "character": "奶鼠",
+      "quality": "高",
+      "render": [
+        1215,
+        564
+      ],
+      "target": 60,
+      "strikes": 0,
+      "skills": 0,
+      "frames": 1200,
+      "over50ms": 0,
+      "minOneSecond": 58,
+      "worstMs": 33.1,
+      "settingsText": "目标 60 帧/秒 · 实测 60.0 帧/秒 · 当前环境最高 120 Hz",
+      "panelHzDuringRun": [
+        60.0
+      ],
+      "compositorMedianHzSamples": [
+        60.13
+      ],
+      "readAt": "2026-12-03T04:32:38",
+      "area": "camp",
+      "systemRefreshSetting": "smart",
+      "surfaceFile": "surface-camp-60-smart-奶鼠.json",
+      "screenshot": "camp-60-smart-奶鼠.jpg",
+      "middleSurfaceTrace": {
+        "panelSamples": {
+          "60.0": 7
+        },
+        "composer": {
+          "unique": 618,
+          "fps": 59.65,
+          "p95Ms": 16.66,
+          "minOneSecond": 58,
+          "worstMs": 33.27
+        },
+        "layers": {
+          "ShellAssistantAnco_205701Surface": {
+            "secondTimestamp": {
+              "unique": 617,
+              "fps": 59.56,
+              "p95Ms": 16.66,
+              "minOneSecond": 58,
+              "worstMs": 33.27
+            },
+            "matchesComposer": 617,
+            "matchedFrames": {
+              "unique": 617,
+              "fps": 59.56,
+              "p95Ms": 16.66,
+              "minOneSecond": 58,
+              "worstMs": 33.27
+            }
+          }
+        }
+      },
+      "surfaceWindowSeconds": 10.34,
+      "traceErrors": [],
+      "over20ms": 12,
+      "over33ms": 0,
+      "sampleNs": [
+        316183541563979,
+        316203555863979
+      ],
+      "elapsedMs": 20014,
+      "medianMs": 16.7,
+      "alignedSurfaceTrace": {
+        "panelSamples": {
+          "60.0": 12
+        },
+        "composer": {
+          "unique": 1192,
+          "fps": 59.59,
+          "p95Ms": 16.66,
+          "minOneSecond": 57,
+          "worstMs": 33.27
+        },
+        "layers": {
+          "ShellAssistantAnco_205701Surface": {
+            "secondTimestamp": {
+              "unique": 1191,
+              "fps": 59.54,
+              "p95Ms": 16.67,
+              "minOneSecond": 57,
+              "worstMs": 33.27
+            },
+            "matchesComposer": 1191,
+            "matchedFrames": {
+              "unique": 1191,
+              "fps": 59.54,
+              "p95Ms": 16.67,
+              "minOneSecond": 57,
+              "worstMs": 33.27
+            }
+          }
+        }
+      }
+    },
+    {
+      "fps": 60.13,
+      "p95Ms": 18.0,
+      "character": "奶娃",
+      "quality": "高",
+      "render": [
+        1215,
+        564
+      ],
+      "target": 60,
+      "strikes": 29,
+      "skills": 3,
+      "frames": 1203,
+      "over50ms": 0,
+      "minOneSecond": 59,
+      "worstMs": 23.2,
+      "settingsText": "目标 60 帧/秒 · 实测 60.0 帧/秒 · 当前环境最高 120 Hz",
+      "panelHzDuringRun": [
+        60.0
+      ],
+      "compositorMedianHzSamples": [
+        60.13
+      ],
+      "readAt": "2026-12-03T04:34:06",
+      "area": "forest",
+      "systemRefreshSetting": "smart",
+      "surfaceFile": "surface-forest-60-smart-奶娃.json",
+      "screenshot": "forest-60-smart-奶娃.jpg",
+      "middleSurfaceTrace": {
+        "panelSamples": {
+          "60.0": 7
+        },
+        "composer": {
+          "unique": 622,
+          "fps": 59.65,
+          "p95Ms": 16.66,
+          "minOneSecond": 58,
+          "worstMs": 33.26
+        },
+        "layers": {
+          "ShellAssistantAnco_205701Surface": {
+            "secondTimestamp": {
+              "unique": 620,
+              "fps": 59.46,
+              "p95Ms": 16.66,
+              "minOneSecond": 58,
+              "worstMs": 33.27
+            },
+            "matchesComposer": 620,
+            "matchedFrames": {
+              "unique": 620,
+              "fps": 59.46,
+              "p95Ms": 16.66,
+              "minOneSecond": 58,
+              "worstMs": 33.27
+            }
+          }
+        }
+      },
+      "surfaceWindowSeconds": 10.38,
+      "traceErrors": [],
+      "over20ms": 5,
+      "over33ms": 0,
+      "sampleNs": [
+        316271816857885,
+        316291822657885
+      ],
+      "elapsedMs": 20006,
+      "medianMs": 16.6,
+      "alignedSurfaceTrace": {
+        "panelSamples": {
+          "60.0": 12
+        },
+        "composer": {
+          "unique": 1193,
+          "fps": 59.63,
+          "p95Ms": 16.66,
+          "minOneSecond": 57,
+          "worstMs": 33.34
+        },
+        "layers": {
+          "ShellAssistantAnco_205701Surface": {
+            "secondTimestamp": {
+              "unique": 1186,
+              "fps": 59.28,
+              "p95Ms": 16.67,
+              "minOneSecond": 56,
+              "worstMs": 33.34
+            },
+            "matchesComposer": 1186,
+            "matchedFrames": {
+              "unique": 1186,
+              "fps": 59.28,
+              "p95Ms": 16.67,
+              "minOneSecond": 56,
+              "worstMs": 33.34
+            }
+          }
+        }
+      }
+    },
+    {
+      "fps": 60.22,
+      "p95Ms": 17.6,
+      "character": "奶蛙",
+      "quality": "高",
+      "render": [
+        1215,
+        564
+      ],
+      "target": 60,
+      "strikes": 24,
+      "skills": 3,
+      "frames": 1205,
+      "over50ms": 0,
+      "minOneSecond": 59,
+      "worstMs": 22.8,
+      "settingsText": "目标 60 帧/秒 · 实测 60.0 帧/秒 · 当前环境最高 120 Hz",
+      "panelHzDuringRun": [
+        60.0
+      ],
+      "compositorMedianHzSamples": [
+        60.14
+      ],
+      "readAt": "2026-12-03T04:36:47",
+      "area": "boss",
+      "systemRefreshSetting": "smart",
+      "surfaceFile": "surface-boss-60-smart-奶蛙.json",
+      "screenshot": "boss-60-smart-奶蛙.jpg",
+      "middleSurfaceTrace": {
+        "panelSamples": {
+          "60.0": 7
+        },
+        "composer": {
+          "unique": 625,
+          "fps": 60.04,
+          "p95Ms": 16.65,
+          "minOneSecond": 59,
+          "worstMs": 33.28
+        },
+        "layers": {
+          "ShellAssistantAnco_205701Surface": {
+            "secondTimestamp": {
+              "unique": 625,
+              "fps": 60.04,
+              "p95Ms": 16.65,
+              "minOneSecond": 59,
+              "worstMs": 33.28
+            },
+            "matchesComposer": 625,
+            "matchedFrames": {
+              "unique": 625,
+              "fps": 60.04,
+              "p95Ms": 16.65,
+              "minOneSecond": 59,
+              "worstMs": 33.28
+            }
+          }
+        }
+      },
+      "surfaceWindowSeconds": 10.39,
+      "traceErrors": [],
+      "over20ms": 5,
+      "over33ms": 0,
+      "sampleNs": [
+        316432233307104,
+        316452242307104
+      ],
+      "elapsedMs": 20009,
+      "medianMs": 16.6,
+      "alignedSurfaceTrace": {
+        "panelSamples": {
+          "60.0": 12
+        },
+        "composer": {
+          "unique": 1202,
+          "fps": 60.08,
+          "p95Ms": 16.65,
+          "minOneSecond": 59,
+          "worstMs": 33.28
+        },
+        "layers": {
+          "ShellAssistantAnco_205701Surface": {
+            "secondTimestamp": {
+              "unique": 1202,
+              "fps": 60.08,
+              "p95Ms": 16.65,
+              "minOneSecond": 59,
+              "worstMs": 33.28
+            },
+            "matchesComposer": 1202,
+            "matchedFrames": {
+              "unique": 1202,
+              "fps": 60.08,
+              "p95Ms": 16.65,
+              "minOneSecond": 59,
+              "worstMs": 33.28
+            }
+          }
+        }
+      }
+    },
+    {
+      "fps": 60.0,
+      "p95Ms": 18.2,
+      "character": "奶蛋",
+      "quality": "高",
+      "render": [
+        1215,
+        564
+      ],
+      "target": 60,
+      "strikes": 25,
+      "skills": 2,
+      "frames": 1200,
+      "over50ms": 0,
+      "minOneSecond": 59,
+      "worstMs": 30.2,
+      "settingsText": "目标 60 帧/秒 · 实测 59.9 帧/秒 · 当前环境最高 120 Hz",
+      "panelHzDuringRun": [
+        90.0
+      ],
+      "compositorMedianHzSamples": [
+        90.19
+      ],
+      "touch": "repeated real device camera swipes",
+      "readAt": "2026-12-03T04:37:54",
+      "area": "forest",
+      "systemRefreshSetting": "smart",
+      "surfaceFile": "surface-forest-60-smart-touch-奶蛋.json",
+      "screenshot": "forest-60-smart-touch-奶蛋.jpg",
+      "middleSurfaceTrace": {
+        "panelSamples": {
+          "90.0": 7
+        },
+        "composer": {
+          "unique": 798,
+          "fps": 78.82,
+          "p95Ms": 22.18,
+          "minOneSecond": 67,
+          "worstMs": 33.27
+        },
+        "layers": {
+          "ShellAssistantAnco_205701Surface": {
+            "secondTimestamp": {
+              "unique": 729,
+              "fps": 72.0,
+              "p95Ms": 22.19,
+              "minOneSecond": 61,
+              "worstMs": 33.27
+            },
+            "matchesComposer": 729,
+            "matchedFrames": {
+              "unique": 729,
+              "fps": 72.0,
+              "p95Ms": 22.19,
+              "minOneSecond": 61,
+              "worstMs": 33.27
+            }
+          }
+        }
+      },
+      "surfaceWindowSeconds": 10.02,
+      "traceErrors": [],
+      "over20ms": 15,
+      "over33ms": 0,
+      "sampleNs": [
+        316499655746791,
+        316519656246791
+      ],
+      "elapsedMs": 20001,
+      "medianMs": 16.7,
+      "alignedSurfaceTrace": {
+        "panelSamples": {
+          "90.0": 12
+        },
+        "composer": {
+          "unique": 1564,
+          "fps": 78.23,
+          "p95Ms": 22.18,
+          "minOneSecond": 64,
+          "worstMs": 33.27
+        },
+        "layers": {
+          "ShellAssistantAnco_205701Surface": {
+            "secondTimestamp": {
+              "unique": 1451,
+              "fps": 72.58,
+              "p95Ms": 22.19,
+              "minOneSecond": 61,
+              "worstMs": 33.29
+            },
+            "matchesComposer": 1451,
+            "matchedFrames": {
+              "unique": 1451,
+              "fps": 72.58,
+              "p95Ms": 22.19,
+              "minOneSecond": 61,
+              "worstMs": 33.29
+            }
+          }
+        }
+      }
+    }
+  ]
+}

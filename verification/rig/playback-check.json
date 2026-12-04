@@ -1,0 +1,12 @@
+{
+  "jointSamples": 345,
+  "vertexSamples": 186228,
+  "maxJointError": 4.1366223405564124e-7,
+  "maxVertexError": 7.30612914093212e-7,
+  "maxBindComponentError": 4.76837158203125e-7,
+  "clips": {
+    "Groove": 4,
+    "Hop": 2,
+    "Wave": 3
+  }
+}

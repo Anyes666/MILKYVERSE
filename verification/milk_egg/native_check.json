@@ -1,0 +1,114 @@
+{
+  "blender": "5.2.0 LTS",
+  "bones": [
+    "Root",
+    "Body",
+    "Belly",
+    "Head",
+    "Gaze.L",
+    "Gaze.R"
+  ],
+  "meshes": {
+    "MilkEgg_Eyes": {
+      "vertices": 1058,
+      "triangles": 2016,
+      "nonmanifold_edges": 96,
+      "degenerate_faces": 0,
+      "inconsistent_edges": 0,
+      "weight_error": 2.9802322387695312e-08,
+      "max_weights": 2
+    },
+    "MilkEgg_Lids": {
+      "vertices": 1160,
+      "triangles": 2016,
+      "nonmanifold_edges": 296,
+      "degenerate_faces": 0,
+      "inconsistent_edges": 0,
+      "weight_error": 0.0,
+      "max_weights": 1
+    },
+    "MilkEgg_Shell": {
+      "vertices": 2960,
+      "triangles": 5916,
+      "nonmanifold_edges": 0,
+      "degenerate_faces": 0,
+      "inconsistent_edges": 0,
+      "weight_error": 2.9802322387695312e-08,
+      "max_weights": 3
+    }
+  },
+  "clips": {
+    "Idle": {
+      "frames": 97,
+      "seconds": 4.0,
+      "max_vertex_offset_m": 0.079611,
+      "endpoint_error_m": 3.4155842591866112e-18,
+      "root_transform_error": 0.0,
+      "minimum_contact_m": -1.4551915228366852e-10,
+      "maximum_contact_m": 5.820766091346741e-11,
+      "facial_maxima": {
+        "Blink.L": 1.0,
+        "Blink.R": 1.0,
+        "SmileOpen": 0.12,
+        "MouthO": 0.0
+      }
+    },
+    "Waddle": {
+      "frames": 33,
+      "seconds": 1.3333333333333333,
+      "max_vertex_offset_m": 0.120935,
+      "endpoint_error_m": 1.8269569266905524e-17,
+      "root_transform_error": 0.0,
+      "minimum_contact_m": -3.259629011154175e-09,
+      "maximum_contact_m": 2.7939677238464355e-09,
+      "facial_maxima": {
+        "Blink.L": 0.0,
+        "Blink.R": 0.0,
+        "SmileOpen": 0.18,
+        "MouthO": 0.0
+      }
+    },
+    "Hop": {
+      "frames": 37,
+      "seconds": 1.5,
+      "max_vertex_offset_m": 0.239823,
+      "endpoint_error_m": 0.0,
+      "root_transform_error": 0.0,
+      "minimum_contact_m": -9.778887033462524e-09,
+      "maximum_contact_m": 0.2128906548023224,
+      "facial_maxima": {
+        "Blink.L": 0.42,
+        "Blink.R": 0.45,
+        "SmileOpen": 0.29,
+        "MouthO": 0.49
+      }
+    },
+    "Curious": {
+      "frames": 73,
+      "seconds": 3.0,
+      "max_vertex_offset_m": 0.133414,
+      "endpoint_error_m": 0.0,
+      "root_transform_error": 0.0,
+      "minimum_contact_m": -3.4433469409123063e-09,
+      "maximum_contact_m": 3.550667315721512e-09,
+      "facial_maxima": {
+        "Blink.L": 1.0,
+        "Blink.R": 1.0,
+        "SmileOpen": 0.48,
+        "MouthO": 0.86
+      }
+    }
+  },
+  "packed_images": [
+    "MilkEgg / iris pigment",
+    "Reference / front",
+    "Reference / side"
+  ],
+  "rest_dimensions_xyz_m": [
+    0.8490474224090576,
+    0.7638962268829346,
+    1.0
+  ],
+  "triangles": 9948,
+  "passed": true
+}

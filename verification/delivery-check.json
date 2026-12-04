@@ -1,0 +1,10 @@
+{
+  "embedded_glb_equals_export": true,
+  "external_resource_links": [],
+  "embedded_images": 8,
+  "exported_meshes": 6,
+  "oriented_triangles_matching_blender": 40498,
+  "html_bytes": 1464570,
+  "glb_bytes": 986052,
+  "glb_sha256": "c4b1339f6bd024b0b58086f670acbe5daf6bd2d3dfc21a7551c687d78850b077"
+}

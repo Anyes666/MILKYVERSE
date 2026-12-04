@@ -1,0 +1,276 @@
+{
+  "browser": "160.0.8171.0",
+  "samples": [
+    {
+      "frames": 5883,
+      "elapsedMs": 20003,
+      "fps": 294.11,
+      "medianMs": 3.3,
+      "p95Ms": 4.4,
+      "over33ms": 0,
+      "area": "camp",
+      "quality": "high",
+      "weights": 8,
+      "importedInfluences": 8,
+      "joints": 23,
+      "bodyVertices": 17254,
+      "terrainTriangles": 122670,
+      "render": [
+        1920,
+        1080
+      ],
+      "viewport": [
+        1920,
+        1080
+      ],
+      "gpu": {
+        "vendor": "Google Inc. (NVIDIA)",
+        "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D19) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+      },
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/160.0.0.0 Safari/537.36",
+      "repeat": 1
+    },
+    {
+      "frames": 5929,
+      "elapsedMs": 20003,
+      "fps": 296.41,
+      "medianMs": 3.3,
+      "p95Ms": 4.3,
+      "over33ms": 0,
+      "area": "forest",
+      "quality": "high",
+      "weights": 8,
+      "importedInfluences": 8,
+      "joints": 23,
+      "bodyVertices": 17254,
+      "terrainTriangles": 122670,
+      "render": [
+        1920,
+        1080
+      ],
+      "viewport": [
+        1920,
+        1080
+      ],
+      "gpu": {
+        "vendor": "Google Inc. (NVIDIA)",
+        "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D19) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+      },
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/160.0.0.0 Safari/537.36",
+      "repeat": 1
+    },
+    {
+      "frames": 5958,
+      "elapsedMs": 20003,
+      "fps": 297.86,
+      "medianMs": 3.3,
+      "p95Ms": 4,
+      "over33ms": 0,
+      "area": "boss",
+      "quality": "high",
+      "weights": 8,
+      "importedInfluences": 8,
+      "joints": 23,
+      "bodyVertices": 17254,
+      "terrainTriangles": 122670,
+      "render": [
+        1920,
+        1080
+      ],
+      "viewport": [
+        1920,
+        1080
+      ],
+      "gpu": {
+        "vendor": "Google Inc. (NVIDIA)",
+        "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D19) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+      },
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/160.0.0.0 Safari/537.36",
+      "repeat": 1
+    },
+    {
+      "frames": 5955,
+      "elapsedMs": 20003,
+      "fps": 297.71,
+      "medianMs": 3.3,
+      "p95Ms": 4,
+      "over33ms": 1,
+      "area": "camp",
+      "quality": "high",
+      "weights": 8,
+      "importedInfluences": 8,
+      "joints": 23,
+      "bodyVertices": 17254,
+      "terrainTriangles": 122670,
+      "render": [
+        1920,
+        1080
+      ],
+      "viewport": [
+        1920,
+        1080
+      ],
+      "gpu": {
+        "vendor": "Google Inc. (NVIDIA)",
+        "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D19) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+      },
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/160.0.0.0 Safari/537.36",
+      "repeat": 2
+    },
+    {
+      "frames": 5527,
+      "elapsedMs": 20004,
+      "fps": 276.3,
+      "medianMs": 3.3,
+      "p95Ms": 5.2,
+      "over33ms": 2,
+      "area": "forest",
+      "quality": "high",
+      "weights": 8,
+      "importedInfluences": 8,
+      "joints": 23,
+      "bodyVertices": 17254,
+      "terrainTriangles": 122670,
+      "render": [
+        1920,
+        1080
+      ],
+      "viewport": [
+        1920,
+        1080
+      ],
+      "gpu": {
+        "vendor": "Google Inc. (NVIDIA)",
+        "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D19) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+      },
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/160.0.0.0 Safari/537.36",
+      "repeat": 2
+    },
+    {
+      "frames": 5894,
+      "elapsedMs": 20003,
+      "fps": 294.66,
+      "medianMs": 3.3,
+      "p95Ms": 4.4,
+      "over33ms": 0,
+      "area": "boss",
+      "quality": "high",
+      "weights": 8,
+      "importedInfluences": 8,
+      "joints": 23,
+      "bodyVertices": 17254,
+      "terrainTriangles": 122670,
+      "render": [
+        1920,
+        1080
+      ],
+      "viewport": [
+        1920,
+        1080
+      ],
+      "gpu": {
+        "vendor": "Google Inc. (NVIDIA)",
+        "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D19) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+      },
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/160.0.0.0 Safari/537.36",
+      "repeat": 2
+    },
+    {
+      "frames": 5811,
+      "elapsedMs": 20003,
+      "fps": 290.5,
+      "medianMs": 3.3,
+      "p95Ms": 4.7,
+      "over33ms": 0,
+      "area": "camp",
+      "quality": "high",
+      "weights": 8,
+      "importedInfluences": 8,
+      "joints": 23,
+      "bodyVertices": 17254,
+      "terrainTriangles": 122670,
+      "render": [
+        1920,
+        1080
+      ],
+      "viewport": [
+        1920,
+        1080
+      ],
+      "gpu": {
+        "vendor": "Google Inc. (NVIDIA)",
+        "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D19) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+      },
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/160.0.0.0 Safari/537.36",
+      "repeat": 3
+    },
+    {
+      "frames": 5950,
+      "elapsedMs": 20003,
+      "fps": 297.46,
+      "medianMs": 3.3,
+      "p95Ms": 3.7,
+      "over33ms": 0,
+      "area": "forest",
+      "quality": "high",
+      "weights": 8,
+      "importedInfluences": 8,
+      "joints": 23,
+      "bodyVertices": 17254,
+      "terrainTriangles": 122670,
+      "render": [
+        1920,
+        1080
+      ],
+      "viewport": [
+        1920,
+        1080
+      ],
+      "gpu": {
+        "vendor": "Google Inc. (NVIDIA)",
+        "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D19) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+      },
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/160.0.0.0 Safari/537.36",
+      "repeat": 3
+    },
+    {
+      "frames": 5961,
+      "elapsedMs": 20003,
+      "fps": 298.01,
+      "medianMs": 3.3,
+      "p95Ms": 3.6,
+      "over33ms": 0,
+      "area": "boss",
+      "quality": "high",
+      "weights": 8,
+      "importedInfluences": 8,
+      "joints": 23,
+      "bodyVertices": 17254,
+      "terrainTriangles": 122670,
+      "render": [
+        1920,
+        1080
+      ],
+      "viewport": [
+        1920,
+        1080
+      ],
+      "gpu": {
+        "vendor": "Google Inc. (NVIDIA)",
+        "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D19) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+      },
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/160.0.0.0 Safari/537.36",
+      "repeat": 3
+    }
+  ],
+  "consoleErrors": []
+}

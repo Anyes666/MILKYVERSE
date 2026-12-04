@@ -1,0 +1,36 @@
+name: Publish milestone installers
+on:
+  push:
+    branches: [main]
+    paths: ['android-releases/**', '.github/workflows/milestones.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: milestone-installers
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify and publish registered milestones
+        working-directory: android-releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          sha256sum -c SHA256SUMS
+          latest=$(awk '{print $2}' SHA256SUMS | sort -V | tail -1)
+          while read -r digest file; do
+            [[ "$file" =~ ^EchoValley-([0-9]+\.[0-9]+(\.[0-9]+)?)\.apk$ ]]
+            version=${BASH_REMATCH[1]}
+            tag="android-v$version"
+            if gh release view "$tag" >/dev/null 2>&1; then
+              tmp=$(mktemp -d)
+              gh release download "$tag" -p "$file" -D "$tmp"
+              (cd "$tmp" && echo "$digest  $file" | sha256sum -c -)
+              continue
+            fi
+            flag=false
+            if [[ "$file" == "$latest" ]]; then flag=true; fi
+            gh release create "$tag" "$file" --target "$GITHUB_SHA" --title "回响谷 $version" --notes-file "$version.md" --latest="$flag"
+          done < SHA256SUMS

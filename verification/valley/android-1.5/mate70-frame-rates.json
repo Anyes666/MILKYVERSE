@@ -1,0 +1,135 @@
+{
+  "device": "HUAWEI Mate 70 Pro",
+  "system": "HarmonyOS 7.0.0.111",
+  "host": "卓易通",
+  "package": "game.milkwa.echovalley",
+  "version": "1.5",
+  "screenPixels": [
+    2832,
+    1316
+  ],
+  "area": "苔林断桥",
+  "warmupSeconds": 5,
+  "sampleSeconds": 20,
+  "runs": [
+    {
+      "fps": 84.09,
+      "p95Ms": 18.6,
+      "character": "奶鼠",
+      "quality": "高",
+      "render": [
+        1215,
+        564
+      ],
+      "target": 120,
+      "strikes": 35,
+      "skills": 3,
+      "frames": 1683,
+      "over50ms": 0,
+      "settingsText": "目标 120 帧/秒 · 实测 89.8 帧/秒 · 当前环境最高 120 Hz",
+      "panelHzDuringRun": [
+        90.0,
+        90.0,
+        90.0,
+        90.0,
+        90.0,
+        90.0,
+        90.0
+      ],
+      "compositorMedianHzSamples": [
+        90.19,
+        90.2,
+        90.19,
+        90.19,
+        90.19,
+        90.2,
+        90.18
+      ],
+      "touch": "repeated real device camera swipes",
+      "readAt": "2026-12-03T03:44:39",
+      "area": "forest",
+      "systemRefreshSetting": "high",
+      "middleSurfaceTrace": {
+        "panelSamples": {
+          "90.0": 12
+        },
+        "composer": {
+          "unique": 1052,
+          "fps": 88.43,
+          "p95Ms": 11.12
+        },
+        "layers": {
+          "ShellAssistantAnco_205647Surface": {
+            "secondTimestamp": {
+              "unique": 1037,
+              "fps": 87.16,
+              "p95Ms": 11.12
+            },
+            "matchesComposer": 1037
+          }
+        }
+      },
+      "surfaceWindowSeconds": 11.88,
+      "traceErrors": []
+    },
+    {
+      "fps": 38.55,
+      "p95Ms": 35.7,
+      "character": "奶鼠",
+      "quality": "高",
+      "render": [
+        1215,
+        564
+      ],
+      "target": 60,
+      "strikes": 35,
+      "skills": 3,
+      "frames": 771,
+      "over50ms": 2,
+      "settingsText": "目标 60 帧/秒 · 实测 60.4 帧/秒 · 当前环境最高 120 Hz",
+      "panelHzDuringRun": [
+        60.0,
+        60.0,
+        60.0,
+        60.0,
+        60.0,
+        60.0
+      ],
+      "compositorMedianHzSamples": [
+        60.09,
+        60.11,
+        60.13,
+        60.11,
+        30.09,
+        59.97
+      ],
+      "readAt": "2026-12-03T03:47:52",
+      "area": "forest",
+      "systemRefreshSetting": "smart",
+      "middleSurfaceTrace": {
+        "panelSamples": {
+          "60.0": 10
+        },
+        "composer": {
+          "unique": 481,
+          "fps": 42.64,
+          "p95Ms": 33.33
+        },
+        "layers": {
+          "ShellAssistantAnco_205647Surface": {
+            "secondTimestamp": {
+              "unique": 424,
+              "fps": 37.57,
+              "p95Ms": 49.89
+            },
+            "matchesComposer": 424
+          }
+        }
+      },
+      "surfaceWindowSeconds": 11.2,
+      "traceErrors": [
+        "Command '['D:\\\\HarmonyOS\\\\DevEco Studio\\\\sdk\\\\default\\\\openharmony\\\\toolchains\\\\hdc.exe', 'shell', 'hidumper', '-s', 'RenderService', '-a', 'shell_assistant13 fps']' returned non-zero exit status 1."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "device": "HUAWEI Mate 70 Pro",
+  "system": "HarmonyOS 7.0.0.111",
+  "host": "卓易通",
+  "package": "game.milkwa.echovalley",
+  "version": "1.3",
+  "screenPixels": [
+    2832,
+    1316
+  ],
+  "area": "苔林断桥",
+  "warmupSeconds": 5,
+  "sampleSeconds": 20,
+  "runs": [
+    {
+      "fps": 34.44,
+      "p95Ms": 35.9,
+      "character": "奶鼠",
+      "quality": "高",
+      "render": [
+        1215,
+        564
+      ],
+      "target": 120,
+      "strikes": 35,
+      "skills": 3,
+      "frames": 689,
+      "over50ms": 0,
+      "settingsText": "目标 120 帧/秒 · 实测 89.9 帧/秒 · 当前环境最高 120 Hz",
+      "panelHzDuringRun": [
+        60.0,
+        60.0,
+        60.0,
+        60.0,
+        60.0
+      ],
+      "compositorMedianHzSamples": [
+        30.07,
+        40.36,
+        60.11,
+        30.09,
+        60.14
+      ],
+      "readAt": "2026-12-03T03:25:54"
+    },
+    {
+      "fps": 80.92,
+      "p95Ms": 22.2,
+      "character": "奶鼠",
+      "quality": "高",
+      "render": [
+        1215,
+        564
+      ],
+      "target": 120,
+      "strikes": 35,
+      "skills": 3,
+      "frames": 1619,
+      "over50ms": 0,
+      "settingsText": "目标 120 帧/秒 · 实测 90.3 帧/秒 · 当前环境最高 120 Hz",
+      "panelHzDuringRun": [
+        90.0,
+        90.0,
+        90.0,
+        90.0,
+        90.0,
+        90.0,
+        90.0
+      ],
+      "compositorMedianHzSamples": [
+        90.2,
+        90.19,
+        90.19,
+        90.19,
+        90.2,
+        90.19,
+        90.19
+      ],
+      "touch": "repeated real device camera swipes",
+      "readAt": "2026-12-03T03:30:12"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{ name: '交互 fruit0', seconds: 1.3, hp: 100 }
+{ name: '交互 chest0', seconds: 15.8, hp: 100 }
+{ name: '交互 fruit1', seconds: 26.3, hp: 100 }
+{ name: '击败 trail0', seconds: 52.6, hp: 82 }
+{ name: '拍地冲击波 rift', seconds: 96.5, hp: 82 }
+{ name: '击败 warden', seconds: 108.3, hp: 71 }
+{ name: '交互 crag', seconds: 110.6, hp: 71 }
+{ name: '交互 fruit2', seconds: 112.1, hp: 71 }
+{ name: '击败 trail6', seconds: 139, hp: 78 }
+{ name: '交互 chest1', seconds: 141.2, hp: 78 }
+{ name: '击败 grove1', seconds: 169.1, hp: 85 }
+{ name: '交互 fruit3', seconds: 169.6, hp: 85 }
+{ name: '击败 trail5', seconds: 194.2, hp: 75 }
+{ name: '击败 trail4', seconds: 226.9, hp: 82 }
+{ name: '交互 vine3', seconds: 236.8, hp: 82 }
+{ name: '交互 vine4', seconds: 240.3, hp: 82 }
+{ name: '交互 vine5', seconds: 286.8, hp: 82 }
+{ name: '交互 bridge-w', seconds: 338, hp: 82 }
+{ name: '交互 chest2', seconds: 341.7, hp: 82 }
+{ name: '拍地冲击波 chime-west', seconds: 399.6, hp: 82 }
+{ name: '击败 grove2', seconds: 406.8, hp: 62 }
+{ name: '拍地冲击波 chime-east', seconds: 412, hp: 62 }
+{ name: '交互 grove', seconds: 413.8, hp: 62 }
+{ name: '交互 fruit4', seconds: 477.3, hp: 62 }
+{ name: '击败 wind1', seconds: 538.1, hp: 77 }
+{ name: '交互 fruit5', seconds: 540.3, hp: 77 }
+{ name: '攀上风口', seconds: 546.2, hp: 77 }
+{ name: '滑翔至孤台，点亮风石', seconds: 550.7, hp: 77 }
+{ name: '交互 fruit6', seconds: 555.1, hp: 77 }
+{ name: '交互 chest4', seconds: 561.3, hp: 77 }
+{ name: '交互 chest3', seconds: 621.3, hp: 77 }
+{ name: '击败 creek', seconds: 700.3, hp: 84 }
+{ name: '击败 ford', seconds: 770.6, hp: 74 }
+{ name: '击败 ridge', seconds: 841.1, hp: 81 }
+{ name: '击败 trail1', seconds: 988.2, hp: 63 }
+{ name: '击败 trail2', seconds: 1079, hp: 78 }
+{ name: '击败 trail3', seconds: 1131.5, hp: 85 }
+{ name: '击败 trail7', seconds: 1187.3, hp: 67 }
+{ name: '击败 trail8', seconds: 1252.1, hp: 72 }
+{ name: '击败 trail9', seconds: 1293, hp: 79 }
+{ name: '交互 fruit7', seconds: 1326.6, hp: 79 }
+{ name: '击败 boss', seconds: 1407.5, hp: 74 }
+{ name: '交互 chest5', seconds: 1410.9, hp: 74 }
+JOURNEY 1410.9333333333582 0.14456151956151778

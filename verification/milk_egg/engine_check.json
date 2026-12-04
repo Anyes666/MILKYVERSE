@@ -1,0 +1,102 @@
+{
+  "version": "9.38.1",
+  "skeletonCount": 1,
+  "bones": [
+    "Root",
+    "Body",
+    "Belly",
+    "Head",
+    "Gaze.L",
+    "Gaze.R"
+  ],
+  "meshes": [
+    {
+      "name": "MilkEgg_Eyes",
+      "triangles": 2016,
+      "vertices": 1058,
+      "hasSkin": true,
+      "material": "Eyes | green iris and dark pupil"
+    },
+    {
+      "name": "MilkEgg_Lids",
+      "triangles": 2016,
+      "vertices": 1160,
+      "hasSkin": true,
+      "material": "Shell | satin custard"
+    },
+    {
+      "name": "MilkEgg_Shell",
+      "triangles": 5916,
+      "vertices": 3026,
+      "hasSkin": true,
+      "material": "Shell | satin custard"
+    }
+  ],
+  "clips": {
+    "Idle": {
+      "minFoot": -1.941748706268953e-10,
+      "maxFoot": 1.0384435672472492e-10,
+      "maxVertexDelta": 0.02799641521332374,
+      "endpointDelta": 3.4155842591866112e-18,
+      "maxBlend": {
+        "Blink.L": 0.9999992578066726,
+        "Blink.R": 0.9999997492220936,
+        "BlinkArc.L": 0.9508258700370789,
+        "BlinkArc.R": 0.9917547631598744,
+        "SmileOpen": 0.11999999731779099,
+        "MouthO": 0
+      },
+      "durationSeconds": 4
+    },
+    "Waddle": {
+      "minFoot": -7.51013740085682e-09,
+      "maxFoot": 9.400817013727192e-09,
+      "maxVertexDelta": 0.11744220874420148,
+      "endpointDelta": 1.826957092126675e-17,
+      "maxBlend": {
+        "Blink.L": 0,
+        "Blink.R": 0,
+        "BlinkArc.L": 0,
+        "BlinkArc.R": 0,
+        "SmileOpen": 0.18000000715255737,
+        "MouthO": 0
+      },
+      "durationSeconds": 1.3333333730697632
+    },
+    "Hop": {
+      "minFoot": -1.857008591343856e-08,
+      "maxFoot": 0.2128906399011612,
+      "maxVertexDelta": 0.23982307096337427,
+      "endpointDelta": 0,
+      "maxBlend": {
+        "Blink.L": 0.41999997579322285,
+        "Blink.R": 0.44999997619290466,
+        "BlinkArc.L": 0.974399975750519,
+        "BlinkArc.R": 0.9900000035971204,
+        "SmileOpen": 0.2899999541930677,
+        "MouthO": 0.49000000953674316
+      },
+      "durationSeconds": 1.5
+    },
+    "Curious": {
+      "minFoot": -4.900271743935036e-09,
+      "maxFoot": 1.1369365005009513e-08,
+      "maxVertexDelta": 0.13341440663869833,
+      "endpointDelta": 0,
+      "maxBlend": {
+        "Blink.L": 0.9999992578066726,
+        "Blink.R": 0.9999997492220936,
+        "BlinkArc.L": 0.9508258700370789,
+        "BlinkArc.R": 0.9917547631598744,
+        "SmileOpen": 0.47999998927116394,
+        "MouthO": 0.8600000143051147
+      },
+      "durationSeconds": 3
+    }
+  },
+  "webGL": 2,
+  "browser": "160.0.8171.0",
+  "page_errors": [],
+  "glb_sha256": "98f85c631f7cb0ec035811916e00b8060eefb7ce66c0c329746316f3244bfe9c",
+  "passed": true
+}

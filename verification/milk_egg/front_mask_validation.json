@@ -1,0 +1,84 @@
+{
+  "passed": true,
+  "views": {
+    "front": {
+      "iou": 0.99205,
+      "bbox_center_error_px": 1.0,
+      "source_bbox": [
+        15,
+        12,
+        250,
+        290
+      ],
+      "render_bbox": [
+        15,
+        12,
+        250,
+        288
+      ],
+      "passed": true
+    },
+    "side": {
+      "iou": 0.98094,
+      "bbox_center_error_px": 1.118,
+      "source_bbox": [
+        11,
+        9,
+        147,
+        188
+      ],
+      "render_bbox": [
+        11,
+        9,
+        146,
+        186
+      ],
+      "passed": true
+    },
+    "back": {
+      "iou": 0.98119,
+      "bbox_center_error_px": 1.118,
+      "source_bbox": [
+        13,
+        10,
+        161,
+        189
+      ],
+      "render_bbox": [
+        11,
+        10,
+        162,
+        187
+      ],
+      "passed": true
+    }
+  },
+  "features": {
+    "iris_count": 2,
+    "pupil_count": 2,
+    "shell_components": 1,
+    "mouth_components": 1,
+    "iris_centers_sheet_px": [
+      [
+        115.0,
+        73.5
+      ],
+      [
+        191.0,
+        73.5
+      ]
+    ],
+    "iris_center_errors_px": [
+      4.0,
+      4.0
+    ],
+    "mouth_bbox_sheet_px": [
+      129,
+      95,
+      178,
+      100
+    ],
+    "mouth_center_error_px": 3.640054944640259
+  },
+  "overhead": "Visual inspection only; the reference has no top view."
+}

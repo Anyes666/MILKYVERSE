@@ -1,0 +1,84 @@
+{
+  "sources": [
+    {
+      "file": "codex-clipboard-4ef9d23e-63f1-4a73-bb08-240b9eb7672d.png",
+      "role": "standard views, standing shape, face, belly, base palette"
+    },
+    {
+      "file": "096e40a3656eead674422ecd7cc72080.jpg",
+      "role": "smile, two incisors and body finish"
+    },
+    {
+      "file": "57c254afb7dd68dcaf69448acd95fc5b.jpg",
+      "role": "front eye and ear anatomy"
+    },
+    {
+      "file": "56863e42a1284ccb3bace7e947bec489.jpg",
+      "role": "ear depth, paw gesture and belly coloration"
+    }
+  ],
+  "primary_view": "front",
+  "structural_parts": [
+    "head_and_trunk",
+    "ear.L",
+    "ear.R",
+    "eye.L",
+    "eye.R",
+    "mouth",
+    "incisor.L",
+    "incisor.R",
+    "arm_and_paw.L",
+    "arm_and_paw.R",
+    "foot.L",
+    "foot.R",
+    "tail"
+  ],
+  "expected_part_count": 13,
+  "user_revision": {
+    "source": "codex-clipboard-bf2193de-0755-4c5c-8061-69e984263d58.png",
+    "requirement": "Smooth cheek directly below each eye; remove the two marked raised bands."
+  },
+  "validation_thresholds": {
+    "front_mask_iou_min": 0.9,
+    "center_tolerance_px_at_512": 6,
+    "face_landmarks_tolerance_px_at_512": 11,
+    "part_count_exact": true
+  },
+  "registration": {
+    "front": {
+      "crop": [
+        570,
+        73,
+        735,
+        279
+      ],
+      "axis_x": 652.0,
+      "ground_y": 275.5,
+      "height_px": 198.0
+    },
+    "side": {
+      "crop": [
+        939,
+        60,
+        1109,
+        280
+      ],
+      "axis_x": 1002.0,
+      "ground_y": 276.3,
+      "height_px": 212.0
+    },
+    "back": {
+      "crop": [
+        1338,
+        65,
+        1513,
+        281
+      ],
+      "axis_x": 1425.0,
+      "ground_y": 275.7,
+      "height_px": 204.0
+    }
+  },
+  "camera": "Front faces -Y; X is character left; Z up. Foot contact is Z=0. Nominal height is one metre. Orthographic span 1.28 at 512 px.",
+  "view_notes": "The sheet depicts a slight change in ear orientation, feet and perspective from view to view. Use the standing front as the size anchor; the side supplies body depth and tail profile. No top reference is present."
+}

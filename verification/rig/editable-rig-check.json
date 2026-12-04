@@ -1,0 +1,13 @@
+{
+  "saved_actions": [
+    "Groove",
+    "Hop",
+    "Wave"
+  ],
+  "rotation_degrees": 62,
+  "palm_vertices": 298,
+  "palm_mean_travel": 0.7230418920516968,
+  "waist_max_travel": 0.0,
+  "soles_max_travel": 0.0,
+  "automatic_support_bones": 4
+}

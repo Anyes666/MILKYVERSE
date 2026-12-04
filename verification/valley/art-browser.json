@@ -1,0 +1,19 @@
+{
+  "archetypes": [
+    "溪岸栎",
+    "金叶木",
+    "雾杉",
+    "苔生青岩",
+    "水磨卵石",
+    "暖砂石",
+    "朱色风花",
+    "紫铃花",
+    "溪谷蕨"
+  ],
+  "mapTracking": true,
+  "qualityAndResume": true,
+  "networkHosts": [
+    "127.0.0.1:8765"
+  ],
+  "consoleErrors": []
+}

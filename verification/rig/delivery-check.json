@@ -1,0 +1,56 @@
+{
+  "embedded_glb_equals_export": true,
+  "external_resource_links": [],
+  "embedded_images": 8,
+  "exported_meshes": 6,
+  "oriented_triangles_matching_blender": 40926,
+  "html_bytes": 2679832,
+  "glb_bytes": 1882164,
+  "glb_sha256": "7a1b2063c0c3b0c60a1975a66bae9fb75bccfb893a82a75b987a51678a5d6713",
+  "pose_samples": [
+    [
+      "Groove",
+      0
+    ],
+    [
+      "Groove",
+      24
+    ],
+    [
+      "Groove",
+      48
+    ],
+    [
+      "Hop",
+      0
+    ],
+    [
+      "Hop",
+      12
+    ],
+    [
+      "Hop",
+      24
+    ],
+    [
+      "Wave",
+      0
+    ],
+    [
+      "Wave",
+      18
+    ],
+    [
+      "Wave",
+      36
+    ]
+  ],
+  "joint_count": 23,
+  "volume_support_joints": [
+    "ElbowSupport.L",
+    "ElbowSupport.R",
+    "ShoulderSupport.L",
+    "ShoulderSupport.R"
+  ],
+  "skinned_meshes": 6
+}

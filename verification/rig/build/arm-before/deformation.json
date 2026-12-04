@@ -1,0 +1,71 @@
+{
+  "Groove": {
+    "frames": 97,
+    "frames_with_joint_crossing": 95,
+    "largest_arm_joint_turn_per_frame_deg": 7.9867259643270945,
+    "elbow_flexion_degrees": [
+      43.73,
+      72.11
+    ],
+    "shoulder": {
+      "max_compressed_area_fraction": 0.1245396024499632,
+      "max_stretched_area_fraction": 0.12575672669551682,
+      "max_self_intersecting_area_fraction": 0.04289777802804196,
+      "worst_compression_frame": 46,
+      "worst_stretch_frame": 54
+    },
+    "elbow": {
+      "max_compressed_area_fraction": 0.0888408152710913,
+      "max_stretched_area_fraction": 0.06007600037424003,
+      "max_self_intersecting_area_fraction": 0.017951869628149382,
+      "worst_compression_frame": 42,
+      "worst_stretch_frame": 50
+    }
+  },
+  "Hop": {
+    "frames": 49,
+    "frames_with_joint_crossing": 45,
+    "largest_arm_joint_turn_per_frame_deg": 11.247917611180766,
+    "elbow_flexion_degrees": [
+      43.42,
+      80.41
+    ],
+    "shoulder": {
+      "max_compressed_area_fraction": 0.13583568404340324,
+      "max_stretched_area_fraction": 0.1727533790056742,
+      "max_self_intersecting_area_fraction": 0.06482698043416911,
+      "worst_compression_frame": 20,
+      "worst_stretch_frame": 16
+    },
+    "elbow": {
+      "max_compressed_area_fraction": 0.12269806490755357,
+      "max_stretched_area_fraction": 0.08280784215144453,
+      "max_self_intersecting_area_fraction": 0.038629099411550676,
+      "worst_compression_frame": 16,
+      "worst_stretch_frame": 16
+    }
+  },
+  "Wave": {
+    "frames": 73,
+    "frames_with_joint_crossing": 73,
+    "largest_arm_joint_turn_per_frame_deg": 9.04874414051306,
+    "elbow_flexion_degrees": [
+      33.32,
+      80.41
+    ],
+    "shoulder": {
+      "max_compressed_area_fraction": 0.11205960293249072,
+      "max_stretched_area_fraction": 0.13208720631241677,
+      "max_self_intersecting_area_fraction": 0.02362552007898686,
+      "worst_compression_frame": 21,
+      "worst_stretch_frame": 34
+    },
+    "elbow": {
+      "max_compressed_area_fraction": 0.0869637212526169,
+      "max_stretched_area_fraction": 0.06715928297044349,
+      "max_self_intersecting_area_fraction": 0.05444812097255905,
+      "worst_compression_frame": 35,
+      "worst_stretch_frame": 34
+    }
+  }
+}

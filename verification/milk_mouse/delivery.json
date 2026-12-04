@@ -1,0 +1,190 @@
+{
+  "blender_version": "5.2.0 LTS",
+  "triangles": 17686,
+  "bones": 32,
+  "materials": 2,
+  "embedded_images": 2,
+  "max_influences": 4,
+  "worst_exported_weight_error": 8.800998330116272e-08,
+  "files_bytes": {
+    "MilkMouse-face.png": 354461,
+    "MilkMouse-motion.gif": 2068615,
+    "MilkMouse.blend": 1125331,
+    "MilkMouse.glb": 948376,
+    "MilkMouse.png": 940340
+  },
+  "front_mask_iou": 0.9423382623711989,
+  "blink_channel_peaks": {
+    "Greet": {
+      "Blink.L": 1.0,
+      "LidArc.L": 0.9879897236824036,
+      "Blink.R": 1.0,
+      "LidArc.R": 0.8730131983757019
+    },
+    "Idle": {
+      "Blink.L": 1.0,
+      "LidArc.L": 0.9879893660545349,
+      "Blink.R": 1.0,
+      "LidArc.R": 0.8730120062828064
+    },
+    "Walk": {
+      "Blink.L": 0.0,
+      "LidArc.L": 0.0,
+      "Blink.R": 0.0,
+      "LidArc.R": 0.0
+    }
+  },
+  "eyelid_path": {
+    ".L": [
+      {
+        "blink": 0.12,
+        "minimum_clearance_mm": 0.8034219719442737,
+        "vertices": 57
+      },
+      {
+        "blink": 0.25,
+        "minimum_clearance_mm": 1.1061405095802723,
+        "vertices": 86
+      },
+      {
+        "blink": 0.4,
+        "minimum_clearance_mm": 1.4028385032112678,
+        "vertices": 102
+      },
+      {
+        "blink": 0.5,
+        "minimum_clearance_mm": 1.1450079413188319,
+        "vertices": 114
+      },
+      {
+        "blink": 0.65,
+        "minimum_clearance_mm": 1.1882940707285405,
+        "vertices": 120
+      },
+      {
+        "blink": 0.8,
+        "minimum_clearance_mm": 1.2383762920393504,
+        "vertices": 123
+      },
+      {
+        "blink": 0.92,
+        "minimum_clearance_mm": 1.2776741442901696,
+        "vertices": 127
+      },
+      {
+        "blink": 1.0,
+        "minimum_clearance_mm": 0.6008810782779095,
+        "vertices": 131
+      }
+    ],
+    ".R": [
+      {
+        "blink": 0.12,
+        "minimum_clearance_mm": 0.8034219719442737,
+        "vertices": 57
+      },
+      {
+        "blink": 0.25,
+        "minimum_clearance_mm": 1.1061405095802723,
+        "vertices": 86
+      },
+      {
+        "blink": 0.4,
+        "minimum_clearance_mm": 1.4028385032112678,
+        "vertices": 102
+      },
+      {
+        "blink": 0.5,
+        "minimum_clearance_mm": 1.1450079413188319,
+        "vertices": 114
+      },
+      {
+        "blink": 0.65,
+        "minimum_clearance_mm": 1.1882940707285405,
+        "vertices": 120
+      },
+      {
+        "blink": 0.8,
+        "minimum_clearance_mm": 1.2383762920393504,
+        "vertices": 123
+      },
+      {
+        "blink": 0.92,
+        "minimum_clearance_mm": 1.2776741442901696,
+        "vertices": 127
+      },
+      {
+        "blink": 1.0,
+        "minimum_clearance_mm": 0.6008810782779095,
+        "vertices": 131
+      }
+    ]
+  },
+  "visible_iris_pixels": {
+    "right": {
+      "open": 16500,
+      "half": 5322,
+      "closed": 0
+    },
+    "left": {
+      "open": 15699,
+      "half": 4933,
+      "closed": 0
+    }
+  },
+  "engine": {
+    "engine": "9.38.1",
+    "webGL": 2,
+    "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D19) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "skinnedMeshes": 2,
+    "materials": [
+      "01  •  Buttercream | satin coat",
+      "02  •  Olive | cornea"
+    ],
+    "texturesReady": true,
+    "bones": [
+      32
+    ],
+    "clips": {
+      "Greet": {
+        "seconds": 2.6666667461395264,
+        "matrixMotion": 1.7622160911560059,
+        "matrixLoopDifference": 0,
+        "sampleMorph": {
+          "Blink.L": 0,
+          "LidArc.L": 0,
+          "Blink.R": 0,
+          "LidArc.R": 0
+        },
+        "targets": 100
+      },
+      "Idle": {
+        "seconds": 4,
+        "matrixMotion": 0.14092760905623436,
+        "matrixLoopDifference": 7.053413750992745e-18,
+        "sampleMorph": {
+          "Blink.L": 0.9999996376044555,
+          "LidArc.L": 1.174161559536202e-06,
+          "Blink.R": 0.9737329806211458,
+          "LidArc.R": 0.10230758264908535
+        },
+        "targets": 100
+      },
+      "Walk": {
+        "seconds": 1,
+        "matrixMotion": 0.5897662341594696,
+        "matrixLoopDifference": 0,
+        "sampleMorph": {
+          "Blink.L": 0,
+          "LidArc.L": 0,
+          "Blink.R": 0,
+          "LidArc.R": 0
+        },
+        "targets": 100
+      }
+    },
+    "console_errors": []
+  },
+  "preview_frames": 104,
+  "preview_ms": 8670
+}

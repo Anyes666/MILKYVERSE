@@ -1,0 +1,16 @@
+00:04.922  blend            | Read blend: "D:\Codex\milkwa\model\奶蛋\奶蛋.blend"
+00:05.641  blend            | Read blend: "D:\Codex\milkwa\model\奶蛋\奶蛋.blend"
+BlenderMCP: cannot start server in background mode (blender -b) - commands would never execute
+BlenderMCP: run Blender with a GUI, or use a virtual display: xvfb-run -a blender
+BlenderMCP addon registered
+MOTION_DEVICE GPU ['NVIDIA GeForce RTX 5060 Laptop GPU']
+00:07.188  render           | Saved: 'D:\Codex\milkwa\verification\milk_egg\motion_probe\0000.png'
+00:07.532  render           | Saved: 'D:\Codex\milkwa\verification\milk_egg\motion_probe\0001.png'
+00:07.860  render           | Saved: 'D:\Codex\milkwa\verification\milk_egg\motion_probe\0002.png'
+00:08.188  render           | Saved: 'D:\Codex\milkwa\verification\milk_egg\motion_probe\0003.png'
+rendered_motion_frames 236
+BlenderMCP server stopped
+BlenderMCP addon unregistered
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+
+Blender quit

@@ -1,0 +1,22 @@
+{
+  "Groove@0.25": {
+    "visible": 18502,
+    "sha256": "648c5a0e22734f6fb4de271e419a8159daf5c53458517a5c648f3e9a3eb3f1f3"
+  },
+  "Groove@0.75": {
+    "visible": 17962,
+    "sha256": "bb886bedb10587609eccf77d959d4aeae917e196dadb78f2e0341c084c6b017e"
+  },
+  "Wave@1.1": {
+    "visible": 19210,
+    "sha256": "0c6e91fb77bd47c94d8648b66dcd207426b4e5e8b5db3ff093a783f8cda0a2f3"
+  },
+  "Hop@0.85": {
+    "visible": 19400,
+    "sha256": "a01cde4b85da305da539f8137241544501152d8dbe1b92a8dd50e3ba5d882136"
+  },
+  "Standing@0": {
+    "visible": 19174,
+    "sha256": "a2ef6a1dc955a33e1e4ce3ffb2164aefb2fee69163a1ffc39b2982c6ad2c47e8"
+  }
+}

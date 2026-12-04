@@ -1,0 +1,15 @@
+D:\Codex\milkwa\source\milk_frog\scene.py:39: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=bpy.data.materials.new(name);m.diffuse_color=rgba(color);m.use_nodes=True
+D:\Codex\milkwa\source\milk_frog\scene.py:375: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  world=bpy.data.worlds.new('Soft outdoor ambient');world.use_nodes=True;sc.world=world
+00:30.750  render           | Saved: 'D:\Codex\milkwa\verification\milk_frog\front_preview.png'
+00:39.031  render           | Saved: 'D:\Codex\milkwa\verification\milk_frog\left_preview.png'
+00:47.156  render           | Saved: 'D:\Codex\milkwa\verification\milk_frog\right_preview.png'
+00:55.484  render           | Saved: 'D:\Codex\milkwa\verification\milk_frog\back_preview.png'
+01:03.453  render           | Saved: 'D:\Codex\milkwa\verification\milk_frog\top_preview.png'
+01:18.234  render           | Saved: 'D:\Codex\milkwa\verification\milk_frog\portrait.png'
+01:35.000  render           | Saved: 'D:\Codex\milkwa\verification\milk_frog\greeting.png'
+Info: Saved as "奶蛙.blend"
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+
+Blender quit

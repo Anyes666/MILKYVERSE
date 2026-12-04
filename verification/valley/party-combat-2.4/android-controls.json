@@ -1,0 +1,201 @@
+{
+  "newGameLocked": true,
+  "viewport": [
+    863,
+    283
+  ],
+  "layout": {
+    "avatars": [
+      {
+        "x": 811.2380981445312,
+        "y": 82.04762268066406,
+        "w": 46,
+        "h": 46
+      },
+      {
+        "x": 811.2380981445312,
+        "y": 131.04762268066406,
+        "w": 46,
+        "h": 46
+      },
+      {
+        "x": 811.2380981445312,
+        "y": 180.04762268066406,
+        "w": 46,
+        "h": 46
+      },
+      {
+        "x": 811.2380981445312,
+        "y": 229.04762268066406,
+        "w": 46,
+        "h": 46
+      }
+    ],
+    "actions": [
+      {
+        "x": 575.6195068359375,
+        "y": 145.50096130371094,
+        "w": 44,
+        "h": 44
+      },
+      {
+        "x": 679.8107299804688,
+        "y": 145.50096130371094,
+        "w": 44,
+        "h": 44
+      },
+      {
+        "x": 598.9893188476562,
+        "y": 196.1392822265625,
+        "w": 52,
+        "h": 52
+      },
+      {
+        "x": 508.6390686035156,
+        "y": 190.75143432617188,
+        "w": 44,
+        "h": 44.0000114440918
+      },
+      {
+        "x": 690.7804565429688,
+        "y": 181.31761169433594,
+        "w": 64,
+        "h": 64
+      }
+    ]
+  },
+  "partyPanelColumnsClear": true,
+  "platform": "android",
+  "browser": "133.0.6943.137",
+  "input": "Android 系统触摸",
+  "partyAfterReload": {
+    "revision": 194,
+    "unlocked": [
+      "frog",
+      "mouse",
+      "egg",
+      "aban"
+    ],
+    "order": [
+      "frog",
+      "aban",
+      "mouse",
+      "egg"
+    ],
+    "active": "aban",
+    "members": {
+      "frog": {
+        "hp": 110,
+        "energy": 0,
+        "skillCd": 2.2166666666666837,
+        "burstCd": 8.349999999999818,
+        "mastery": 4
+      },
+      "mouse": {
+        "hp": 85,
+        "energy": 0,
+        "skillCd": 0,
+        "burstCd": 0,
+        "mastery": 8
+      },
+      "egg": {
+        "hp": 130,
+        "energy": 0,
+        "skillCd": 0,
+        "burstCd": 0.1333333333331586,
+        "mastery": 5
+      },
+      "aban": {
+        "hp": 80,
+        "energy": 0,
+        "skillCd": 0,
+        "burstCd": 5.199999999999762,
+        "mastery": 3
+      }
+    }
+  },
+  "members": {
+    "mouse": {
+      "hp": 85,
+      "joints": 32,
+      "attack": "QuickPawLeft",
+      "skillCooldown": 4.933333333333339,
+      "burstCooldown": 10.883333333333328,
+      "visibleActors": [
+        "mouse"
+      ],
+      "cameraAtSwitch": [
+        3,
+        2.145,
+        44
+      ],
+      "sceneStdRGB": [
+        43.3,
+        34.9,
+        29.6
+      ]
+    },
+    "egg": {
+      "hp": 130,
+      "joints": 6,
+      "attack": "BumpLeft",
+      "skillCooldown": 6.200000000000006,
+      "burstCooldown": 11.966666666666665,
+      "visibleActors": [
+        "egg"
+      ],
+      "cameraAtSwitch": [
+        4.848420339241359,
+        2.4482760553604854,
+        48.6278454339562
+      ],
+      "sceneStdRGB": [
+        45.3,
+        36.7,
+        29.2
+      ]
+    },
+    "aban": {
+      "hp": 80,
+      "joints": 23,
+      "attack": "LensAim",
+      "skillCooldown": 4.933333333333337,
+      "burstCooldown": 13,
+      "visibleActors": [
+        "aban"
+      ],
+      "cameraAtSwitch": [
+        7.506683358778427,
+        2.7169316784058446,
+        55.28327445951467
+      ],
+      "sceneStdRGB": [
+        41.9,
+        36.2,
+        43.8
+      ]
+    },
+    "frog": {
+      "hp": 110,
+      "joints": 39,
+      "attack": "BellyLeft",
+      "skillCooldown": 5.8333333333333375,
+      "burstCooldown": 11.966666666666665,
+      "visibleActors": [
+        "frog"
+      ],
+      "cameraAtSwitch": [
+        7.506683703367738,
+        2.71693168661846,
+        55.28327532225462
+      ],
+      "sceneStdRGB": [
+        44.3,
+        35.6,
+        34.0
+      ]
+    }
+  },
+  "modelRequestsDuringSwitch": 0,
+  "errors": []
+}

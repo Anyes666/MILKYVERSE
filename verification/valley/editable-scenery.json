@@ -1,0 +1,381 @@
+{
+  "source": "D:\\Codex\\milkwa\\model\\valley\\回响谷-场景与生灵.blend",
+  "templates": 74,
+  "worldObjects": 5578,
+  "meshes": {
+    "Tree0": {
+      "vertices": 103396,
+      "triangles": 119200,
+      "colors": true
+    },
+    "Tree1": {
+      "vertices": 103396,
+      "triangles": 119200,
+      "colors": true
+    },
+    "Tree2": {
+      "vertices": 38197,
+      "triangles": 38670,
+      "colors": true
+    },
+    "Tree3": {
+      "vertices": 112664,
+      "triangles": 129808,
+      "colors": true
+    },
+    "Tree4": {
+      "vertices": 38197,
+      "triangles": 38670,
+      "colors": true
+    },
+    "Tree5": {
+      "vertices": 112400,
+      "triangles": 129368,
+      "colors": true
+    },
+    "TreeFar0": {
+      "vertices": 4,
+      "triangles": 2,
+      "colors": true
+    },
+    "TreeFar1": {
+      "vertices": 4,
+      "triangles": 2,
+      "colors": true
+    },
+    "TreeFar2": {
+      "vertices": 4,
+      "triangles": 2,
+      "colors": true
+    },
+    "TreeFar3": {
+      "vertices": 4,
+      "triangles": 2,
+      "colors": true
+    },
+    "TreeFar4": {
+      "vertices": 4,
+      "triangles": 2,
+      "colors": true
+    },
+    "TreeFar5": {
+      "vertices": 4,
+      "triangles": 2,
+      "colors": true
+    },
+    "Rock0": {
+      "vertices": 1677,
+      "triangles": 2624,
+      "colors": true
+    },
+    "Rock1": {
+      "vertices": 1677,
+      "triangles": 2624,
+      "colors": true
+    },
+    "Rock2": {
+      "vertices": 984,
+      "triangles": 1856,
+      "colors": true
+    },
+    "Rock3": {
+      "vertices": 1677,
+      "triangles": 2624,
+      "colors": true
+    },
+    "Rock4": {
+      "vertices": 1677,
+      "triangles": 2624,
+      "colors": true
+    },
+    "Rock5": {
+      "vertices": 1272,
+      "triangles": 2252,
+      "colors": true
+    },
+    "Spire0": {
+      "vertices": 1050,
+      "triangles": 2080,
+      "colors": true
+    },
+    "Spire1": {
+      "vertices": 1050,
+      "triangles": 2080,
+      "colors": true
+    },
+    "Spire2": {
+      "vertices": 1050,
+      "triangles": 2080,
+      "colors": true
+    },
+    "Meadow0": {
+      "vertices": 600,
+      "triangles": 640,
+      "colors": true
+    },
+    "Meadow1": {
+      "vertices": 600,
+      "triangles": 640,
+      "colors": true
+    },
+    "Meadow2": {
+      "vertices": 1412,
+      "triangles": 1564,
+      "colors": true
+    },
+    "Shrub0": {
+      "vertices": 48636,
+      "triangles": 54900,
+      "colors": true
+    },
+    "ShrubLite0": {
+      "vertices": 4140,
+      "triangles": 4788,
+      "colors": true
+    },
+    "Shrub1": {
+      "vertices": 420,
+      "triangles": 448,
+      "colors": true
+    },
+    "Shrub2": {
+      "vertices": 48636,
+      "triangles": 54900,
+      "colors": true
+    },
+    "ShrubLite2": {
+      "vertices": 4140,
+      "triangles": 4788,
+      "colors": true
+    },
+    "Shrub3": {
+      "vertices": 420,
+      "triangles": 448,
+      "colors": true
+    },
+    "Flowers0": {
+      "vertices": 7644,
+      "triangles": 11940,
+      "colors": true
+    },
+    "FlowersLite0": {
+      "vertices": 1287,
+      "triangles": 1680,
+      "colors": true
+    },
+    "Flowers1": {
+      "vertices": 8064,
+      "triangles": 12852,
+      "colors": true
+    },
+    "FlowersLite1": {
+      "vertices": 981,
+      "triangles": 1446,
+      "colors": true
+    },
+    "Flowers2": {
+      "vertices": 4314,
+      "triangles": 6708,
+      "colors": true
+    },
+    "FlowersLite2": {
+      "vertices": 987,
+      "triangles": 1374,
+      "colors": true
+    },
+    "Flowers3": {
+      "vertices": 22398,
+      "triangles": 35196,
+      "colors": true
+    },
+    "FlowersLite3": {
+      "vertices": 2619,
+      "triangles": 3078,
+      "colors": true
+    },
+    "Tent": {
+      "vertices": 2131,
+      "triangles": 3407,
+      "colors": true
+    },
+    "Fire": {
+      "vertices": 2122,
+      "triangles": 3856,
+      "colors": true
+    },
+    "Crate": {
+      "vertices": 40,
+      "triangles": 60,
+      "colors": true
+    },
+    "Sign": {
+      "vertices": 36,
+      "triangles": 50,
+      "colors": true
+    },
+    "Lantern": {
+      "vertices": 90,
+      "triangles": 156,
+      "colors": true
+    },
+    "Pennant": {
+      "vertices": 37,
+      "triangles": 53,
+      "colors": true
+    },
+    "RiftArch": {
+      "vertices": 180,
+      "triangles": 332,
+      "colors": true
+    },
+    "Seal": {
+      "vertices": 126,
+      "triangles": 224,
+      "colors": true
+    },
+    "BridgeFrame": {
+      "vertices": 648,
+      "triangles": 1088,
+      "colors": true
+    },
+    "BridgeDeck": {
+      "vertices": 248,
+      "triangles": 372,
+      "colors": true
+    },
+    "CragPillar": {
+      "vertices": 1748,
+      "triangles": 3022,
+      "colors": true
+    },
+    "Hold": {
+      "vertices": 48,
+      "triangles": 92,
+      "colors": true
+    },
+    "CourtPillar": {
+      "vertices": 60,
+      "triangles": 108,
+      "colors": true
+    },
+    "BellFrame": {
+      "vertices": 212,
+      "triangles": 360,
+      "colors": true
+    },
+    "Bell": {
+      "vertices": 918,
+      "triangles": 1756,
+      "colors": true
+    },
+    "Chime": {
+      "vertices": 289,
+      "triangles": 504,
+      "colors": true
+    },
+    "Butterfly": {
+      "vertices": 30,
+      "triangles": 32,
+      "colors": true
+    },
+    "Rune": {
+      "vertices": 154,
+      "triangles": 268,
+      "colors": true
+    },
+    "Chest": {
+      "vertices": 56,
+      "triangles": 92,
+      "colors": true
+    },
+    "ChestOpen": {
+      "vertices": 40,
+      "triangles": 60,
+      "colors": true
+    },
+    "Vine": {
+      "vertices": 891,
+      "triangles": 1242,
+      "colors": true
+    },
+    "Fruit": {
+      "vertices": 2448,
+      "triangles": 3726,
+      "colors": true
+    },
+    "Beast": {
+      "vertices": 778,
+      "triangles": 1488,
+      "colors": true
+    },
+    "Wisp": {
+      "vertices": 193,
+      "triangles": 328,
+      "colors": true
+    },
+    "Boss": {
+      "vertices": 480,
+      "triangles": 908,
+      "colors": true
+    },
+    "BossArm": {
+      "vertices": 120,
+      "triangles": 228,
+      "colors": true
+    },
+    "Wing": {
+      "vertices": 58,
+      "triangles": 72,
+      "colors": true
+    },
+    "SpireLite0": {
+      "vertices": 145,
+      "triangles": 270,
+      "colors": true
+    },
+    "SpireLite1": {
+      "vertices": 145,
+      "triangles": 270,
+      "colors": true
+    },
+    "SpireLite2": {
+      "vertices": 145,
+      "triangles": 270,
+      "colors": true
+    },
+    "RockLite0": {
+      "vertices": 426,
+      "triangles": 577,
+      "colors": true
+    },
+    "RockLite1": {
+      "vertices": 423,
+      "triangles": 576,
+      "colors": true
+    },
+    "RockLite2": {
+      "vertices": 210,
+      "triangles": 408,
+      "colors": true
+    },
+    "RockLite3": {
+      "vertices": 424,
+      "triangles": 576,
+      "colors": true
+    },
+    "RockLite4": {
+      "vertices": 433,
+      "triangles": 577,
+      "colors": true
+    },
+    "RockLite5": {
+      "vertices": 275,
+      "triangles": 494,
+      "colors": true
+    }
+  },
+  "paintedSources": 74,
+  "packedImages": [
+    "canopies.png"
+  ]
+}

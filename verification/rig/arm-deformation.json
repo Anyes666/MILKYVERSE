@@ -1,0 +1,71 @@
+{
+  "Groove": {
+    "frames": 97,
+    "frames_with_joint_crossing": 0,
+    "largest_arm_joint_turn_per_frame_deg": 13.284321416694205,
+    "elbow_flexion_degrees": [
+      26.97,
+      78.55
+    ],
+    "shoulder": {
+      "max_compressed_area_fraction": 0.06654617803679898,
+      "max_stretched_area_fraction": 0.07843822294664334,
+      "max_self_intersecting_area_fraction": 0.0,
+      "worst_compression_frame": 30,
+      "worst_stretch_frame": 54
+    },
+    "elbow": {
+      "max_compressed_area_fraction": 0.01164255957259391,
+      "max_stretched_area_fraction": 0.10279464628623651,
+      "max_self_intersecting_area_fraction": 0.0,
+      "worst_compression_frame": 91,
+      "worst_stretch_frame": 42
+    }
+  },
+  "Hop": {
+    "frames": 49,
+    "frames_with_joint_crossing": 0,
+    "largest_arm_joint_turn_per_frame_deg": 18.202060593579336,
+    "elbow_flexion_degrees": [
+      28.87,
+      82.88
+    ],
+    "shoulder": {
+      "max_compressed_area_fraction": 0.07966171261287987,
+      "max_stretched_area_fraction": 0.14821568845531263,
+      "max_self_intersecting_area_fraction": 0.0,
+      "worst_compression_frame": 18,
+      "worst_stretch_frame": 18
+    },
+    "elbow": {
+      "max_compressed_area_fraction": 0.021719051858457208,
+      "max_stretched_area_fraction": 0.19601898298823917,
+      "max_self_intersecting_area_fraction": 0.0,
+      "worst_compression_frame": 26,
+      "worst_stretch_frame": 18
+    }
+  },
+  "Wave": {
+    "frames": 73,
+    "frames_with_joint_crossing": 0,
+    "largest_arm_joint_turn_per_frame_deg": 16.914380167848975,
+    "elbow_flexion_degrees": [
+      44.91,
+      111.02
+    ],
+    "shoulder": {
+      "max_compressed_area_fraction": 0.11063274219903324,
+      "max_stretched_area_fraction": 0.0720886000891693,
+      "max_self_intersecting_area_fraction": 0.0,
+      "worst_compression_frame": 31,
+      "worst_stretch_frame": 40
+    },
+    "elbow": {
+      "max_compressed_area_fraction": 0.1090206942590827,
+      "max_stretched_area_fraction": 0.09646721567891968,
+      "max_self_intersecting_area_fraction": 0.0,
+      "worst_compression_frame": 29,
+      "worst_stretch_frame": 45
+    }
+  }
+}

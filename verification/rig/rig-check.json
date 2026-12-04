@@ -1,0 +1,59 @@
+{
+  "bones": 23,
+  "deforming_bones": 22,
+  "body_vertices": 17254,
+  "max_influences": 8,
+  "max_weight_sum_error": 3.3306690738754696e-16,
+  "nonmanifold_body_edges": 0,
+  "body_euler_characteristic": 2,
+  "actions": {
+    "Groove": {
+      "frames_sampled": 97,
+      "duration_s": 4.0,
+      "lowest_sole": 0.0037553098518401384,
+      "highest_sole": 0.18785306811332703,
+      "max_planted_sole_centroid_drift": 1.5832483768463135e-07,
+      "loop_max_vertex_error": 0.0,
+      "edge_length_ratio_p01_p99": [
+        0.6578460335731506,
+        1.483352394104005
+      ],
+      "left_hand_height_range": [
+        0.8102654218673706,
+        2.2873027324676514
+      ]
+    },
+    "Hop": {
+      "frames_sampled": 49,
+      "duration_s": 2.0,
+      "lowest_sole": 0.003755211364477873,
+      "highest_sole": 0.4991534352302551,
+      "max_planted_sole_centroid_drift": 1.6752419185195322e-07,
+      "loop_max_vertex_error": 0.0,
+      "edge_length_ratio_p01_p99": [
+        0.7336076855659485,
+        1.368589448928833
+      ],
+      "left_hand_height_range": [
+        0.9265393614768982,
+        2.6654181480407715
+      ]
+    },
+    "Wave": {
+      "frames_sampled": 73,
+      "duration_s": 3.0,
+      "lowest_sole": 0.003755212062969804,
+      "highest_sole": 0.0037750964984297752,
+      "max_planted_sole_centroid_drift": 1.86313400263316e-07,
+      "loop_max_vertex_error": 0.0,
+      "edge_length_ratio_p01_p99": [
+        0.725946182012558,
+        1.4003021717071533
+      ],
+      "left_hand_height_range": [
+        1.056249976158142,
+        2.3981757164001465
+      ]
+    }
+  }
+}

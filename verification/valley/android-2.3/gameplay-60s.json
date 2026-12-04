@@ -1,0 +1,48 @@
+{
+  "scene": "溪边营地",
+  "mode": "正式游戏触屏操作",
+  "character": "奶娃",
+  "quality": "高",
+  "durationSeconds": 60,
+  "actions": {
+    "skill": 10,
+    "jump": 11,
+    "look": 21,
+    "attack": 11
+  },
+  "boundsNs": [
+    316342861543041,
+    316402861543041
+  ],
+  "surface": {
+    "panelSamples": {
+      "90.0": 53
+    },
+    "composer": {
+      "unique": 4008,
+      "fps": 66.79,
+      "p95Ms": 22.2,
+      "minOneSecond": 59,
+      "worstMs": 44.34
+    },
+    "layers": {
+      "ShellAssistantAnco_205701Surface": {
+        "secondTimestamp": {
+          "unique": 3950,
+          "fps": 65.83,
+          "p95Ms": 22.2,
+          "minOneSecond": 59,
+          "worstMs": 44.34
+        },
+        "matchesComposer": 3950,
+        "matchedFrames": {
+          "unique": 3950,
+          "fps": 65.83,
+          "p95Ms": 22.2,
+          "minOneSecond": 59,
+          "worstMs": 44.34
+        }
+      }
+    }
+  }
+}

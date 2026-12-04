@@ -1,0 +1,21 @@
+{
+  "wavePausedAt": "1.1 / 3.0 秒",
+  "bones": "true",
+  "rotatedWave": [
+    "1.1 / 3.0 秒",
+    "水平 −83°/仰角 18°"
+  ],
+  "hopTime": "0.8 / 2.0 秒",
+  "bottom": "水平 0°/仰角 −90°",
+  "standing": {
+    "time": "静止",
+    "sliderEnabled": false
+  },
+  "fullscreenPaused": true,
+  "download": "C:\\Users\\pc\\Downloads\\叉腰小黄-骨骼动作.glb",
+  "errors": [],
+  "mobileControls": {
+    "wave": "1.1 / 3.0 秒",
+    "overflow": false
+  }
+}

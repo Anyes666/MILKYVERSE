@@ -1,0 +1,42 @@
+{
+  "normalExitConfirmed": true,
+  "openedBy": "华为手机桌面的游戏图标",
+  "titleMatchedPriorCaptureRms": 0.512,
+  "titleTapped": true,
+  "verifiedBy": "截图圆形控件边缘与之前保存的 Android 控件中心对照",
+  "restoredControlCenters": {
+    "move": {
+      "savedControlCenter": [
+        650.5,
+        850.5
+      ],
+      "screenCircleCenter": [
+        653.5,
+        852.5
+      ],
+      "differencePixels": 3.61
+    },
+    "jump": {
+      "savedControlCenter": [
+        2553.0,
+        687.5
+      ],
+      "screenCircleCenter": [
+        2554.5,
+        687.5
+      ],
+      "differencePixels": 1.5
+    },
+    "attack": {
+      "savedControlCenter": [
+        2318.5,
+        932.5
+      ],
+      "screenCircleCenter": [
+        2316.5,
+        933.5
+      ],
+      "differencePixels": 2.24
+    }
+  }
+}

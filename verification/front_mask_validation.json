@@ -1,0 +1,28 @@
+{
+  "reference": "verification/masks/front.png",
+  "render": "verification/masks/mesh_front.png",
+  "iou": 0.9876596272265157,
+  "mse": 0.006577671971172094,
+  "ssim": null,
+  "reference_bbox": [
+    34,
+    20,
+    410,
+    454
+  ],
+  "render_bbox": [
+    35,
+    21,
+    408,
+    453
+  ],
+  "reference_centroid": [
+    238.5315215043939,
+    258.4100702692825
+  ],
+  "render_centroid": [
+    238.6005679405078,
+    258.67443351681754
+  ],
+  "centroid_distance_px": 0.2732312884486147
+}

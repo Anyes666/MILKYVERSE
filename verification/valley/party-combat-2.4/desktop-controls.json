@@ -1,0 +1,202 @@
+{
+  "newGameLocked": true,
+  "viewport": [
+    1366,
+    768
+  ],
+  "layout": {
+    "avatars": [
+      {
+        "x": 1296,
+        "y": 267,
+        "w": 51,
+        "h": 54
+      },
+      {
+        "x": 1296,
+        "y": 327,
+        "w": 51,
+        "h": 54
+      },
+      {
+        "x": 1296,
+        "y": 387,
+        "w": 51,
+        "h": 54
+      },
+      {
+        "x": 1296,
+        "y": 447,
+        "w": 51,
+        "h": 54
+      }
+    ],
+    "actions": [
+      {
+        "x": 1052,
+        "y": 693,
+        "w": 40,
+        "h": 40
+      },
+      {
+        "x": 1101,
+        "y": 693,
+        "w": 40,
+        "h": 40
+      },
+      {
+        "x": 1150,
+        "y": 683,
+        "w": 52,
+        "h": 52
+      },
+      {
+        "x": 1211,
+        "y": 683,
+        "w": 52,
+        "h": 52
+      },
+      {
+        "x": 1272,
+        "y": 671,
+        "w": 64,
+        "h": 64
+      }
+    ]
+  },
+  "partyPanelColumnsClear": true,
+  "chargedDodgeFruit": true,
+  "platform": "desktop",
+  "browser": "160.0.8171.0",
+  "input": "桌面键鼠",
+  "partyAfterReload": {
+    "revision": 193,
+    "unlocked": [
+      "frog",
+      "mouse",
+      "egg",
+      "aban"
+    ],
+    "order": [
+      "frog",
+      "aban",
+      "mouse",
+      "egg"
+    ],
+    "active": "aban",
+    "members": {
+      "frog": {
+        "hp": 110,
+        "energy": 0,
+        "skillCd": 4.016666666666677,
+        "burstCd": 9.749999999999888,
+        "mastery": 4
+      },
+      "mouse": {
+        "hp": 85,
+        "energy": 0,
+        "skillCd": 0,
+        "burstCd": 0.6166666666665419,
+        "mastery": 8
+      },
+      "egg": {
+        "hp": 130,
+        "energy": 0,
+        "skillCd": 0,
+        "burstCd": 4.733333333333147,
+        "mastery": 5
+      },
+      "aban": {
+        "hp": 80,
+        "energy": 0,
+        "skillCd": 0.48333333333334955,
+        "burstCd": 8.216666666666429,
+        "mastery": 3
+      }
+    }
+  },
+  "members": {
+    "mouse": {
+      "hp": 85,
+      "joints": 32,
+      "attack": "QuickPawLeft",
+      "skillCooldown": 5.316666666666671,
+      "burstCooldown": 10.983333333333333,
+      "visibleActors": [
+        "mouse"
+      ],
+      "cameraAtSwitch": [
+        3,
+        2.145,
+        44
+      ],
+      "sceneStdRGB": [
+        47.4,
+        31.1,
+        40.3
+      ]
+    },
+    "egg": {
+      "hp": 130,
+      "joints": 6,
+      "attack": "BumpLeft",
+      "skillCooldown": 6.600000000000005,
+      "burstCooldown": 11.983333333333333,
+      "visibleActors": [
+        "egg"
+      ],
+      "cameraAtSwitch": [
+        4.848420339241301,
+        2.4482760553604805,
+        48.62784543395606
+      ],
+      "sceneStdRGB": [
+        49.3,
+        32.1,
+        30.0
+      ]
+    },
+    "aban": {
+      "hp": 80,
+      "joints": 23,
+      "attack": "LensAim",
+      "skillCooldown": 5.200000000000003,
+      "burstCooldown": 12.93333333333333,
+      "visibleActors": [
+        "aban"
+      ],
+      "cameraAtSwitch": [
+        7.505968597518579,
+        2.7169146168681784,
+        55.28148492898283
+      ],
+      "sceneStdRGB": [
+        47.5,
+        40.8,
+        55.5
+      ]
+    },
+    "frog": {
+      "hp": 110,
+      "joints": 39,
+      "attack": "BellyLeft",
+      "skillCooldown": 6.233333333333336,
+      "burstCooldown": 11.966666666666665,
+      "visibleActors": [
+        "frog"
+      ],
+      "cameraAtSwitch": [
+        7.506683703367738,
+        2.71693168661846,
+        55.28327532225462
+      ],
+      "sceneStdRGB": [
+        51.3,
+        38.6,
+        43.0
+      ]
+    }
+  },
+  "modelRequestsDuringSwitch": 0,
+  "errors": []
+}

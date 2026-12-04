@@ -1,0 +1,55 @@
+{
+  "browser": "160.0.8171.0",
+  "environment": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/160.0.0.0 Safari/537.36",
+  "size": [
+    1400,
+    800
+  ],
+  "roles": {
+    "frog": {
+      "joints": 39,
+      "attack": "PalmLeft",
+      "skill": "BellyChorus",
+      "effects": [
+        "tide",
+        "tide"
+      ],
+      "displacement": 0.0,
+      "marked": null,
+      "guard": null,
+      "dance": "ReedDance"
+    },
+    "mouse": {
+      "joints": 32,
+      "attack": "QuickPawLeft",
+      "skill": "WhiskerDash",
+      "effects": [
+        "listen",
+        "dash",
+        "dashEnd"
+      ],
+      "displacement": 4.71,
+      "marked": "fruit0",
+      "guard": null,
+      "dance": "Earstep"
+    },
+    "egg": {
+      "joints": 6,
+      "attack": "BumpLeft",
+      "skill": "ShellDrop",
+      "effects": [
+        "shellLand"
+      ],
+      "displacement": 0.0,
+      "marked": null,
+      "guard": 2.42,
+      "dance": "ShellSwing"
+    }
+  },
+  "afterReload": "egg",
+  "opened": [],
+  "networkHosts": [
+    "127.0.0.1:8765"
+  ],
+  "errors": []
+}

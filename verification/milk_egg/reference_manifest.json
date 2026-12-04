@@ -1,0 +1,135 @@
+{
+  "source": {
+    "path": "source/milk_egg/reference.png",
+    "sha256": "a7bd5d98ee0266e2a3ae4275130344b27fd3c0069d84f475de50c37f92a5be12"
+  },
+  "primary_view": "large front portrait",
+  "body_coordinates": "Blender meters, Z up, -Y forward; designed at one metre high",
+  "expected_primary_parts": {
+    "count": 6,
+    "labels": [
+      "shell",
+      "iris.L",
+      "iris.R",
+      "pupil.L",
+      "pupil.R",
+      "mouth"
+    ]
+  },
+  "construction": "The front portrait sets facial height and eye size. The smaller front view puts the eyes lower. The side panel sets depth. There is no overhead source.",
+  "thresholds": {
+    "front_iou_min": 0.94,
+    "side_iou_min": 0.9,
+    "back_iou_min": 0.9,
+    "bbox_center_error_px_max": 4.0,
+    "front_feature_error_px_max": 6.0
+  },
+  "views": {
+    "front": {
+      "crop": [
+        21,
+        10,
+        282,
+        308
+      ],
+      "axis_x": 153.5,
+      "top": 21.5,
+      "floor": 298.0,
+      "height": 276.5,
+      "bounding_box": [
+        15,
+        12,
+        235,
+        278
+      ],
+      "eye_bboxes_centers_wh": [
+        [
+          119.0,
+          73.5,
+          29,
+          30
+        ],
+        [
+          195.0,
+          73.5,
+          29,
+          30
+        ]
+      ],
+      "mouth_bbox": [
+        134,
+        96,
+        179,
+        100
+      ]
+    },
+    "side": {
+      "crop": [
+        950,
+        70,
+        1108,
+        264
+      ],
+      "axis_x": 1028.5,
+      "top": 79.0,
+      "floor": 255.9,
+      "height": 176.9,
+      "bounding_box": [
+        11,
+        9,
+        136,
+        179
+      ]
+    },
+    "back": {
+      "crop": [
+        1330,
+        69,
+        1503,
+        265
+      ],
+      "axis_x": 1416.4,
+      "top": 79.0,
+      "floor": 255.9,
+      "height": 176.9,
+      "bounding_box": [
+        13,
+        10,
+        148,
+        179
+      ]
+    },
+    "turntable_front": {
+      "crop": [
+        556,
+        70,
+        729,
+        265
+      ],
+      "axis_x": 643.5,
+      "top": 79.0,
+      "floor": 255.9,
+      "height": 176.9,
+      "bounding_box": [
+        14,
+        9,
+        147,
+        179
+      ],
+      "eye_bboxes_centers_wh": [
+        [
+          616.0,
+          124.0,
+          21,
+          23
+        ],
+        [
+          667.5,
+          124.0,
+          22,
+          23
+        ]
+      ]
+    }
+  }
+}

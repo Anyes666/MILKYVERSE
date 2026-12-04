@@ -1,0 +1,1 @@
+function u(t){if(!t)return null;if(typeof t=="string")return t;if(typeof t.play=="function")return null;let n=t.name;return typeof n=="string"?n:null}function l(t,n){if(n&&typeof n.play=="function")return n;let o=u(n);return o!==null?t.configuration.coordinator.getSoundAsset(o):null}export{u as a,l as b};

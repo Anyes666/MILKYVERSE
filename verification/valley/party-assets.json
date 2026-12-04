@@ -1,0 +1,127 @@
+{
+  "frog": {
+    "name": "奶蛙",
+    "joints": 39,
+    "originalBinaryAndMeshesPreserved": true,
+    "nativeClips": [
+      "Idle",
+      "Walk",
+      "Wave"
+    ],
+    "newClips": [
+      "PalmLeft",
+      "PalmRight",
+      "TidePush",
+      "BellyChorus",
+      "Jump",
+      "Glide",
+      "Climb",
+      "Evade",
+      "Hurt",
+      "ReedDance"
+    ],
+    "triangles": 28252,
+    "contactFrames": [
+      13,
+      24
+    ],
+    "minZAtContacts": [
+      -0.0,
+      0.0
+    ],
+    "soleRange": [
+      0.0,
+      0.0
+    ],
+    "marker": "Hand.L",
+    "maxBoneTravel": 0.1608,
+    "maxBoneTurnDegrees": 51.87,
+    "heightRange": [
+      0.8902,
+      1.0105
+    ]
+  },
+  "mouse": {
+    "name": "奶鼠",
+    "joints": 32,
+    "originalBinaryAndMeshesPreserved": true,
+    "nativeClips": [
+      "Greet",
+      "Idle",
+      "Walk"
+    ],
+    "newClips": [
+      "QuickPawLeft",
+      "QuickPawRight",
+      "TailSweep",
+      "WhiskerDash",
+      "Jump",
+      "Glide",
+      "Climb",
+      "Evade",
+      "Hurt",
+      "Earstep"
+    ],
+    "triangles": 17686,
+    "contactFrames": [
+      7,
+      17
+    ],
+    "minZAtContacts": [
+      -0.0,
+      0.0
+    ],
+    "soleRange": [
+      -0.0,
+      -0.0
+    ],
+    "marker": "EarTip.L",
+    "maxBoneTravel": 0.3302,
+    "maxBoneTurnDegrees": 67.94,
+    "heightRange": [
+      0.7676,
+      1.0253
+    ]
+  },
+  "egg": {
+    "name": "奶蛋",
+    "joints": 6,
+    "originalBinaryAndMeshesPreserved": true,
+    "nativeClips": [
+      "Idle",
+      "Waddle",
+      "Hop",
+      "Curious"
+    ],
+    "newClips": [
+      "BumpLeft",
+      "BumpRight",
+      "ShellRoll",
+      "ShellDrop",
+      "Jump",
+      "Glide",
+      "Climb",
+      "Evade",
+      "Hurt",
+      "ShellSwing"
+    ],
+    "triangles": 9948,
+    "contactFrames": [
+      19
+    ],
+    "minZAtContacts": [
+      -0.0
+    ],
+    "soleRange": [
+      0.0,
+      0.66
+    ],
+    "marker": "Head",
+    "maxBoneTravel": 0.7373,
+    "maxBoneTurnDegrees": 13.21,
+    "heightRange": [
+      0.7316,
+      1.1749
+    ]
+  }
+}

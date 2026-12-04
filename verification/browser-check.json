@@ -1,0 +1,18 @@
+{
+  "正面": "水平 0°/仰角 0°",
+  "背面": "水平 180°/仰角 0°",
+  "左侧": "水平 −90°/仰角 0°",
+  "右侧": "水平 90°/仰角 0°",
+  "顶面": "水平 0°/仰角 90°",
+  "底面": "水平 0°/仰角 −90°",
+  "zoomWhileTurning": "120%",
+  "drag": "水平 −72°/仰角 17°",
+  "wheel": "185%",
+  "autoStart": "水平 −65°/仰角 17°",
+  "autoStop": "水平 −64°/仰角 17°",
+  "reference": true,
+  "fullscreen": true,
+  "resetZoom": "100%",
+  "errors": [],
+  "downloaded_model_matches_export": true
+}

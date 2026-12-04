@@ -1,0 +1,80 @@
+{
+  "platform": "Android 16 API 36，横屏 Chrome 133.0.6943.137",
+  "control": "独立 WebGL 2 画布，左上、右上、左下、右下四块纯色；通过 Android 系统截屏取样。",
+  "expected": [
+    [
+      0,
+      0,
+      255
+    ],
+    [
+      255,
+      255,
+      0
+    ],
+    [
+      255,
+      0,
+      0
+    ],
+    [
+      0,
+      255,
+      0
+    ]
+  ],
+  "runs": [
+    {
+      "renderer": "Android Emulator OpenGL ES Translator (Google SwiftShader)",
+      "sampled": [
+        [
+          193,
+          61,
+          201
+        ],
+        [
+          136,
+          204,
+          206
+        ],
+        [
+          201,
+          139,
+          20
+        ],
+        [
+          104,
+          122,
+          98
+        ]
+      ],
+      "result": "独立图形对照颜色错误；游戏 Chrome 可显示界面但场景花屏。该模拟器的离线安装包进入营地后曾出现输入超时，系统主线程堆栈停在 DrawFrameTask::drawFrame。"
+    },
+    {
+      "renderer": "Android Emulator OpenGL ES Translator (NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2)",
+      "sampled": [
+        [
+          0,
+          0,
+          255
+        ],
+        [
+          255,
+          255,
+          0
+        ],
+        [
+          255,
+          0,
+          0
+        ],
+        [
+          0,
+          255,
+          0
+        ]
+      ],
+      "result": "独立对照颜色完全一致；网页低画质的系统触摸与离线安装包高画质的实操均使用该模拟器。"
+    }
+  ]
+}

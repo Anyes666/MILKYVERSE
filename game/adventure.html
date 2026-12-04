@@ -1,0 +1,33 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#233e37"><link rel="icon" type="image/png" href="app-icon.png"><title>奶家物语：回响谷</title><link rel="stylesheet" href="valley.css?v=b75bea906397"></head>
+<body>
+<div id="stage">
+<canvas id="world" tabindex="0" aria-label="奶家物语：回响谷，WASD 移动，拖动环顾"></canvas>
+<div id="loading" role="status"><div class="load-mark" data-icon="bell"></div><h1>奶家物语：回响谷</h1><p id="loadmsg">正在进入山谷…</p><progress></progress></div>
+<div id="hud" hidden>
+<header class="location"><span class="sigil" data-icon="valley"></span><div><small>奶家物语：回响谷</small><h1 id="area">溪边营地</h1></div></header>
+<button id="quest" class="quest hudbtn"><span class="quest-gem" data-icon="gem"></span><span><strong id="goalTitle">唤醒山顶石钟</strong><small id="goalHint"></small></span><i id="gems"></i></button>
+<div class="nav"><button id="mapBtn" class="minimap" aria-label="打开山谷地图"><canvas id="mini" width="214" height="214"></canvas><b>N</b></button><div class="nav-buttons"><button id="audioBtn" aria-label="开启环境声" title="环境声"></button><button id="settingsBtn" data-icon="settings" aria-label="设置与操作" title="设置与操作"></button></div></div>
+<div id="boss" hidden><strong>石鼓守卫</strong><small id="bossHint"></small><i><b></b></i></div>
+<div id="toast" aria-live="polite"></div><div id="caption"></div>
+<div id="vitals"><button type="button" id="partyBtn" class="portrait" aria-label="打开队伍配置" title="队伍配置（C）"><img id="playerPortrait" alt=""><span>队伍</span></button><div class="meter-panel"><div class="player-name"><span id="playerName">奶蛙</span> <small id="rank">回响 0</small></div><div class="meter hp"><b></b></div><div class="meter stamina"><b></b></div></div><button id="snack" data-act="eat" aria-label="食用蜜果"><span data-icon="fruit"></span><b id="fruitCount">1</b><kbd>V</kbd></button></div>
+<div id="quickParty" role="group" aria-label="队伍快捷切换"></div>
+<div id="partyStatus" hidden></div>
+<div id="touchDeck" class="touch-area">
+  <div id="context" data-control-id="use" hidden><button data-act="use"><kbd>F</kbd><span></span></button></div>
+  <div id="movePad" data-control-id="move" aria-label="移动摇杆"><div></div></div>
+  <div id="actions"><button data-act="dodge" data-control-id="dodge" class="ability small" aria-label="闪避"><i data-icon="dodge"></i><kbd>Shift</kbd></button><button data-act="jump" data-control-id="jump" class="ability small" aria-label="跳跃、攀爬或滑翔"><i data-icon="jump"></i><kbd>空格</kbd></button><button data-act="wave" data-control-id="wave" class="ability wave" aria-label="水滴冲击"><i data-icon="wave"></i><em id="cool"></em><kbd>E</kbd></button><button data-act="burst" data-control-id="burst" class="ability burst" aria-label="雷霆狂笑"><i data-icon="bell"></i><em id="burstMeter"></em><kbd>Q</kbd></button><button data-act="attack" data-control-id="attack" class="ability attack" aria-label="普通攻击"><i data-icon="punch"></i><kbd>J</kbd></button></div>
+  <button id="sprint" data-control-id="sprint" aria-label="切换疾跑" data-icon="run"></button>
+</div>
+<div id="keyhelp"><kbd>WASD</kbd> 移动 <span>·</span> 拖动环顾 <span>·</span> <kbd>M</kbd> 地图 <span>·</span> <kbd>C</kbd> 队伍</div>
+</div>
+<section id="panel" hidden aria-label="游戏面板"><div class="sheet"><header><div><small>奶家物语：回响谷</small><h2 id="panelTitle"></h2></div><button id="closePanel" aria-label="关闭面板" data-icon="close"></button></header><div id="panelBody"></div></div>
+  <section id="touchEditor" role="dialog" aria-modal="true" aria-labelledby="layoutHeading" hidden>
+    <header class="layout-toolbar">
+      <div><h2 id="layoutHeading">调整键位</h2><p id="layoutHint" role="status">拖动按键到顺手的位置</p></div>
+      <div class="layout-tools"><button type="button" id="layoutDefault">恢复默认</button><button type="button" id="layoutCancel">取消</button><button type="button" id="layoutSave">保存</button></div>
+    </header>
+    <div id="layoutField" class="touch-area" role="group" aria-label="可拖动的触屏键位"></div>
+  </section>
+</section>
+<div id="rotate"><span data-icon="rotate"></span><b>请横屏探索回响谷</b><small>将手机转至横向以使用摇杆和技能。</small></div>
+</div><script type="module" src="runtime/valley.js?v=d2ff3ee4027b"></script></body></html>

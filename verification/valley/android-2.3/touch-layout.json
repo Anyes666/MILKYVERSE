@@ -1,0 +1,119 @@
+{
+  "previousDefaults": {
+    "move": [
+      77,
+      1001,
+      350,
+      1274
+    ],
+    "jump": [
+      2604,
+      861,
+      2747,
+      1008
+    ],
+    "attack": [
+      2534,
+      1029,
+      2765,
+      1256
+    ]
+  },
+  "defaultBounds": {
+    "move": [
+      381,
+      829,
+      654,
+      1102
+    ],
+    "sprint": [
+      752,
+      927,
+      910,
+      1085
+    ],
+    "jump": [
+      2383,
+      675,
+      2541,
+      836
+    ],
+    "attack": [
+      2306,
+      882,
+      2537,
+      1109
+    ],
+    "dodge": [
+      2030,
+      703,
+      2187,
+      864
+    ],
+    "wave": [
+      2009,
+      934,
+      2194,
+      1120
+    ]
+  },
+  "editorControls": [
+    "move",
+    "sprint",
+    "jump",
+    "attack",
+    "dodge",
+    "wave",
+    "use"
+  ],
+  "changedBounds": {
+    "move": [
+      514,
+      714,
+      787,
+      987
+    ],
+    "sprint": [
+      752,
+      927,
+      910,
+      1085
+    ],
+    "jump": [
+      2474,
+      609,
+      2632,
+      766
+    ],
+    "attack": [
+      2205,
+      819,
+      2432,
+      1046
+    ],
+    "dodge": [
+      2030,
+      703,
+      2187,
+      864
+    ],
+    "wave": [
+      2009,
+      934,
+      2194,
+      1120
+    ]
+  },
+  "cancelKeptSaved": true,
+  "observedDistanceMetres": [
+    "235",
+    "234"
+  ],
+  "skillFeedbackObserved": true,
+  "screenPixels": [
+    2832,
+    1316
+  ],
+  "persistedAfterNewPage": true,
+  "restoredDefaults": true
+}
