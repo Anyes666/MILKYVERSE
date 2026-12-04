@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#a5cdba">
+  <title>奶家物语：回响谷</title>
+  <link rel="icon" type="image/png" href="app-icon.png">
+  <script>
+    const options = new URLSearchParams(location.search);
+    const adventure = 'adventure.html' + location.search + location.hash;
+    if (options.has('trial') || options.get('view') === 'nature') {
+      location.replace(adventure);
+    } else if (location.search || location.hash) {
+      addEventListener('DOMContentLoaded', () => { document.getElementById('begin').href = adventure; }, {once:true});
+    }
+  </script>
+  <link rel="stylesheet" href="title.css?v=719735bebcf8">
+</head>
+<body>
+  <main class="title-screen" aria-labelledby="game-name">
+    <h1 id="game-name">奶家物语：回响谷</h1>
+    <div class="title-art">
+      <a id="begin" class="start-game" aria-label="开始游戏" href="adventure.html"><span class="play-mark" aria-hidden="true"></span>开始游戏</a>
+    </div>
+  </main>
+</body>
+</html>
