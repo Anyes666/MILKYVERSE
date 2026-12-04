@@ -1,0 +1,66 @@
+{
+  "version": "1.4",
+  "mode": "high",
+  "readAt": "2026-12-03T03:36:33",
+  "rows": [
+    "图形驱动 Maleoon 920",
+    "30 Hz / 间隔 1 · 提交 30 帧/秒 · 驱动未提供屏显帧率",
+    "120 Hz / 间隔 1 · 提交 116.93 帧/秒 · 驱动未提供屏显帧率",
+    "120 Hz / 间隔 0 · 提交 119.98 帧/秒 · 驱动未提供屏显帧率"
+  ],
+  "egl": {
+    "phases": [
+      {
+        "target": 30,
+        "interval": 1,
+        "submitted": 195,
+        "submitFps": 30,
+        "hasPresentTimestamps": true,
+        "uniquePresent": 0,
+        "presentFps": null,
+        "presentP95Ms": null,
+        "swapMs": 4.32,
+        "width": 2832,
+        "height": 1316,
+        "voteResult": -999,
+        "intervalAccepted": true,
+        "swapErrors": 0
+      },
+      {
+        "target": 120,
+        "interval": 1,
+        "submitted": 761,
+        "submitFps": 116.93,
+        "hasPresentTimestamps": true,
+        "uniquePresent": 0,
+        "presentFps": null,
+        "presentP95Ms": null,
+        "swapMs": 4.16,
+        "width": 2832,
+        "height": 1316,
+        "voteResult": -999,
+        "intervalAccepted": true,
+        "swapErrors": 0
+      },
+      {
+        "target": 120,
+        "interval": 0,
+        "submitted": 780,
+        "submitFps": 119.98,
+        "hasPresentTimestamps": true,
+        "uniquePresent": 0,
+        "presentFps": null,
+        "presentP95Ms": null,
+        "swapMs": 1.49,
+        "width": 2832,
+        "height": 1316,
+        "voteResult": -999,
+        "intervalAccepted": true,
+        "swapErrors": 0
+      }
+    ],
+    "renderer": "Maleoon 920"
+  },
+  "stageSamples": {},
+  "traceErrors": []
+}

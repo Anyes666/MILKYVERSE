@@ -1,0 +1,151 @@
+{
+  "registration": "One uniform scale per panel. Upright panels use printed height, overhead panels use printed width. No nonuniform warping. The supplied underside uses the perspective camera described below. The strict orthographic value is also retained.",
+  "views": {
+    "front": {
+      "iou": 0.98766,
+      "bbox_center_error_px": 0.5,
+      "reference_bbox": [
+        34,
+        20,
+        410,
+        454
+      ],
+      "mesh_bbox": [
+        35,
+        21,
+        408,
+        453
+      ]
+    },
+    "back": {
+      "iou": 0.97789,
+      "bbox_center_error_px": 0.5,
+      "reference_bbox": [
+        24,
+        23,
+        411,
+        451
+      ],
+      "mesh_bbox": [
+        27,
+        24,
+        405,
+        450
+      ]
+    },
+    "left": {
+      "iou": 0.97372,
+      "bbox_center_error_px": 1.58,
+      "reference_bbox": [
+        36,
+        26,
+        322,
+        449
+      ],
+      "mesh_bbox": [
+        38,
+        27,
+        321,
+        448
+      ]
+    },
+    "right": {
+      "iou": 0.95318,
+      "bbox_center_error_px": 1.58,
+      "reference_bbox": [
+        33,
+        20,
+        296,
+        419
+      ],
+      "mesh_bbox": [
+        30,
+        21,
+        299,
+        418
+      ]
+    },
+    "top": {
+      "iou": 0.93637,
+      "bbox_center_error_px": 1.5,
+      "reference_bbox": [
+        32,
+        19,
+        380,
+        310
+      ],
+      "mesh_bbox": [
+        33,
+        25,
+        378,
+        301
+      ]
+    },
+    "bottom": {
+      "iou": 0.95494,
+      "bbox_center_error_px": 3.0,
+      "reference_bbox": [
+        28,
+        21,
+        378,
+        320
+      ],
+      "mesh_bbox": [
+        27,
+        19,
+        380,
+        318
+      ]
+    }
+  },
+  "landmarks": {
+    "left_pupil": {
+      "reference_xy": [
+        221.18,
+        133.26
+      ],
+      "mesh_xy": [
+        221.68,
+        133.7
+      ],
+      "error_px": 0.66
+    },
+    "right_pupil": {
+      "reference_xy": [
+        345.75,
+        133.2
+      ],
+      "mesh_xy": [
+        344.11,
+        133.75
+      ],
+      "error_px": 1.73
+    },
+    "mouth": {
+      "reference_xy": [
+        282,
+        188
+      ],
+      "mesh_xy": [
+        281.69,
+        188.18
+      ],
+      "error_px": 0.35
+    }
+  },
+  "structural_check": {
+    "main_front_components": 1,
+    "underarm_openings": 2,
+    "separate_feet_at_row_471": 2
+  },
+  "underside_camera": {
+    "orthographic_iou": 0.85778,
+    "pitch_deg": -78.694,
+    "camera_distance_model_units": 8.27,
+    "basis": "pinhole fit to elbow tips, sole centers and the vertical bounds of the supplied panel. The viewer bottom preset remains exactly vertical."
+  },
+  "body_boundary_or_nonmanifold_edges": 0,
+  "pass": true,
+  "triangles": 40498,
+  "vertices": 20474
+}

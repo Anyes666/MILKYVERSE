@@ -1,0 +1,203 @@
+{
+  "character": "egg",
+  "method": "已知路线，固定 60 Hz，仅发送标准玩家动作，未改写位置、血量或敌人状态",
+  "seconds": 656.7666666666793,
+  "combatSeconds": 107.66666666666774,
+  "combatShare": 0.16393442622950669,
+  "encounters": 7,
+  "progress": {
+    "version": 1,
+    "revision": 79,
+    "stones": [
+      "crag",
+      "grove",
+      "wind"
+    ],
+    "opened": [
+      "chest0",
+      "chest4",
+      "chest5"
+    ],
+    "vines": [
+      "vine3",
+      "vine4",
+      "vine5"
+    ],
+    "fallen": [
+      "warden",
+      "trail4",
+      "trail5",
+      "grove1",
+      "grove2",
+      "wind1",
+      "boss"
+    ],
+    "found": [
+      "camp",
+      "crag",
+      "grove",
+      "wind",
+      "bell"
+    ],
+    "chimes": [
+      "chime-west",
+      "chime-east"
+    ],
+    "groveBridge": true,
+    "rift": true,
+    "won": true,
+    "fruit": 12,
+    "fiber": 0,
+    "harvest": {
+      "fruit0": 1796169781266.6667,
+      "fruit2": 1796169873866.6667,
+      "fruit5": 1796170259033.3333,
+      "fruit6": 1796170273800,
+      "fruit7": 1796170362700
+    },
+    "checkpoint": {
+      "x": 9.759148051443354,
+      "z": 424.9692347206799
+    },
+    "seconds": 656.7666666666793,
+    "fighting": 107.66666666666774,
+    "mapRevision": 2
+  },
+  "milestones": [
+    {
+      "name": "交互 fruit0",
+      "seconds": 1.3,
+      "hp": 100
+    },
+    {
+      "name": "交互 chest0",
+      "seconds": 15.8,
+      "hp": 100
+    },
+    {
+      "name": "弹壳震落 rift",
+      "seconds": 82.2,
+      "hp": 100
+    },
+    {
+      "name": "击败 warden",
+      "seconds": 91.3,
+      "hp": 82
+    },
+    {
+      "name": "交互 crag",
+      "seconds": 92.2,
+      "hp": 82
+    },
+    {
+      "name": "交互 fruit2",
+      "seconds": 93.9,
+      "hp": 82
+    },
+    {
+      "name": "交互 vine3",
+      "seconds": 163.9,
+      "hp": 82
+    },
+    {
+      "name": "交互 vine4",
+      "seconds": 167.4,
+      "hp": 82
+    },
+    {
+      "name": "击败 trail4",
+      "seconds": 176.4,
+      "hp": 82
+    },
+    {
+      "name": "击败 trail5",
+      "seconds": 209.2,
+      "hp": 72
+    },
+    {
+      "name": "交互 vine5",
+      "seconds": 223.6,
+      "hp": 72
+    },
+    {
+      "name": "交互 bridge-w",
+      "seconds": 274.8,
+      "hp": 72
+    },
+    {
+      "name": "击败 grove1",
+      "seconds": 335.4,
+      "hp": 72
+    },
+    {
+      "name": "弹壳震落 chime-west",
+      "seconds": 340.6,
+      "hp": 72
+    },
+    {
+      "name": "击败 grove2",
+      "seconds": 346.7,
+      "hp": 72
+    },
+    {
+      "name": "弹壳震落 chime-east",
+      "seconds": 350.5,
+      "hp": 72
+    },
+    {
+      "name": "交互 grove",
+      "seconds": 352.3,
+      "hp": 72
+    },
+    {
+      "name": "交互 fruit4",
+      "seconds": 415.8,
+      "hp": 72
+    },
+    {
+      "name": "击败 wind1",
+      "seconds": 476,
+      "hp": 62
+    },
+    {
+      "name": "交互 fruit5",
+      "seconds": 479,
+      "hp": 62
+    },
+    {
+      "name": "攀上风口",
+      "seconds": 484.9,
+      "hp": 62
+    },
+    {
+      "name": "滑翔至孤台，点亮风石",
+      "seconds": 489.4,
+      "hp": 62
+    },
+    {
+      "name": "交互 fruit6",
+      "seconds": 493.8,
+      "hp": 62
+    },
+    {
+      "name": "交互 chest4",
+      "seconds": 500,
+      "hp": 62
+    },
+    {
+      "name": "交互 fruit7",
+      "seconds": 582.7,
+      "hp": 62
+    },
+    {
+      "name": "击败 boss",
+      "seconds": 654.2,
+      "hp": 83
+    },
+    {
+      "name": "交互 chest5",
+      "seconds": 656.8,
+      "hp": 83
+    }
+  ]
+}

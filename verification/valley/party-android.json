@@ -1,0 +1,56 @@
+{
+  "browser": "133.0.6943.137",
+  "input": "android-system-touch",
+  "environment": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Mobile Safari/537.36",
+  "size": [
+    866,
+    308
+  ],
+  "roles": {
+    "frog": {
+      "joints": 39,
+      "attack": "PalmLeft",
+      "skill": "BellyChorus",
+      "effects": [
+        "tide",
+        "tide"
+      ],
+      "displacement": 0.0,
+      "marked": null,
+      "guard": null,
+      "dance": null
+    },
+    "mouse": {
+      "joints": 32,
+      "attack": "QuickPawLeft",
+      "skill": "WhiskerDash",
+      "effects": [
+        "listen",
+        "dash",
+        "dashEnd"
+      ],
+      "displacement": 4.71,
+      "marked": "fruit0",
+      "guard": null,
+      "dance": null
+    },
+    "egg": {
+      "joints": 6,
+      "attack": "BumpLeft",
+      "skill": "ShellDrop",
+      "effects": [
+        "shellLand"
+      ],
+      "displacement": 0.0,
+      "marked": null,
+      "guard": 2.38,
+      "dance": null
+    }
+  },
+  "afterReload": "egg",
+  "opened": [],
+  "networkHosts": [
+    "127.0.0.1:8765"
+  ],
+  "errors": []
+}

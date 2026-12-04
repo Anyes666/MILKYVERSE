@@ -1,0 +1,86 @@
+{
+  "forest": {
+    "frames": 1197,
+    "elapsedMs": 20009,
+    "fps": 59.82,
+    "medianMs": 16.7,
+    "p95Ms": 16.9,
+    "over33ms": 2,
+    "over50ms": 1,
+    "minOneSecond": 55,
+    "worstMs": 90.2,
+    "over20ms": 3,
+    "sampleNs": null,
+    "targetFps": 60,
+    "display": {
+      "modes": [],
+      "current": null
+    },
+    "swings": 23,
+    "casts": 3,
+    "character": "frog",
+    "area": "forest",
+    "quality": "high",
+    "weights": 8,
+    "importedInfluences": 4,
+    "joints": 39,
+    "bodyVertices": 5572,
+    "terrainTriangles": 122670,
+    "render": [
+      1920,
+      1080
+    ],
+    "viewport": [
+      1280,
+      720
+    ],
+    "gpu": {
+      "vendor": "Google Inc. (NVIDIA)",
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D19) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+    },
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+  },
+  "boss": {
+    "frames": 1201,
+    "elapsedMs": 20016,
+    "fps": 60,
+    "medianMs": 16.7,
+    "p95Ms": 16.8,
+    "over33ms": 0,
+    "over50ms": 0,
+    "minOneSecond": 59,
+    "worstMs": 20,
+    "over20ms": 0,
+    "sampleNs": null,
+    "targetFps": 60,
+    "display": {
+      "modes": [],
+      "current": null
+    },
+    "swings": 23,
+    "casts": 3,
+    "character": "frog",
+    "area": "boss",
+    "quality": "high",
+    "weights": 8,
+    "importedInfluences": 4,
+    "joints": 39,
+    "bodyVertices": 5572,
+    "terrainTriangles": 122670,
+    "render": [
+      1920,
+      1080
+    ],
+    "viewport": [
+      1280,
+      720
+    ],
+    "gpu": {
+      "vendor": "Google Inc. (NVIDIA)",
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D19) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+    },
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+  }
+}

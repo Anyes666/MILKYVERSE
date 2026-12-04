@@ -1,0 +1,373 @@
+{
+  "8": {
+    "Idle": {
+      "frames": 49,
+      "crossing": [],
+      "planted_error": 1.7772406998092776e-07,
+      "palm_height": null
+    },
+    "Run": {
+      "frames": 17,
+      "crossing": [],
+      "planted_error": null,
+      "palm_height": null
+    },
+    "Jump": {
+      "frames": 17,
+      "crossing": [],
+      "planted_error": null,
+      "palm_height": null
+    },
+    "Glide": {
+      "frames": 37,
+      "crossing": [],
+      "planted_error": null,
+      "palm_height": null
+    },
+    "Climb": {
+      "frames": 33,
+      "crossing": [],
+      "planted_error": null,
+      "palm_height": null
+    },
+    "JabL": {
+      "frames": 11,
+      "crossing": [],
+      "planted_error": 1.4381019880591047e-07,
+      "palm_height": null
+    },
+    "JabR": {
+      "frames": 13,
+      "crossing": [],
+      "planted_error": 1.6875194986024685e-07,
+      "palm_height": null
+    },
+    "Bash": {
+      "frames": 19,
+      "crossing": [],
+      "planted_error": 1.90473113001754e-07,
+      "palm_height": null
+    },
+    "Slam": {
+      "frames": 31,
+      "crossing": [],
+      "planted_error": 4.153698682785034e-07,
+      "palm_height": [
+        -0.01408,
+        -0.01416
+      ]
+    },
+    "Evade": {
+      "frames": 13,
+      "crossing": [],
+      "planted_error": 2.2940046069533605e-07,
+      "palm_height": null
+    },
+    "Hurt": {
+      "frames": 13,
+      "crossing": [],
+      "planted_error": null,
+      "palm_height": null
+    },
+    "Cheer": {
+      "frames": 37,
+      "crossing": [],
+      "planted_error": null,
+      "palm_height": null
+    },
+    "Wave": {
+      "frames": 73,
+      "crossing": [],
+      "planted_error": null,
+      "palm_height": null
+    },
+    "Hop": {
+      "frames": 49,
+      "crossing": [],
+      "planted_error": null,
+      "palm_height": null
+    },
+    "Groove": {
+      "frames": 97,
+      "crossing": [],
+      "planted_error": null,
+      "palm_height": null
+    }
+  },
+  "4": {
+    "Idle": {
+      "frames": 49,
+      "crossing": [],
+      "planted_error": 1.7772406998092776e-07,
+      "palm_height": null
+    },
+    "Run": {
+      "frames": 17,
+      "crossing": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "planted_error": null,
+      "palm_height": null
+    },
+    "Jump": {
+      "frames": 17,
+      "crossing": [
+        8
+      ],
+      "planted_error": null,
+      "palm_height": null
+    },
+    "Glide": {
+      "frames": 37,
+      "crossing": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "planted_error": null,
+      "palm_height": null
+    },
+    "Climb": {
+      "frames": 33,
+      "crossing": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "planted_error": null,
+      "palm_height": null
+    },
+    "JabL": {
+      "frames": 11,
+      "crossing": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "planted_error": 1.4381019880591047e-07,
+      "palm_height": null
+    },
+    "JabR": {
+      "frames": 13,
+      "crossing": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "planted_error": 1.6875194986024685e-07,
+      "palm_height": null
+    },
+    "Bash": {
+      "frames": 19,
+      "crossing": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "planted_error": 1.90473113001754e-07,
+      "palm_height": null
+    },
+    "Slam": {
+      "frames": 31,
+      "crossing": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "planted_error": 4.153698682785034e-07,
+      "palm_height": [
+        -0.01408,
+        -0.01416
+      ]
+    },
+    "Evade": {
+      "frames": 13,
+      "crossing": [],
+      "planted_error": 2.2940046069533605e-07,
+      "palm_height": null
+    },
+    "Hurt": {
+      "frames": 13,
+      "crossing": [],
+      "planted_error": null,
+      "palm_height": null
+    },
+    "Cheer": {
+      "frames": 37,
+      "crossing": [
+        17,
+        18,
+        19
+      ],
+      "planted_error": null,
+      "palm_height": null
+    },
+    "Wave": {
+      "frames": 73,
+      "crossing": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        33,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        52,
+        57,
+        58,
+        59,
+        60
+      ],
+      "planted_error": null,
+      "palm_height": null
+    },
+    "Hop": {
+      "frames": 49,
+      "crossing": [
+        12,
+        13,
+        33
+      ],
+      "planted_error": null,
+      "palm_height": null
+    },
+    "Groove": {
+      "frames": 97,
+      "crossing": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        16,
+        17,
+        18,
+        19,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        40,
+        41,
+        42,
+        43,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        64,
+        65,
+        66,
+        67,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        88,
+        89,
+        90,
+        91
+      ],
+      "planted_error": null,
+      "palm_height": null
+    }
+  }
+}

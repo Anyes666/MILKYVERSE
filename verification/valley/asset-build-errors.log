@@ -1,0 +1,4 @@
+D:\Codex\milkwa\valley\art\assets.py:15: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  paint=bpy.data.materials.new('谷地手绘色 · 逐点色彩');paint.use_nodes=True
+D:\Codex\milkwa\valley\art\assets.py:79: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  far_paint=bpy.data.materials.new('MAT-远树-烘焙枝叶');far_paint.use_nodes=True

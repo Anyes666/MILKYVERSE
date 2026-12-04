@@ -1,0 +1,181 @@
+{
+  "version": "1.5",
+  "mode": "high-v15-touch",
+  "readAt": "2026-12-03T03:43:52",
+  "rows": [
+    "图形驱动 Maleoon 920",
+    "30 Hz / 间隔 1 · 提交 30 帧/秒 · 驱动未提供屏显帧率",
+    "120 Hz / 间隔 1 · 提交 119.06 帧/秒 · 驱动未提供屏显帧率",
+    "120 Hz / 间隔 0 · 提交 119.99 帧/秒 · 驱动未提供屏显帧率"
+  ],
+  "egl": {
+    "phases": [
+      {
+        "target": 30,
+        "interval": 1,
+        "submitted": 195,
+        "submitFps": 30,
+        "hasPresentTimestamps": true,
+        "uniquePresent": 0,
+        "presentFps": null,
+        "presentP95Ms": null,
+        "swapMs": 2.44,
+        "width": 2832,
+        "height": 1316,
+        "voteResult": 0,
+        "intervalAccepted": true,
+        "swapErrors": 0,
+        "firstSubmitNs": 313254657197260,
+        "lastSubmitNs": 313261124455229,
+        "nativeVoteApi": 31,
+        "javaVote": true
+      },
+      {
+        "target": 120,
+        "interval": 1,
+        "submitted": 773,
+        "submitFps": 119.06,
+        "hasPresentTimestamps": true,
+        "uniquePresent": 0,
+        "presentFps": null,
+        "presentP95Ms": null,
+        "swapMs": 2.08,
+        "width": 2832,
+        "height": 1316,
+        "voteResult": 0,
+        "intervalAccepted": true,
+        "swapErrors": 0,
+        "firstSubmitNs": 313262677418197,
+        "lastSubmitNs": 313269161271947,
+        "nativeVoteApi": 31,
+        "javaVote": true
+      },
+      {
+        "target": 120,
+        "interval": 0,
+        "submitted": 780,
+        "submitFps": 119.99,
+        "hasPresentTimestamps": true,
+        "uniquePresent": 0,
+        "presentFps": null,
+        "presentP95Ms": null,
+        "swapMs": 0.66,
+        "width": 2832,
+        "height": 1316,
+        "voteResult": 0,
+        "intervalAccepted": true,
+        "swapErrors": 0,
+        "firstSubmitNs": 313270864565385,
+        "lastSubmitNs": 313277356981479,
+        "nativeVoteApi": 31,
+        "javaVote": true
+      }
+    ],
+    "androidApi": 36,
+    "renderer": "Maleoon 920"
+  },
+  "stageSamples": {
+    "原生测试 120 Hz · 交换间隔 0": {
+      "panelSamples": {
+        "90.0": 4
+      },
+      "composer": {
+        "unique": 254,
+        "fps": 89.84,
+        "p95Ms": 11.11
+      },
+      "layers": {}
+    },
+    "原生测试 120 Hz · 交换间隔 1": {
+      "panelSamples": {
+        "90.0": 4
+      },
+      "composer": {
+        "unique": 300,
+        "fps": 89.3,
+        "p95Ms": 11.11
+      },
+      "layers": {}
+    },
+    "原生测试 30 Hz · 交换间隔 1": {
+      "panelSamples": {
+        "90.0": 4
+      },
+      "composer": {
+        "unique": 112,
+        "fps": 33.15,
+        "p95Ms": 33.34
+      },
+      "layers": {}
+    }
+  },
+  "alignedToEgl": [
+    {
+      "target": 30,
+      "interval": 1,
+      "panelSamples": {
+        "90.0": 6
+      },
+      "composer": {
+        "unique": 242,
+        "fps": 37.35,
+        "p95Ms": 33.33
+      },
+      "layers": {
+        "ShellAssistantAnco_205647Surface": {
+          "secondTimestamp": {
+            "unique": 25,
+            "fps": 3.91,
+            "p95Ms": 498.87
+          },
+          "matchesComposer": 25
+        }
+      }
+    },
+    {
+      "target": 120,
+      "interval": 1,
+      "panelSamples": {
+        "90.0": 5
+      },
+      "composer": {
+        "unique": 583,
+        "fps": 89.89,
+        "p95Ms": 11.11
+      },
+      "layers": {
+        "ShellAssistantAnco_205647Surface": {
+          "secondTimestamp": {
+            "unique": 52,
+            "fps": 7.97,
+            "p95Ms": 144.13
+          },
+          "matchesComposer": 52
+        }
+      }
+    },
+    {
+      "target": 120,
+      "interval": 0,
+      "panelSamples": {
+        "90.0": 5
+      },
+      "composer": {
+        "unique": 582,
+        "fps": 89.73,
+        "p95Ms": 11.11
+      },
+      "layers": {
+        "ShellAssistantAnco_205647Surface": {
+          "secondTimestamp": {
+            "unique": 51,
+            "fps": 7.98,
+            "p95Ms": 144.13
+          },
+          "matchesComposer": 51
+        }
+      }
+    }
+  ],
+  "traceErrors": []
+}

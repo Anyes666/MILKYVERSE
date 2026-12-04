@@ -1,0 +1,93 @@
+{
+  "browser": "133.0.6943.137",
+  "samples": [
+    {
+      "frames": 557,
+      "elapsedMs": 30029,
+      "fps": 18.55,
+      "medianMs": 48.1,
+      "p95Ms": 111.2,
+      "over33ms": 395,
+      "area": "camp",
+      "quality": "low",
+      "weights": 8,
+      "importedInfluences": 8,
+      "joints": 23,
+      "bodyVertices": 17254,
+      "render": [
+        639,
+        225
+      ],
+      "viewport": [
+        863,
+        304
+      ],
+      "gpu": {
+        "vendor": "Google (NVIDIA Corporation)",
+        "renderer": "Android Emulator OpenGL ES Translator (NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2)",
+        "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+      },
+      "userAgent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Mobile Safari/537.36",
+      "repeat": 1
+    },
+    {
+      "frames": 460,
+      "elapsedMs": 30033,
+      "fps": 15.32,
+      "medianMs": 51.7,
+      "p95Ms": 159.2,
+      "over33ms": 348,
+      "area": "forest",
+      "quality": "low",
+      "weights": 8,
+      "importedInfluences": 8,
+      "joints": 23,
+      "bodyVertices": 17254,
+      "render": [
+        639,
+        225
+      ],
+      "viewport": [
+        863,
+        304
+      ],
+      "gpu": {
+        "vendor": "Google (NVIDIA Corporation)",
+        "renderer": "Android Emulator OpenGL ES Translator (NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2)",
+        "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+      },
+      "userAgent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Mobile Safari/537.36",
+      "repeat": 1
+    },
+    {
+      "frames": 471,
+      "elapsedMs": 30185,
+      "fps": 15.6,
+      "medianMs": 48,
+      "p95Ms": 160.2,
+      "over33ms": 352,
+      "area": "boss",
+      "quality": "low",
+      "weights": 8,
+      "importedInfluences": 8,
+      "joints": 23,
+      "bodyVertices": 17254,
+      "render": [
+        639,
+        225
+      ],
+      "viewport": [
+        863,
+        304
+      ],
+      "gpu": {
+        "vendor": "Google (NVIDIA Corporation)",
+        "renderer": "Android Emulator OpenGL ES Translator (NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2)",
+        "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+      },
+      "userAgent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Mobile Safari/537.36",
+      "repeat": 1
+    }
+  ],
+  "consoleErrors": []
+}

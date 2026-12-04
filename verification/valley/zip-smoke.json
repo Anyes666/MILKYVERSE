@@ -1,0 +1,22 @@
+{
+  "sha256": "3376a720e52a06ff70537970fc324d6e5779b891e48936c8f7abf4e5c17be3a2",
+  "bytes": 64768626,
+  "browser": "160.0.8171.0",
+  "start": "溪边营地",
+  "map": true,
+  "party": {
+    "frog": "鼓腹潮鸣",
+    "mouse": "听风疾行",
+    "egg": "弹壳震落"
+  },
+  "afterReload": "奶蛋",
+  "fieldguide": [
+    "雾杉",
+    "暖砂石",
+    "紫铃花"
+  ],
+  "decoder": "本地 WASM",
+  "standaloneCharacter": "踏步舞和骨骼叠加",
+  "externalRequests": [],
+  "runtimeErrors": []
+}

@@ -1,0 +1,28 @@
+{ name: '交互 fruit0', seconds: 1.3, hp: 100 }
+{ name: '交互 chest0', seconds: 15.8, hp: 100 }
+{ name: '弹壳震落 rift', seconds: 82.2, hp: 100 }
+{ name: '击败 warden', seconds: 91.3, hp: 82 }
+{ name: '交互 crag', seconds: 92.2, hp: 82 }
+{ name: '交互 fruit2', seconds: 93.9, hp: 82 }
+{ name: '交互 vine3', seconds: 163.9, hp: 82 }
+{ name: '交互 vine4', seconds: 167.4, hp: 82 }
+{ name: '击败 trail4', seconds: 176.4, hp: 82 }
+{ name: '击败 trail5', seconds: 209.2, hp: 72 }
+{ name: '交互 vine5', seconds: 223.6, hp: 72 }
+{ name: '交互 bridge-w', seconds: 274.8, hp: 72 }
+{ name: '击败 grove1', seconds: 335.4, hp: 72 }
+{ name: '弹壳震落 chime-west', seconds: 340.6, hp: 72 }
+{ name: '击败 grove2', seconds: 346.7, hp: 72 }
+{ name: '弹壳震落 chime-east', seconds: 350.5, hp: 72 }
+{ name: '交互 grove', seconds: 352.3, hp: 72 }
+{ name: '交互 fruit4', seconds: 415.8, hp: 72 }
+{ name: '击败 wind1', seconds: 476, hp: 62 }
+{ name: '交互 fruit5', seconds: 479, hp: 62 }
+{ name: '攀上风口', seconds: 484.9, hp: 62 }
+{ name: '滑翔至孤台，点亮风石', seconds: 489.4, hp: 62 }
+{ name: '交互 fruit6', seconds: 493.8, hp: 62 }
+{ name: '交互 chest4', seconds: 500, hp: 62 }
+{ name: '交互 fruit7', seconds: 582.7, hp: 62 }
+{ name: '击败 boss', seconds: 654.2, hp: 83 }
+{ name: '交互 chest5', seconds: 656.8, hp: 83 }
+JOURNEY 656.7666666666793 0.16393442622950669

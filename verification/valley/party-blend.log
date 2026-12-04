@@ -1,0 +1,26 @@
+01:56:50 | INFO: Data are loaded, start creating Blender stuff
+01:56:50 | INFO: Blender create Mesh node MilkFrog · eyelids
+01:56:50 | INFO: Blender create Mesh node MilkFrog · eyes
+01:56:50 | INFO: Blender create Mesh node Skin cage · shoulder / wrist / ankle loops
+01:56:51 | INFO: glTF import finished in 0.58s
+Info: No new files have been packed
+Info: Saved as "奶蛙-回响谷动作.blend"
+PARTY_ACTIONS frog 13 39 3947606
+01:56:51 | INFO: Data are loaded, start creating Blender stuff
+01:56:51 | INFO: Blender create Mesh node MilkMouse_Eyes • topology
+01:56:51 | INFO: Blender create Mesh node MilkMouse_Coat • topology
+01:56:52 | INFO: glTF import finished in 0.40s
+Info: No new files have been packed
+Info: Saved as "奶鼠-回响谷动作.blend"
+PARTY_ACTIONS mouse 13 32 1519045
+01:56:52 | INFO: Data are loaded, start creating Blender stuff
+01:56:52 | INFO: Blender create Mesh node MilkEgg_Eyes / edit mesh
+01:56:52 | INFO: Blender create Mesh node MilkEgg_Lids / edit mesh
+01:56:52 | INFO: Blender create Mesh node MilkEgg_Shell / edit mesh
+01:56:52 | INFO: glTF import finished in 0.14s
+Info: No new files have been packed
+Info: Saved as "奶蛋-回响谷动作.blend"
+PARTY_ACTIONS egg 14 6 639918
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+
+Blender quit

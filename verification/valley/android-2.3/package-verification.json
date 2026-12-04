@@ -1,0 +1,45 @@
+{
+  "fileBytes": 24980190,
+  "sha256": "62203f4ecffc74d671c2323824a765040f30123905853d33ed34940f2f018c3b",
+  "package": "game.milkwa.echovalley",
+  "version": "2.3",
+  "versionCode": 14,
+  "apkSignatureV2": true,
+  "apkSignatureV3": true,
+  "sameSignerAsOriginal": true,
+  "zipalign16KiB": true,
+  "launcherName": "奶家物语：回响谷",
+  "launcherPngPixelsIdenticalToUserImage": true,
+  "iconDimensions": [
+    1254,
+    1254
+  ],
+  "titleArt": [
+    [
+      1671,
+      941
+    ],
+    [
+      1840,
+      855
+    ]
+  ],
+  "titleActions": [
+    [
+      "a",
+      "adventure.html",
+      "开始游戏"
+    ]
+  ],
+  "gameAssetsIdenticalToPriorRelease": 13,
+  "glbModelsAmongThem": 6,
+  "runtimeCheckedAgainstBuild": [
+    "index.html",
+    "title.css",
+    "assets/title-valley.webp",
+    "assets/title-valley-wide.webp",
+    "adventure.html",
+    "valley.css",
+    "runtime/valley.js"
+  ]
+}

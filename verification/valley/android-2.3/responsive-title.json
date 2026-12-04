@@ -1,0 +1,46 @@
+{
+  "1280x720": {
+    "art": "title-valley.webp",
+    "button": {
+      "x": 832,
+      "y": 367.5546875,
+      "width": 281.59375,
+      "height": 71.359375
+    },
+    "singleAction": true,
+    "gameEngineDeferred": true
+  },
+  "1024x768": {
+    "art": "title-valley.webp",
+    "button": {
+      "x": 647.671875,
+      "y": 390.40625,
+      "width": 293.0625,
+      "height": 60.5
+    },
+    "singleAction": true,
+    "gameEngineDeferred": true
+  },
+  "810x377": {
+    "art": "title-valley-wide.webp",
+    "button": {
+      "x": 509.6484375,
+      "y": 194.375,
+      "width": 157.390625,
+      "height": 44
+    },
+    "singleAction": true,
+    "gameEngineDeferred": true
+  },
+  "640x360": {
+    "art": "title-valley.webp",
+    "button": {
+      "x": 415.9921875,
+      "y": 179.609375,
+      "width": 140.796875,
+      "height": 44
+    },
+    "singleAction": true,
+    "gameEngineDeferred": true
+  }
+}
