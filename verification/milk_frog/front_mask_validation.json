@@ -1,0 +1,111 @@
+{
+  "views": {
+    "front": {
+      "iou": 0.98315,
+      "bbox_center_delta_px": 0.5,
+      "reference_bbox": [
+        31,
+        16,
+        290,
+        425
+      ],
+      "render_bbox": [
+        31,
+        16,
+        290,
+        424
+      ],
+      "pass": true
+    },
+    "left": {
+      "iou": 0.98645,
+      "bbox_center_delta_px": 1.118,
+      "reference_bbox": [
+        46,
+        16,
+        275,
+        428
+      ],
+      "render_bbox": [
+        45,
+        16,
+        274,
+        427
+      ],
+      "pass": true
+    },
+    "right": {
+      "iou": 0.98185,
+      "bbox_center_delta_px": 1.118,
+      "reference_bbox": [
+        34,
+        17,
+        262,
+        428
+      ],
+      "render_bbox": [
+        35,
+        17,
+        263,
+        427
+      ],
+      "pass": true
+    },
+    "back": {
+      "iou": 0.97152,
+      "bbox_center_delta_px": 0.5,
+      "reference_bbox": [
+        33,
+        21,
+        287,
+        424
+      ],
+      "render_bbox": [
+        33,
+        21,
+        287,
+        423
+      ],
+      "pass": true
+    }
+  },
+  "face_landmarks": {
+    "pupil_R": {
+      "reference_xy_sheet": [
+        272.35,
+        140.52
+      ],
+      "render_xy_sheet": [
+        272.43,
+        141.57
+      ],
+      "error_px": 1.049,
+      "pass": true
+    },
+    "pupil_L": {
+      "reference_xy_sheet": [
+        365.82,
+        140.49
+      ],
+      "render_xy_sheet": [
+        363.6,
+        141.64
+      ],
+      "error_px": 2.503,
+      "pass": true
+    },
+    "mouth": {
+      "reference_xy_sheet": [
+        319.39,
+        174.06
+      ],
+      "render_xy_sheet": [
+        318.33,
+        174.17
+      ],
+      "error_px": 1.072,
+      "pass": true
+    }
+  },
+  "pass": true
+}
