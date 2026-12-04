@@ -1,0 +1,223 @@
+{
+  "frog": {
+    "name": "奶蛙",
+    "role": "水与回响 · 均衡输出",
+    "attack": "三段肚皮拍击",
+    "skill": "水滴冲击",
+    "description": "水泡命中后使敌人潮湿。狂笑震晕周围敌人，壳光护身时还会震开守卫的鼓心。",
+    "color": "#88eedb",
+    "cooldown": 7,
+    "scale": 1.66,
+    "walk": "Walk",
+    "dance": "ReedDance",
+    "light": {
+      "clip": "BellyLeft",
+      "frames": 12,
+      "hit": 5,
+      "damage": 10,
+      "reach": 2.4,
+      "arc": 1.55,
+      "push": 0.18
+    },
+    "follow": {
+      "clip": "BellyRight",
+      "frames": 13,
+      "hit": 5,
+      "damage": 12,
+      "reach": 2.55,
+      "arc": 1.6,
+      "push": 0.26
+    },
+    "finish": {
+      "clip": "BellyDrum",
+      "frames": 20,
+      "hit": 9,
+      "damage": 20,
+      "reach": 3,
+      "arc": 1.2,
+      "push": 1.35
+    },
+    "cast": {
+      "clip": "BubbleSpit",
+      "frames": 17,
+      "hit": 3
+    },
+    "burst": "雷霆狂笑",
+    "hp": 110,
+    "attackPower": 100,
+    "defense": 10,
+    "cost": 50,
+    "burstCooldown": 12,
+    "ultimate": {
+      "clip": "BellyChorus",
+      "frames": 38,
+      "hit": 13
+    }
+  },
+  "mouse": {
+    "name": "奶鼠·阿鼠",
+    "role": "风与疾速 · 机动输出",
+    "attack": "双爪连拍",
+    "skill": "极速投递",
+    "description": "沿朝向疾冲，风压遇水会扩散。快递风暴留下连续穿梭的风影，换人后仍会追击。",
+    "color": "#bce6a1",
+    "cooldown": 6.5,
+    "scale": 1.57,
+    "walk": "Walk",
+    "dance": "Earstep",
+    "light": {
+      "clip": "QuickPawLeft",
+      "frames": 8,
+      "hit": 3,
+      "damage": 8,
+      "reach": 2.1,
+      "arc": 1.1,
+      "push": 0.08
+    },
+    "follow": {
+      "clip": "QuickPawRight",
+      "frames": 9,
+      "hit": 4,
+      "damage": 10,
+      "reach": 2.15,
+      "arc": 1.2,
+      "push": 0.1
+    },
+    "finish": {
+      "clip": "TailSweep",
+      "frames": 16,
+      "hit": 8,
+      "damage": 17,
+      "reach": 2.7,
+      "arc": 2.75,
+      "push": 0.68
+    },
+    "cast": {
+      "clip": "WhiskerDash",
+      "frames": 26,
+      "hit": 7,
+      "second": 17
+    },
+    "burst": "奶鼠快递风暴",
+    "hp": 90,
+    "attackPower": 108,
+    "defense": 5,
+    "cost": 45,
+    "burstCooldown": 11,
+    "ultimate": {
+      "clip": "CourierCyclone",
+      "frames": 21,
+      "hit": 6
+    }
+  },
+  "egg": {
+    "name": "奶蛋",
+    "role": "岩与护盾 · 防御辅助",
+    "attack": "弹跳撞击",
+    "skill": "蛋壳护盾",
+    "description": "壳光随前台伙伴移动，吸收伤害。爆发时沿地面滚动，撞开沿途的敌人。",
+    "color": "#ffc383",
+    "cooldown": 8,
+    "scale": 1.46,
+    "walk": "Waddle",
+    "dance": "ShellSwing",
+    "light": {
+      "clip": "BumpLeft",
+      "frames": 12,
+      "hit": 5,
+      "damage": 12,
+      "reach": 2.15,
+      "arc": 1.5,
+      "push": 0.24
+    },
+    "follow": {
+      "clip": "BumpRight",
+      "frames": 15,
+      "hit": 7,
+      "damage": 15,
+      "reach": 2.3,
+      "arc": 1.6,
+      "push": 0.35
+    },
+    "finish": {
+      "clip": "ShellRoll",
+      "frames": 22,
+      "hit": 12,
+      "damage": 24,
+      "reach": 2.55,
+      "arc": 1.55,
+      "push": 1
+    },
+    "cast": {
+      "clip": "ShellDrop",
+      "frames": 32,
+      "hit": 19
+    },
+    "burst": "滚滚蛋冲",
+    "hp": 140,
+    "attackPower": 92,
+    "defense": 23,
+    "cost": 45,
+    "burstCooldown": 12,
+    "ultimate": {
+      "clip": "BoulderRoll",
+      "frames": 22,
+      "hit": 4
+    }
+  },
+  "aban": {
+    "name": "阿斑",
+    "role": "光与棱镜 · 远程辅助",
+    "attack": "棱镜光束",
+    "skill": "棱镜标记",
+    "burst": "万花筒折射",
+    "description": "用手镜照出弱点。水遇棱镜会折射，万花筒的光束能在敌人间接连弹射。",
+    "color": "#d3bcff",
+    "hp": 95,
+    "attackPower": 103,
+    "defense": 7,
+    "cost": 50,
+    "burstCooldown": 13,
+    "cooldown": 6,
+    "scale": 0.6,
+    "walk": "Run",
+    "dance": "Groove",
+    "light": {
+      "clip": "LensAim",
+      "frames": 12,
+      "hit": 4,
+      "damage": 11,
+      "reach": 10,
+      "arc": 1.05,
+      "push": 0
+    },
+    "follow": {
+      "clip": "LensSweep",
+      "frames": 14,
+      "hit": 5,
+      "damage": 13,
+      "reach": 11,
+      "arc": 1.1,
+      "push": 0
+    },
+    "finish": {
+      "clip": "LensFocus",
+      "frames": 19,
+      "hit": 8,
+      "damage": 18,
+      "reach": 12,
+      "arc": 1.15,
+      "push": 0.1
+    },
+    "cast": {
+      "clip": "PrismSign",
+      "frames": 16,
+      "hit": 4
+    },
+    "ultimate": {
+      "clip": "Kaleidoscope",
+      "frames": 25,
+      "hit": 8
+    }
+  }
+}

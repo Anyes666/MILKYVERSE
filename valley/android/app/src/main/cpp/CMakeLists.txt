@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.18)
+project(echo_gles LANGUAGES CXX)
+add_library(echo_gles SHARED echo_gles.cpp)
+target_compile_features(echo_gles PRIVATE cxx_std_17)
+target_link_options(echo_gles PRIVATE "-Wl,-z,max-page-size=16384")
+target_link_libraries(echo_gles android EGL GLESv2 dl)

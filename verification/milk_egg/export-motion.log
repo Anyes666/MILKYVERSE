@@ -1,0 +1,41 @@
+00:05.860  blend            | Read blend: "D:\Codex\milkwa\model\奶蛋\奶蛋.blend"
+BlenderMCP: cannot start server in background mode (blender -b) - commands would never execute
+BlenderMCP: run Blender with a GUI, or use a virtual display: xvfb-run -a blender
+BlenderMCP addon registered
+INFO Draco is available, use library at D:\Program Files\Blender Foundation\Blender 5.2\5.2\scripts\addons_core\io_scene_gltf2\bf_intern_draco_bridge.dll
+INFO MeshOptimizer is available, use library at D:\Program Files\Blender Foundation\Blender 5.2\5.2\scripts\addons_core\io_scene_gltf2\bf_intern_meshopt_bridge.dll
+22:23:56 | INFO: Starting glTF 2.0 export
+22:23:56 | INFO: Extracting primitive: MilkEgg_Eyes / edit mesh
+22:23:56 | INFO: Primitives created: 1
+22:23:56 | INFO: Extracting primitive: MilkEgg_Lids / edit mesh
+22:23:57 | INFO: Primitives created: 1
+22:23:57 | INFO: Extracting primitive: MilkEgg_Shell / edit mesh
+22:23:57 | INFO: Primitives created: 1
+22:23:57 | INFO: Finished glTF 2.0 export in 1.0739924907684326 s
+00:08.891  blend            | Read blend: "D:\Codex\milkwa\model\奶蛋\奶蛋.blend"
+00:19.625  render           | Saved: 'D:\Codex\milkwa\verification\milk_egg\motion_frames\0000.png'
+00:29.219  render           | Saved: 'D:\Codex\milkwa\verification\milk_egg\motion_frames\0001.png'
+00:39.735  render           | Saved: 'D:\Codex\milkwa\verification\milk_egg\motion_frames\0002.png'
+00:49.391  render           | Saved: 'D:\Codex\milkwa\verification\milk_egg\motion_frames\0003.png'
+00:59.516  render           | Saved: 'D:\Codex\milkwa\verification\milk_egg\motion_frames\0004.png'
+01:08.516  render           | Saved: 'D:\Codex\milkwa\verification\milk_egg\motion_frames\0005.png'
+01:18.781  render           | Saved: 'D:\Codex\milkwa\verification\milk_egg\motion_frames\0006.png'
+01:27.875  render           | Saved: 'D:\Codex\milkwa\verification\milk_egg\motion_frames\0007.png'
+01:37.391  render           | Saved: 'D:\Codex\milkwa\verification\milk_egg\motion_frames\0008.png'
+01:47.266  render           | Saved: 'D:\Codex\milkwa\verification\milk_egg\motion_frames\0009.png'
+01:56.266  render           | Saved: 'D:\Codex\milkwa\verification\milk_egg\motion_frames\0010.png'
+02:04.875  render           | Saved: 'D:\Codex\milkwa\verification\milk_egg\motion_frames\0011.png'
+02:13.469  render           | Saved: 'D:\Codex\milkwa\verification\milk_egg\motion_frames\0012.png'
+02:22.094  render           | Saved: 'D:\Codex\milkwa\verification\milk_egg\motion_frames\0013.png'
+02:30.625  render           | Saved: 'D:\Codex\milkwa\verification\milk_egg\motion_frames\0014.png'
+02:39.750  render           | Saved: 'D:\Codex\milkwa\verification\milk_egg\motion_frames\0015.png'
+02:48.688  render           | Saved: 'D:\Codex\milkwa\verification\milk_egg\motion_frames\0016.png'
+02:57.844  render           | Saved: 'D:\Codex\milkwa\verification\milk_egg\motion_frames\0017.png'
+03:06.922  render           | Saved: 'D:\Codex\milkwa\verification\milk_egg\motion_frames\0018.png'
+03:16.500  render           | Saved: 'D:\Codex\milkwa\verification\milk_egg\motion_frames\0019.png'
+03:25.766  render           | Saved: 'D:\Codex\milkwa\verification\milk_egg\motion_frames\0020.png'
+03:35.172  render           | Saved: 'D:\Codex\milkwa\verification\milk_egg\motion_frames\0021.png'
+03:44.719  render           | Saved: 'D:\Codex\milkwa\verification\milk_egg\motion_frames\0022.png'
+03:54.250  render           | Saved: 'D:\Codex\milkwa\verification\milk_egg\motion_frames\0023.png'
+04:04.344  render           | Saved: 'D:\Codex\milkwa\verification\milk_egg\motion_frames\0024.png'
+04:15.141  render           | Saved: 'D:\Codex\milkwa\verification\milk_egg\motion_frames\0025.png'

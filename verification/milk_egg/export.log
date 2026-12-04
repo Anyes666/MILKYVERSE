@@ -1,0 +1,20 @@
+00:05.359  blend            | Read blend: "D:\Codex\milkwa\model\奶蛋\奶蛋.blend"
+BlenderMCP: cannot start server in background mode (blender -b) - commands would never execute
+BlenderMCP: run Blender with a GUI, or use a virtual display: xvfb-run -a blender
+BlenderMCP addon registered
+INFO Draco is available, use library at D:\Program Files\Blender Foundation\Blender 5.2\5.2\scripts\addons_core\io_scene_gltf2\bf_intern_draco_bridge.dll
+INFO MeshOptimizer is available, use library at D:\Program Files\Blender Foundation\Blender 5.2\5.2\scripts\addons_core\io_scene_gltf2\bf_intern_meshopt_bridge.dll
+22:29:00 | INFO: Starting glTF 2.0 export
+22:29:00 | INFO: Extracting primitive: MilkEgg_Eyes / edit mesh
+22:29:01 | INFO: Primitives created: 1
+22:29:01 | INFO: Extracting primitive: MilkEgg_Lids / edit mesh
+22:29:01 | INFO: Primitives created: 1
+22:29:01 | INFO: Extracting primitive: MilkEgg_Shell / edit mesh
+22:29:01 | INFO: Primitives created: 1
+22:29:01 | INFO: Finished glTF 2.0 export in 0.6613483428955078 s
+
+BlenderMCP server stopped
+BlenderMCP addon unregistered
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+
+Blender quit

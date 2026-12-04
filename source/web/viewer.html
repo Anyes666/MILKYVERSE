@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f8f8f4">
+  <title>叉腰小黄 · 动作查看器</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='17' fill='%2327372e'/%3E%3Cpath d='m12 23 17 7c-2 12-18 11-17-7m40 0-17 7c2 12 18 11 17-7' fill='%23f9d23a'/%3E%3C/svg%3E">
+  <style>/*@@CSS@@*/</style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="identity"><span class="brand-icon" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="m6.2 13.8 11.6 4.8c-1.1 8.3-12.6 7.8-11.6-4.8Zm27.6 0-11.6 4.8c1.1 8.3 12.6 7.8 11.6-4.8Z" fill="currentColor"/><path d="M16.4 28.2q3.6-1.1 7.2 0" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg></span><span class="brand">形物室</span><span class="header-rule"></span><span class="header-type">三维模型查看器</span></div>
+      <div class="header-actions">
+        <button id="reference-open" class="quiet-button" type="button" aria-haspopup="dialog"><i data-icon="image"></i><span>参考图</span></button>
+        <button id="download" class="download-button" type="button"><i data-icon="download"></i><span>下载模型</span></button>
+      </div>
+    </div>
+  </header>
+  <main class="layout">
+    <section class="stage-section" aria-label="角色交互预览">
+      <div class="stage" id="stage">
+        <div class="stage-grid" aria-hidden="true"></div>
+        <div id="shadow-wide" class="shadow wide" aria-hidden="true"></div><div id="shadow-left" class="shadow contact" aria-hidden="true"></div><div id="shadow-right" class="shadow contact" aria-hidden="true"></div>
+        <img class="poster" id="poster" src="@@PORTRAIT@@" alt="黄色叉腰角色的三维预览">
+        <canvas id="viewport" tabindex="0" aria-label="角色三维模型，拖动旋转，滚轮或双指缩放。键盘方向键旋转，加减号缩放，数字零复位。"></canvas>
+        <canvas id="skeleton-overlay" aria-hidden="true" hidden></canvas>
+        <div class="stage-head"><span class="view-pill"><i data-icon="orbit"></i><span id="view-name">自由视角</span></span><button type="button" id="fullscreen" class="stage-icon" title="全屏查看" aria-label="全屏查看"><i data-icon="expand"></i></button></div>
+        <div class="toolbar" role="toolbar" aria-label="模型控制">
+          <button id="full-play" type="button" class="square" title="暂停动作" aria-label="暂停全屏动作"><i data-icon="pause"></i></button>
+          <button id="spin" type="button" class="spin" aria-pressed="false" title="自动旋转"><i data-icon="play"></i><span>自动旋转</span></button>
+          <span class="tool-rule" aria-hidden="true"></span>
+          <button id="zoom-out" type="button" class="square" title="缩小" aria-label="缩小"><i data-icon="minus"></i></button>
+          <output id="zoom-value" aria-label="模型缩放比例">100%</output>
+          <button id="zoom-in" type="button" class="square" title="放大" aria-label="放大"><i data-icon="plus"></i></button>
+          <span class="tool-rule" aria-hidden="true"></span>
+          <button id="reset" type="button" class="square" title="恢复初始视角和缩放" aria-label="恢复初始视角和缩放"><i data-icon="reset"></i></button>
+        </div>
+        <div class="stage-error" id="stage-error" hidden role="alert"></div>
+      </div>
+      <div class="stage-caption"><span><i data-icon="hand"></i><span class="desktop-hint">拖动旋转<span class="hint-dot">·</span>滚轮缩放</span><span class="touch-hint">单指旋转<span class="hint-dot">·</span>双指缩放</span></span><span class="angle-info" id="angle-info">水平 −13°<em>/</em>仰角 6°</span></div>
+    </section>
+    <aside class="details" aria-label="模型与视角">
+      <div class="intro"><div class="color-mark" aria-hidden="true"></div><h1>叉腰小黄</h1><p>播放动作，或拖动进度条查看某个姿势。</p></div>
+      <section id="motion-panel" class="motion-panel" aria-labelledby="motion-heading">
+        <div class="motion-heading"><h2 id="motion-heading">角色动作</h2><button id="bones" type="button" class="bone-switch" aria-pressed="false" aria-label="显示骨骼"><i data-icon="bone"></i>骨骼</button></div>
+        <div class="clip-list" role="group" aria-label="选择角色动作">
+          <button type="button" class="clip" data-clip="Groove" aria-pressed="true">踏步舞</button><button type="button" class="clip" data-clip="Hop" aria-pressed="false">弹跳</button><button type="button" class="clip" data-clip="Wave" aria-pressed="false">挥手</button><button type="button" class="clip" data-clip="" aria-pressed="false">叉腰站姿</button>
+        </div>
+        <div class="transport"><button id="clip-play" type="button" aria-label="暂停动作" title="暂停动作"><i data-icon="pause"></i></button><input id="clip-time" type="range" min="0" max="4" step="0.01" value="0" aria-label="动作进度"><output id="clip-clock" for="clip-time" aria-live="off">0.0 / 4.0 秒</output></div>
+      </section>
+      <section class="views-panel" aria-labelledby="view-heading"><h2 id="view-heading">标准视图</h2><div class="views" id="views">@@TILES@@</div></section>
+      <div class="material-row"><span>表面效果</span><strong><b aria-hidden="true"></b>哑光黄</strong></div>
+    </aside>
+  </main>
+  <dialog id="reference-dialog" aria-labelledby="reference-title"><div class="dialog-header"><h2 id="reference-title">原始六视图</h2><button type="button" id="reference-close" class="close-button" title="关闭参考图" aria-label="关闭参考图"><i data-icon="close"></i></button></div><img src="@@REFERENCE@@" alt="用户提供的角色原始参考图，包含正面、背面、左侧、右侧、顶面和底面。"></dialog>
+  <script id="asset" type="application/octet-stream">@@GLB@@</script>
+  <script>/*@@RIG@@*/</script>
+  <script>/*@@RENDERER@@*/</script>
+  <script>/*@@MOTION@@*/</script>
+  <script>/*@@APP@@*/</script>
+</body>
+</html>
