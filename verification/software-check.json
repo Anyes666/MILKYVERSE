@@ -1,0 +1,14 @@
+{
+  "backend": "Canvas 2D software rasterizer, no GPU; isolated unit test",
+  "distinctRenderedViews": 6,
+  "visiblePixels": [
+    34687,
+    34687,
+    31414,
+    31414,
+    25235,
+    25235
+  ],
+  "simulatedTwoPointerScale": "150%",
+  "oneFingerAfterPinch": "水平 −34°/仰角 16°"
+}

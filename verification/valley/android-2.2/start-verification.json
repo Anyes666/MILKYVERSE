@@ -1,0 +1,17 @@
+{
+  "firstScreen": "奶家物语：回响谷",
+  "orientation": "landscape",
+  "captureSize": [
+    2832,
+    1316
+  ],
+  "actions": [
+    "开始游戏"
+  ],
+  "startButtonBounds": "[1781,675][2334,836]",
+  "afterClick": {
+    "area": "溪边营地",
+    "activeCharacter": "奶鼠"
+  },
+  "screenshot": "开始界面.jpg"
+}

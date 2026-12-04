@@ -1,0 +1,117 @@
+{
+  "device": "HUAWEI Mate 70 Pro",
+  "system": "HarmonyOS 7.0.0.111",
+  "host": "卓易通",
+  "package": "game.milkwa.echovalley",
+  "version": "2.2",
+  "screenPixels": [
+    2832,
+    1316
+  ],
+  "area": "苔林断桥",
+  "warmupSeconds": 5,
+  "sampleSeconds": 20,
+  "runs": [
+    {
+      "fps": 60.35,
+      "p95Ms": 17.7,
+      "character": "奶鼠",
+      "quality": "高",
+      "render": [
+        1215,
+        564
+      ],
+      "target": 60,
+      "strikes": 0,
+      "skills": 0,
+      "frames": 1207,
+      "over50ms": 0,
+      "minOneSecond": 59,
+      "worstMs": 32,
+      "settingsText": "目标 60 帧/秒 · 实测 60.0 帧/秒 · 当前环境最高 120 Hz",
+      "panelHzDuringRun": [
+        60.0
+      ],
+      "compositorMedianHzSamples": [
+        60.13
+      ],
+      "readAt": "2026-12-03T04:26:31",
+      "area": "camp",
+      "systemRefreshSetting": "smart",
+      "surfaceFile": "surface-camp-60-smart-奶鼠.json",
+      "screenshot": "camp-60-smart-奶鼠.jpg",
+      "middleSurfaceTrace": {
+        "panelSamples": {
+          "60.0": 7
+        },
+        "composer": {
+          "unique": 622,
+          "fps": 59.65,
+          "p95Ms": 16.66,
+          "minOneSecond": 58,
+          "worstMs": 33.27
+        },
+        "layers": {
+          "ShellAssistantAnco_205691Surface": {
+            "secondTimestamp": {
+              "unique": 622,
+              "fps": 59.65,
+              "p95Ms": 16.66,
+              "minOneSecond": 58,
+              "worstMs": 33.27
+            },
+            "matchesComposer": 622,
+            "matchedFrames": {
+              "unique": 622,
+              "fps": 59.65,
+              "p95Ms": 16.66,
+              "minOneSecond": 58,
+              "worstMs": 33.27
+            }
+          }
+        }
+      },
+      "surfaceWindowSeconds": 10.42,
+      "traceErrors": [],
+      "over20ms": 6,
+      "over33ms": 0,
+      "sampleNs": [
+        315816387090072,
+        315836387190072
+      ],
+      "elapsedMs": 20000,
+      "medianMs": 16.6,
+      "alignedSurfaceTrace": {
+        "panelSamples": {
+          "60.0": 12
+        },
+        "composer": {
+          "unique": 1191,
+          "fps": 59.53,
+          "p95Ms": 16.66,
+          "minOneSecond": 56,
+          "worstMs": 33.29
+        },
+        "layers": {
+          "ShellAssistantAnco_205691Surface": {
+            "secondTimestamp": {
+              "unique": 1190,
+              "fps": 59.48,
+              "p95Ms": 16.67,
+              "minOneSecond": 56,
+              "worstMs": 33.29
+            },
+            "matchesComposer": 1190,
+            "matchedFrames": {
+              "unique": 1190,
+              "fps": 59.48,
+              "p95Ms": 16.67,
+              "minOneSecond": 56,
+              "worstMs": 33.29
+            }
+          }
+        }
+      }
+    }
+  ]
+}
