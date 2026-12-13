@@ -20,7 +20,7 @@ export function frameWindow(ms:readonly number[]){
  return {minOneSecond:Number.isFinite(min)?min:null,worstMs:Math.round(longest*100)/100,over20ms:over20};
 }
 import type {Engine} from '@babylonjs/core/Engines/engine';
-interface DisplayBridge {setTarget(rate:number):void;info():string;probeSurface?():void;probeEgl?():void;stopProbe?():void;startFrames?():boolean;stopFrames?():void;clockNs?():string}
+interface DisplayBridge {savePhoto?(jpegDataUrl:string):void;setTarget(rate:number):void;info():string;probeSurface?():void;probeEgl?():void;stopProbe?():void;startFrames?():boolean;stopFrames?():void;clockNs?():string}
 declare global {interface Window {EchoDisplay?:DisplayBridge;MilkwaDisplayFrame?:()=>boolean}}
 export class FrameSchedule {
  next=0;private rate=0;

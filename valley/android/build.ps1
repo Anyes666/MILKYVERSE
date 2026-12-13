@@ -53,12 +53,8 @@ if($Output){Copy-Item -LiteralPath $apk -Destination $Output -Force}
 else{
     $dist=Join-Path $projectDir '交付'
     $null=New-Item -ItemType Directory -Force -Path $dist
-    $Output=Join-Path $dist '奶家物语：回响谷-安卓版.apk'
+    $version=Get-Content -Raw -LiteralPath (Join-Path $androidProject 'version.properties') | ConvertFrom-StringData
+    $Output=Join-Path $dist "奶家物语-回响谷-$($version.versionName).apk"
     Copy-Item -LiteralPath $apk -Destination $Output -Force
-    $share=Join-Path $projectDir 'game/download'
-    $null=New-Item -ItemType Directory -Path $share -Force
-    $staging=Join-Path $share 'EchoValley.apk.new'
-    Copy-Item -LiteralPath $apk -Destination $staging -Force
-    [IO.File]::Move($staging,(Join-Path $share 'EchoValley.apk'),$true)
 }
 Get-Item -LiteralPath $Output | Select-Object FullName,Length

@@ -1,12 +1,19 @@
 import {normalizeParty,type PartyState} from './party.ts';
 import {partyOrder,type CharacterId} from './characters.ts';
+import {picnicState,picnicEvent,type Picnic,type PicnicEvent} from './picnic.ts';
+import {postProgress,postEvent,type Mail,type MailEvent} from './postmark.ts';
+import {knownFriends,herdMember} from './companions.ts';
 import {X,Z} from './space.ts';
+import {flow,score,freshSupper,readSupper,ritual,type Ritual,type Supper} from './supper.ts';
 export interface Progress {
-  party:PartyState; version:1; revision:number; stones:string[]; opened:string[]; vines:string[]; fallen:string[];
+  friends:string[];bloom:string[];mail:Mail;
+  picnic:Picnic;supper:Supper;party:PartyState; version:1; revision:number; stones:string[]; opened:string[]; vines:string[]; fallen:string[];
   found:string[]; chimes:string[]; groveBridge:boolean; rift:boolean; won:boolean; fruit:number; fiber:number;
   harvest:Record<string,number>; checkpoint:{x:number,z:number}; seconds:number; fighting:number; mapRevision:2;
 }
-type WorldEvent =
+type WorldEvent = Ritual|PicnicEvent|MailEvent
+  | {type:'water'|'harvest',id:string,now:number}
+  | {type:'share',id:string,atCamp:boolean}
   | {type:'party',expected:number,party:PartyState}
   | {type:'rift'|'bridge'|'win'|'eat'}
   | {type:'stone'|'chest'|'vine'|'foe'|'discover'|'chime',id:string}
@@ -14,9 +21,14 @@ type WorldEvent =
   | {type:'checkpoint',x:number,z:number,elapsed:number,combat:number};
 export type Change=WorldEvent&{position?:{x:number,z:number}};
 export type Outcome={state:Progress,ok:boolean,note:string};
-export const initial=():Progress=>({party:normalizeParty(),version:1,revision:0,stones:[],opened:[],vines:[],fallen:[],found:['camp'],chimes:[],groveBridge:false,rift:false,won:false,fruit:1,fiber:0,harvest:{},checkpoint:{x:3,z:-44},seconds:0,fighting:0,mapRevision:2});
+export const initial=():Progress=>({friends:[],bloom:[],mail:postProgress(),picnic:picnicState(),supper:freshSupper(),party:normalizeParty(),version:1,revision:0,stones:[],opened:[],vines:[],fallen:[],found:['camp'],chimes:[],groveBridge:false,rift:false,won:false,fruit:1,fiber:0,harvest:{},checkpoint:{x:3,z:-44},seconds:0,fighting:0,mapRevision:2});
 function migrate(old?:Partial<Progress>):Progress{
   const s={...initial(),...old};if(old&&old.mapRevision!==2&&old.checkpoint)s.checkpoint={x:X(old.checkpoint.x),z:Z(old.checkpoint.z)};s.mapRevision=2;
+  s.friends=knownFriends(old?.friends,s.fallen);
+  s.bloom=knownFriends(old?.bloom,s.friends);
+  s.picnic=picnicState(old?.picnic);
+  s.mail=postProgress(old?.mail);
+  s.supper=readSupper(old?.supper,s.stones,s.won);
   const legacy:CharacterId[]=['frog'];
   if(old&&!old.party){
     if(s.won||s.opened.includes('chest0')||s.stones.length)legacy.push('mouse');
@@ -27,13 +39,32 @@ function migrate(old?:Partial<Progress>):Progress{
   if(old?.party?.order?.length&&Array.isArray(old.party.order)&&s.party.order.every(id=>old.party?.members?.[id]?.hp===0))s.checkpoint={x:3,z:-44};
   return s;
 }
-export const maxStamina=(s:Progress)=>100+10*s.stones.length;
+export const maxStamina=(s:Progress)=>100+10*s.stones.length+2*s.supper.memories.length+(s.supper.lookout?6:0)+4*s.picnic.tracks.filter(t=>t>0).length+2*s.mail.best.filter(Boolean).length;
 export function applyChange(previous:Progress,c:Change):Outcome{
   const s=migrate(structuredClone(previous));
   const refuse=(note:string)=>({state:previous,ok:false,note});
   const add=(arr:string[],id:string)=>{if(arr.includes(id))return false;arr.push(id);return true;};
   let note='';
   switch(c.type){
+    case 'stamp':case 'mail':case 'sendMail':case 'readMail':
+      if(!postEvent(s,c))return refuse('');
+      break;
+    case 'water':
+      if(!s.friends.includes(c.id)||!add(s.bloom,c.id))return refuse('');
+      note='果核发芽了 · 第一批果子熟了';break;
+    case 'harvest': {
+      const key='orchard-'+c.id;
+      if(!s.bloom.includes(c.id)||!Number.isFinite(c.now)||(s.harvest[key]||0)>c.now)return refuse('');
+      s.fruit+=2;s.harvest[key]=c.now+180000;note='守护兽送的蜜果 +2';break;
+    }
+    case 'share': {
+      // In the wild, a successful reply retires the beast and spends a fruit
+      // in the SAME transaction. Only a retired visitor may eat at camp.
+      if(!herdMember(c.id)||s.friends.includes(c.id)||c.atCamp!==s.fallen.includes(c.id))return refuse('');
+      if(s.fruit<1)return refuse('还差一颗蜜果，树旁有熟果');
+      s.fruit--;s.friends.push(c.id);add(s.fallen,c.id);
+      break;
+    }
     case 'party':
       if(c.expected!==s.party.revision)return {ok:false,state:s,note:''};
       s.party=normalizeParty(c.party);s.party.revision=c.expected+1;break;
@@ -43,13 +74,16 @@ export function applyChange(previous:Progress,c:Change):Outcome{
       if(s.fiber<3)return refuse('修桥需要三束山藤');s.fiber-=3;s.groveBridge=true;note='吊桥已修复 · 捷径开启';break;
     case 'stone':
       if(!['crag','grove','wind'].includes(c.id))return refuse('未知回响石');
-      if(c.id==='crag'&&(!s.rift||!s.fallen.includes('warden')))return refuse('先震开裂岩，击退守护兽');
+      if(c.id==='crag'&&(!s.rift||!s.fallen.includes('warden')))return refuse('震开裂岩，让守护兽让路');
       if(c.id==='grove'&&s.chimes.length<2)return refuse('用角色技能敲响两处风铃 · '+s.chimes.length+'/2');
+      if(c.id==='crag'&&flow(s.supper)<3)return refuse('先让瀑布的水流过三只碗，到达磨坊');
+      if(c.id==='grove'&&s.supper.song<score.length)return refuse('在林间谱架听曲，走到碗边敲出回家歌');
+      if(c.id==='wind'&&!s.supper.wind)return refuse('从风口起飞，滑翔穿过两道风环');
       if(!add(s.stones,c.id))return refuse('回响已经传至钟庭');
-      note=['','远钟浮现一道金纹','远钟开始轻轻震动','三声回响汇合 · 钟庭开启'][s.stones.length];break;
+      note=['','远钟浮现一道金纹','远钟开始轻轻震动','三声回响汇合 · 等四位伙伴上山'][s.stones.length];break;
     case 'chest':
       if(c.id==='chest5'&&!s.won)return refuse('守卫还在守护这只木匣');
-      if(!add(s.opened,c.id))return refuse('木匣已开启');s.fruit+=2;note='打开木匣 · 蜜果 +2';break;
+      if(!add(s.opened,c.id))return refuse('木匣已开启');s.fruit+=2;note=c.id==='chest0'?'找到阿鼠的信 · 蜜果 +2':'打开木匣 · 蜜果 +2';break;
     case 'vine':
       if(!add(s.vines,c.id))return refuse('已经采过山藤');s.fiber++;note='采得山藤 '+s.fiber+' / 3';break;
     case 'fruit':
@@ -57,12 +91,23 @@ export function applyChange(previous:Progress,c:Change):Outcome{
     case 'eat':
       if(s.fruit<1)return refuse('背包里没有蜜果');s.fruit--;note='蜜果恢复了体力与生命';break;
     case 'foe':if(!add(s.fallen,c.id))return refuse('');note='守护者已退去';break;
-    case 'chime':if(!['chime-east','chime-west'].includes(c.id)||!add(s.chimes,c.id))return refuse('');note=s.chimes.length===2?'两铃和鸣 · 苔林回响石苏醒':'风铃回应了 · 还剩一处';break;
+    case 'chime':if(!['chime-east','chime-west'].includes(c.id)||!add(s.chimes,c.id))return refuse('');note=s.chimes.length===2?(s.supper.song===score.length?'两铃和鸣 · 去唤醒苔林石':'两铃和鸣 · 还要接上林间的回家歌'):'风铃回应了 · 还剩一处';break;
     case 'discover':if(!add(s.found,c.id))return refuse('');break;
     case 'win':
-      if(s.won||s.stones.length!==3||s.party.unlocked.length!==partyOrder.length)return refuse('');s.won=true;add(s.fallen,'boss');s.fruit+=3;note='石钟长鸣 · 回响谷重获安宁';break;
+      if(s.won||s.stones.length!==3||s.party.unlocked.length!==partyOrder.length)return refuse('');s.won=true;add(s.fallen,'boss');s.fruit+=3;note='';break;
     case 'checkpoint':
       s.checkpoint={x:c.x,z:c.z};s.seconds+=Math.max(0,c.elapsed);s.fighting+=Math.max(0,c.combat);break;
+    case 'catch':case 'cook':case 'rescue':case 'pet':case 'bounce':case 'encore':case 'duet':case 'sail':case 'wear':case 'firefly':case 'echo':case 'dusk':{
+      const message=picnicEvent(s,c);if(message===null)return refuse('');
+      if(c.type==='dusk')s.bloom=[...s.friends];
+      note=message;break;
+    }
+    default:{
+      const message=ritual(s,c);
+      if(message===null||message===undefined)return refuse('');
+      if(c.type==='invite')s.picnic.dusk=true;
+      note=message;break;
+    }
   }
   if(c.position&&Number.isFinite(c.position.x)&&Number.isFinite(c.position.z))s.checkpoint={...c.position};
   s.revision++;return {state:s,ok:true,note};

@@ -31,7 +31,7 @@ Add-Type -AssemblyName System.IO.Compression.FileSystem
 $archive=[IO.Compression.ZipFile]::Open("$out/base.apk",[IO.Compression.ZipArchiveMode]::Update)
 try {
     $root=(Get-Item -LiteralPath $game).FullName
-    $files=@(Get-Item -LiteralPath "$root/index.html","$root/adventure.html","$root/title.css","$root/valley.css","$root/runtime/valley.js","$root/runtime/Babylon-LICENSE.md")
+    $files=@(Get-Item -LiteralPath "$root/index.html","$root/adventure.html","$root/title.css","$root/journeyMenu.js","$root/valley.css","$root/runtime/valley.js","$root/runtime/Babylon-LICENSE.md")
     $files+=@(Get-ChildItem -File -Recurse -LiteralPath "$root/assets","$root/runtime/draco")
     foreach($f in $files){
         $entry='assets/game/'+$f.FullName.Substring($root.Length+1).Replace('\','/')

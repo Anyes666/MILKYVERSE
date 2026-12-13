@@ -2,7 +2,10 @@ package game.milkwa.echovalley;
 
 import android.app.Activity;
 import android.app.AlertDialog;
+import android.content.ActivityNotFoundException;
+import android.content.Intent;
 import android.content.res.AssetManager;
+import android.graphics.BitmapFactory;
 import android.graphics.Color;
 import android.net.Uri;
 import android.os.Build;
@@ -17,6 +20,7 @@ import android.view.WindowManager;
 import android.webkit.RenderProcessGoneDetail;
 import android.webkit.WebChromeClient;
 import android.webkit.ConsoleMessage;
+import android.util.Base64;
 import android.util.Log;
 import android.webkit.WebResourceRequest;
 import android.webkit.WebResourceResponse;
@@ -26,17 +30,21 @@ import android.webkit.WebViewClient;
 import android.webkit.JavascriptInterface;
 import android.webkit.WebMessage;
 import android.webkit.WebMessagePort;
+import android.widget.Toast;
 import org.json.JSONArray;
 import org.json.JSONObject;
 import java.io.ByteArrayInputStream;
 import java.io.IOException;
 import java.io.InputStream;
+import java.io.OutputStream;
 import java.util.Collections;
 
 public final class ValleyActivity extends Activity {
     private static final String HOST = "appassets.androidplatform.net";
     private static final String HOME = "https://" + HOST + "/game/index.html";
     private static final String ADVENTURE = "https://" + HOST + "/game/adventure.html";
+    private static final int SAVE_PHOTO = 1;
+    private byte[] pendingPhoto;
     private WebView game;
     private boolean quitting;
     private int requestedFps = 60;
@@ -151,6 +159,10 @@ public final class ValleyActivity extends Activity {
     }
 
     public final class DisplaySettings {
+        @JavascriptInterface public void savePhoto(String dataUrl) {
+            byte[] photo = albumPhoto(dataUrl);
+            runOnUiThread(() -> choosePhotoFile(photo));
+        }
         @JavascriptInterface public String clockNs() { return Long.toString(System.nanoTime()); }
         @JavascriptInterface public boolean startFrames() {
             runOnUiThread(()->{if(game!=null && !clockRunning && !isFinishing()){
@@ -202,6 +214,62 @@ public final class ValleyActivity extends Activity {
             } catch (Exception | LinkageError unavailable) { return "{}"; }
         }
     }
+
+    // Album captures are JPEGs with a longest edge of at most 960 pixels.
+    private static byte[] albumPhoto(String dataUrl) {
+        String prefix = "data:image/jpeg;base64,";
+        if (dataUrl == null || dataUrl.length() > 2 * 1024 * 1024 || !dataUrl.startsWith(prefix)) return null;
+        try {
+            byte[] data = Base64.decode(dataUrl.substring(prefix.length()), Base64.DEFAULT);
+            BitmapFactory.Options info = new BitmapFactory.Options();
+            info.inJustDecodeBounds = true;
+            BitmapFactory.decodeByteArray(data, 0, data.length, info);
+            return "image/jpeg".equals(info.outMimeType) && info.outWidth > 0 && info.outWidth <= 960
+                    && info.outHeight > 0 && info.outHeight <= 960 ? data : null;
+        } catch (IllegalArgumentException malformed) { return null; }
+    }
+
+    private void choosePhotoFile(byte[] photo) {
+        if (pendingPhoto != null || game == null || game.getUrl() == null || isFinishing() || isDestroyed()) return;
+        Uri page = Uri.parse(game.getUrl());
+        if (!local(page) || !"/game/adventure.html".equals(page.getPath())) return;
+        if (photo == null) {
+            Toast.makeText(this, "照片无法读取，请重新拍摄。", Toast.LENGTH_SHORT).show();
+            return;
+        }
+        pendingPhoto = photo;
+        Intent save = new Intent(Intent.ACTION_CREATE_DOCUMENT).addCategory(Intent.CATEGORY_OPENABLE)
+                .setType("image/jpeg").putExtra(Intent.EXTRA_TITLE, "回响谷-" + System.currentTimeMillis() + ".jpg");
+        try { startActivityForResult(save, SAVE_PHOTO); }
+        catch (ActivityNotFoundException | SecurityException unavailable) {
+            pendingPhoto = null;
+            Toast.makeText(this, "无法打开系统文件选择器。", Toast.LENGTH_SHORT).show();
+        }
+    }
+
+    @Override protected void onActivityResult(int request, int result, Intent data) {
+        super.onActivityResult(request, result, data);
+        if (request != SAVE_PHOTO) return;
+        byte[] photo = pendingPhoto;
+        pendingPhoto = null;
+        if (result != RESULT_OK) return;
+        Uri uri = data == null ? null : data.getData();
+        if (photo == null || uri == null || !"content".equals(uri.getScheme())) {
+            Toast.makeText(this, "照片未保存，请在相册重试。", Toast.LENGTH_SHORT).show();
+            return;
+        }
+        new Thread(() -> {
+            try (OutputStream out = getContentResolver().openOutputStream(uri, "w")) {
+                if (out == null) throw new IOException();
+                out.write(photo);
+            } catch (IOException | RuntimeException failure) {
+                runOnUiThread(() -> Toast.makeText(this, "照片未保存，请在相册重试。", Toast.LENGTH_SHORT).show());
+                return;
+            }
+            runOnUiThread(() -> Toast.makeText(this, "照片已保存", Toast.LENGTH_SHORT).show());
+        }, "EchoPhoto").start();
+    }
+
     private void closeProbe() {
         if (eglProbe != null) {
             eglProbe.cancel();
@@ -251,6 +319,10 @@ public final class ValleyActivity extends Activity {
         return "https".equals(uri.getScheme()) && HOST.equals(uri.getAuthority())
                 && path != null && path.startsWith("/game/") && !path.contains("..")
                 && !path.contains("%") && !path.contains("\\");
+    }
+
+    private static boolean title(Uri uri) {
+        return "/game/".equals(uri.getPath()) || "/game/index.html".equals(uri.getPath());
     }
 
     private static String type(String path) {
@@ -316,9 +388,12 @@ public final class ValleyActivity extends Activity {
                 if (local(req.getUrl())) Log.w("EchoAssets", "WebView " + error.getErrorCode() + " " + error.getDescription() + " " + req.getUrl().getPath());
             }
             @Override public boolean shouldOverrideUrlLoading(WebView view, WebResourceRequest req) {
-                return !local(req.getUrl());
+                Uri uri = req.getUrl();
+                return !req.isForMainFrame() || !local(uri) || !(title(uri) || "/game/adventure.html".equals(uri.getPath()));
             }
             @Override public boolean onRenderProcessGone(WebView view, RenderProcessGoneDetail detail) {
+                stopClock();
+                closeProbe();
                 if (game == view) game = null;
                 ((android.view.ViewGroup)view.getParent()).removeView(view);
                 view.destroy();
@@ -341,12 +416,28 @@ public final class ValleyActivity extends Activity {
     }
 
     @Override public void onBackPressed() {
-        if (game == null) { finish(); return; }
+        if (game == null || game.getUrl() == null) { finish(); return; }
         String url = game.getUrl();
-        if (HOME.equals(url)) { finish(); return; }
-        if (url != null && url.contains("?")) { closeProbe(); game.loadUrl(ADVENTURE); return; }
-        game.evaluateJavascript("(function(){var p=document.getElementById('panel');if(p&&!p.hidden){document.getElementById('closePanel').click();return true}return false})()", handled -> {
-            if ("true".equals(handled) || quitting || isFinishing()) return;
+        Uri page = Uri.parse(url);
+        if (!local(page)) { finish(); return; }
+        if (title(page)) {
+            game.evaluateJavascript("(function(){var d=document.getElementById('journeys');if(d&&d.open){d.close();return true}return false})()", handled -> {
+                if (!"true".equals(handled) && game != null && url.equals(game.getUrl())) finish();
+            });
+            return;
+        }
+        if (page.getQueryParameter("trial") != null || "nature".equals(page.getQueryParameter("view"))) {
+            closeProbe();
+            String id = page.getQueryParameter("journey");
+            game.loadUrl(ADVENTURE + ("2".equals(id) || "3".equals(id) ? "?journey=" + id : ""));
+            return;
+        }
+        game.evaluateJavascript("(function(){"
+                + "if(document.body.matches('.album-active,.song-active')){"
+                + "window.dispatchEvent(new KeyboardEvent('keydown',{key:'Escape',code:'Escape',cancelable:true}));return true}"
+                + "var p=document.getElementById('panel');if(p&&!p.hidden){document.getElementById('closePanel').click();return true}"
+                + "return false})()", handled -> {
+            if ("true".equals(handled) || game == null || !url.equals(game.getUrl()) || quitting || isFinishing()) return;
             quitting = true;
             AlertDialog dialog = new AlertDialog.Builder(this).setMessage("退出《奶家物语：回响谷》？")
                 .setPositiveButton("退出", (d,w) -> finish()).setNegativeButton("继续冒险", null).create();

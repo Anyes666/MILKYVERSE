@@ -1,0 +1,11 @@
+# These bytes are versioned in the HTML and compared with the signed offline APK.
+# Keep the same digest under core.autocrlf on Windows, macOS and Linux.
+game/** -text whitespace=cr-at-eol
+valley/src/*.html -text whitespace=cr-at-eol
+valley/src/*.css -text whitespace=cr-at-eol
+valley/src/journeyMenu.js -text whitespace=cr-at-eol
+*.blend binary
+*.glb binary
+*.apk binary
+# Generated bundle includes literal shader strings from Babylon.js.
+game/runtime/valley.js -diff -whitespace linguist-generated=true

@@ -1,4 +1,5 @@
 import type {Mesh} from '@babylonjs/core/Meshes/mesh';
+import type {Vector3} from '@babylonjs/core/Maths/math.vector';
 import type {Plane} from '@babylonjs/core/Maths/math.plane';
 
 /** A fixed set of placements sharing one source mesh and one GPU buffer. */
@@ -49,7 +50,8 @@ export class SceneryInstances {
      this.candidates[this.candidateCount++]=i;
    }
  }
- draw(planes:Plane[]){
+ draw(planes:Plane[],eye?:Vector3,focus?:Vector3){
+   const follow=eye&&focus&&this.kind.startsWith('Tree');
    let n=0,changed=false;
    const b=this.bounds;
    for(let i=0;i<this.candidateCount;i++){
@@ -60,6 +62,19 @@ export class SceneryInstances {
        if(v.x*x+v.y*y+v.z*z+plane.d < -r){inside=false;break;}
      }
      if(!inside)continue;
+     // Remove a whole foreground tree when its trunk would cross the lens.
+     // Fragment-level clipping is reserved for the tips of outer branches.
+     if(follow&&eye&&focus){
+       const bx=this.original[id*16+12]-eye.x,bz=this.original[id*16+14]-eye.z;
+       if(bx*bx+bz*bz<245){
+         const vx=focus.x-eye.x,vz=focus.z-eye.z,dd=vx*vx+vz*vz;
+         const u=dd>.01?(bx*vx+bz*vz)/dd:2;
+         if(u>-.2&&u<.925){
+           const dx=bx-vx*u,dz=bz-vz*u;
+           if(dx*dx+dz*dz<2.72&&eye.y+u*(focus.y-eye.y)<y+r+.85)continue;
+         }
+       }
+     }
      if(this.drawn[n]!==id||n>=this.drawnCount){
        this.drawn[n]=id;changed=true;
        for(let j=0;j<16;j++)this.gpuMatrices[n*16+j]=this.original[id*16+j];

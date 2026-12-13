@@ -1,7 +1,7 @@
 import {by} from './input.ts';
 
 const labels = {
-  move:'移动摇杆', sprint:'疾跑', jump:'跳跃', attack:'普攻', wave:'战技', burst:'爆发', dodge:'闪避', use:'交互'
+  move:'移动摇杆', sprint:'疾跑', jump:'跳跃', attack:'普攻', wave:'战技', burst:'爆发', dodge:'闪避', bowl:'敲碗', use:'交互'
 };
 export type TouchKey = keyof typeof labels;
 type Point = {x:number; y:number};
@@ -9,8 +9,8 @@ type Layout = Record<TouchKey, Point>;
 type Finish = 'saved' | 'session' | 'cancel';
 const keys = Object.keys(labels) as TouchKey[];
 export const defaultTouchLayout:Layout = {
-  move:{x:.14,y:.78}, sprint:{x:.275,y:.79}, jump:{x:.90,y:.52},
-  attack:{x:.94,y:.82}, wave:{x:.80,y:.85}, burst:{x:.67,y:.78}, dodge:{x:.76,y:.52}, use:{x:.47,y:.64}
+  move:{x:.105,y:.78}, sprint:{x:.28,y:.84}, jump:{x:.941,y:.50},
+  attack:{x:.96,y:.85}, wave:{x:.815,y:.932}, burst:{x:.665,y:.84}, dodge:{x:.80,y:.60}, bowl:{x:.67,y:.58}, use:{x:.46,y:.885}
 };
 const unit = (n:number) => Math.max(0, Math.min(1,n));
 
@@ -74,18 +74,35 @@ export class TouchLayoutEditor {
       this.feedback('已恢复默认位置，点保存生效');
     };
     by('layoutCancel').onclick = () => this.finish('cancel');
-    by('layoutSave').onclick = () => {
-      if (!this.feedback()) return;
+    const save = by<HTMLButtonElement>('layoutSave');
+    // Chrome on Android can suppress the synthetic click following a fling.
+    // Trust touch release only on the same button. Keyboard and mouse use click.
+    const finishDraft = () => {
+      if (by('touchEditor').hidden || !this.feedback()) return;
       this.saved = {...this.draft};
       this.apply();
       const persisted = this.write(JSON.stringify({version:1,positions:this.saved}));
       this.finish(persisted?'saved':'session');
     };
+    let press:number|null=null;
+    save.onpointerdown=e=>{if(e.pointerType==='touch'&&e.isPrimary)press=e.pointerId;};
+    save.onpointercancel=()=>{press=null;};
+    save.onpointerup=e=>{
+      if(e.pointerId!==press)return;
+      press=null;
+      const bounds=save.getBoundingClientRect();
+      if(e.clientX>=bounds.left&&e.clientX<=bounds.right&&e.clientY>=bounds.top&&e.clientY<=bounds.bottom){
+        e.preventDefault();finishDraft();
+      }
+    };
+    save.onclick=finishDraft;
   }
 
   private apply() {
     for (const el of this.live.querySelectorAll<HTMLElement>('[data-control-id]')) {
-      place(el,this.saved[el.dataset.controlId as TouchKey]);
+      const id=el.dataset.controlId as TouchKey,point=this.saved[id];
+      el.dataset.standard=String(point.x===defaultTouchLayout[id].x&&point.y===defaultTouchLayout[id].y);
+      place(el,point);
     }
   }
   open() {

@@ -11,6 +11,9 @@ test('全部六种回响石顺序都能解锁钟庭，首次奖励只发一次',
    assert.equal(applyChange(state,{type:'win'}).ok,false);
    assert.equal(applyChange(state,{type:'stone',id:'crag'}).ok,false);assert.equal(applyChange(state,{type:'stone',id:'grove'}).ok,false);
    for(const c of [{type:'rift'},{type:'foe',id:'warden'},{type:'chime',id:'chime-west'},{type:'chime',id:'chime-east'}] as const)state=applyChange(state,c).state;
+   for(const id of ids)assert.equal(applyChange(state,{type:'stone',id}).ok,false);
+   for(const c of [{type:'orient',index:0,water:true},{type:'orient',index:1,water:true},{type:'orient',index:2,water:true},
+        {type:'readMusic'},...([0,2,1,0].map(voice=>({type:'note' as const,voice}))),{type:'flight'}] as const)state=applyChange(state,c).state;
    const order=[first,second,ids.find(x=>x!==first&&x!==second)!];for(const id of order)state=applyChange(state,{type:'stone',id}).state;
    assert.deepEqual(state.stones,order);assert.equal(applyChange(state,{type:'win'}).ok,false);state.party=normalizeParty({unlocked:[...partyOrder],order:[...partyOrder]});const won=applyChange(state,{type:'win'});assert.ok(won.ok);
    assert.equal(applyChange(won.state,{type:'win'}).ok,false);

@@ -1,0 +1,5 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="game.milkwa.echovalley.campaign">
+    <application android:testOnly="true" android:allowBackup="false" android:usesCleartextTraffic="false"/>
+    <instrumentation android:name=".CampaignRunner" android:targetPackage="game.milkwa.echovalley"/>
+</manifest>

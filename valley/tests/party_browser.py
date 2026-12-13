@@ -14,7 +14,8 @@ from urllib.parse import urlsplit
 from playwright.sync_api import sync_playwright
 
 ROOT=Path(__file__).resolve().parents[2]
-OUT=ROOT/'verification/valley/party-combat-2.4'
+OUT=ROOT/'verification/valley/echo-3/controls'
+OUT.mkdir(parents=True,exist_ok=True)
 PROFILES=json.loads((ROOT/'valley/art/party-moves.json').read_text('utf8'))
 ORDER=['frog','mouse','egg','aban']
 ORIGIN='http://127.0.0.1:8765/game/'
@@ -97,7 +98,7 @@ def check(pw,args):
             if args.serial:viewport=native_bounds()
         results['newGameLocked']=True;snapshot('new-game')
         # Only this disposable slot is seeded. The full campaign replay produces its unlocks.
-        fixture=json.loads((OUT/'journey.json').read_text('utf8'))['progress']
+        fixture=json.loads((OUT.parent/'playthrough/journey.json').read_text('utf8'))['progress']
         fixture['checkpoint']={'x':3,'z':-44};fixture['party']['active']='frog'
         for i,id in enumerate(ORDER):
             fixture['party']['members'][id].update(hp=PROFILES[id]['hp']-i*5,energy=PROFILES[id]['cost'],skillCd=0,burstCd=0)

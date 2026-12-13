@@ -23,7 +23,12 @@ export class CombatManager {
   }
   aimed(range:number,arc=1.45){
     const h=this.game.hero;
-    return this.enemies(h,range).find(e=>distance(h,e)<1.25||Math.abs(deltaAngle(h.yaw,facing(e.x-h.x,e.z-h.z)))<arc);
+    const targets=this.enemies(h,range);
+    const front=targets.find(e=>Math.abs(deltaAngle(h.yaw,facing(e.x-h.x,e.z-h.z)))<arc);
+    // Honour an explicit direction at distance. A large body can cross to
+    // the other side during the wind-up, before the impact is evaluated.
+    if(front)return front;
+    return targets.find(e=>distance(h,e)<(e.kind==='boss'?3.5:2.45)&&e.mode!=='idle');
   }
   beam(from:Position,to:Position,color:string,life=.19){
     this.beams.push({from:lift(from),to:lift(to),color,life});
@@ -81,6 +86,7 @@ export class CombatManager {
     const amount=strike.damage*(charged?1.7:1);
     if(id==='aban'){
       const target=this.aimed(strike.reach,1.45);
+      if(target)h.yaw=facing(target.x-h.x,target.z-h.z);
       const end=target??{x:h.x+Math.sin(h.yaw)*strike.reach,y:h.y,z:h.z+Math.cos(h.yaw)*strike.reach};
       this.beam(h,end,'#e5c3ff');if(target){this.hit(id,target,amount);this.gain(id,charged?10:7);}
       return;
@@ -97,6 +103,7 @@ export class CombatManager {
   skill(){
     const g=this.game,h=g.hero,id=g.character;
     const target=this.aimed(id==='aban'?14:12),yaw=target?facing(target.x-h.x,target.z-h.z):h.yaw;
+    if(target&&(id==='aban'||id==='frog'))h.yaw=yaw;
     const end={x:h.x+Math.sin(yaw)*10,y:h.y,z:h.z+Math.cos(yaw)*10};
     g.sound('charge',h,id);
     // Every cast can sound a nearby world seal or chime, including defensive skills.

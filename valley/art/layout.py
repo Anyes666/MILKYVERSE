@@ -220,7 +220,8 @@ def make():
     for ox,oz,sc in [(-3,-33,1.59),(7.9,-39,1.05),(-2.7,-36.5,1.22),(11,-31,1.45)]:
         prop('Rock0',warp(ox,'x'),warp(oz,'z'),sc,.49,0,.50*sc)
     base['grid']=dict(x=x0,z=z0,step=2,nx=nx,nz=nz,heights=heights)
-    return base
+    from festival_layout import build as festival
+    return festival(base)
 if __name__=='__main__':
     data=make();(OUT/'valley.json').write_text(json.dumps(data,ensure_ascii=False,separators=(',',':')),'utf-8')
     print('placements',len(data['props']))

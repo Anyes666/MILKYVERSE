@@ -1,3 +1,4 @@
+import {returnToGame} from './journeySlot.ts';
 import {Color4} from '@babylonjs/core/Maths/math.color';
 import type {AbstractMesh} from '@babylonjs/core/Meshes/abstractMesh';
 import type {ValleyView} from './render.ts';
@@ -34,7 +35,7 @@ export async function eglProfile(rate:number){
  }
  const details=document.createElement('details'),title=document.createElement('summary'),data=document.createElement('p');
  title.textContent='测量数据';data.textContent=JSON.stringify(result);details.append(title,data);page.append(details);
- const leave=()=>location.replace(location.pathname),b=document.createElement('button');b.textContent='返回冒险';b.className='primary';b.onclick=leave;page.append(b);by('closePanel').onclick=leave;
+ const leave=()=>location.replace(returnToGame(location.pathname,new URLSearchParams(location.search))),b=document.createElement('button');b.textContent='返回冒险';b.className='primary';b.onclick=leave;page.append(b);by('closePanel').onclick=leave;
 }
 async function nativeSurface():Promise<number|null>{
  const bridge=window.EchoDisplay;if(!bridge?.probeSurface)return null;
@@ -112,5 +113,5 @@ export async function profile(view:ValleyView,sim:Adventure,ui:Interface){
  line('原生表面 · '+(native===null?'当前环境未提供结果':native+' 帧/秒'));
  for(const r of rows)line(r.name+' · '+r.fps+' 帧/秒 · P95 '+r.p95+' ms · CPU '+r.cpu+' ms · GPU '+(r.gpu===null?'未提供':r.gpu+' ms'));
  const d=displayRates();line('显示模式 '+d.modes.join('/')+' Hz · 当前 '+(d.current??'未知')+' Hz');
- const leave=()=>location.replace(location.pathname),b=document.createElement('button');b.textContent='返回冒险';b.className='primary';b.onclick=leave;page.append(b);by('closePanel').onclick=leave;
+ const leave=()=>location.replace(returnToGame(location.pathname,new URLSearchParams(location.search))),b=document.createElement('button');b.textContent='返回冒险';b.className='primary';b.onclick=leave;page.append(b);by('closePanel').onclick=leave;
 }

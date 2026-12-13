@@ -1,0 +1,66 @@
+#stage.duetting #hud{display:none}
+#duet{
+  position:absolute;inset:0;z-index:2;user-select:none;
+  --bark:#163d38ed;--rim:#fce7ad;--s:clamp(36px,7vh,56px);
+  font-size:clamp(14px,2.3vh,19px);color:#fff7d9;
+  background:linear-gradient(#112e2b73,transparent 24%,transparent 68%,#122f2bc9);
+}
+#duet button{min-height:45px;border-radius:32px;background:var(--bark);border:1px solid #f7e1a791;font-weight:600;touch-action:none}
+#duetExit,.duet-title{position:absolute;top:max(env(safe-area-inset-top),3vh)}
+#duet #duetExit{right:max(3vw,env(safe-area-inset-right));padding:0 1.35em}
+.duet-title{left:max(3vw,env(safe-area-inset-left));display:grid;gap:2px;text-shadow:0 2px 5px #18392f;background:linear-gradient(90deg,#123932e8,#183b34b8 67%,transparent);padding:.3em 2em .35em .9em;border-left:3px solid var(--rim)}
+.duet-title strong{font-size:1.34em;color:var(--rim);letter-spacing:.05em}
+.duet-title small{font-size:.88em}
+#duetStaff,#duet footer,#duetPads,#duetMenu,#duetPads button{display:flex;align-items:center;justify-content:center}
+#duetStaff,#duet footer{position:absolute;left:50%;transform:translateX(-50%);white-space:nowrap}
+#duetStaff{
+  top:max(env(safe-area-inset-top),3vh);gap:calc(var(--s)*.5);padding:12px 1.4em;
+  background:linear-gradient(transparent 49%,#b4ad79 49%,#b4ad79 51%,transparent 51%),var(--bark);
+  border-radius:60px;border:1px solid #edd0878a;
+}
+#duetStaff span{
+  display:grid;place-items:center;position:relative;color:var(--tone);background:#17463f;
+  height:var(--s);width:var(--s);border:2px solid;border-radius:50%;
+}
+#duetStaff svg{height:63%;width:63%}
+#duetStaff b{position:absolute;bottom:-6px;right:-6px;border-radius:50%;font:700 .8em/1.42 system-ui;width:1.42em;text-align:center;background:var(--tone);color:#1a3b36}
+#duetStaff .next:after,#duetPads .aim:after{
+  content:"";position:absolute;inset:-3px;border:3px solid #ffdf83;
+  border-radius:inherit;box-shadow:0 0 9px #fff8a5;pointer-events:none;
+}
+#duetStaff .next:after{transform:scale(var(--ring))}
+#duetStaff .sung{color:#1e3e32;background:var(--tone)}
+#duetStaff :is(.perfect,.good,.miss) svg{display:none}
+#duetStaff :is(.perfect,.good,.miss):before{content:"✓";font-weight:bold;font-size:1.27em}
+#duetStaff .perfect{background:var(--rim);color:#194336}
+#duetStaff .miss{color:#ffb295}
+#duetStaff .miss:before{content:"×"}
+#duet footer{bottom:max(4vh,env(safe-area-inset-bottom));flex-direction:column;gap:clamp(12px,2.7vh,23px)}
+#duetCoach{padding:.28em 1.4em;background:var(--bark);border-radius:25px;font-weight:600;letter-spacing:.035em}
+#duetPads,#duetMenu{gap:clamp(20px,4vw,55px)}
+#duetMenu button{padding:.52em 1.3em}
+#duetMenu #duetGo{color:#233e37;background:linear-gradient(#fff0bc,#f7cc75);border:2px solid #fff2cd}
+#duetPads button{
+  position:relative;gap:.4em;width:clamp(88px,20vw,163px);height:clamp(52px,9vh,75px);
+  color:var(--tone);font-size:1.23em;border:2px solid currentColor;
+  box-shadow:0 5px 0 #17392fe0,0 9px 18px #1125256b;
+}
+#duetPads .aim:after{inset:calc(-3px - var(--space))}
+#duetPads svg{width:1.4em;height:1.4em}
+#duet kbd{font-size:.81em;border:1px solid;border-radius:5px;padding:.02em .38em}
+#duetPads :is(.lit,.now){background:var(--tone);color:#143d36;border-color:ivory}
+#duetPads button:disabled{cursor:default;opacity:1}
+@media(max-height:480px),(max-width:750px){
+  #duetStaff{padding:8px 12px;gap:2.25vw}
+  #duet{--s:clamp(26px,5.7vw,36px)}
+  #duet footer{bottom:max(3vh,env(safe-area-inset-bottom))}
+  #duetPads button{font-size:16px}
+  #duetCoach{font-size:13px}
+  .duet-title{padding:.16em .72em}
+  .duet-title strong{font-size:1.13em}
+}
+@media(max-width:545px){
+  #duet #duetExit{padding:0 .6em}
+  #duetPads kbd{display:none}
+  #duetStaff{left:53%}
+}

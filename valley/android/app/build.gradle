@@ -4,8 +4,8 @@ rootProject.file('version.properties').withInputStream { releaseVersion.load(it)
 
 def bundleWorld = tasks.register('bundleWorld', Sync) {
     from(rootProject.file('../../game')) {
-        include 'index.html', 'adventure.html', 'title.css', 'valley.css', 'assets/**', 'runtime/**'
-        exclude '**/parts/**'
+        include 'index.html', 'adventure.html', 'title.css', 'journeyMenu.js', 'valley.css',
+                'assets/**', 'runtime/valley.js', 'runtime/Babylon-LICENSE.md', 'runtime/draco/**'
         into 'game'
     }
     into layout.buildDirectory.dir('generated/valleyAssets')
