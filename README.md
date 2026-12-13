@@ -1,22 +1,24 @@
 # 奶家物语 · 回响谷
 
-奶蛙从溪边营地独自出发，第一位伙伴阿鼠把挑战书藏在了路旁的木匣里。沿溪谷找到奶蛋，再循着苔林里的风铃结识阿斑。等四位奶家人一起走到钟庭，你就能用一路学会的招式，打断石鼓守卫的冲锋。
+**3.0 · 第五只碗**　[下载安卓离线版](https://github.com/Anyes666/MILKYVERSE/releases/download/android-v3.0/EchoValley-3.0.apk) · [电脑试玩](#本地试玩与开发) · [操作与卡关提示](valley/试玩与制作说明.md) · [版本验收](docs/echo-3/tests.md)
 
-**第三人称冒险 · 四人实时换人 · 安卓可离线游玩**　[下载安卓版 2.4](https://github.com/Anyes666/MILKYVERSE/releases/download/android-v2.4/EchoValley-2.4.apk) · [电脑试玩与开发](#本地试玩与开发)
+溪边有个规矩，回家一个，就敲一下碗报平安。那晚涨大水，哞哞只听见四声。现在桌上摆好四只小碗，还有一只打着铜补丁的大蓝碗。阿鼠写了张饭帖，收件人一栏空着。
 
-![第一章溪边营地，奶蛙站在帐篷与营火旁，右侧三位伙伴尚未解锁](verification/valley/party-combat-2.4/desktop-new-game.jpg)
+![安卓 3.0 游戏截图，营火旁哞哞请奶蛙过溪找饭帖，长桌上放着五只碗](verification/valley/echo-3/apk/upgrade/10-greeting.jpg)
 
-*第一章起点，桌面版游戏截图。和营火旁的哞哞说话，就能打听到挑战书的下落。*
+*安卓 16 模拟器离线画面。已经玩过 2.4 的话，请直接覆盖安装。旅程一沿用旧进度，想从头听故事可以选另一本空白旅程。*
 
 ## 第一章怎么玩
 
-探索和招募走的是同一条路。去溪谷找奶蛋，需要先震开裂岩、击退守护兽；到了苔林，两处风铃的回声会把你引向阿斑。沿途可以采蜜果、收山藤修桥，也要攀上岩壁，从风口滑翔到孤台。集齐三枚回响石、招齐四位伙伴，钟庭的首领战才会开启。
+和哞哞打招呼，踩过溪边的石头，去木匣旁找阿鼠。剩下的路自己挑。引水让磨坊转起来，跟阿斑听苔林里的回家歌，或从东面的风口起飞。山谷里有三枚回响石，每一枚都记着涨水那晚的一段声音。
 
-每遇到一位新伙伴，战斗就多一种选择。奶蛙可以近身拍击，也能从远处吐水泡；阿鼠擅长穿过敌群；奶蛋能在重击落下前撑起蛋壳；阿斑则举起放大镜，标记远处敌人的弱点。
+![山顶俯瞰，奶蛙刚穿过第二道风环，前方是孤台和第三枚回响石](verification/valley/echo-3/expedition/20261213-211405-af05cc/60-ring-2.jpg)
 
-![安卓离线版四人出场截图，依次是奶蛙、阿鼠、奶蛋和举着放大镜的阿斑](verification/valley/party-combat-2.4/apk-roster.jpg)
+*穿环后松开方向，飞到台面上方再收翼。桌面版 3.0 键鼠全程记录。*
 
-*安卓安装包画面。点右侧头像就能换人，金色边框标出当前角色。电脑端按 1～4 切换对应队员。*
+找齐四位伙伴和三枚石头，再去山顶。钟庭的鼓印亮起时，可以跑进光圈敲印，等金圈出现时敲碗应答，也可以引石鼓撞响它。**战后记得亲手敲响饭铃，回营地桌边开饭。** 路上寄出的信、找回的旧物和你录的曲子都会影响这顿饭。
+
+沿途还能顺着水声找邮局，带小獭回窝，或跟阿鼠的影子赛跑。遇到守护兽，试着在它扑来时接一拍，再分它一颗蜜果。地图和手记里可找下一处想去的地方，饭后也能继续。
 
 ## 为什么要换人
 
@@ -28,14 +30,13 @@
 | 守护兽旁边还有敌人 | 阿斑用手镜标记弱点，奶蛙再补水泡。**折光共鸣**会从目标身上弹向附近的敌人，两招的顺序也可以对调。 |
 | 石鼓守卫正要出手 | 奶蛋先开盾，再切到攒够能量的奶蛙，靠近释放「雷霆狂笑」。**震荡共鸣**会消耗护盾，震开守卫的防御，露出鼓心。 |
 
-![桌面编队界面，阿斑位于二号位，右侧展示普攻、战技、爆发及前移后移按钮](verification/valley/party-combat-2.4/desktop-party.jpg)
-
-*脱战后按 C 调整队序。把常用的两位搭档排在相邻位置，交战时按 E 释放战技、按 Q 释放爆发。*
+脱战后按 C 或点队伍头像调整编队，电脑用 1～4、手机点右侧头像换人。迷路时按 G 或点碗，听回声、看路标。音量调低时还有文字与图形提示。
 
 ## 下载重大版本
 
 | 版本 | 主要内容 | 安卓安装包 |
 | --- | --- | --- |
+| [3.0](android-releases/3.0.md) | 第五只碗、自由顺序解谜、钟庭应答、回营团聚、三本独立旅程 | [下载 3.0 备份](https://raw.githubusercontent.com/Anyes666/MILKYVERSE/main/android-releases/EchoValley-3.0.apk) |
 | 2.4 | 三段招募剧情、四人即时轮换、独立生命与技能、三种战斗共鸣 | [下载 2.4](https://raw.githubusercontent.com/Anyes666/MILKYVERSE/main/android-releases/EchoValley-2.4.apk) |
 | 1.0 | 最早留存的可玩安卓版本，供体验原始冒险与对照 | [下载 1.0](https://raw.githubusercontent.com/Anyes666/MILKYVERSE/main/android-releases/EchoValley-1.0.apk) |
 
@@ -57,6 +58,7 @@ npm ci
 npm test
 npm run build
 node tests/journey.ts
+node tests/journey.ts --all
 ```
 
 | 目录 | 维护内容 |
@@ -65,8 +67,10 @@ node tests/journey.ts
 | game | 可直接托管的网页、角色模型、纹理、解码器和运行脚本 |
 | model、source | Blender 原工程、导出模型、建模与参考对照脚本。根目录 index.html 是独立模型查看器 |
 | valley/tests、verification | 规则测试、通关回放、双端验收与历史美术和性能证据。查看结果时对照版本和设备 |
-| valley/android、valley/harmony | 安卓 WebView 容器与打包脚本、鸿蒙工程。2.4 的安装与离线验收覆盖安卓 |
+| valley/android、valley/harmony | 安卓 WebView 容器与打包脚本、历史鸿蒙工程。3.0 发行为安卓与浏览器 |
 | 交付、android-releases | 既有项目交付资料、重大版本的签名安装包及说明 |
+
+[项目状态](docs/echo-3/STATE.md) · [故事与结局（含剧透）](docs/echo-3/world.md) · [玩法设计](docs/echo-3/design.md) · [研究资料](docs/echo-3/research/index.md) · [工程结构](docs/echo-3/architecture.md) · [可编辑的全谷](docs/echo-3/supper-art.md#编辑全谷) · [性能记录](docs/echo-3/performance.md)
 
 [详细玩法、资源重建与测试说明](valley/试玩与制作说明.md) · [2.4 十四项验收](verification/valley/party-combat-2.4/专项验收.md)
 
@@ -76,4 +80,4 @@ Windows 上使用 JDK、Android SDK Platform 36 和 Build Tools 36.0.0，设置 
 
 贡献者从 main 新建分支，提交源码及同步构建结果，发起拉取请求时写明玩家可见变化、复现步骤和测试结果。修改角色或地图时同步提交对应资源和生成脚本。大型玩法变更应跑规则测试和第一章回放，并记录目标平台的操作结果。
 
-发布重大版本时更新 valley/android/version.properties，递增 versionCode，构建并验证签名。在 android-releases 添加 EchoValley-版本.apk、同名版本号的 Markdown 说明及 SHA256SUMS 新行。合并进 main 后 GitHub Actions 校验归档并创建独立 Release。已发布版本保留原文件；小修正常合入 main，无需添加安装包。
+发布重大版本时更新 valley/android/version.properties，递增 versionCode，构建并验证签名。在 android-releases 添加 EchoValley-版本.apk、同名版本号的 Markdown 说明及 SHA256SUMS 新行。合并进 main 后 GitHub Actions 校验归档并创建独立 Release。已发布版本保留原文件。小修正常合入 main，无需添加安装包。
