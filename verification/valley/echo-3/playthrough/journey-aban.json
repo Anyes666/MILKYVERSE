@@ -1,0 +1,437 @@
+{
+  "version": {
+    "node": "v24.18.0",
+    "sourceTsSha256": "face397b30a3f3dce66fe6b5834e9fc39368ba85487585d47e251fe0128d5100",
+    "worldSha256": "ca13446e68c8fb36c2fb0c1e1fee3fcc49008d9bfbc2865180f351487ae67fea",
+    "replaySha256": "beba66f89d98219bf897f80bdbe534b9eaab127c817532b75b278cd72a1c63cf"
+  },
+  "character": "aban",
+  "bossActions": {
+    "aban": [
+      "attack",
+      "bowl",
+      "burst",
+      "wave"
+    ]
+  },
+  "bossDamageBySource": {
+    "aban": 1120
+  },
+  "reactions": [],
+  "method": "已知路线，固定 60 Hz，从空白内存档提交标准玩家输入及地图回访。模拟时长，含探索移动与等待。钓鱼采用游戏原有随机数。",
+  "fixedSteps": 35200,
+  "seconds": 586.6666666666773,
+  "combatSeconds": 82.3666666666674,
+  "combatShare": 0.14039772727272598,
+  "encounters": 7,
+  "progress": {
+    "friends": [],
+    "bloom": [],
+    "mail": {
+      "best": [
+        0,
+        0,
+        0
+      ],
+      "word": -1,
+      "sent": false,
+      "read": false
+    },
+    "picnic": {
+      "charm": 0,
+      "dusk": true,
+      "flies": [],
+      "tracks": [
+        0,
+        0,
+        0
+      ],
+      "voyages": [
+        0,
+        0
+      ],
+      "lamps": [
+        0,
+        0
+      ],
+      "perfect": [
+        0,
+        0
+      ],
+      "rowing": [
+        0,
+        0
+      ],
+      "fish": 0,
+      "catches": [
+        0,
+        0,
+        0
+      ],
+      "largest": [
+        0,
+        0,
+        0
+      ],
+      "soups": [
+        0,
+        0,
+        0
+      ],
+      "meal": -1,
+      "rescued": [],
+      "pet": -1,
+      "jumps": [
+        0,
+        0,
+        0
+      ],
+      "encore": 0,
+      "duets": 0
+    },
+    "supper": {
+      "spouts": [
+        1,
+        0,
+        3
+      ],
+      "song": 4,
+      "heard": true,
+      "wind": true,
+      "memories": [],
+      "rest": [],
+      "best": 0,
+      "parcel": "none",
+      "lookout": false,
+      "invited": true,
+      "dinner": true,
+      "intro": true,
+      "mistakes": 0
+    },
+    "party": {
+      "revision": 203,
+      "unlocked": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "order": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "active": "aban",
+      "members": {
+        "frog": {
+          "hp": 110,
+          "energy": 26,
+          "skillCd": 0,
+          "burstCd": 0,
+          "mastery": 3
+        },
+        "mouse": {
+          "hp": 90,
+          "energy": 45,
+          "skillCd": 0,
+          "burstCd": 0,
+          "mastery": 2
+        },
+        "egg": {
+          "hp": 140,
+          "energy": 0,
+          "skillCd": 0,
+          "burstCd": 0,
+          "mastery": 1
+        },
+        "aban": {
+          "hp": 95,
+          "energy": 50,
+          "skillCd": 0,
+          "burstCd": 0,
+          "mastery": 1
+        }
+      }
+    },
+    "version": 1,
+    "revision": 289,
+    "stones": [
+      "crag",
+      "grove",
+      "wind"
+    ],
+    "opened": [
+      "chest0",
+      "chest4",
+      "chest5"
+    ],
+    "vines": [
+      "vine3",
+      "vine4",
+      "vine5"
+    ],
+    "fallen": [
+      "warden",
+      "trail4",
+      "trail5",
+      "grove1",
+      "grove2",
+      "wind1",
+      "boss"
+    ],
+    "found": [
+      "camp",
+      "crag",
+      "grove",
+      "wind",
+      "bell"
+    ],
+    "chimes": [
+      "chime-west",
+      "chime-east"
+    ],
+    "groveBridge": true,
+    "rift": true,
+    "won": true,
+    "fruit": 16,
+    "fiber": 0,
+    "harvest": {
+      "fruit0": 1796169782366.6667,
+      "fruit2": 1796169880100,
+      "fruit4": 1796170121066.6667,
+      "fruit5": 1796170176116.6667,
+      "fruit6": 1796170190966.6667,
+      "fruit7": 1796170276916.6667
+    },
+    "checkpoint": {
+      "x": 4.35,
+      "z": -40.37
+    },
+    "seconds": 586.6666666666773,
+    "fighting": 82.3666666666674,
+    "mapRevision": 2
+  },
+  "milestones": [
+    {
+      "name": "交互 moomoo",
+      "seconds": 0.4,
+      "hp": 110
+    },
+    {
+      "name": "交互 table",
+      "seconds": 1.6,
+      "hp": 110
+    },
+    {
+      "name": "交互 fruit0",
+      "seconds": 2.4,
+      "hp": 110
+    },
+    {
+      "name": "交互 chest0",
+      "seconds": 17.7,
+      "hp": 110
+    },
+    {
+      "name": "交互 mouse",
+      "seconds": 18.6,
+      "hp": 110
+    },
+    {
+      "name": "接通水槽 spout0",
+      "seconds": 79.4,
+      "hp": 110
+    },
+    {
+      "name": "接通水槽 spout1",
+      "seconds": 81.5,
+      "hp": 110
+    },
+    {
+      "name": "接通水槽 spout2",
+      "seconds": 83.8,
+      "hp": 110
+    },
+    {
+      "name": "水滴冲击 rift",
+      "seconds": 87.1,
+      "hp": 110
+    },
+    {
+      "name": "击败 warden",
+      "seconds": 95.3,
+      "hp": 110
+    },
+    {
+      "name": "交互 crag",
+      "seconds": 96.8,
+      "hp": 110
+    },
+    {
+      "name": "交互 egg",
+      "seconds": 98.1,
+      "hp": 110
+    },
+    {
+      "name": "交互 fruit2",
+      "seconds": 100.1,
+      "hp": 110
+    },
+    {
+      "name": "交互 vine3",
+      "seconds": 168.2,
+      "hp": 110
+    },
+    {
+      "name": "交互 vine4",
+      "seconds": 169.4,
+      "hp": 110
+    },
+    {
+      "name": "交互 vine5",
+      "seconds": 171.2,
+      "hp": 110
+    },
+    {
+      "name": "交互 bridge-w",
+      "seconds": 172.5,
+      "hp": 110
+    },
+    {
+      "name": "击败 trail4",
+      "seconds": 184,
+      "hp": 90
+    },
+    {
+      "name": "击败 trail5",
+      "seconds": 216.5,
+      "hp": 140
+    },
+    {
+      "name": "交互 score",
+      "seconds": 239.2,
+      "hp": 140
+    },
+    {
+      "name": "交互 voice0",
+      "seconds": 245,
+      "hp": 140
+    },
+    {
+      "name": "交互 voice2",
+      "seconds": 248.5,
+      "hp": 140
+    },
+    {
+      "name": "击败 grove1",
+      "seconds": 254.6,
+      "hp": 110
+    },
+    {
+      "name": "交互 voice1",
+      "seconds": 256.6,
+      "hp": 110
+    },
+    {
+      "name": "交互 voice0",
+      "seconds": 259.3,
+      "hp": 110
+    },
+    {
+      "name": "水滴冲击 chime-west",
+      "seconds": 262.6,
+      "hp": 110
+    },
+    {
+      "name": "击败 grove2",
+      "seconds": 268.5,
+      "hp": 80
+    },
+    {
+      "name": "极速投递 chime-east",
+      "seconds": 273.7,
+      "hp": 80
+    },
+    {
+      "name": "交互 grove",
+      "seconds": 276.2,
+      "hp": 80
+    },
+    {
+      "name": "交互 aban",
+      "seconds": 276.7,
+      "hp": 80
+    },
+    {
+      "name": "交互 fruit4",
+      "seconds": 341.1,
+      "hp": 80
+    },
+    {
+      "name": "击败 wind1",
+      "seconds": 395.1,
+      "hp": 95
+    },
+    {
+      "name": "交互 fruit5",
+      "seconds": 396.1,
+      "hp": 95
+    },
+    {
+      "name": "攀上风口",
+      "seconds": 402.2,
+      "hp": 95
+    },
+    {
+      "name": "滑翔至孤台，点亮风石",
+      "seconds": 406.9,
+      "hp": 95
+    },
+    {
+      "name": "交互 fruit6",
+      "seconds": 411,
+      "hp": 95
+    },
+    {
+      "name": "交互 chest4",
+      "seconds": 416.1,
+      "hp": 95
+    },
+    {
+      "name": "交互 fruit7",
+      "seconds": 496.9,
+      "hp": 95
+    },
+    {
+      "name": "击败 boss",
+      "seconds": 549.7,
+      "hp": 95
+    },
+    {
+      "name": "交互 chest5",
+      "seconds": 553.9,
+      "hp": 95
+    },
+    {
+      "name": "交互 bell",
+      "seconds": 554.9,
+      "hp": 95
+    },
+    {
+      "name": "第五声平安",
+      "seconds": 562.3,
+      "hp": 95
+    },
+    {
+      "name": "交互 table",
+      "seconds": 562.7,
+      "hp": 95
+    },
+    {
+      "name": "开席尾声",
+      "seconds": 586.7,
+      "hp": 95
+    }
+  ]
+}

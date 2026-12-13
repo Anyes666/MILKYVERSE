@@ -1,0 +1,667 @@
+{
+  "browser": "161.0.8212.0",
+  "method": "独立检查点，进入之后使用键鼠或触摸操作。仅用于局部场景验证。",
+  "scope": "maps,fish,springs",
+  "bundle": "1611eabe417016a2b626eaf0d745f9faa23187e618f1c6706a8e42dbbffd2811",
+  "captures": {
+    "opening": {
+      "time": 0.5833333333333335,
+      "x": 3,
+      "y": 1.03,
+      "z": -44,
+      "cameraYaw": 0,
+      "near": "camp",
+      "target": null,
+      "mode": "ground",
+      "quest": {
+        "id": "table",
+        "kind": "table",
+        "title": "第五只碗",
+        "x": 6.1,
+        "z": -38.95,
+        "y": 1.067
+      },
+      "battle": false,
+      "meal": false,
+      "fish": {
+        "phase": "idle",
+        "tension": 0.37,
+        "rush": false,
+        "progress": 0
+      },
+      "pan": {
+        "phase": "idle",
+        "heat": 0.12,
+        "goal": 0.37,
+        "round": 0
+      },
+      "spring": {
+        "active": false,
+        "stars": 0,
+        "leg": 0,
+        "ready": false
+      },
+      "picnic": {
+        "fish": 0,
+        "catches": [
+          0,
+          0,
+          0
+        ],
+        "largest": [
+          0,
+          0,
+          0
+        ],
+        "soups": [
+          0,
+          0,
+          0
+        ],
+        "meal": -1,
+        "rescued": [],
+        "pet": -1,
+        "jumps": [
+          0,
+          0,
+          0
+        ],
+        "encore": 0,
+        "duets": 0
+      },
+      "follow": -1,
+      "hp": 110,
+      "character": "frog",
+      "model": "frog"
+    },
+    "chart": {
+      "time": 0.7166666666666672,
+      "x": 3,
+      "y": 1.03,
+      "z": -44,
+      "cameraYaw": 0,
+      "near": "camp",
+      "target": null,
+      "mode": "ground",
+      "quest": {
+        "id": "table",
+        "kind": "table",
+        "title": "第五只碗",
+        "x": 6.1,
+        "z": -38.95,
+        "y": 1.067
+      },
+      "battle": false,
+      "meal": false,
+      "fish": {
+        "phase": "idle",
+        "tension": 0.37,
+        "rush": false,
+        "progress": 0
+      },
+      "pan": {
+        "phase": "idle",
+        "heat": 0.12,
+        "goal": 0.37,
+        "round": 0
+      },
+      "spring": {
+        "active": false,
+        "stars": 0,
+        "leg": 0,
+        "ready": false
+      },
+      "picnic": {
+        "fish": 0,
+        "catches": [
+          0,
+          0,
+          0
+        ],
+        "largest": [
+          0,
+          0,
+          0
+        ],
+        "soups": [
+          0,
+          0,
+          0
+        ],
+        "meal": -1,
+        "rescued": [],
+        "pet": -1,
+        "jumps": [
+          0,
+          0,
+          0
+        ],
+        "encore": 0,
+        "duets": 0
+      },
+      "follow": -1,
+      "hp": 110,
+      "character": "frog",
+      "model": "frog"
+    },
+    "sidequests": {
+      "time": 0.7166666666666672,
+      "x": 3,
+      "y": 1.03,
+      "z": -44,
+      "cameraYaw": 0,
+      "near": "camp",
+      "target": null,
+      "mode": "ground",
+      "quest": {
+        "id": "table",
+        "kind": "table",
+        "title": "第五只碗",
+        "x": 6.1,
+        "z": -38.95,
+        "y": 1.067
+      },
+      "battle": false,
+      "meal": false,
+      "fish": {
+        "phase": "idle",
+        "tension": 0.37,
+        "rush": false,
+        "progress": 0
+      },
+      "pan": {
+        "phase": "idle",
+        "heat": 0.12,
+        "goal": 0.37,
+        "round": 0
+      },
+      "spring": {
+        "active": false,
+        "stars": 0,
+        "leg": 0,
+        "ready": false
+      },
+      "picnic": {
+        "fish": 0,
+        "catches": [
+          0,
+          0,
+          0
+        ],
+        "largest": [
+          0,
+          0,
+          0
+        ],
+        "soups": [
+          0,
+          0,
+          0
+        ],
+        "meal": -1,
+        "rescued": [],
+        "pet": -1,
+        "jumps": [
+          0,
+          0,
+          0
+        ],
+        "encore": 0,
+        "duets": 0
+      },
+      "follow": -1,
+      "hp": 110,
+      "character": "frog",
+      "model": "frog"
+    },
+    "return": {
+      "time": 0.850000000000001,
+      "x": 3,
+      "y": 1.03,
+      "z": -44,
+      "cameraYaw": 0,
+      "near": "camp",
+      "target": null,
+      "mode": "ground",
+      "quest": {
+        "id": "table",
+        "kind": "table",
+        "title": "第五只碗",
+        "x": 6.1,
+        "z": -38.95,
+        "y": 1.067
+      },
+      "battle": false,
+      "meal": false,
+      "fish": {
+        "phase": "idle",
+        "tension": 0.37,
+        "rush": false,
+        "progress": 0
+      },
+      "pan": {
+        "phase": "idle",
+        "heat": 0.12,
+        "goal": 0.37,
+        "round": 0
+      },
+      "spring": {
+        "active": false,
+        "stars": 0,
+        "leg": 0,
+        "ready": false
+      },
+      "picnic": {
+        "fish": 0,
+        "catches": [
+          0,
+          0,
+          0
+        ],
+        "largest": [
+          0,
+          0,
+          0
+        ],
+        "soups": [
+          0,
+          0,
+          0
+        ],
+        "meal": -1,
+        "rescued": [],
+        "pet": -1,
+        "jumps": [
+          0,
+          0,
+          0
+        ],
+        "encore": 0,
+        "duets": 0
+      },
+      "follow": -1,
+      "hp": 110,
+      "character": "frog",
+      "model": "frog"
+    },
+    "fishing": {
+      "time": 1.1166666666666676,
+      "x": -4.25,
+      "y": 0.5612500000000002,
+      "z": -36.8,
+      "cameraYaw": 0,
+      "near": "fishCamp",
+      "target": null,
+      "mode": "ground",
+      "quest": {
+        "x": -5.201598872866917,
+        "z": -32,
+        "y": 0.9316162705119382,
+        "id": "ford",
+        "title": "溪边踏石",
+        "kind": "waypoint"
+      },
+      "battle": false,
+      "meal": false,
+      "fish": {
+        "phase": "wait",
+        "tension": 0.37,
+        "rush": false,
+        "progress": 0
+      },
+      "pan": {
+        "phase": "idle",
+        "heat": 0.12,
+        "goal": 0.37,
+        "round": 0
+      },
+      "spring": {
+        "active": false,
+        "stars": 0,
+        "leg": 0,
+        "ready": false
+      },
+      "picnic": {
+        "fish": 0,
+        "catches": [
+          0,
+          0,
+          0
+        ],
+        "largest": [
+          0,
+          0,
+          0
+        ],
+        "soups": [
+          0,
+          0,
+          0
+        ],
+        "meal": -1,
+        "rescued": [],
+        "pet": -1,
+        "jumps": [
+          0,
+          0,
+          0
+        ],
+        "encore": 0,
+        "duets": 0
+      },
+      "follow": -1,
+      "hp": 110,
+      "character": "frog",
+      "model": "frog"
+    },
+    "reel": {
+      "time": 3.2499999999999933,
+      "x": -4.25,
+      "y": 0.5612500000000002,
+      "z": -36.8,
+      "cameraYaw": 0,
+      "near": "fishCamp",
+      "target": null,
+      "mode": "ground",
+      "quest": {
+        "x": -5.201598872866917,
+        "z": -32,
+        "y": 0.9316162705119382,
+        "id": "ford",
+        "title": "溪边踏石",
+        "kind": "waypoint"
+      },
+      "battle": false,
+      "meal": false,
+      "fish": {
+        "phase": "reel",
+        "tension": 0.37,
+        "rush": false,
+        "progress": 0
+      },
+      "pan": {
+        "phase": "idle",
+        "heat": 0.12,
+        "goal": 0.37,
+        "round": 0
+      },
+      "spring": {
+        "active": false,
+        "stars": 0,
+        "leg": 0,
+        "ready": false
+      },
+      "picnic": {
+        "fish": 0,
+        "catches": [
+          0,
+          0,
+          0
+        ],
+        "largest": [
+          0,
+          0,
+          0
+        ],
+        "soups": [
+          0,
+          0,
+          0
+        ],
+        "meal": -1,
+        "rescued": [],
+        "pet": -1,
+        "jumps": [
+          0,
+          0,
+          0
+        ],
+        "encore": 0,
+        "duets": 0
+      },
+      "follow": -1,
+      "hp": 110,
+      "character": "frog",
+      "model": "frog"
+    },
+    "catch": {
+      "time": 14.383333333333628,
+      "x": -4.25,
+      "y": 0.5612500000000002,
+      "z": -36.8,
+      "cameraYaw": 0,
+      "near": "fishCamp",
+      "target": null,
+      "mode": "ground",
+      "quest": {
+        "x": -5.201598872866917,
+        "z": -32,
+        "y": 0.9316162705119382,
+        "id": "ford",
+        "title": "溪边踏石",
+        "kind": "waypoint"
+      },
+      "battle": false,
+      "meal": false,
+      "fish": {
+        "phase": "result",
+        "tension": 0.5240000000000035,
+        "rush": false,
+        "progress": 1
+      },
+      "pan": {
+        "phase": "idle",
+        "heat": 0.12,
+        "goal": 0.37,
+        "round": 0
+      },
+      "spring": {
+        "active": false,
+        "stars": 0,
+        "leg": 0,
+        "ready": false
+      },
+      "picnic": {
+        "fish": 1,
+        "catches": [
+          0,
+          0,
+          1
+        ],
+        "largest": [
+          0,
+          0,
+          705
+        ],
+        "soups": [
+          0,
+          0,
+          0
+        ],
+        "meal": -1,
+        "rescued": [],
+        "pet": -1,
+        "jumps": [
+          0,
+          0,
+          0
+        ],
+        "encore": 0,
+        "duets": 0
+      },
+      "follow": -1,
+      "hp": 110,
+      "character": "frog",
+      "model": "frog"
+    },
+    "flight": {
+      "time": 3.1999999999999935,
+      "x": 73.52482269503548,
+      "y": 13.391653664302602,
+      "z": 224.88652482269504,
+      "cameraYaw": 1.4940244355251187,
+      "near": "mush3",
+      "target": null,
+      "mode": "air",
+      "quest": {
+        "id": "vine1",
+        "kind": "vine",
+        "x": 8.4,
+        "z": 232,
+        "y": 4.092,
+        "title": "山藤"
+      },
+      "battle": false,
+      "meal": false,
+      "fish": {
+        "phase": "idle",
+        "tension": 0.37,
+        "rush": false,
+        "progress": 0
+      },
+      "pan": {
+        "phase": "idle",
+        "heat": 0.12,
+        "goal": 0.37,
+        "round": 0
+      },
+      "spring": {
+        "active": true,
+        "stars": 2,
+        "leg": 1,
+        "ready": false
+      },
+      "picnic": {
+        "fish": 0,
+        "catches": [
+          0,
+          0,
+          0
+        ],
+        "largest": [
+          0,
+          0,
+          0
+        ],
+        "soups": [
+          0,
+          0,
+          0
+        ],
+        "meal": -1,
+        "rescued": [],
+        "pet": -1,
+        "jumps": [
+          0,
+          0,
+          0
+        ],
+        "encore": 0,
+        "duets": 0
+      },
+      "follow": -1,
+      "hp": 110,
+      "character": "frog",
+      "model": "frog"
+    },
+    "flight-end": {
+      "time": 6.1499999999999835,
+      "x": 115,
+      "y": 7.835,
+      "z": 230,
+      "cameraYaw": 1.423717971406494,
+      "near": "kit2",
+      "target": null,
+      "mode": "ground",
+      "quest": {
+        "id": "vine1",
+        "kind": "vine",
+        "x": 8.4,
+        "z": 232,
+        "y": 4.092,
+        "title": "山藤"
+      },
+      "battle": false,
+      "meal": false,
+      "fish": {
+        "phase": "idle",
+        "tension": 0.37,
+        "rush": false,
+        "progress": 0
+      },
+      "pan": {
+        "phase": "idle",
+        "heat": 0.12,
+        "goal": 0.37,
+        "round": 0
+      },
+      "spring": {
+        "active": false,
+        "stars": 3,
+        "leg": 2,
+        "ready": false
+      },
+      "picnic": {
+        "fish": 0,
+        "catches": [
+          0,
+          0,
+          0
+        ],
+        "largest": [
+          0,
+          0,
+          0
+        ],
+        "soups": [
+          0,
+          0,
+          0
+        ],
+        "meal": -1,
+        "rescued": [],
+        "pet": -1,
+        "jumps": [
+          0,
+          3,
+          0
+        ],
+        "encore": 0,
+        "duets": 0
+      },
+      "follow": -1,
+      "hp": 110,
+      "character": "frog",
+      "model": "frog"
+    }
+  },
+  "errors": [],
+  "caughtAndReloaded": {
+    "fish": 1,
+    "catches": [
+      0,
+      0,
+      1
+    ],
+    "largest": [
+      0,
+      0,
+      705
+    ],
+    "soups": [
+      0,
+      0,
+      0
+    ],
+    "meal": -1,
+    "rescued": [],
+    "pet": -1,
+    "jumps": [
+      0,
+      0,
+      0
+    ],
+    "encore": 0,
+    "duets": 0
+  }
+}

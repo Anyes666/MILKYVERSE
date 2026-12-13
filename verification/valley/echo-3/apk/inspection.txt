@@ -1,0 +1,48 @@
+EchoValley-1.0.apk bytes=20646021 sha256=42dd79164e26b08693996fae5fdd0583084a3598a9c2059a51ad3b487b66e3de
+EchoValley-2.4.apk bytes=27880320 sha256=cc069a4c52148a60eec6af340d68c0e349709183a769668e2f5fff4c361621dd
+EchoValley-3.0.apk bytes=40300529 sha256=25cc4361a036387bccd4fff82d00ce2932887e4a63f4ce0aee34e38f9112e770
+
+android-releases/EchoValley-2.4.apk
+package: name='game.milkwa.echovalley' versionCode='15' versionName='2.4' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'
+sdkVersion:'26'
+targetSdkVersion:'35'
+application-label:'奶家物语：回响谷'
+launchable-activity: name='game.milkwa.echovalley.ValleyActivity'  label='' icon=''
+  uses-gl-es: '0x30000'
+  uses-feature: name='android.hardware.faketouch'
+  uses-implied-feature: name='android.hardware.faketouch' reason='default feature for all apps'
+  uses-feature: name='android.hardware.screen.landscape'
+  uses-implied-feature: name='android.hardware.screen.landscape' reason='one or more activities have specified a landscape orientation'
+native-code: 'arm64-v8a' 'armeabi-v7a' 'x86' 'x86_64'
+aapt dump permissions
+package: game.milkwa.echovalley
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Signer #1 certificate SHA-256 digest: a8b864c5a957993826fb7d8e2c556aea24e2479a30f066af30f55961747d4b82
+
+android-releases/EchoValley-3.0.apk
+package: name='game.milkwa.echovalley' versionCode='16' versionName='3.0' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'
+sdkVersion:'26'
+targetSdkVersion:'35'
+application-label:'奶家物语：回响谷'
+launchable-activity: name='game.milkwa.echovalley.ValleyActivity'  label='' icon=''
+  uses-gl-es: '0x30000'
+  uses-feature: name='android.hardware.faketouch'
+  uses-implied-feature: name='android.hardware.faketouch' reason='default feature for all apps'
+  uses-feature: name='android.hardware.screen.landscape'
+  uses-implied-feature: name='android.hardware.screen.landscape' reason='one or more activities have specified a landscape orientation'
+native-code: 'arm64-v8a' 'armeabi-v7a' 'x86' 'x86_64'
+aapt dump permissions
+package: game.milkwa.echovalley
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Signer #1 certificate SHA-256 digest: a8b864c5a957993826fb7d8e2c556aea24e2479a30f066af30f55961747d4b82
+zipalign -c -P 16 4 passed
+Web resources OK (41 files)
+APK content matches (41 files)

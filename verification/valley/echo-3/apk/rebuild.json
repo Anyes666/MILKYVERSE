@@ -1,0 +1,17 @@
+{
+  "commit": "5da25dc1244606aa316e7a29fc653a2b0689a50b",
+  "apkSha256": "25cc4361a036387bccd4fff82d00ce2932887e4a63f4ce0aee34e38f9112e770",
+  "checkoutMatched": 41,
+  "dependencySource": "existing locked node_modules, no network access",
+  "node": "v24.18.0",
+  "rebuildMatched": 41,
+  "sha256": {
+    "adventure.html": "c99dc860d2ccc6d2b6bf50b73c11912b87a785d2eadfbfc157d016dc068cb1eb",
+    "index.html": "31c0d39fe56eaf7636634873a2814fa4af53f17da95150d216fbfdd2dfb94fb9",
+    "runtime/valley.js": "22a7b801d52bb34f9b713e4a27bfb7073d683d2c36e85bc2eab1ecd28dac1a7f",
+    "assets/valley.json": "ca13446e68c8fb36c2fb0c1e1fee3fcc49008d9bfbc2865180f351487ae67fea",
+    "valley.css": "7b358c4f75b811614b717651fe159b185e8cc79f424d90960b8dff135182d2e7",
+    "title.css": "e097ceec62db9110bd9bf65d62ff17cf0f9a471e83dbbddc71001eb4a925e177",
+    "journeyMenu.js": "3dc5f0a8a7f0ec935b2caba9dd8106e99cd3cd7e1aa4ea14520456a67719ea06"
+  }
+}

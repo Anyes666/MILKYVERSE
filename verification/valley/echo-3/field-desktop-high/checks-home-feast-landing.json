@@ -1,0 +1,4732 @@
+{
+  "browser": "161.0.8212.0",
+  "method": "独立检查点，进入之后使用键鼠或触摸操作。仅用于局部场景验证。",
+  "scope": "home,feast,landing",
+  "bundle": "22a7b801d52bb34f9b713e4a27bfb7073d683d2c36e85bc2eab1ecd28dac1a7f",
+  "captures": {
+    "at-the-bell": {
+      "time": 0.4833333333333333,
+      "x": 5,
+      "y": 37.2,
+      "z": 419.88,
+      "cameraYaw": 0,
+      "near": "bell",
+      "target": null,
+      "mode": "ground",
+      "quest": {
+        "id": "bell",
+        "kind": "bell",
+        "x": 5,
+        "z": 423,
+        "y": 37.2,
+        "title": "山顶石钟"
+      },
+      "battle": false,
+      "meal": false,
+      "fish": {
+        "phase": "idle",
+        "tension": 0.37,
+        "rush": false,
+        "progress": 0
+      },
+      "pan": {
+        "phase": "idle",
+        "heat": 0.12,
+        "goal": 0.37,
+        "round": 0
+      },
+      "spring": {
+        "active": false,
+        "stars": 0,
+        "leg": 0,
+        "ready": false
+      },
+      "picnic": {
+        "charm": 0,
+        "dusk": false,
+        "flies": [],
+        "tracks": [
+          0,
+          0,
+          0
+        ],
+        "voyages": [
+          0,
+          0
+        ],
+        "lamps": [
+          0,
+          0
+        ],
+        "perfect": [
+          0,
+          0
+        ],
+        "rowing": [
+          0,
+          0
+        ],
+        "fish": 0,
+        "catches": [
+          0,
+          0,
+          0
+        ],
+        "largest": [
+          0,
+          0,
+          0
+        ],
+        "soups": [
+          0,
+          0,
+          0
+        ],
+        "meal": -1,
+        "rescued": [],
+        "pet": -1,
+        "jumps": [
+          0,
+          0,
+          0
+        ],
+        "encore": 0,
+        "duets": 0
+      },
+      "follow": -1,
+      "hp": 95,
+      "character": "aban",
+      "model": "aban",
+      "drum": {
+        "pads": [],
+        "encore": false
+      },
+      "duo": {
+        "stage": -1,
+        "part": "record",
+        "index": 0,
+        "near": false,
+        "inBeat": false,
+        "clock": 0,
+        "marks": [],
+        "ghost": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "yaw": 0,
+          "clip": "Idle",
+          "at": 0
+        }
+      },
+      "light": 0,
+      "sail": {
+        "port": -1,
+        "remaining": 0,
+        "along": 0,
+        "lane": 0,
+        "drift": 0,
+        "next": 0,
+        "elapsed": 0,
+        "ready": false,
+        "warning": false,
+        "perfect": 0,
+        "total": 0,
+        "lift": 0,
+        "misses": 0
+      },
+      "fireflies": {
+        "target": -1,
+        "trust": 0,
+        "flash": false,
+        "shy": false,
+        "distance": null
+      },
+      "mail": {
+        "best": [
+          0,
+          0,
+          0
+        ],
+        "word": -1,
+        "sent": false,
+        "read": false
+      },
+      "office": {
+        "stage": -1,
+        "phase": "play",
+        "board": {
+          "actor": 20,
+          "boxes": [
+            14
+          ]
+        },
+        "steps": 0,
+        "covered": 0,
+        "drift": -1,
+        "gusts": 0,
+        "hint": -1,
+        "selection": 0,
+        "motion": 0,
+        "ready": true,
+        "notice": ""
+      },
+      "pack": null,
+      "enemies": [],
+      "cart": {
+        "active": false,
+        "friends": [],
+        "ready": true,
+        "boost": false,
+        "speed": 0,
+        "travel": 0,
+        "visitor": "warden"
+      },
+      "view": null,
+      "grown": [],
+      "animation": "Idle",
+      "animations": [
+        {
+          "id": "aban",
+          "clip": "Idle"
+        }
+      ],
+      "acting": {
+        "bowls": [],
+        "fruit": null
+      },
+      "home": {
+        "t": -1,
+        "smile": true,
+        "guardian": [
+          374.8684898302992,
+          210.00087633898815,
+          0.9897936764242031
+        ],
+        "bell": [
+          640.0018485132033,
+          -961.74905262724,
+          0.9887756129954428
+        ],
+        "hero": [
+          640.0020883548476,
+          397.84337157508116,
+          0.9872395276164948
+        ],
+        "seated": 0,
+        "lights": 0
+      },
+      "ringing": false,
+      "song": {
+        "open": false,
+        "custom": false,
+        "rings": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "answer": false
+      },
+      "approach": 0,
+      "overIsle": false,
+      "gates": 0,
+      "flight": null
+    },
+    "four-answers": {
+      "time": 1.9666666666666646,
+      "x": 5,
+      "y": 37.2,
+      "z": 419.88,
+      "cameraYaw": 0,
+      "near": null,
+      "target": null,
+      "mode": "ground",
+      "quest": {
+        "id": "bell",
+        "kind": "bell",
+        "x": 5,
+        "z": 423,
+        "y": 37.2,
+        "title": "山顶石钟"
+      },
+      "battle": false,
+      "meal": false,
+      "fish": {
+        "phase": "idle",
+        "tension": 0.37,
+        "rush": false,
+        "progress": 0
+      },
+      "pan": {
+        "phase": "idle",
+        "heat": 0.12,
+        "goal": 0.37,
+        "round": 0
+      },
+      "spring": {
+        "active": false,
+        "stars": 0,
+        "leg": 0,
+        "ready": false
+      },
+      "picnic": {
+        "charm": 0,
+        "dusk": false,
+        "flies": [],
+        "tracks": [
+          0,
+          0,
+          0
+        ],
+        "voyages": [
+          0,
+          0
+        ],
+        "lamps": [
+          0,
+          0
+        ],
+        "perfect": [
+          0,
+          0
+        ],
+        "rowing": [
+          0,
+          0
+        ],
+        "fish": 0,
+        "catches": [
+          0,
+          0,
+          0
+        ],
+        "largest": [
+          0,
+          0,
+          0
+        ],
+        "soups": [
+          0,
+          0,
+          0
+        ],
+        "meal": -1,
+        "rescued": [],
+        "pet": -1,
+        "jumps": [
+          0,
+          0,
+          0
+        ],
+        "encore": 0,
+        "duets": 0
+      },
+      "follow": -1,
+      "hp": 95,
+      "character": "aban",
+      "model": "aban",
+      "drum": {
+        "pads": [],
+        "encore": false
+      },
+      "duo": {
+        "stage": -1,
+        "part": "record",
+        "index": 0,
+        "near": false,
+        "inBeat": false,
+        "clock": 0,
+        "marks": [],
+        "ghost": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "yaw": 0,
+          "clip": "Idle",
+          "at": 0
+        }
+      },
+      "light": 0,
+      "sail": {
+        "port": -1,
+        "remaining": 0,
+        "along": 0,
+        "lane": 0,
+        "drift": 0,
+        "next": 0,
+        "elapsed": 0,
+        "ready": false,
+        "warning": false,
+        "perfect": 0,
+        "total": 0,
+        "lift": 0,
+        "misses": 0
+      },
+      "fireflies": {
+        "target": -1,
+        "trust": 0,
+        "flash": false,
+        "shy": false,
+        "distance": null
+      },
+      "mail": {
+        "best": [
+          0,
+          0,
+          0
+        ],
+        "word": -1,
+        "sent": false,
+        "read": false
+      },
+      "office": {
+        "stage": -1,
+        "phase": "play",
+        "board": {
+          "actor": 20,
+          "boxes": [
+            14
+          ]
+        },
+        "steps": 0,
+        "covered": 0,
+        "drift": -1,
+        "gusts": 0,
+        "hint": -1,
+        "selection": 0,
+        "motion": 0,
+        "ready": true,
+        "notice": ""
+      },
+      "pack": null,
+      "enemies": [],
+      "cart": {
+        "active": false,
+        "friends": [],
+        "ready": true,
+        "boost": false,
+        "speed": 0,
+        "travel": 0,
+        "visitor": "warden"
+      },
+      "view": null,
+      "grown": [],
+      "animation": "Knock",
+      "animations": [
+        {
+          "id": "aban",
+          "clip": "Idle"
+        },
+        {
+          "id": "aban",
+          "clip": "Knock"
+        }
+      ],
+      "acting": {
+        "bowls": [],
+        "fruit": null
+      },
+      "home": {
+        "t": 1.3499999999999976,
+        "smile": true,
+        "guardian": [
+          462.244172088074,
+          249.92890664428867,
+          0.9890263145847241
+        ],
+        "bell": [
+          759.6912884640406,
+          -937.8021439744564,
+          0.9891103588818714
+        ],
+        "hero": [
+          901.1150112660508,
+          454.05189819259135,
+          0.9866610202531553
+        ],
+        "seated": 0,
+        "lights": 2
+      },
+      "ringing": true,
+      "song": {
+        "open": false,
+        "custom": false,
+        "rings": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "answer": false
+      },
+      "approach": 0,
+      "overIsle": false,
+      "gates": 0,
+      "flight": null
+    },
+    "the-fifth": {
+      "time": 5.349999999999986,
+      "x": 5,
+      "y": 37.2,
+      "z": 419.88,
+      "cameraYaw": 0,
+      "near": null,
+      "target": null,
+      "mode": "ground",
+      "quest": {
+        "id": "bell",
+        "kind": "bell",
+        "x": 5,
+        "z": 423,
+        "y": 37.2,
+        "title": "山顶石钟"
+      },
+      "battle": false,
+      "meal": false,
+      "fish": {
+        "phase": "idle",
+        "tension": 0.37,
+        "rush": false,
+        "progress": 0
+      },
+      "pan": {
+        "phase": "idle",
+        "heat": 0.12,
+        "goal": 0.37,
+        "round": 0
+      },
+      "spring": {
+        "active": false,
+        "stars": 0,
+        "leg": 0,
+        "ready": false
+      },
+      "picnic": {
+        "charm": 0,
+        "dusk": false,
+        "flies": [],
+        "tracks": [
+          0,
+          0,
+          0
+        ],
+        "voyages": [
+          0,
+          0
+        ],
+        "lamps": [
+          0,
+          0
+        ],
+        "perfect": [
+          0,
+          0
+        ],
+        "rowing": [
+          0,
+          0
+        ],
+        "fish": 0,
+        "catches": [
+          0,
+          0,
+          0
+        ],
+        "largest": [
+          0,
+          0,
+          0
+        ],
+        "soups": [
+          0,
+          0,
+          0
+        ],
+        "meal": -1,
+        "rescued": [],
+        "pet": -1,
+        "jumps": [
+          0,
+          0,
+          0
+        ],
+        "encore": 0,
+        "duets": 0
+      },
+      "follow": -1,
+      "hp": 95,
+      "character": "aban",
+      "model": "aban",
+      "drum": {
+        "pads": [],
+        "encore": false
+      },
+      "duo": {
+        "stage": -1,
+        "part": "record",
+        "index": 0,
+        "near": false,
+        "inBeat": false,
+        "clock": 0,
+        "marks": [],
+        "ghost": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "yaw": 0,
+          "clip": "Idle",
+          "at": 0
+        }
+      },
+      "light": 0,
+      "sail": {
+        "port": -1,
+        "remaining": 0,
+        "along": 0,
+        "lane": 0,
+        "drift": 0,
+        "next": 0,
+        "elapsed": 0,
+        "ready": false,
+        "warning": false,
+        "perfect": 0,
+        "total": 0,
+        "lift": 0,
+        "misses": 0
+      },
+      "fireflies": {
+        "target": -1,
+        "trust": 0,
+        "flash": false,
+        "shy": false,
+        "distance": null
+      },
+      "mail": {
+        "best": [
+          0,
+          0,
+          0
+        ],
+        "word": -1,
+        "sent": false,
+        "read": false
+      },
+      "office": {
+        "stage": -1,
+        "phase": "play",
+        "board": {
+          "actor": 20,
+          "boxes": [
+            14
+          ]
+        },
+        "steps": 0,
+        "covered": 0,
+        "drift": -1,
+        "gusts": 0,
+        "hint": -1,
+        "selection": 0,
+        "motion": 0,
+        "ready": true,
+        "notice": ""
+      },
+      "pack": null,
+      "enemies": [],
+      "cart": {
+        "active": false,
+        "friends": [],
+        "ready": true,
+        "boost": false,
+        "speed": 0,
+        "travel": 0,
+        "visitor": "warden"
+      },
+      "view": null,
+      "grown": [],
+      "animation": "Idle",
+      "animations": [
+        {
+          "id": "aban",
+          "clip": "Idle"
+        },
+        {
+          "id": "aban",
+          "clip": "Knock"
+        },
+        {
+          "id": "aban",
+          "clip": "Idle"
+        }
+      ],
+      "acting": {
+        "bowls": [],
+        "fruit": null
+      },
+      "home": {
+        "t": 4.733333333333319,
+        "smile": true,
+        "guardian": [
+          569.0729651239749,
+          461.2846594366263,
+          0.9965474616534725
+        ],
+        "bell": [
+          640.0000174244974,
+          204.04502826682364,
+          0.9968896868446937
+        ],
+        "hero": [
+          661.8220506200865,
+          507.0224549496669,
+          0.9962499259983945
+        ],
+        "seated": 0,
+        "lights": 0
+      },
+      "ringing": true,
+      "song": {
+        "open": false,
+        "custom": false,
+        "rings": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "answer": false
+      },
+      "approach": 0,
+      "overIsle": false,
+      "gates": 0,
+      "flight": null
+    },
+    "the-valley": {
+      "time": 7.483333333333312,
+      "x": 5,
+      "y": 37.2,
+      "z": 419.88,
+      "cameraYaw": 0,
+      "near": null,
+      "target": null,
+      "mode": "ground",
+      "quest": {
+        "id": "bell",
+        "kind": "bell",
+        "x": 5,
+        "z": 423,
+        "y": 37.2,
+        "title": "山顶石钟"
+      },
+      "battle": false,
+      "meal": false,
+      "fish": {
+        "phase": "idle",
+        "tension": 0.37,
+        "rush": false,
+        "progress": 0
+      },
+      "pan": {
+        "phase": "idle",
+        "heat": 0.12,
+        "goal": 0.37,
+        "round": 0
+      },
+      "spring": {
+        "active": false,
+        "stars": 0,
+        "leg": 0,
+        "ready": false
+      },
+      "picnic": {
+        "charm": 0,
+        "dusk": false,
+        "flies": [],
+        "tracks": [
+          0,
+          0,
+          0
+        ],
+        "voyages": [
+          0,
+          0
+        ],
+        "lamps": [
+          0,
+          0
+        ],
+        "perfect": [
+          0,
+          0
+        ],
+        "rowing": [
+          0,
+          0
+        ],
+        "fish": 0,
+        "catches": [
+          0,
+          0,
+          0
+        ],
+        "largest": [
+          0,
+          0,
+          0
+        ],
+        "soups": [
+          0,
+          0,
+          0
+        ],
+        "meal": -1,
+        "rescued": [],
+        "pet": -1,
+        "jumps": [
+          0,
+          0,
+          0
+        ],
+        "encore": 0,
+        "duets": 0
+      },
+      "follow": -1,
+      "hp": 95,
+      "character": "aban",
+      "model": "aban",
+      "drum": {
+        "pads": [],
+        "encore": false
+      },
+      "duo": {
+        "stage": -1,
+        "part": "record",
+        "index": 0,
+        "near": false,
+        "inBeat": false,
+        "clock": 0,
+        "marks": [],
+        "ghost": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "yaw": 0,
+          "clip": "Idle",
+          "at": 0
+        }
+      },
+      "light": 0,
+      "sail": {
+        "port": -1,
+        "remaining": 0,
+        "along": 0,
+        "lane": 0,
+        "drift": 0,
+        "next": 0,
+        "elapsed": 0,
+        "ready": false,
+        "warning": false,
+        "perfect": 0,
+        "total": 0,
+        "lift": 0,
+        "misses": 0
+      },
+      "fireflies": {
+        "target": -1,
+        "trust": 0,
+        "flash": false,
+        "shy": false,
+        "distance": null
+      },
+      "mail": {
+        "best": [
+          0,
+          0,
+          0
+        ],
+        "word": -1,
+        "sent": false,
+        "read": false
+      },
+      "office": {
+        "stage": -1,
+        "phase": "play",
+        "board": {
+          "actor": 20,
+          "boxes": [
+            14
+          ]
+        },
+        "steps": 0,
+        "covered": 0,
+        "drift": -1,
+        "gusts": 0,
+        "hint": -1,
+        "selection": 0,
+        "motion": 0,
+        "ready": true,
+        "notice": ""
+      },
+      "pack": null,
+      "enemies": [],
+      "cart": {
+        "active": false,
+        "friends": [],
+        "ready": true,
+        "boost": false,
+        "speed": 0,
+        "travel": 0,
+        "visitor": "warden"
+      },
+      "view": null,
+      "grown": [],
+      "animation": "Idle",
+      "animations": [
+        {
+          "id": "aban",
+          "clip": "Idle"
+        },
+        {
+          "id": "aban",
+          "clip": "Knock"
+        },
+        {
+          "id": "aban",
+          "clip": "Idle"
+        }
+      ],
+      "acting": {
+        "bowls": [],
+        "fruit": null
+      },
+      "home": {
+        "t": 6.866666666666645,
+        "smile": true,
+        "guardian": [
+          573.9995624105171,
+          470.6696960376782,
+          0.9967029966026432
+        ],
+        "bell": [
+          639.9995432696705,
+          213.11892596581936,
+          0.9969035092281491
+        ],
+        "hero": [
+          665.0300030854013,
+          517.412776183974,
+          0.9964945454909716
+        ],
+        "seated": 0,
+        "lights": 0
+      },
+      "ringing": true,
+      "song": {
+        "open": false,
+        "custom": false,
+        "rings": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "answer": false
+      },
+      "approach": 0,
+      "overIsle": false,
+      "gates": 0,
+      "flight": null
+    },
+    "supper-arrival": {
+      "time": 9.000000000000027,
+      "x": 4.29,
+      "y": 1.03,
+      "z": -40.83,
+      "cameraYaw": 0.72,
+      "near": "table",
+      "target": null,
+      "mode": "ground",
+      "quest": {
+        "id": "table",
+        "kind": "table",
+        "title": "第五只碗",
+        "x": 6.1,
+        "z": -38.95,
+        "y": 1.067
+      },
+      "battle": false,
+      "meal": false,
+      "fish": {
+        "phase": "idle",
+        "tension": 0.37,
+        "rush": false,
+        "progress": 0
+      },
+      "pan": {
+        "phase": "idle",
+        "heat": 0.12,
+        "goal": 0.37,
+        "round": 0
+      },
+      "spring": {
+        "active": false,
+        "stars": 0,
+        "leg": 0,
+        "ready": false
+      },
+      "picnic": {
+        "charm": 0,
+        "dusk": true,
+        "flies": [],
+        "tracks": [
+          0,
+          0,
+          0
+        ],
+        "voyages": [
+          0,
+          0
+        ],
+        "lamps": [
+          0,
+          0
+        ],
+        "perfect": [
+          0,
+          0
+        ],
+        "rowing": [
+          0,
+          0
+        ],
+        "fish": 0,
+        "catches": [
+          0,
+          0,
+          0
+        ],
+        "largest": [
+          0,
+          0,
+          0
+        ],
+        "soups": [
+          0,
+          0,
+          0
+        ],
+        "meal": -1,
+        "rescued": [],
+        "pet": -1,
+        "jumps": [
+          0,
+          0,
+          0
+        ],
+        "encore": 0,
+        "duets": 0
+      },
+      "follow": -1,
+      "hp": 95,
+      "character": "aban",
+      "model": "aban",
+      "drum": {
+        "pads": [],
+        "encore": false
+      },
+      "duo": {
+        "stage": -1,
+        "part": "record",
+        "index": 0,
+        "near": false,
+        "inBeat": false,
+        "clock": 0,
+        "marks": [],
+        "ghost": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "yaw": 0,
+          "clip": "Idle",
+          "at": 0
+        }
+      },
+      "light": 0.8168271433293608,
+      "sail": {
+        "port": -1,
+        "remaining": 0,
+        "along": 0,
+        "lane": 0,
+        "drift": 0,
+        "next": 0,
+        "elapsed": 0,
+        "ready": false,
+        "warning": false,
+        "perfect": 0,
+        "total": 0,
+        "lift": 0,
+        "misses": 0
+      },
+      "fireflies": {
+        "target": -1,
+        "trust": 0,
+        "flash": false,
+        "shy": false,
+        "distance": null
+      },
+      "mail": {
+        "best": [
+          0,
+          0,
+          0
+        ],
+        "word": -1,
+        "sent": false,
+        "read": false
+      },
+      "office": {
+        "stage": -1,
+        "phase": "play",
+        "board": {
+          "actor": 20,
+          "boxes": [
+            14
+          ]
+        },
+        "steps": 0,
+        "covered": 0,
+        "drift": -1,
+        "gusts": 0,
+        "hint": -1,
+        "selection": 0,
+        "motion": 0,
+        "ready": true,
+        "notice": ""
+      },
+      "pack": null,
+      "enemies": [],
+      "cart": {
+        "active": false,
+        "friends": [],
+        "ready": true,
+        "boost": false,
+        "speed": 0,
+        "travel": 0,
+        "visitor": "warden"
+      },
+      "view": null,
+      "grown": [],
+      "animation": "Idle",
+      "animations": [
+        {
+          "id": "aban",
+          "clip": "Idle"
+        },
+        {
+          "id": "aban",
+          "clip": "Knock"
+        },
+        {
+          "id": "aban",
+          "clip": "Idle"
+        }
+      ],
+      "acting": {
+        "bowls": [],
+        "fruit": null
+      },
+      "home": null,
+      "ringing": false,
+      "song": {
+        "open": false,
+        "custom": false,
+        "rings": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "answer": false
+      },
+      "approach": 0,
+      "overIsle": false,
+      "gates": 0,
+      "flight": null
+    },
+    "reunion": {
+      "time": 4.999999999999988,
+      "x": 4.35,
+      "y": 1.03,
+      "z": -40.37,
+      "cameraYaw": 0,
+      "near": null,
+      "target": null,
+      "mode": "ground",
+      "quest": {
+        "x": -5.201598872866917,
+        "z": -32,
+        "y": 0.9316162705119382,
+        "id": "ford",
+        "title": "溪边踏石",
+        "kind": "waypoint"
+      },
+      "battle": false,
+      "meal": true,
+      "fish": {
+        "phase": "idle",
+        "tension": 0.37,
+        "rush": false,
+        "progress": 0
+      },
+      "pan": {
+        "phase": "idle",
+        "heat": 0.12,
+        "goal": 0.37,
+        "round": 0
+      },
+      "spring": {
+        "active": false,
+        "stars": 0,
+        "leg": 0,
+        "ready": false
+      },
+      "picnic": {
+        "charm": 0,
+        "dusk": true,
+        "flies": [],
+        "tracks": [
+          0,
+          0,
+          0
+        ],
+        "voyages": [
+          0,
+          0
+        ],
+        "lamps": [
+          0,
+          0
+        ],
+        "perfect": [
+          0,
+          0
+        ],
+        "rowing": [
+          0,
+          0
+        ],
+        "fish": 0,
+        "catches": [
+          0,
+          0,
+          0
+        ],
+        "largest": [
+          0,
+          0,
+          0
+        ],
+        "soups": [
+          0,
+          0,
+          0
+        ],
+        "meal": -1,
+        "rescued": [],
+        "pet": -1,
+        "jumps": [
+          0,
+          0,
+          0
+        ],
+        "encore": 0,
+        "duets": 0
+      },
+      "follow": -1,
+      "hp": 95,
+      "character": "aban",
+      "model": "aban",
+      "drum": {
+        "pads": [],
+        "encore": false
+      },
+      "duo": {
+        "stage": -1,
+        "part": "record",
+        "index": 0,
+        "near": false,
+        "inBeat": false,
+        "clock": 0,
+        "marks": [],
+        "ghost": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "yaw": 0,
+          "clip": "Idle",
+          "at": 0
+        }
+      },
+      "light": 1,
+      "sail": {
+        "port": -1,
+        "remaining": 0,
+        "along": 0,
+        "lane": 0,
+        "drift": 0,
+        "next": 0,
+        "elapsed": 0,
+        "ready": false,
+        "warning": false,
+        "perfect": 0,
+        "total": 0,
+        "lift": 0,
+        "misses": 0
+      },
+      "fireflies": {
+        "target": -1,
+        "trust": 0,
+        "flash": false,
+        "shy": false,
+        "distance": null
+      },
+      "mail": {
+        "best": [
+          0,
+          0,
+          0
+        ],
+        "word": -1,
+        "sent": false,
+        "read": false
+      },
+      "office": {
+        "stage": -1,
+        "phase": "play",
+        "board": {
+          "actor": 20,
+          "boxes": [
+            14
+          ]
+        },
+        "steps": 0,
+        "covered": 0,
+        "drift": -1,
+        "gusts": 0,
+        "hint": -1,
+        "selection": 0,
+        "motion": 0,
+        "ready": true,
+        "notice": ""
+      },
+      "pack": null,
+      "enemies": [],
+      "cart": {
+        "active": false,
+        "friends": [],
+        "ready": true,
+        "boost": false,
+        "speed": 0,
+        "travel": 0,
+        "visitor": "warden"
+      },
+      "view": null,
+      "grown": [],
+      "animation": "Taste",
+      "animations": [
+        {
+          "id": "aban",
+          "clip": "Idle"
+        },
+        {
+          "id": "aban",
+          "clip": "Taste"
+        }
+      ],
+      "acting": {
+        "bowls": [
+          [
+            "aban",
+            [
+              8.36810302734375,
+              2.138502321243286,
+              39.892276763916016
+            ]
+          ],
+          [
+            "egg",
+            [
+              7.6978166870772835,
+              2.006980002351105,
+              37.609961119934916
+            ]
+          ],
+          [
+            "mouse",
+            [
+              4.369303226470947,
+              1.878479859828949,
+              37.431854248046875
+            ]
+          ],
+          [
+            "frog",
+            [
+              3.753333806991577,
+              2.2270470476150512,
+              39.523468017578125
+            ]
+          ]
+        ],
+        "fruit": null
+      },
+      "home": {
+        "t": 4.516666666666654,
+        "smile": true,
+        "guardian": [
+          634.6691523550782,
+          258.9573373059769,
+          0.9858995881985553
+        ],
+        "bell": [
+          534.4060278079413,
+          279.63474745190746,
+          0.9999436535193961
+        ],
+        "hero": [
+          1345.8194672686227,
+          577.638590488432,
+          0.9758260395265509
+        ],
+        "seated": 3,
+        "lights": 0
+      },
+      "ringing": false,
+      "song": {
+        "open": false,
+        "custom": false,
+        "rings": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "answer": false
+      },
+      "approach": 0,
+      "overIsle": false,
+      "gates": 0,
+      "flight": null
+    },
+    "the-bowl": {
+      "time": 13.800000000000265,
+      "x": 4.35,
+      "y": 1.03,
+      "z": -40.37,
+      "cameraYaw": 0,
+      "near": null,
+      "target": null,
+      "mode": "ground",
+      "quest": {
+        "id": "table",
+        "kind": "table",
+        "title": "第五只碗",
+        "x": 6.1,
+        "z": -38.95,
+        "y": 1.067
+      },
+      "battle": false,
+      "meal": true,
+      "fish": {
+        "phase": "idle",
+        "tension": 0.37,
+        "rush": false,
+        "progress": 0
+      },
+      "pan": {
+        "phase": "idle",
+        "heat": 0.12,
+        "goal": 0.37,
+        "round": 0
+      },
+      "spring": {
+        "active": false,
+        "stars": 0,
+        "leg": 0,
+        "ready": false
+      },
+      "picnic": {
+        "charm": 0,
+        "dusk": true,
+        "flies": [],
+        "tracks": [
+          0,
+          0,
+          0
+        ],
+        "voyages": [
+          0,
+          0
+        ],
+        "lamps": [
+          0,
+          0
+        ],
+        "perfect": [
+          0,
+          0
+        ],
+        "rowing": [
+          0,
+          0
+        ],
+        "fish": 0,
+        "catches": [
+          0,
+          0,
+          0
+        ],
+        "largest": [
+          0,
+          0,
+          0
+        ],
+        "soups": [
+          0,
+          0,
+          0
+        ],
+        "meal": -1,
+        "rescued": [],
+        "pet": -1,
+        "jumps": [
+          0,
+          0,
+          0
+        ],
+        "encore": 0,
+        "duets": 0
+      },
+      "follow": -1,
+      "hp": 95,
+      "character": "aban",
+      "model": "aban",
+      "drum": {
+        "pads": [],
+        "encore": false
+      },
+      "duo": {
+        "stage": -1,
+        "part": "record",
+        "index": 0,
+        "near": false,
+        "inBeat": false,
+        "clock": 0,
+        "marks": [],
+        "ghost": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "yaw": 0,
+          "clip": "Idle",
+          "at": 0
+        }
+      },
+      "light": 0.999958665993712,
+      "sail": {
+        "port": -1,
+        "remaining": 0,
+        "along": 0,
+        "lane": 0,
+        "drift": 0,
+        "next": 0,
+        "elapsed": 0,
+        "ready": false,
+        "warning": false,
+        "perfect": 0,
+        "total": 0,
+        "lift": 0,
+        "misses": 0
+      },
+      "fireflies": {
+        "target": -1,
+        "trust": 0,
+        "flash": false,
+        "shy": false,
+        "distance": null
+      },
+      "mail": {
+        "best": [
+          0,
+          0,
+          0
+        ],
+        "word": -1,
+        "sent": false,
+        "read": false
+      },
+      "office": {
+        "stage": -1,
+        "phase": "play",
+        "board": {
+          "actor": 20,
+          "boxes": [
+            14
+          ]
+        },
+        "steps": 0,
+        "covered": 0,
+        "drift": -1,
+        "gusts": 0,
+        "hint": -1,
+        "selection": 0,
+        "motion": 0,
+        "ready": true,
+        "notice": ""
+      },
+      "pack": null,
+      "enemies": [],
+      "cart": {
+        "active": false,
+        "friends": [],
+        "ready": true,
+        "boost": false,
+        "speed": 0,
+        "travel": 0,
+        "visitor": "warden"
+      },
+      "view": null,
+      "grown": [],
+      "animation": "Taste",
+      "animations": [
+        {
+          "id": "aban",
+          "clip": "Idle"
+        },
+        {
+          "id": "aban",
+          "clip": "Knock"
+        },
+        {
+          "id": "aban",
+          "clip": "Idle"
+        },
+        {
+          "id": "aban",
+          "clip": "Taste"
+        }
+      ],
+      "acting": {
+        "bowls": [
+          [
+            "aban",
+            [
+              8.368485450744629,
+              2.256072721481323,
+              39.82499694824219
+            ]
+          ],
+          [
+            "egg",
+            [
+              7.776567135989666,
+              2.0096298620700837,
+              37.67698645222187
+            ]
+          ],
+          [
+            "mouse",
+            [
+              4.338743448257446,
+              2.0014090156555175,
+              37.424644470214844
+            ]
+          ],
+          [
+            "frog",
+            [
+              3.6023645401000977,
+              1.9169726586341858,
+              39.43983268737793
+            ]
+          ]
+        ],
+        "fruit": null
+      },
+      "home": {
+        "t": 4.666666666666899,
+        "smile": true,
+        "guardian": [
+          634.7092791698979,
+          258.91162163178933,
+          0.9858929712935756
+        ],
+        "bell": [
+          537.5348242206873,
+          279.67839785063137,
+          0.9999437377019764
+        ],
+        "hero": [
+          1346.592417391605,
+          578.517657360129,
+          0.9757253523645372
+        ],
+        "seated": 3,
+        "lights": 0
+      },
+      "ringing": false,
+      "song": {
+        "open": false,
+        "custom": false,
+        "rings": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "answer": false
+      },
+      "approach": 0,
+      "overIsle": false,
+      "gates": 0,
+      "flight": null
+    },
+    "table": {
+      "time": 17.76666666666694,
+      "x": 4.35,
+      "y": 1.03,
+      "z": -40.37,
+      "cameraYaw": 0,
+      "near": null,
+      "target": null,
+      "mode": "ground",
+      "quest": {
+        "id": "table",
+        "kind": "table",
+        "title": "第五只碗",
+        "x": 6.1,
+        "z": -38.95,
+        "y": 1.067
+      },
+      "battle": false,
+      "meal": true,
+      "fish": {
+        "phase": "idle",
+        "tension": 0.37,
+        "rush": false,
+        "progress": 0
+      },
+      "pan": {
+        "phase": "idle",
+        "heat": 0.12,
+        "goal": 0.37,
+        "round": 0
+      },
+      "spring": {
+        "active": false,
+        "stars": 0,
+        "leg": 0,
+        "ready": false
+      },
+      "picnic": {
+        "charm": 0,
+        "dusk": true,
+        "flies": [],
+        "tracks": [
+          0,
+          0,
+          0
+        ],
+        "voyages": [
+          0,
+          0
+        ],
+        "lamps": [
+          0,
+          0
+        ],
+        "perfect": [
+          0,
+          0
+        ],
+        "rowing": [
+          0,
+          0
+        ],
+        "fish": 0,
+        "catches": [
+          0,
+          0,
+          0
+        ],
+        "largest": [
+          0,
+          0,
+          0
+        ],
+        "soups": [
+          0,
+          0,
+          0
+        ],
+        "meal": -1,
+        "rescued": [],
+        "pet": -1,
+        "jumps": [
+          0,
+          0,
+          0
+        ],
+        "encore": 0,
+        "duets": 0
+      },
+      "follow": -1,
+      "hp": 95,
+      "character": "aban",
+      "model": "aban",
+      "drum": {
+        "pads": [],
+        "encore": false
+      },
+      "duo": {
+        "stage": -1,
+        "part": "record",
+        "index": 0,
+        "near": false,
+        "inBeat": false,
+        "clock": 0,
+        "marks": [],
+        "ghost": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "yaw": 0,
+          "clip": "Idle",
+          "at": 0
+        }
+      },
+      "light": 0.9999999600325314,
+      "sail": {
+        "port": -1,
+        "remaining": 0,
+        "along": 0,
+        "lane": 0,
+        "drift": 0,
+        "next": 0,
+        "elapsed": 0,
+        "ready": false,
+        "warning": false,
+        "perfect": 0,
+        "total": 0,
+        "lift": 0,
+        "misses": 0
+      },
+      "fireflies": {
+        "target": -1,
+        "trust": 0,
+        "flash": false,
+        "shy": false,
+        "distance": null
+      },
+      "mail": {
+        "best": [
+          0,
+          0,
+          0
+        ],
+        "word": -1,
+        "sent": false,
+        "read": false
+      },
+      "office": {
+        "stage": -1,
+        "phase": "play",
+        "board": {
+          "actor": 20,
+          "boxes": [
+            14
+          ]
+        },
+        "steps": 0,
+        "covered": 0,
+        "drift": -1,
+        "gusts": 0,
+        "hint": -1,
+        "selection": 0,
+        "motion": 0,
+        "ready": true,
+        "notice": ""
+      },
+      "pack": null,
+      "enemies": [],
+      "cart": {
+        "active": false,
+        "friends": [],
+        "ready": true,
+        "boost": false,
+        "speed": 0,
+        "travel": 0,
+        "visitor": "warden"
+      },
+      "view": null,
+      "grown": [],
+      "animation": "Taste",
+      "animations": [
+        {
+          "id": "aban",
+          "clip": "Idle"
+        },
+        {
+          "id": "aban",
+          "clip": "Knock"
+        },
+        {
+          "id": "aban",
+          "clip": "Idle"
+        },
+        {
+          "id": "aban",
+          "clip": "Taste"
+        }
+      ],
+      "acting": {
+        "bowls": [
+          [
+            "aban",
+            [
+              8.360701560974121,
+              2.213124713897705,
+              39.84425735473633
+            ]
+          ],
+          [
+            "egg",
+            [
+              7.771699952088296,
+              1.846471677273512,
+              37.73247862875461
+            ]
+          ],
+          [
+            "mouse",
+            [
+              4.367328405380249,
+              1.8700303053855896,
+              37.43104553222656
+            ]
+          ],
+          [
+            "frog",
+            [
+              3.5224238634109497,
+              2.053042492866516,
+              39.347782135009766
+            ]
+          ]
+        ],
+        "fruit": null
+      },
+      "home": {
+        "t": 8.633333333333573,
+        "smile": true,
+        "guardian": [
+          644.2958405084485,
+          230.35620563206717,
+          0.9919518375324425
+        ],
+        "bell": [
+          689.0008457107998,
+          110.15101453006645,
+          0.9999390471930404
+        ],
+        "hero": [
+          912.7859755955129,
+          422.0414996689647,
+          0.9892075112049012
+        ],
+        "seated": 3,
+        "lights": 0
+      },
+      "ringing": false,
+      "song": {
+        "open": false,
+        "custom": false,
+        "rings": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "answer": false
+      },
+      "approach": 0,
+      "overIsle": false,
+      "gates": 0,
+      "flight": null
+    },
+    "prints": {
+      "time": 21.900000000000038,
+      "x": 4.35,
+      "y": 1.03,
+      "z": -40.37,
+      "cameraYaw": 0,
+      "near": null,
+      "target": null,
+      "mode": "ground",
+      "quest": {
+        "id": "table",
+        "kind": "table",
+        "title": "第五只碗",
+        "x": 6.1,
+        "z": -38.95,
+        "y": 1.067
+      },
+      "battle": false,
+      "meal": true,
+      "fish": {
+        "phase": "idle",
+        "tension": 0.37,
+        "rush": false,
+        "progress": 0
+      },
+      "pan": {
+        "phase": "idle",
+        "heat": 0.12,
+        "goal": 0.37,
+        "round": 0
+      },
+      "spring": {
+        "active": false,
+        "stars": 0,
+        "leg": 0,
+        "ready": false
+      },
+      "picnic": {
+        "charm": 0,
+        "dusk": true,
+        "flies": [],
+        "tracks": [
+          0,
+          0,
+          0
+        ],
+        "voyages": [
+          0,
+          0
+        ],
+        "lamps": [
+          0,
+          0
+        ],
+        "perfect": [
+          0,
+          0
+        ],
+        "rowing": [
+          0,
+          0
+        ],
+        "fish": 0,
+        "catches": [
+          0,
+          0,
+          0
+        ],
+        "largest": [
+          0,
+          0,
+          0
+        ],
+        "soups": [
+          0,
+          0,
+          0
+        ],
+        "meal": -1,
+        "rescued": [],
+        "pet": -1,
+        "jumps": [
+          0,
+          0,
+          0
+        ],
+        "encore": 0,
+        "duets": 0
+      },
+      "follow": -1,
+      "hp": 95,
+      "character": "aban",
+      "model": "aban",
+      "drum": {
+        "pads": [],
+        "encore": false
+      },
+      "duo": {
+        "stage": -1,
+        "part": "record",
+        "index": 0,
+        "near": false,
+        "inBeat": false,
+        "clock": 0,
+        "marks": [],
+        "ghost": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "yaw": 0,
+          "clip": "Idle",
+          "at": 0
+        }
+      },
+      "light": 0.9999999999711371,
+      "sail": {
+        "port": -1,
+        "remaining": 0,
+        "along": 0,
+        "lane": 0,
+        "drift": 0,
+        "next": 0,
+        "elapsed": 0,
+        "ready": false,
+        "warning": false,
+        "perfect": 0,
+        "total": 0,
+        "lift": 0,
+        "misses": 0
+      },
+      "fireflies": {
+        "target": -1,
+        "trust": 0,
+        "flash": false,
+        "shy": false,
+        "distance": null
+      },
+      "mail": {
+        "best": [
+          0,
+          0,
+          0
+        ],
+        "word": -1,
+        "sent": false,
+        "read": false
+      },
+      "office": {
+        "stage": -1,
+        "phase": "play",
+        "board": {
+          "actor": 20,
+          "boxes": [
+            14
+          ]
+        },
+        "steps": 0,
+        "covered": 0,
+        "drift": -1,
+        "gusts": 0,
+        "hint": -1,
+        "selection": 0,
+        "motion": 0,
+        "ready": true,
+        "notice": ""
+      },
+      "pack": null,
+      "enemies": [],
+      "cart": {
+        "active": false,
+        "friends": [],
+        "ready": true,
+        "boost": false,
+        "speed": 0,
+        "travel": 0,
+        "visitor": "warden"
+      },
+      "view": null,
+      "grown": [],
+      "animation": "Taste",
+      "animations": [
+        {
+          "id": "aban",
+          "clip": "Idle"
+        },
+        {
+          "id": "aban",
+          "clip": "Knock"
+        },
+        {
+          "id": "aban",
+          "clip": "Idle"
+        },
+        {
+          "id": "aban",
+          "clip": "Taste"
+        }
+      ],
+      "acting": {
+        "bowls": [
+          [
+            "aban",
+            [
+              8.379839897155762,
+              2.2322201347351074,
+              39.829654693603516
+            ]
+          ],
+          [
+            "egg",
+            [
+              7.733938345253468,
+              1.778411914676428,
+              37.68761269776523
+            ]
+          ],
+          [
+            "mouse",
+            [
+              4.305597543716431,
+              1.8368116235733032,
+              37.412254333496094
+            ]
+          ],
+          [
+            "frog",
+            [
+              3.6566463708877563,
+              2.03587331533432,
+              39.5030517578125
+            ]
+          ]
+        ],
+        "fruit": null
+      },
+      "home": {
+        "t": 12.766666666666671,
+        "smile": true,
+        "guardian": [
+          610.8163207606882,
+          228.98212724442865,
+          0.9919900443164428
+        ],
+        "bell": [
+          505.70032392536876,
+          91.9458251624644,
+          0.9999356307857126
+        ],
+        "hero": [
+          905.6479641280539,
+          406.57841582524685,
+          0.990107345948231
+        ],
+        "seated": 3,
+        "lights": 0
+      },
+      "ringing": false,
+      "song": {
+        "open": false,
+        "custom": false,
+        "rings": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "answer": false
+      },
+      "approach": 0,
+      "overIsle": false,
+      "gates": 0,
+      "flight": null
+    },
+    "together": {
+      "time": 25.69999999999982,
+      "x": 4.35,
+      "y": 1.03,
+      "z": -40.37,
+      "cameraYaw": 0,
+      "near": null,
+      "target": null,
+      "mode": "ground",
+      "quest": {
+        "id": "table",
+        "kind": "table",
+        "title": "第五只碗",
+        "x": 6.1,
+        "z": -38.95,
+        "y": 1.067
+      },
+      "battle": false,
+      "meal": true,
+      "fish": {
+        "phase": "idle",
+        "tension": 0.37,
+        "rush": false,
+        "progress": 0
+      },
+      "pan": {
+        "phase": "idle",
+        "heat": 0.12,
+        "goal": 0.37,
+        "round": 0
+      },
+      "spring": {
+        "active": false,
+        "stars": 0,
+        "leg": 0,
+        "ready": false
+      },
+      "picnic": {
+        "charm": 0,
+        "dusk": true,
+        "flies": [],
+        "tracks": [
+          0,
+          0,
+          0
+        ],
+        "voyages": [
+          0,
+          0
+        ],
+        "lamps": [
+          0,
+          0
+        ],
+        "perfect": [
+          0,
+          0
+        ],
+        "rowing": [
+          0,
+          0
+        ],
+        "fish": 0,
+        "catches": [
+          0,
+          0,
+          0
+        ],
+        "largest": [
+          0,
+          0,
+          0
+        ],
+        "soups": [
+          0,
+          0,
+          0
+        ],
+        "meal": -1,
+        "rescued": [],
+        "pet": -1,
+        "jumps": [
+          0,
+          0,
+          0
+        ],
+        "encore": 0,
+        "duets": 0
+      },
+      "follow": -1,
+      "hp": 95,
+      "character": "aban",
+      "model": "aban",
+      "drum": {
+        "pads": [],
+        "encore": false
+      },
+      "duo": {
+        "stage": -1,
+        "part": "record",
+        "index": 0,
+        "near": false,
+        "inBeat": false,
+        "clock": 0,
+        "marks": [],
+        "ghost": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "yaw": 0,
+          "clip": "Idle",
+          "at": 0
+        }
+      },
+      "light": 0.9999999999999627,
+      "sail": {
+        "port": -1,
+        "remaining": 0,
+        "along": 0,
+        "lane": 0,
+        "drift": 0,
+        "next": 0,
+        "elapsed": 0,
+        "ready": false,
+        "warning": false,
+        "perfect": 0,
+        "total": 0,
+        "lift": 0,
+        "misses": 0
+      },
+      "fireflies": {
+        "target": -1,
+        "trust": 0,
+        "flash": false,
+        "shy": false,
+        "distance": null
+      },
+      "mail": {
+        "best": [
+          0,
+          0,
+          0
+        ],
+        "word": -1,
+        "sent": false,
+        "read": false
+      },
+      "office": {
+        "stage": -1,
+        "phase": "play",
+        "board": {
+          "actor": 20,
+          "boxes": [
+            14
+          ]
+        },
+        "steps": 0,
+        "covered": 0,
+        "drift": -1,
+        "gusts": 0,
+        "hint": -1,
+        "selection": 0,
+        "motion": 0,
+        "ready": true,
+        "notice": ""
+      },
+      "pack": null,
+      "enemies": [],
+      "cart": {
+        "active": false,
+        "friends": [],
+        "ready": true,
+        "boost": false,
+        "speed": 0,
+        "travel": 0,
+        "visitor": "warden"
+      },
+      "view": null,
+      "grown": [],
+      "animation": "Taste",
+      "animations": [
+        {
+          "id": "aban",
+          "clip": "Idle"
+        },
+        {
+          "id": "aban",
+          "clip": "Knock"
+        },
+        {
+          "id": "aban",
+          "clip": "Idle"
+        },
+        {
+          "id": "aban",
+          "clip": "Taste"
+        }
+      ],
+      "acting": {
+        "bowls": [
+          [
+            "aban",
+            [
+              8.355263710021973,
+              2.1332773780822754,
+              39.878211975097656
+            ]
+          ],
+          [
+            "egg",
+            [
+              7.6851235126852995,
+              2.0378273446783424,
+              37.58598188790679
+            ]
+          ],
+          [
+            "mouse",
+            [
+              4.211767315864563,
+              1.7917112922668457,
+              37.29823112487793
+            ]
+          ],
+          [
+            "frog",
+            [
+              3.6620324850082397,
+              2.0253735399246215,
+              39.49810600280762
+            ]
+          ]
+        ],
+        "fruit": null
+      },
+      "home": {
+        "t": 16.566666666666457,
+        "smile": true,
+        "guardian": [
+          621.3841890656286,
+          232.6322893976526,
+          0.9923446847993613
+        ],
+        "bell": [
+          559.6955066332093,
+          80.32224573802027,
+          0.9999365781608117
+        ],
+        "hero": [
+          893.0017326688964,
+          409.0513397137599,
+          0.9904683840949442
+        ],
+        "seated": 3,
+        "lights": 0
+      },
+      "ringing": false,
+      "song": {
+        "open": false,
+        "custom": false,
+        "rings": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "answer": false
+      },
+      "approach": 0,
+      "overIsle": false,
+      "gates": 0,
+      "flight": null
+    },
+    "all-home": {
+      "time": 30.633333333332875,
+      "x": 4.35,
+      "y": 1.03,
+      "z": -40.37,
+      "cameraYaw": 0,
+      "near": null,
+      "target": null,
+      "mode": "ground",
+      "quest": {
+        "id": "table",
+        "kind": "table",
+        "title": "第五只碗",
+        "x": 6.1,
+        "z": -38.95,
+        "y": 1.067
+      },
+      "battle": false,
+      "meal": true,
+      "fish": {
+        "phase": "idle",
+        "tension": 0.37,
+        "rush": false,
+        "progress": 0
+      },
+      "pan": {
+        "phase": "idle",
+        "heat": 0.12,
+        "goal": 0.37,
+        "round": 0
+      },
+      "spring": {
+        "active": false,
+        "stars": 0,
+        "leg": 0,
+        "ready": false
+      },
+      "picnic": {
+        "charm": 0,
+        "dusk": true,
+        "flies": [],
+        "tracks": [
+          0,
+          0,
+          0
+        ],
+        "voyages": [
+          0,
+          0
+        ],
+        "lamps": [
+          0,
+          0
+        ],
+        "perfect": [
+          0,
+          0
+        ],
+        "rowing": [
+          0,
+          0
+        ],
+        "fish": 0,
+        "catches": [
+          0,
+          0,
+          0
+        ],
+        "largest": [
+          0,
+          0,
+          0
+        ],
+        "soups": [
+          0,
+          0,
+          0
+        ],
+        "meal": -1,
+        "rescued": [],
+        "pet": -1,
+        "jumps": [
+          0,
+          0,
+          0
+        ],
+        "encore": 0,
+        "duets": 0
+      },
+      "follow": -1,
+      "hp": 95,
+      "character": "aban",
+      "model": "aban",
+      "drum": {
+        "pads": [],
+        "encore": false
+      },
+      "duo": {
+        "stage": -1,
+        "part": "record",
+        "index": 0,
+        "near": false,
+        "inBeat": false,
+        "clock": 0,
+        "marks": [],
+        "ghost": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "yaw": 0,
+          "clip": "Idle",
+          "at": 0
+        }
+      },
+      "light": 0.9999999999999981,
+      "sail": {
+        "port": -1,
+        "remaining": 0,
+        "along": 0,
+        "lane": 0,
+        "drift": 0,
+        "next": 0,
+        "elapsed": 0,
+        "ready": false,
+        "warning": false,
+        "perfect": 0,
+        "total": 0,
+        "lift": 0,
+        "misses": 0
+      },
+      "fireflies": {
+        "target": -1,
+        "trust": 0,
+        "flash": false,
+        "shy": false,
+        "distance": null
+      },
+      "mail": {
+        "best": [
+          0,
+          0,
+          0
+        ],
+        "word": -1,
+        "sent": false,
+        "read": false
+      },
+      "office": {
+        "stage": -1,
+        "phase": "play",
+        "board": {
+          "actor": 20,
+          "boxes": [
+            14
+          ]
+        },
+        "steps": 0,
+        "covered": 0,
+        "drift": -1,
+        "gusts": 0,
+        "hint": -1,
+        "selection": 0,
+        "motion": 0,
+        "ready": true,
+        "notice": ""
+      },
+      "pack": null,
+      "enemies": [],
+      "cart": {
+        "active": false,
+        "friends": [],
+        "ready": true,
+        "boost": false,
+        "speed": 0,
+        "travel": 0,
+        "visitor": "warden"
+      },
+      "view": null,
+      "grown": [],
+      "animation": "Groove",
+      "animations": [
+        {
+          "id": "aban",
+          "clip": "Idle"
+        },
+        {
+          "id": "aban",
+          "clip": "Knock"
+        },
+        {
+          "id": "aban",
+          "clip": "Idle"
+        },
+        {
+          "id": "aban",
+          "clip": "Taste"
+        },
+        {
+          "id": "aban",
+          "clip": "Groove"
+        }
+      ],
+      "acting": {
+        "bowls": [],
+        "fruit": null
+      },
+      "home": {
+        "t": 21.49999999999951,
+        "smile": true,
+        "guardian": [
+          657.8218765067575,
+          245.20346461191426,
+          0.9928644949555697
+        ],
+        "bell": [
+          774.4884072748681,
+          111.30927133896566,
+          0.9999375396261018
+        ],
+        "hero": [
+          869.2162024187917,
+          419.09533466630444,
+          0.9905199463830566
+        ],
+        "cook": [
+          362.4945592842001,
+          424.05296092456365,
+          0.9891196587506259
+        ],
+        "seated": 3,
+        "lights": 0
+      },
+      "ringing": false,
+      "song": {
+        "open": false,
+        "custom": false,
+        "rings": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "answer": false
+      },
+      "approach": 0,
+      "overIsle": false,
+      "gates": 0,
+      "flight": null
+    },
+    "credits": {
+      "time": 32.5666666666661,
+      "x": 4.35,
+      "y": 1.03,
+      "z": -40.37,
+      "cameraYaw": 0,
+      "near": "table",
+      "target": null,
+      "mode": "ground",
+      "quest": {
+        "x": -5.201598872866917,
+        "z": -32,
+        "y": 0.9316162705119382,
+        "id": "ford",
+        "title": "溪边踏石",
+        "kind": "waypoint"
+      },
+      "battle": false,
+      "meal": false,
+      "fish": {
+        "phase": "idle",
+        "tension": 0.37,
+        "rush": false,
+        "progress": 0
+      },
+      "pan": {
+        "phase": "idle",
+        "heat": 0.12,
+        "goal": 0.37,
+        "round": 0
+      },
+      "spring": {
+        "active": false,
+        "stars": 0,
+        "leg": 0,
+        "ready": false
+      },
+      "picnic": {
+        "charm": 0,
+        "dusk": true,
+        "flies": [],
+        "tracks": [
+          0,
+          0,
+          0
+        ],
+        "voyages": [
+          0,
+          0
+        ],
+        "lamps": [
+          0,
+          0
+        ],
+        "perfect": [
+          0,
+          0
+        ],
+        "rowing": [
+          0,
+          0
+        ],
+        "fish": 0,
+        "catches": [
+          0,
+          0,
+          0
+        ],
+        "largest": [
+          0,
+          0,
+          0
+        ],
+        "soups": [
+          0,
+          0,
+          0
+        ],
+        "meal": -1,
+        "rescued": [],
+        "pet": -1,
+        "jumps": [
+          0,
+          0,
+          0
+        ],
+        "encore": 0,
+        "duets": 0
+      },
+      "follow": -1,
+      "hp": 95,
+      "character": "aban",
+      "model": "aban",
+      "drum": {
+        "pads": [],
+        "encore": false
+      },
+      "duo": {
+        "stage": -1,
+        "part": "record",
+        "index": 0,
+        "near": false,
+        "inBeat": false,
+        "clock": 0,
+        "marks": [],
+        "ghost": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "yaw": 0,
+          "clip": "Idle",
+          "at": 0
+        }
+      },
+      "light": 0.9999999999999983,
+      "sail": {
+        "port": -1,
+        "remaining": 0,
+        "along": 0,
+        "lane": 0,
+        "drift": 0,
+        "next": 0,
+        "elapsed": 0,
+        "ready": false,
+        "warning": false,
+        "perfect": 0,
+        "total": 0,
+        "lift": 0,
+        "misses": 0
+      },
+      "fireflies": {
+        "target": -1,
+        "trust": 0,
+        "flash": false,
+        "shy": false,
+        "distance": null
+      },
+      "mail": {
+        "best": [
+          0,
+          0,
+          0
+        ],
+        "word": -1,
+        "sent": false,
+        "read": false
+      },
+      "office": {
+        "stage": -1,
+        "phase": "play",
+        "board": {
+          "actor": 20,
+          "boxes": [
+            14
+          ]
+        },
+        "steps": 0,
+        "covered": 0,
+        "drift": -1,
+        "gusts": 0,
+        "hint": -1,
+        "selection": 0,
+        "motion": 0,
+        "ready": true,
+        "notice": ""
+      },
+      "pack": null,
+      "enemies": [],
+      "cart": {
+        "active": false,
+        "friends": [],
+        "ready": true,
+        "boost": false,
+        "speed": 0,
+        "travel": 0,
+        "visitor": "warden"
+      },
+      "view": null,
+      "grown": [],
+      "animation": "Idle",
+      "animations": [
+        {
+          "id": "aban",
+          "clip": "Idle"
+        },
+        {
+          "id": "aban",
+          "clip": "Knock"
+        },
+        {
+          "id": "aban",
+          "clip": "Idle"
+        },
+        {
+          "id": "aban",
+          "clip": "Taste"
+        },
+        {
+          "id": "aban",
+          "clip": "Groove"
+        },
+        {
+          "id": "aban",
+          "clip": "Idle"
+        }
+      ],
+      "acting": {
+        "bowls": [],
+        "fruit": null
+      },
+      "home": null,
+      "ringing": false,
+      "song": {
+        "open": false,
+        "custom": false,
+        "rings": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "answer": false
+      },
+      "approach": 0,
+      "overIsle": false,
+      "gates": 0,
+      "flight": null
+    },
+    "after-supper": {
+      "time": 0.19999999999999998,
+      "x": 4.35,
+      "y": 1.03,
+      "z": -40.37,
+      "cameraYaw": 0,
+      "near": "table",
+      "target": null,
+      "mode": "ground",
+      "quest": {
+        "x": -5.201598872866917,
+        "z": -32,
+        "y": 0.9316162705119382,
+        "id": "ford",
+        "title": "溪边踏石",
+        "kind": "waypoint"
+      },
+      "battle": false,
+      "meal": false,
+      "fish": {
+        "phase": "idle",
+        "tension": 0.37,
+        "rush": false,
+        "progress": 0
+      },
+      "pan": {
+        "phase": "idle",
+        "heat": 0.12,
+        "goal": 0.37,
+        "round": 0
+      },
+      "spring": {
+        "active": false,
+        "stars": 0,
+        "leg": 0,
+        "ready": false
+      },
+      "picnic": {
+        "charm": 0,
+        "dusk": true,
+        "flies": [],
+        "tracks": [
+          0,
+          0,
+          0
+        ],
+        "voyages": [
+          0,
+          0
+        ],
+        "lamps": [
+          0,
+          0
+        ],
+        "perfect": [
+          0,
+          0
+        ],
+        "rowing": [
+          0,
+          0
+        ],
+        "fish": 0,
+        "catches": [
+          0,
+          0,
+          0
+        ],
+        "largest": [
+          0,
+          0,
+          0
+        ],
+        "soups": [
+          0,
+          0,
+          0
+        ],
+        "meal": -1,
+        "rescued": [],
+        "pet": -1,
+        "jumps": [
+          0,
+          0,
+          0
+        ],
+        "encore": 0,
+        "duets": 0
+      },
+      "follow": -1,
+      "hp": 95,
+      "character": "aban",
+      "model": "aban",
+      "drum": {
+        "pads": [],
+        "encore": false
+      },
+      "duo": {
+        "stage": -1,
+        "part": "record",
+        "index": 0,
+        "near": false,
+        "inBeat": false,
+        "clock": 0,
+        "marks": [],
+        "ghost": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "yaw": 0,
+          "clip": "Idle",
+          "at": 0
+        }
+      },
+      "light": 1,
+      "sail": {
+        "port": -1,
+        "remaining": 0,
+        "along": 0,
+        "lane": 0,
+        "drift": 0,
+        "next": 0,
+        "elapsed": 0,
+        "ready": false,
+        "warning": false,
+        "perfect": 0,
+        "total": 0,
+        "lift": 0,
+        "misses": 0
+      },
+      "fireflies": {
+        "target": -1,
+        "trust": 0,
+        "flash": false,
+        "shy": false,
+        "distance": null
+      },
+      "mail": {
+        "best": [
+          0,
+          0,
+          0
+        ],
+        "word": -1,
+        "sent": false,
+        "read": false
+      },
+      "office": {
+        "stage": -1,
+        "phase": "play",
+        "board": {
+          "actor": 20,
+          "boxes": [
+            14
+          ]
+        },
+        "steps": 0,
+        "covered": 0,
+        "drift": -1,
+        "gusts": 0,
+        "hint": -1,
+        "selection": 0,
+        "motion": 0,
+        "ready": true,
+        "notice": ""
+      },
+      "pack": null,
+      "enemies": [],
+      "cart": {
+        "active": false,
+        "friends": [],
+        "ready": true,
+        "boost": false,
+        "speed": 0,
+        "travel": 0,
+        "visitor": "warden"
+      },
+      "view": null,
+      "grown": [],
+      "animation": "Idle",
+      "animations": [
+        {
+          "id": "aban",
+          "clip": "Idle"
+        }
+      ],
+      "acting": {
+        "bowls": [],
+        "fruit": null
+      },
+      "home": null,
+      "ringing": false,
+      "song": {
+        "open": false,
+        "custom": false,
+        "rings": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "answer": false
+      },
+      "approach": 0,
+      "overIsle": false,
+      "gates": 0,
+      "flight": null
+    },
+    "feast": {
+      "time": 1.3000000000000003,
+      "x": 4.35,
+      "y": 1.03,
+      "z": -40.37,
+      "cameraYaw": 0,
+      "near": null,
+      "target": null,
+      "mode": "ground",
+      "quest": {
+        "x": -5.201598872866917,
+        "z": -32,
+        "y": 0.9316162705119382,
+        "id": "ford",
+        "title": "溪边踏石",
+        "kind": "waypoint"
+      },
+      "battle": false,
+      "meal": true,
+      "fish": {
+        "phase": "idle",
+        "tension": 0.37,
+        "rush": false,
+        "progress": 0
+      },
+      "pan": {
+        "phase": "idle",
+        "heat": 0.12,
+        "goal": 0.37,
+        "round": 0
+      },
+      "spring": {
+        "active": false,
+        "stars": 0,
+        "leg": 0,
+        "ready": false
+      },
+      "picnic": {
+        "charm": 0,
+        "dusk": true,
+        "flies": [],
+        "tracks": [
+          0,
+          0,
+          0
+        ],
+        "voyages": [
+          0,
+          0
+        ],
+        "lamps": [
+          0,
+          0
+        ],
+        "perfect": [
+          0,
+          0
+        ],
+        "rowing": [
+          0,
+          0
+        ],
+        "fish": 0,
+        "catches": [
+          0,
+          0,
+          0
+        ],
+        "largest": [
+          0,
+          0,
+          0
+        ],
+        "soups": [
+          0,
+          0,
+          0
+        ],
+        "meal": -1,
+        "rescued": [],
+        "pet": -1,
+        "jumps": [
+          0,
+          0,
+          0
+        ],
+        "encore": 0,
+        "duets": 0
+      },
+      "follow": -1,
+      "hp": 95,
+      "character": "aban",
+      "model": "aban",
+      "drum": {
+        "pads": [],
+        "encore": false
+      },
+      "duo": {
+        "stage": -1,
+        "part": "record",
+        "index": 0,
+        "near": false,
+        "inBeat": false,
+        "clock": 0,
+        "marks": [],
+        "ghost": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "yaw": 0,
+          "clip": "Idle",
+          "at": 0
+        }
+      },
+      "light": 1,
+      "sail": {
+        "port": -1,
+        "remaining": 0,
+        "along": 0,
+        "lane": 0,
+        "drift": 0,
+        "next": 0,
+        "elapsed": 0,
+        "ready": false,
+        "warning": false,
+        "perfect": 0,
+        "total": 0,
+        "lift": 0,
+        "misses": 0
+      },
+      "fireflies": {
+        "target": -1,
+        "trust": 0,
+        "flash": false,
+        "shy": false,
+        "distance": null
+      },
+      "mail": {
+        "best": [
+          0,
+          0,
+          0
+        ],
+        "word": -1,
+        "sent": false,
+        "read": false
+      },
+      "office": {
+        "stage": -1,
+        "phase": "play",
+        "board": {
+          "actor": 20,
+          "boxes": [
+            14
+          ]
+        },
+        "steps": 0,
+        "covered": 0,
+        "drift": -1,
+        "gusts": 0,
+        "hint": -1,
+        "selection": 0,
+        "motion": 0,
+        "ready": true,
+        "notice": ""
+      },
+      "pack": null,
+      "enemies": [],
+      "cart": {
+        "active": false,
+        "friends": [],
+        "ready": true,
+        "boost": false,
+        "speed": 0,
+        "travel": 0,
+        "visitor": "warden"
+      },
+      "view": null,
+      "grown": [],
+      "animation": "Taste",
+      "animations": [
+        {
+          "id": "aban",
+          "clip": "Idle"
+        },
+        {
+          "id": "aban",
+          "clip": "Taste"
+        }
+      ],
+      "acting": {
+        "bowls": [
+          [
+            "aban",
+            [
+              8.375282287597656,
+              2.2833230113983154,
+              39.81326675415039
+            ]
+          ],
+          [
+            "egg",
+            [
+              7.73601401463151,
+              1.8116168558001517,
+              37.69196498624981
+            ]
+          ],
+          [
+            "mouse",
+            [
+              4.317971706390381,
+              1.997228524684906,
+              37.448211669921875
+            ]
+          ],
+          [
+            "frog",
+            [
+              3.7501184940338135,
+              2.1827317094802856,
+              39.51908302307129
+            ]
+          ]
+        ],
+        "fruit": null
+      },
+      "home": {
+        "t": 0.816666666666667,
+        "smile": true,
+        "guardian": [
+          632.2457707311435,
+          235.76854562733865,
+          0.9925115730395524
+        ],
+        "bell": [
+          621.0721768113483,
+          85.47426340612961,
+          0.999937893752947
+        ],
+        "hero": [
+          887.5439609451507,
+          412.7288526126561,
+          0.9904945525879949
+        ],
+        "seated": 3,
+        "lights": 0
+      },
+      "ringing": false,
+      "song": {
+        "open": false,
+        "custom": false,
+        "rings": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "answer": false
+      },
+      "approach": 0,
+      "overIsle": false,
+      "gates": 0,
+      "flight": null
+    },
+    "epilogue": {
+      "time": 5.083333333333321,
+      "x": 4.35,
+      "y": 1.03,
+      "z": -40.37,
+      "cameraYaw": 0,
+      "near": null,
+      "target": null,
+      "mode": "ground",
+      "quest": {
+        "x": -5.201598872866917,
+        "z": -32,
+        "y": 0.9316162705119382,
+        "id": "ford",
+        "title": "溪边踏石",
+        "kind": "waypoint"
+      },
+      "battle": false,
+      "meal": false,
+      "fish": {
+        "phase": "idle",
+        "tension": 0.37,
+        "rush": false,
+        "progress": 0
+      },
+      "pan": {
+        "phase": "idle",
+        "heat": 0.12,
+        "goal": 0.37,
+        "round": 0
+      },
+      "spring": {
+        "active": false,
+        "stars": 0,
+        "leg": 0,
+        "ready": false
+      },
+      "picnic": {
+        "charm": 0,
+        "dusk": true,
+        "flies": [],
+        "tracks": [
+          0,
+          0,
+          0
+        ],
+        "voyages": [
+          0,
+          0
+        ],
+        "lamps": [
+          0,
+          0
+        ],
+        "perfect": [
+          0,
+          0
+        ],
+        "rowing": [
+          0,
+          0
+        ],
+        "fish": 0,
+        "catches": [
+          0,
+          0,
+          0
+        ],
+        "largest": [
+          0,
+          0,
+          0
+        ],
+        "soups": [
+          0,
+          0,
+          0
+        ],
+        "meal": -1,
+        "rescued": [],
+        "pet": -1,
+        "jumps": [
+          0,
+          0,
+          0
+        ],
+        "encore": 0,
+        "duets": 0
+      },
+      "follow": -1,
+      "hp": 95,
+      "character": "aban",
+      "model": "aban",
+      "drum": {
+        "pads": [],
+        "encore": false
+      },
+      "duo": {
+        "stage": -1,
+        "part": "record",
+        "index": 0,
+        "near": false,
+        "inBeat": false,
+        "clock": 0,
+        "marks": [],
+        "ghost": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "yaw": 0,
+          "clip": "Idle",
+          "at": 0
+        }
+      },
+      "light": 1,
+      "sail": {
+        "port": -1,
+        "remaining": 0,
+        "along": 0,
+        "lane": 0,
+        "drift": 0,
+        "next": 0,
+        "elapsed": 0,
+        "ready": false,
+        "warning": false,
+        "perfect": 0,
+        "total": 0,
+        "lift": 0,
+        "misses": 0
+      },
+      "fireflies": {
+        "target": -1,
+        "trust": 0,
+        "flash": false,
+        "shy": false,
+        "distance": null
+      },
+      "mail": {
+        "best": [
+          0,
+          0,
+          0
+        ],
+        "word": -1,
+        "sent": false,
+        "read": false
+      },
+      "office": {
+        "stage": -1,
+        "phase": "play",
+        "board": {
+          "actor": 20,
+          "boxes": [
+            14
+          ]
+        },
+        "steps": 0,
+        "covered": 0,
+        "drift": -1,
+        "gusts": 0,
+        "hint": -1,
+        "selection": 0,
+        "motion": 0,
+        "ready": true,
+        "notice": ""
+      },
+      "pack": null,
+      "enemies": [],
+      "cart": {
+        "active": false,
+        "friends": [],
+        "ready": true,
+        "boost": false,
+        "speed": 0,
+        "travel": 0,
+        "visitor": "warden"
+      },
+      "view": null,
+      "grown": [],
+      "animation": "Idle",
+      "animations": [
+        {
+          "id": "aban",
+          "clip": "Idle"
+        },
+        {
+          "id": "aban",
+          "clip": "Taste"
+        },
+        {
+          "id": "aban",
+          "clip": "Idle"
+        }
+      ],
+      "acting": {
+        "bowls": [],
+        "fruit": null
+      },
+      "home": null,
+      "ringing": false,
+      "song": {
+        "open": false,
+        "custom": false,
+        "rings": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "answer": false
+      },
+      "approach": 0,
+      "overIsle": false,
+      "gates": 0,
+      "flight": null
+    },
+    "flight-edge": {
+      "time": 4.016666666666658,
+      "x": 176,
+      "y": 17.89,
+      "z": 227.50500000000002,
+      "cameraYaw": 0,
+      "near": null,
+      "target": null,
+      "mode": "ground",
+      "quest": {
+        "x": 179.65,
+        "z": 233.78,
+        "y": 19.3,
+        "id": "sky0",
+        "title": "第一道风环",
+        "kind": "waypoint"
+      },
+      "battle": false,
+      "meal": false,
+      "fish": {
+        "phase": "idle",
+        "tension": 0.37,
+        "rush": false,
+        "progress": 0
+      },
+      "pan": {
+        "phase": "idle",
+        "heat": 0.12,
+        "goal": 0.37,
+        "round": 0
+      },
+      "spring": {
+        "active": false,
+        "stars": 0,
+        "leg": 0,
+        "ready": false
+      },
+      "picnic": {
+        "charm": 0,
+        "dusk": false,
+        "flies": [],
+        "tracks": [
+          0,
+          0,
+          0
+        ],
+        "voyages": [
+          0,
+          0
+        ],
+        "lamps": [
+          0,
+          0
+        ],
+        "perfect": [
+          0,
+          0
+        ],
+        "rowing": [
+          0,
+          0
+        ],
+        "fish": 0,
+        "catches": [
+          0,
+          0,
+          0
+        ],
+        "largest": [
+          0,
+          0,
+          0
+        ],
+        "soups": [
+          0,
+          0,
+          0
+        ],
+        "meal": -1,
+        "rescued": [],
+        "pet": -1,
+        "jumps": [
+          0,
+          0,
+          0
+        ],
+        "encore": 0,
+        "duets": 0
+      },
+      "follow": -1,
+      "hp": 95,
+      "character": "aban",
+      "model": "aban",
+      "drum": {
+        "pads": [],
+        "encore": false
+      },
+      "duo": {
+        "stage": -1,
+        "part": "record",
+        "index": 0,
+        "near": false,
+        "inBeat": false,
+        "clock": 0,
+        "marks": [],
+        "ghost": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "yaw": 0,
+          "clip": "Idle",
+          "at": 0
+        }
+      },
+      "light": 0,
+      "sail": {
+        "port": -1,
+        "remaining": 0,
+        "along": 0,
+        "lane": 0,
+        "drift": 0,
+        "next": 0,
+        "elapsed": 0,
+        "ready": false,
+        "warning": false,
+        "perfect": 0,
+        "total": 0,
+        "lift": 0,
+        "misses": 0
+      },
+      "fireflies": {
+        "target": -1,
+        "trust": 0,
+        "flash": false,
+        "shy": false,
+        "distance": null
+      },
+      "mail": {
+        "best": [
+          0,
+          0,
+          0
+        ],
+        "word": -1,
+        "sent": false,
+        "read": false
+      },
+      "office": {
+        "stage": -1,
+        "phase": "play",
+        "board": {
+          "actor": 20,
+          "boxes": [
+            14
+          ]
+        },
+        "steps": 0,
+        "covered": 0,
+        "drift": -1,
+        "gusts": 0,
+        "hint": -1,
+        "selection": 0,
+        "motion": 0,
+        "ready": true,
+        "notice": ""
+      },
+      "pack": null,
+      "enemies": [
+        {
+          "id": "wind1",
+          "x": 171.02306147280513,
+          "z": 226.00355146681198,
+          "mode": "idle",
+          "hp": 82,
+          "clock": -0.4666666666666667,
+          "phase": 1,
+          "attack": "seed",
+          "yaw": 1.417996712858177
+        }
+      ],
+      "cart": {
+        "active": false,
+        "friends": [],
+        "ready": true,
+        "boost": false,
+        "speed": 0,
+        "travel": 0
+      },
+      "view": null,
+      "grown": [],
+      "animation": "Run",
+      "animations": [
+        {
+          "id": "aban",
+          "clip": "Idle"
+        },
+        {
+          "id": "aban",
+          "clip": "Climb"
+        },
+        {
+          "id": "aban",
+          "clip": "Run"
+        }
+      ],
+      "acting": {
+        "bowls": [],
+        "fruit": null
+      },
+      "home": null,
+      "ringing": false,
+      "song": {
+        "open": false,
+        "custom": false,
+        "rings": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "answer": false
+      },
+      "approach": 0,
+      "overIsle": false,
+      "gates": 0,
+      "flight": null
+    },
+    "flight-approach": {
+      "time": 6.6999999999999815,
+      "x": 183.7528928471206,
+      "y": 21.005083333333374,
+      "z": 237.1603928471208,
+      "cameraYaw": 0,
+      "near": null,
+      "target": null,
+      "mode": "glide",
+      "quest": {
+        "id": "wind",
+        "kind": "stone",
+        "x": 186,
+        "z": 244,
+        "y": 12.38,
+        "title": "风口回响石"
+      },
+      "battle": false,
+      "meal": false,
+      "fish": {
+        "phase": "idle",
+        "tension": 0.37,
+        "rush": false,
+        "progress": 0
+      },
+      "pan": {
+        "phase": "idle",
+        "heat": 0.12,
+        "goal": 0.37,
+        "round": 0
+      },
+      "spring": {
+        "active": false,
+        "stars": 0,
+        "leg": 0,
+        "ready": false
+      },
+      "picnic": {
+        "charm": 0,
+        "dusk": false,
+        "flies": [],
+        "tracks": [
+          0,
+          0,
+          0
+        ],
+        "voyages": [
+          0,
+          0
+        ],
+        "lamps": [
+          0,
+          0
+        ],
+        "perfect": [
+          0,
+          0
+        ],
+        "rowing": [
+          0,
+          0
+        ],
+        "fish": 0,
+        "catches": [
+          0,
+          0,
+          0
+        ],
+        "largest": [
+          0,
+          0,
+          0
+        ],
+        "soups": [
+          0,
+          0,
+          0
+        ],
+        "meal": -1,
+        "rescued": [],
+        "pet": -1,
+        "jumps": [
+          0,
+          0,
+          0
+        ],
+        "encore": 0,
+        "duets": 0
+      },
+      "follow": -1,
+      "hp": 95,
+      "character": "aban",
+      "model": "aban",
+      "drum": {
+        "pads": [],
+        "encore": false
+      },
+      "duo": {
+        "stage": -1,
+        "part": "record",
+        "index": 0,
+        "near": false,
+        "inBeat": false,
+        "clock": 0,
+        "marks": [],
+        "ghost": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "yaw": 0,
+          "clip": "Idle",
+          "at": 0
+        }
+      },
+      "light": 0,
+      "sail": {
+        "port": -1,
+        "remaining": 0,
+        "along": 0,
+        "lane": 0,
+        "drift": 0,
+        "next": 0,
+        "elapsed": 0,
+        "ready": false,
+        "warning": false,
+        "perfect": 0,
+        "total": 0,
+        "lift": 0,
+        "misses": 0
+      },
+      "fireflies": {
+        "target": -1,
+        "trust": 0,
+        "flash": false,
+        "shy": false,
+        "distance": null
+      },
+      "mail": {
+        "best": [
+          0,
+          0,
+          0
+        ],
+        "word": -1,
+        "sent": false,
+        "read": false
+      },
+      "office": {
+        "stage": -1,
+        "phase": "play",
+        "board": {
+          "actor": 20,
+          "boxes": [
+            14
+          ]
+        },
+        "steps": 0,
+        "covered": 0,
+        "drift": -1,
+        "gusts": 0,
+        "hint": -1,
+        "selection": 0,
+        "motion": 0,
+        "ready": true,
+        "notice": ""
+      },
+      "pack": null,
+      "enemies": [],
+      "cart": {
+        "active": false,
+        "friends": [],
+        "ready": true,
+        "boost": false,
+        "speed": 0,
+        "travel": 0
+      },
+      "view": null,
+      "grown": [],
+      "animation": "Glide",
+      "animations": [
+        {
+          "id": "aban",
+          "clip": "Idle"
+        },
+        {
+          "id": "aban",
+          "clip": "Climb"
+        },
+        {
+          "id": "aban",
+          "clip": "Run"
+        },
+        {
+          "id": "aban",
+          "clip": "Idle"
+        },
+        {
+          "id": "aban",
+          "clip": "Run"
+        },
+        {
+          "id": "aban",
+          "clip": "Jump"
+        },
+        {
+          "id": "aban",
+          "clip": "Glide"
+        }
+      ],
+      "acting": {
+        "bowls": [],
+        "fruit": null
+      },
+      "home": null,
+      "ringing": false,
+      "song": {
+        "open": false,
+        "custom": false,
+        "rings": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "answer": false
+      },
+      "approach": 0.9381695357119801,
+      "overIsle": false,
+      "gates": 2,
+      "flight": {
+        "wings": [
+          586.8236565149934,
+          357.86649335749746,
+          0.9906255263564776
+        ],
+        "rune": [
+          692.7170240981435,
+          351.2756401774352,
+          0.995863715105974
+        ],
+        "ground": [
+          690.7433670508469,
+          370.43321025693587,
+          0.9960237545722646
+        ],
+        "eye": [
+          184.45376854996064,
+          30.478164078012,
+          -231.70800775536225
+        ]
+      }
+    },
+    "flight-landing": {
+      "time": 7.98333333333331,
+      "x": 185.43104814081215,
+      "y": 21.400916666666756,
+      "z": 241.36049447884747,
+      "cameraYaw": 0,
+      "near": null,
+      "target": null,
+      "mode": "glide",
+      "quest": {
+        "id": "wind",
+        "kind": "stone",
+        "x": 186,
+        "z": 244,
+        "y": 12.38,
+        "title": "风口回响石"
+      },
+      "battle": false,
+      "meal": false,
+      "fish": {
+        "phase": "idle",
+        "tension": 0.37,
+        "rush": false,
+        "progress": 0
+      },
+      "pan": {
+        "phase": "idle",
+        "heat": 0.12,
+        "goal": 0.37,
+        "round": 0
+      },
+      "spring": {
+        "active": false,
+        "stars": 0,
+        "leg": 0,
+        "ready": false
+      },
+      "picnic": {
+        "charm": 0,
+        "dusk": false,
+        "flies": [],
+        "tracks": [
+          0,
+          0,
+          0
+        ],
+        "voyages": [
+          0,
+          0
+        ],
+        "lamps": [
+          0,
+          0
+        ],
+        "perfect": [
+          0,
+          0
+        ],
+        "rowing": [
+          0,
+          0
+        ],
+        "fish": 0,
+        "catches": [
+          0,
+          0,
+          0
+        ],
+        "largest": [
+          0,
+          0,
+          0
+        ],
+        "soups": [
+          0,
+          0,
+          0
+        ],
+        "meal": -1,
+        "rescued": [],
+        "pet": -1,
+        "jumps": [
+          0,
+          0,
+          0
+        ],
+        "encore": 0,
+        "duets": 0
+      },
+      "follow": -1,
+      "hp": 95,
+      "character": "aban",
+      "model": "aban",
+      "drum": {
+        "pads": [],
+        "encore": false
+      },
+      "duo": {
+        "stage": -1,
+        "part": "record",
+        "index": 0,
+        "near": false,
+        "inBeat": false,
+        "clock": 0,
+        "marks": [],
+        "ghost": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "yaw": 0,
+          "clip": "Idle",
+          "at": 0
+        }
+      },
+      "light": 0,
+      "sail": {
+        "port": -1,
+        "remaining": 0,
+        "along": 0,
+        "lane": 0,
+        "drift": 0,
+        "next": 0,
+        "elapsed": 0,
+        "ready": false,
+        "warning": false,
+        "perfect": 0,
+        "total": 0,
+        "lift": 0,
+        "misses": 0
+      },
+      "fireflies": {
+        "target": -1,
+        "trust": 0,
+        "flash": false,
+        "shy": false,
+        "distance": null
+      },
+      "mail": {
+        "best": [
+          0,
+          0,
+          0
+        ],
+        "word": -1,
+        "sent": false,
+        "read": false
+      },
+      "office": {
+        "stage": -1,
+        "phase": "play",
+        "board": {
+          "actor": 20,
+          "boxes": [
+            14
+          ]
+        },
+        "steps": 0,
+        "covered": 0,
+        "drift": -1,
+        "gusts": 0,
+        "hint": -1,
+        "selection": 0,
+        "motion": 0,
+        "ready": true,
+        "notice": ""
+      },
+      "pack": null,
+      "enemies": [],
+      "cart": {
+        "active": false,
+        "friends": [],
+        "ready": true,
+        "boost": false,
+        "speed": 0,
+        "travel": 0
+      },
+      "view": null,
+      "grown": [],
+      "animation": "Glide",
+      "animations": [
+        {
+          "id": "aban",
+          "clip": "Idle"
+        },
+        {
+          "id": "aban",
+          "clip": "Climb"
+        },
+        {
+          "id": "aban",
+          "clip": "Run"
+        },
+        {
+          "id": "aban",
+          "clip": "Idle"
+        },
+        {
+          "id": "aban",
+          "clip": "Run"
+        },
+        {
+          "id": "aban",
+          "clip": "Jump"
+        },
+        {
+          "id": "aban",
+          "clip": "Glide"
+        }
+      ],
+      "acting": {
+        "bowls": [],
+        "fruit": null
+      },
+      "home": null,
+      "ringing": false,
+      "song": {
+        "open": false,
+        "custom": false,
+        "rings": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "answer": false
+      },
+      "approach": 1,
+      "overIsle": true,
+      "gates": 2,
+      "flight": {
+        "wings": [
+          627.8906829495239,
+          307.9937085090838,
+          0.9919038452180969
+        ],
+        "rune": [
+          653.0630019643592,
+          417.36130555880294,
+          0.9957969744605362
+        ],
+        "ground": [
+          652.5359067195269,
+          431.1149495910159,
+          0.9959721541941903
+        ],
+        "eye": [
+          185.61784908830612,
+          32.2780518402235,
+          -235.3062936031512
+        ]
+      }
+    },
+    "flight-done": {
+      "time": 9.450000000000049,
+      "x": 185.47684467568268,
+      "y": 12.38,
+      "z": 242.36614658016205,
+      "cameraYaw": 0,
+      "near": null,
+      "target": null,
+      "mode": "ground",
+      "quest": {
+        "id": "vine1",
+        "kind": "vine",
+        "x": 8.4,
+        "z": 232,
+        "y": 3.682,
+        "title": "山藤"
+      },
+      "battle": false,
+      "meal": false,
+      "fish": {
+        "phase": "idle",
+        "tension": 0.37,
+        "rush": false,
+        "progress": 0
+      },
+      "pan": {
+        "phase": "idle",
+        "heat": 0.12,
+        "goal": 0.37,
+        "round": 0
+      },
+      "spring": {
+        "active": false,
+        "stars": 0,
+        "leg": 0,
+        "ready": false
+      },
+      "picnic": {
+        "charm": 0,
+        "dusk": false,
+        "flies": [],
+        "tracks": [
+          0,
+          0,
+          0
+        ],
+        "voyages": [
+          0,
+          0
+        ],
+        "lamps": [
+          0,
+          0
+        ],
+        "perfect": [
+          0,
+          0
+        ],
+        "rowing": [
+          0,
+          0
+        ],
+        "fish": 0,
+        "catches": [
+          0,
+          0,
+          0
+        ],
+        "largest": [
+          0,
+          0,
+          0
+        ],
+        "soups": [
+          0,
+          0,
+          0
+        ],
+        "meal": -1,
+        "rescued": [],
+        "pet": -1,
+        "jumps": [
+          0,
+          0,
+          0
+        ],
+        "encore": 0,
+        "duets": 0
+      },
+      "follow": -1,
+      "hp": 95,
+      "character": "aban",
+      "model": "aban",
+      "drum": {
+        "pads": [],
+        "encore": false
+      },
+      "duo": {
+        "stage": -1,
+        "part": "record",
+        "index": 0,
+        "near": false,
+        "inBeat": false,
+        "clock": 0,
+        "marks": [],
+        "ghost": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "yaw": 0,
+          "clip": "Idle",
+          "at": 0
+        }
+      },
+      "light": 0,
+      "sail": {
+        "port": -1,
+        "remaining": 0,
+        "along": 0,
+        "lane": 0,
+        "drift": 0,
+        "next": 0,
+        "elapsed": 0,
+        "ready": false,
+        "warning": false,
+        "perfect": 0,
+        "total": 0,
+        "lift": 0,
+        "misses": 0
+      },
+      "fireflies": {
+        "target": -1,
+        "trust": 0,
+        "flash": false,
+        "shy": false,
+        "distance": null
+      },
+      "mail": {
+        "best": [
+          0,
+          0,
+          0
+        ],
+        "word": -1,
+        "sent": false,
+        "read": false
+      },
+      "office": {
+        "stage": -1,
+        "phase": "play",
+        "board": {
+          "actor": 20,
+          "boxes": [
+            14
+          ]
+        },
+        "steps": 0,
+        "covered": 0,
+        "drift": -1,
+        "gusts": 0,
+        "hint": -1,
+        "selection": 0,
+        "motion": 0,
+        "ready": true,
+        "notice": ""
+      },
+      "pack": null,
+      "enemies": [],
+      "cart": {
+        "active": false,
+        "friends": [],
+        "ready": true,
+        "boost": false,
+        "speed": 0,
+        "travel": 0
+      },
+      "view": null,
+      "grown": [],
+      "animation": "Idle",
+      "animations": [
+        {
+          "id": "aban",
+          "clip": "Idle"
+        },
+        {
+          "id": "aban",
+          "clip": "Climb"
+        },
+        {
+          "id": "aban",
+          "clip": "Run"
+        },
+        {
+          "id": "aban",
+          "clip": "Idle"
+        },
+        {
+          "id": "aban",
+          "clip": "Run"
+        },
+        {
+          "id": "aban",
+          "clip": "Jump"
+        },
+        {
+          "id": "aban",
+          "clip": "Glide"
+        },
+        {
+          "id": "aban",
+          "clip": "Jump"
+        },
+        {
+          "id": "aban",
+          "clip": "Idle"
+        },
+        {
+          "id": "aban",
+          "clip": "Run"
+        },
+        {
+          "id": "aban",
+          "clip": "Idle"
+        }
+      ],
+      "acting": {
+        "bowls": [],
+        "fruit": null
+      },
+      "home": null,
+      "ringing": false,
+      "song": {
+        "open": false,
+        "custom": false,
+        "rings": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "answer": false
+      },
+      "approach": 0,
+      "overIsle": false,
+      "gates": 2,
+      "flight": null
+    }
+  },
+  "errors": [],
+  "home": {
+    "lines": [
+      "阿鼠\n这封信走得可真远。收件人，石鼓。麻烦您在这儿按个手印！",
+      "石鼓\n我的碗……谁把缺的那一块补上了？",
+      "奶蛋\n我扶着碗，奶蛙抹的金漆。阿鼠……你尾巴上还有一点。",
+      "阿斑\n我数过了，碗上四个小手印。还差一个大的。",
+      "奶蛙\n把手给我。好啦！明年换你来敲第一声。",
+      "哞哞\n手先别收回去呀。来，锅底最后一勺，归你了。"
+    ],
+    "won": true,
+    "saved": {
+      "spouts": [
+        1,
+        0,
+        3
+      ],
+      "song": 4,
+      "heard": true,
+      "wind": true,
+      "memories": [],
+      "rest": [],
+      "best": 0,
+      "parcel": "none",
+      "lookout": false,
+      "invited": true,
+      "dinner": true,
+      "intro": true,
+      "mistakes": 0
+    }
+  },
+  "landing": {
+    "x": 185.47684467568268,
+    "y": 12.38,
+    "z": 241.4211465801619,
+    "rings": 2
+  }
+}

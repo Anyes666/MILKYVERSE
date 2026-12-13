@@ -1,0 +1,1732 @@
+{
+  "version": {
+    "node": "v24.18.0",
+    "sourceTsSha256": "face397b30a3f3dce66fe6b5834e9fc39368ba85487585d47e251fe0128d5100",
+    "worldSha256": "ca13446e68c8fb36c2fb0c1e1fee3fcc49008d9bfbc2865180f351487ae67fea",
+    "replaySha256": "beba66f89d98219bf897f80bdbe534b9eaab127c817532b75b278cd72a1c63cf"
+  },
+  "character": "四人轮换",
+  "bossActions": {
+    "frog": [
+      "wave",
+      "burst",
+      "attack",
+      "bowl"
+    ],
+    "aban": [
+      "burst",
+      "attack",
+      "bowl",
+      "wave"
+    ],
+    "mouse": [
+      "wave",
+      "attack",
+      "bowl",
+      "burst"
+    ],
+    "egg": [
+      "burst",
+      "wave",
+      "attack",
+      "bowl"
+    ]
+  },
+  "bossDamageBySource": {
+    "frog": 560.8799999999999,
+    "aban": 791.28,
+    "mouse": 825.1200000000002,
+    "egg": 62.719999999999914
+  },
+  "reactions": [
+    {
+      "at": 209.81666666672578,
+      "reaction": "扩散回响",
+      "target": "warden"
+    },
+    {
+      "at": 1660.6999999988184,
+      "reaction": "折光共鸣",
+      "target": "boss"
+    },
+    {
+      "at": 1676.0166666654711,
+      "reaction": "折光共鸣",
+      "target": "boss"
+    },
+    {
+      "at": 1686.0333333321287,
+      "reaction": "震荡共鸣",
+      "target": "boss"
+    },
+    {
+      "at": 1687.6499999987939,
+      "reaction": "折光共鸣",
+      "target": "boss"
+    },
+    {
+      "at": 2322.000000001955,
+      "reaction": "折光共鸣",
+      "target": "boss"
+    },
+    {
+      "at": 2328.450000002037,
+      "reaction": "扩散回响",
+      "target": "boss"
+    }
+  ],
+  "method": "已知路线，固定 60 Hz，从空白内存档提交标准玩家输入及地图回访。模拟时长，含探索移动与等待。钓鱼采用游戏原有随机数。",
+  "fixedSteps": 140753,
+  "seconds": 2345.8833333333746,
+  "combatSeconds": 147.98333333333431,
+  "combatShare": 0.06308213679282078,
+  "encounters": 19,
+  "progress": {
+    "friends": [
+      "trail0"
+    ],
+    "bloom": [
+      "trail0"
+    ],
+    "mail": {
+      "best": [
+        2,
+        13,
+        22
+      ],
+      "word": 1,
+      "sent": true,
+      "read": true
+    },
+    "picnic": {
+      "charm": 0,
+      "dusk": true,
+      "flies": [
+        0,
+        1,
+        2
+      ],
+      "tracks": [
+        3.8833333333333244,
+        7.916666666666742,
+        11.926666666667
+      ],
+      "voyages": [
+        1,
+        1
+      ],
+      "lamps": [
+        14,
+        14
+      ],
+      "perfect": [
+        14,
+        14
+      ],
+      "rowing": [
+        21.15000000000008,
+        21.15000000000008
+      ],
+      "fish": 3,
+      "catches": [
+        1,
+        2,
+        1
+      ],
+      "largest": [
+        404,
+        663,
+        931
+      ],
+      "soups": [
+        3,
+        3,
+        3
+      ],
+      "meal": 2,
+      "rescued": [
+        0,
+        1,
+        2
+      ],
+      "pet": 2,
+      "jumps": [
+        3,
+        3,
+        3
+      ],
+      "encore": 27.28333333368073,
+      "duets": 100
+    },
+    "supper": {
+      "spouts": [
+        1,
+        0,
+        3
+      ],
+      "song": 4,
+      "heard": true,
+      "wind": true,
+      "memories": [
+        0,
+        2,
+        1,
+        4,
+        3,
+        5,
+        7,
+        6
+      ],
+      "rest": [
+        "shelter3",
+        "shelter7",
+        "shelter0",
+        "shelter1",
+        "shelter5",
+        "shelter6",
+        "shelter2",
+        "shelter4"
+      ],
+      "best": 24.450000000019458,
+      "parcel": "served",
+      "lookout": true,
+      "invited": true,
+      "dinner": true,
+      "intro": true,
+      "mistakes": 0
+    },
+    "party": {
+      "revision": 487,
+      "unlocked": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "order": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "active": "egg",
+      "members": {
+        "frog": {
+          "hp": 110,
+          "energy": 0,
+          "skillCd": 0.1666666666666865,
+          "burstCd": 3.583333333333151,
+          "mastery": 9
+        },
+        "mouse": {
+          "hp": 90,
+          "energy": 28,
+          "skillCd": 3.450000000000011,
+          "burstCd": 7.066666666666522,
+          "mastery": 10
+        },
+        "egg": {
+          "hp": 140,
+          "energy": 45,
+          "skillCd": 6.400000000000006,
+          "burstCd": 0,
+          "mastery": 8
+        },
+        "aban": {
+          "hp": 95,
+          "energy": 7,
+          "skillCd": 0.7833333333333504,
+          "burstCd": 6.73333333333309,
+          "mastery": 8
+        }
+      }
+    },
+    "version": 1,
+    "revision": 789,
+    "stones": [
+      "crag",
+      "grove",
+      "wind"
+    ],
+    "opened": [
+      "chest0",
+      "chest1",
+      "chest2",
+      "chest4",
+      "chest3",
+      "chest5"
+    ],
+    "vines": [
+      "vine3",
+      "vine4",
+      "vine5"
+    ],
+    "fallen": [
+      "trail0",
+      "warden",
+      "trail6",
+      "trail4",
+      "trail5",
+      "grove1",
+      "grove2",
+      "wind1",
+      "creek",
+      "ford",
+      "ridge",
+      "trail1",
+      "trail2",
+      "trail3",
+      "trail7",
+      "trail8",
+      "trail9",
+      "boss"
+    ],
+    "found": [
+      "camp",
+      "crag",
+      "grove",
+      "wind",
+      "bell"
+    ],
+    "chimes": [
+      "chime-east",
+      "chime-west"
+    ],
+    "groveBridge": true,
+    "rift": true,
+    "won": true,
+    "fruit": 55,
+    "fiber": 0,
+    "harvest": {
+      "fruit0": 1796169782366.6667,
+      "fruit1": 1796169864600,
+      "orchard-trail0": 1796169886683.3333,
+      "fruit2": 1796169998583.3333,
+      "fruit3": 1796170242816.6667,
+      "fruit4": 1796170319733.3333,
+      "fruit5": 1796172026516.6667,
+      "fruit6": 1796170568750,
+      "fruit7": 1796171436616.6667
+    },
+    "checkpoint": {
+      "x": 4.051358066305722,
+      "z": 419.09292833844466
+    },
+    "seconds": 2345.8833333333746,
+    "fighting": 147.98333333333431,
+    "mapRevision": 2
+  },
+  "milestones": [
+    {
+      "name": "交互 moomoo",
+      "seconds": 0.4,
+      "hp": 110
+    },
+    {
+      "name": "交互 table",
+      "seconds": 1.6,
+      "hp": 110
+    },
+    {
+      "name": "交互 fruit0",
+      "seconds": 2.4,
+      "hp": 110
+    },
+    {
+      "name": "交互 chest0",
+      "seconds": 17.7,
+      "hp": 110
+    },
+    {
+      "name": "交互 mouse",
+      "seconds": 18.6,
+      "hp": 110
+    },
+    {
+      "name": "交互 office",
+      "seconds": 30.3,
+      "hp": 110
+    },
+    {
+      "name": "水帘邮局 倒过来的地址",
+      "seconds": 31.1,
+      "hp": 110
+    },
+    {
+      "name": "水帘邮局 借来的一双手",
+      "seconds": 34.6,
+      "hp": 110
+    },
+    {
+      "name": "水帘邮局 再留一双筷子",
+      "seconds": 40.5,
+      "hp": 110
+    },
+    {
+      "name": "交互 launchMail",
+      "seconds": 44.7,
+      "hp": 110
+    },
+    {
+      "name": "交互 homePost",
+      "seconds": 72,
+      "hp": 110
+    },
+    {
+      "name": "穿水帘洞寄信和到营地收回复",
+      "seconds": 72,
+      "hp": 110
+    },
+    {
+      "name": "交互 fruit1",
+      "seconds": 84.6,
+      "hp": 110
+    },
+    {
+      "name": "野外接扑击并分果给团团",
+      "seconds": 104.2,
+      "hp": 110
+    },
+    {
+      "name": "交互 orchard-trail0",
+      "seconds": 106.7,
+      "hp": 110
+    },
+    {
+      "name": "守护兽果树浇水采果",
+      "seconds": 106.7,
+      "hp": 110
+    },
+    {
+      "name": "栗壳车呼叫驾驶加速下车",
+      "seconds": 110.8,
+      "hp": 110
+    },
+    {
+      "name": "交互 startRun",
+      "seconds": 137.8,
+      "hp": 110
+    },
+    {
+      "name": "与阿鼠影子飞信接力",
+      "seconds": 162.3,
+      "hp": 110
+    },
+    {
+      "name": "交互 shelter3",
+      "seconds": 165.8,
+      "hp": 110
+    },
+    {
+      "name": "高台收据",
+      "seconds": 177.8,
+      "hp": 110
+    },
+    {
+      "name": "交互 cache0",
+      "seconds": 187.7,
+      "hp": 110
+    },
+    {
+      "name": "接通水槽 spout0",
+      "seconds": 200,
+      "hp": 110
+    },
+    {
+      "name": "接通水槽 spout1",
+      "seconds": 202.4,
+      "hp": 110
+    },
+    {
+      "name": "接通水槽 spout2",
+      "seconds": 204.6,
+      "hp": 110
+    },
+    {
+      "name": "四侧把位引水到水车",
+      "seconds": 204.6,
+      "hp": 110
+    },
+    {
+      "name": "水滴冲击 rift",
+      "seconds": 207.9,
+      "hp": 110
+    },
+    {
+      "name": "击败 warden",
+      "seconds": 214.8,
+      "hp": 90
+    },
+    {
+      "name": "交互 crag",
+      "seconds": 215.8,
+      "hp": 90
+    },
+    {
+      "name": "交互 egg",
+      "seconds": 216.7,
+      "hp": 90
+    },
+    {
+      "name": "交互 fruit2",
+      "seconds": 218.6,
+      "hp": 90
+    },
+    {
+      "name": "交互 shelter7",
+      "seconds": 230.6,
+      "hp": 90
+    },
+    {
+      "name": "击败 trail6",
+      "seconds": 245.4,
+      "hp": 140
+    },
+    {
+      "name": "交互 chest1",
+      "seconds": 250.8,
+      "hp": 140
+    },
+    {
+      "name": "交互 cache2",
+      "seconds": 294.3,
+      "hp": 140
+    },
+    {
+      "name": "交互 cache1",
+      "seconds": 324.3,
+      "hp": 140
+    },
+    {
+      "name": "击败 trail4",
+      "seconds": 353,
+      "hp": 110
+    },
+    {
+      "name": "交互 shelter0",
+      "seconds": 355.3,
+      "hp": 110
+    },
+    {
+      "name": "交互 vine3",
+      "seconds": 363.8,
+      "hp": 110
+    },
+    {
+      "name": "交互 vine4",
+      "seconds": 364.7,
+      "hp": 110
+    },
+    {
+      "name": "交互 vine5",
+      "seconds": 366.4,
+      "hp": 110
+    },
+    {
+      "name": "交互 bridge-w",
+      "seconds": 367.7,
+      "hp": 110
+    },
+    {
+      "name": "交互 chest2",
+      "seconds": 370.4,
+      "hp": 110
+    },
+    {
+      "name": "击败 trail5",
+      "seconds": 407.1,
+      "hp": 80
+    },
+    {
+      "name": "交互 score",
+      "seconds": 428.7,
+      "hp": 80
+    },
+    {
+      "name": "交互 voice0",
+      "seconds": 434.4,
+      "hp": 80
+    },
+    {
+      "name": "交互 voice2",
+      "seconds": 438,
+      "hp": 80
+    },
+    {
+      "name": "击败 grove1",
+      "seconds": 445.7,
+      "hp": 140
+    },
+    {
+      "name": "击败 grove2",
+      "seconds": 450.9,
+      "hp": 110
+    },
+    {
+      "name": "交互 voice1",
+      "seconds": 456.7,
+      "hp": 110
+    },
+    {
+      "name": "交互 voice0",
+      "seconds": 459.5,
+      "hp": 110
+    },
+    {
+      "name": "交互 fruit3",
+      "seconds": 462.8,
+      "hp": 110
+    },
+    {
+      "name": "水滴冲击 chime-west",
+      "seconds": 466.7,
+      "hp": 110
+    },
+    {
+      "name": "水滴冲击 chime-east",
+      "seconds": 473.7,
+      "hp": 110
+    },
+    {
+      "name": "交互 grove",
+      "seconds": 474.8,
+      "hp": 110
+    },
+    {
+      "name": "交互 aban",
+      "seconds": 475.3,
+      "hp": 110
+    },
+    {
+      "name": "交互 fruit4",
+      "seconds": 539.7,
+      "hp": 110
+    },
+    {
+      "name": "交互 shelter1",
+      "seconds": 546.7,
+      "hp": 110
+    },
+    {
+      "name": "交互 shelter5",
+      "seconds": 603.8,
+      "hp": 110
+    },
+    {
+      "name": "交互 market",
+      "seconds": 620.5,
+      "hp": 110
+    },
+    {
+      "name": "交互 cache4",
+      "seconds": 653.7,
+      "hp": 110
+    },
+    {
+      "name": "交互 cache3",
+      "seconds": 687.2,
+      "hp": 110
+    },
+    {
+      "name": "交互 bridge-e",
+      "seconds": 717.5,
+      "hp": 110
+    },
+    {
+      "name": "击败 wind1",
+      "seconds": 772.3,
+      "hp": 95
+    },
+    {
+      "name": "交互 fruit5",
+      "seconds": 773.9,
+      "hp": 95
+    },
+    {
+      "name": "攀上风口",
+      "seconds": 780,
+      "hp": 95
+    },
+    {
+      "name": "滑翔至孤台，点亮风石",
+      "seconds": 784.7,
+      "hp": 95
+    },
+    {
+      "name": "交互 fruit6",
+      "seconds": 788.8,
+      "hp": 95
+    },
+    {
+      "name": "交互 chest4",
+      "seconds": 793.9,
+      "hp": 95
+    },
+    {
+      "name": "交互 cache5",
+      "seconds": 830.9,
+      "hp": 95
+    },
+    {
+      "name": "交互 shelter6",
+      "seconds": 840.7,
+      "hp": 95
+    },
+    {
+      "name": "交互 shelter2",
+      "seconds": 869.6,
+      "hp": 95
+    },
+    {
+      "name": "交互 cache7",
+      "seconds": 890.2,
+      "hp": 95
+    },
+    {
+      "name": "交互 shelter4",
+      "seconds": 897.5,
+      "hp": 95
+    },
+    {
+      "name": "交互 cache6",
+      "seconds": 932.5,
+      "hp": 95
+    },
+    {
+      "name": "交互 chest3",
+      "seconds": 977.4,
+      "hp": 95
+    },
+    {
+      "name": "击败 creek",
+      "seconds": 1053.4,
+      "hp": 110
+    },
+    {
+      "name": "击败 ford",
+      "seconds": 1119.9,
+      "hp": 90
+    },
+    {
+      "name": "击败 ridge",
+      "seconds": 1189.1,
+      "hp": 140
+    },
+    {
+      "name": "击败 trail1",
+      "seconds": 1334.9,
+      "hp": 95
+    },
+    {
+      "name": "击败 trail2",
+      "seconds": 1422.7,
+      "hp": 110
+    },
+    {
+      "name": "击败 trail3",
+      "seconds": 1472.1,
+      "hp": 90
+    },
+    {
+      "name": "击败 trail7",
+      "seconds": 1524.7,
+      "hp": 140
+    },
+    {
+      "name": "击败 trail8",
+      "seconds": 1584.9,
+      "hp": 95
+    },
+    {
+      "name": "击败 trail9",
+      "seconds": 1625.1,
+      "hp": 110
+    },
+    {
+      "name": "交互 fruit7",
+      "seconds": 1656.6,
+      "hp": 110
+    },
+    {
+      "name": "击败 boss",
+      "seconds": 1693.7,
+      "hp": 140
+    },
+    {
+      "name": "首次守卫战",
+      "seconds": 1693.7,
+      "hp": 140
+    },
+    {
+      "name": "交互 chest5",
+      "seconds": 1699.5,
+      "hp": 140
+    },
+    {
+      "name": "交互 bell",
+      "seconds": 1700.5,
+      "hp": 140
+    },
+    {
+      "name": "第五声平安",
+      "seconds": 1708,
+      "hp": 140
+    },
+    {
+      "name": "交互 table",
+      "seconds": 1708.3,
+      "hp": 140
+    },
+    {
+      "name": "开席尾声",
+      "seconds": 1732.3,
+      "hp": 140
+    },
+    {
+      "name": "聚餐",
+      "seconds": 1732.3,
+      "hp": 140
+    },
+    {
+      "name": "交互 camp",
+      "seconds": 1733.4,
+      "hp": 140
+    },
+    {
+      "name": "营火转昼",
+      "seconds": 1733.4,
+      "hp": 140
+    },
+    {
+      "name": "交互 camp",
+      "seconds": 1733.5,
+      "hp": 140
+    },
+    {
+      "name": "营火入暮",
+      "seconds": 1733.5,
+      "hp": 140
+    },
+    {
+      "name": "晚萤 米粒",
+      "seconds": 1736.7,
+      "hp": 140
+    },
+    {
+      "name": "晚萤 卷叶",
+      "seconds": 1741.2,
+      "hp": 140
+    },
+    {
+      "name": "晚萤 眨眨",
+      "seconds": 1749.5,
+      "hp": 140
+    },
+    {
+      "name": "集齐晚萤",
+      "seconds": 1749.5,
+      "hp": 140
+    },
+    {
+      "name": "交互 moomoo",
+      "seconds": 1754.5,
+      "hp": 140
+    },
+    {
+      "name": "交谈 哞哞",
+      "seconds": 1754.5,
+      "hp": 140
+    },
+    {
+      "name": "交互 guoguo",
+      "seconds": 1757.4,
+      "hp": 140
+    },
+    {
+      "name": "交谈 果果",
+      "seconds": 1757.4,
+      "hp": 140
+    },
+    {
+      "name": "交互 fishCamp",
+      "seconds": 1762.1,
+      "hp": 140
+    },
+    {
+      "name": "fishCamp 钓到红灯鳍",
+      "seconds": 1774.4,
+      "hp": 140
+    },
+    {
+      "name": "交互 echo0",
+      "seconds": 1783.8,
+      "hp": 140
+    },
+    {
+      "name": "屋后的影子",
+      "seconds": 1800.5,
+      "hp": 140
+    },
+    {
+      "name": "交互 dock0",
+      "seconds": 1806.9,
+      "hp": 140
+    },
+    {
+      "name": "村口至北桥河道竞渡",
+      "seconds": 1830.3,
+      "hp": 140
+    },
+    {
+      "name": "交互 dock1",
+      "seconds": 1830.4,
+      "hp": 140
+    },
+    {
+      "name": "北桥至村口河道竞渡",
+      "seconds": 1853.8,
+      "hp": 140
+    },
+    {
+      "name": "交互 kit0",
+      "seconds": 1891.4,
+      "hp": 140
+    },
+    {
+      "name": "交互 nest0",
+      "seconds": 1904.5,
+      "hp": 140
+    },
+    {
+      "name": "交互 nest0",
+      "seconds": 1904.6,
+      "hp": 140
+    },
+    {
+      "name": "交互 nest0",
+      "seconds": 1904.6,
+      "hp": 140
+    },
+    {
+      "name": "护送小糯",
+      "seconds": 1904.6,
+      "hp": 140
+    },
+    {
+      "name": "交互 fishMarket",
+      "seconds": 1994.4,
+      "hp": 140
+    },
+    {
+      "name": "fishMarket 钓到红灯鳍",
+      "seconds": 2007.3,
+      "hp": 140
+    },
+    {
+      "name": "地图回访 crag",
+      "seconds": 2007.4,
+      "hp": 140
+    },
+    {
+      "name": "交互 kit1",
+      "seconds": 2015.2,
+      "hp": 140
+    },
+    {
+      "name": "交互 nest1",
+      "seconds": 2024,
+      "hp": 140
+    },
+    {
+      "name": "交互 nest1",
+      "seconds": 2024,
+      "hp": 140
+    },
+    {
+      "name": "交互 nest1",
+      "seconds": 2024.1,
+      "hp": 140
+    },
+    {
+      "name": "护送芝麻",
+      "seconds": 2024.1,
+      "hp": 140
+    },
+    {
+      "name": "交互 mush0",
+      "seconds": 2035.8,
+      "hp": 140
+    },
+    {
+      "name": "蘑菇林上空",
+      "seconds": 2041.4,
+      "hp": 140
+    },
+    {
+      "name": "交互 score",
+      "seconds": 2053.9,
+      "hp": 140
+    },
+    {
+      "name": "双人节奏合奏",
+      "seconds": 2095.5,
+      "hp": 140
+    },
+    {
+      "name": "地图回访 shelter1",
+      "seconds": 2095.5,
+      "hp": 140
+    },
+    {
+      "name": "交互 echo1",
+      "seconds": 2129.9,
+      "hp": 140
+    },
+    {
+      "name": "绕树两步",
+      "seconds": 2149,
+      "hp": 140
+    },
+    {
+      "name": "交互 fishBridge",
+      "seconds": 2176.2,
+      "hp": 140
+    },
+    {
+      "name": "fishBridge 钓到银肚泡尾",
+      "seconds": 2189.4,
+      "hp": 140
+    },
+    {
+      "name": "地图回访 shelter1",
+      "seconds": 2189.4,
+      "hp": 140
+    },
+    {
+      "name": "交互 fishBridge",
+      "seconds": 2199.5,
+      "hp": 140
+    },
+    {
+      "name": "fishBridge 钓到长叶青",
+      "seconds": 2212,
+      "hp": 140
+    },
+    {
+      "name": "地图回访 camp",
+      "seconds": 2212,
+      "hp": 140
+    },
+    {
+      "name": "交互 stove0",
+      "seconds": 2213.9,
+      "hp": 140
+    },
+    {
+      "name": "野菌清汤",
+      "seconds": 2216.1,
+      "hp": 140
+    },
+    {
+      "name": "蜜果热露",
+      "seconds": 2218.5,
+      "hp": 140
+    },
+    {
+      "name": "河鲜浓汤",
+      "seconds": 2222,
+      "hp": 140
+    },
+    {
+      "name": "地图回访 shelter1",
+      "seconds": 2222,
+      "hp": 140
+    },
+    {
+      "name": "交互 mush3",
+      "seconds": 2223.1,
+      "hp": 140
+    },
+    {
+      "name": "飞过双桥路",
+      "seconds": 2228.7,
+      "hp": 140
+    },
+    {
+      "name": "交互 kit2",
+      "seconds": 2229,
+      "hp": 140
+    },
+    {
+      "name": "交互 nest2",
+      "seconds": 2240.2,
+      "hp": 140
+    },
+    {
+      "name": "交互 nest2",
+      "seconds": 2240.2,
+      "hp": 140
+    },
+    {
+      "name": "交互 nest2",
+      "seconds": 2240.2,
+      "hp": 140
+    },
+    {
+      "name": "护送卷卷",
+      "seconds": 2240.2,
+      "hp": 140
+    },
+    {
+      "name": "交互 fruit5",
+      "seconds": 2246.5,
+      "hp": 140
+    },
+    {
+      "name": "交互 huhu",
+      "seconds": 2246.7,
+      "hp": 140
+    },
+    {
+      "name": "交谈 呼呼",
+      "seconds": 2246.7,
+      "hp": 140
+    },
+    {
+      "name": "交互 mush6",
+      "seconds": 2268.8,
+      "hp": 140
+    },
+    {
+      "name": "直上钟庭坡",
+      "seconds": 2274.4,
+      "hp": 140
+    },
+    {
+      "name": "交互 echo2",
+      "seconds": 2287.9,
+      "hp": 140
+    },
+    {
+      "name": "风里的交叉步",
+      "seconds": 2316.2,
+      "hp": 140
+    },
+    {
+      "name": "地图回访 bell",
+      "seconds": 2316.2,
+      "hp": 140
+    },
+    {
+      "name": "交互 bell",
+      "seconds": 2318.6,
+      "hp": 140
+    },
+    {
+      "name": "击败 boss",
+      "seconds": 2345.9,
+      "hp": 140
+    },
+    {
+      "name": "饭后切磋",
+      "seconds": 2345.9,
+      "hp": 140
+    },
+    {
+      "name": "饭后切磋留档",
+      "seconds": 2345.9,
+      "hp": 140
+    }
+  ],
+  "activities": [
+    {
+      "activity": "水帘邮局 倒过来的地址",
+      "startSeconds": 30.567,
+      "durationSeconds": 0.533,
+      "result": {
+        "stage": 0,
+        "steps": 2,
+        "postmarks": 1,
+        "fruitReward": 1,
+        "staminaReward": 2
+      }
+    },
+    {
+      "activity": "水帘邮局 借来的一双手",
+      "startSeconds": 31.117,
+      "durationSeconds": 3.467,
+      "result": {
+        "stage": 1,
+        "steps": 13,
+        "postmarks": 1,
+        "fruitReward": 1,
+        "staminaReward": 2
+      }
+    },
+    {
+      "activity": "水帘邮局 再留一双筷子",
+      "startSeconds": 34.6,
+      "durationSeconds": 5.867,
+      "result": {
+        "stage": 2,
+        "steps": 22,
+        "postmarks": 2,
+        "fruitReward": 1,
+        "staminaReward": 2
+      }
+    },
+    {
+      "activity": "穿水帘洞寄信和到营地收回复",
+      "startSeconds": 18.617,
+      "durationSeconds": 53.383,
+      "result": {
+        "mail": {
+          "best": [
+            2,
+            13,
+            22
+          ],
+          "word": 1,
+          "sent": true,
+          "read": true
+        },
+        "cavePassage": {
+          "x": -21.43487959574065,
+          "z": 17.998158436036718
+        },
+        "gusts": 1
+      }
+    },
+    {
+      "activity": "野外接扑击并分果给团团",
+      "startSeconds": 102.617,
+      "durationSeconds": 1.583,
+      "result": {
+        "beast": "trail0",
+        "attack": "charge",
+        "tellSeconds": 0.2966666666666656,
+        "fruitCost": 1,
+        "hpAfterReply": 116,
+        "cartUnlocked": true
+      }
+    },
+    {
+      "activity": "守护兽果树浇水采果",
+      "startSeconds": 105.35,
+      "durationSeconds": 1.35,
+      "result": {
+        "beast": "trail0",
+        "tree": "orchard-trail0",
+        "wateredBy": "frog",
+        "fruitReward": 2,
+        "regrowthSeconds": 179.98333325195313
+      }
+    },
+    {
+      "activity": "栗壳车呼叫驾驶加速下车",
+      "startSeconds": 109.483,
+      "durationSeconds": 1.367,
+      "result": {
+        "meters": 7.984444444444432,
+        "cruise": 8.099999999999998,
+        "topSpeed": 12.699999999999998,
+        "exitInput": "use"
+      }
+    },
+    {
+      "activity": "与阿鼠影子飞信接力",
+      "startSeconds": 110.85,
+      "durationSeconds": 51.4,
+      "result": {
+        "courseGates": 8,
+        "bestSeconds": 24.450000000019458,
+        "aheadSeconds": 3.7994842248364264,
+        "pickedLetters": 2,
+        "pickupGains": [
+          36.88333333333334,
+          36.88333333333334
+        ],
+        "fruitReward": 2
+      }
+    },
+    {
+      "activity": "四侧把位引水到水车",
+      "startSeconds": 187.717,
+      "durationSeconds": 16.867,
+      "result": {
+        "rejectedSide": 2,
+        "requiredSides": [
+          1,
+          0,
+          3
+        ],
+        "connected": 3
+      }
+    },
+    {
+      "activity": "首次守卫战",
+      "startSeconds": 1657.3,
+      "durationSeconds": 36.4,
+      "result": {
+        "bossHp": 0,
+        "remainingSeals": 0
+      }
+    },
+    {
+      "activity": "聚餐",
+      "startSeconds": 1707.967,
+      "durationSeconds": 24.367,
+      "result": {
+        "tableSetting": 11,
+        "stories": [
+          0,
+          2,
+          1,
+          4,
+          3,
+          5,
+          7,
+          6
+        ],
+        "nightfall": true,
+        "letterLine": "石鼓｜我照着纸船上的地址走，果然一粒米都没走错。"
+      }
+    },
+    {
+      "activity": "营火转昼",
+      "startSeconds": 1732.333,
+      "durationSeconds": 1.117,
+      "result": {
+        "dusk": false
+      }
+    },
+    {
+      "activity": "营火入暮",
+      "startSeconds": 1733.45,
+      "durationSeconds": 0.033,
+      "result": {
+        "dusk": true
+      }
+    },
+    {
+      "activity": "晚萤 米粒",
+      "startSeconds": 1733.5,
+      "durationSeconds": 3.2,
+      "result": {
+        "id": 0,
+        "trust": 0.18055555555555539,
+        "hintDistance": 2.0744237831956456,
+        "bowlAtFlash": true,
+        "fruitReward": 1
+      }
+    },
+    {
+      "activity": "晚萤 卷叶",
+      "startSeconds": 1736.7,
+      "durationSeconds": 4.533,
+      "result": {
+        "id": 1,
+        "trust": 0.21666666666666673,
+        "hintDistance": 2.1123976646986646,
+        "bowlAtFlash": true,
+        "fruitReward": 1
+      }
+    },
+    {
+      "activity": "晚萤 眨眨",
+      "startSeconds": 1741.233,
+      "durationSeconds": 8.3,
+      "result": {
+        "id": 2,
+        "trust": 0.15476190476190466,
+        "hintDistance": 2.069553273024188,
+        "bowlAtFlash": true,
+        "fruitReward": 1
+      }
+    },
+    {
+      "activity": "集齐晚萤",
+      "startSeconds": 1733.483,
+      "durationSeconds": 16.05,
+      "result": {
+        "collected": [
+          0,
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "activity": "交谈 哞哞",
+      "startSeconds": 1749.533,
+      "durationSeconds": 4.967,
+      "result": {
+        "id": "moomoo"
+      }
+    },
+    {
+      "activity": "交谈 果果",
+      "startSeconds": 1754.5,
+      "durationSeconds": 2.867,
+      "result": {
+        "id": "guoguo"
+      }
+    },
+    {
+      "activity": "fishCamp 钓到红灯鳍",
+      "startSeconds": 1762.067,
+      "durationSeconds": 12.317,
+      "result": {
+        "attempt": 1,
+        "weight": 447,
+        "count": 1,
+        "bestGrams": 447
+      }
+    },
+    {
+      "activity": "屋后的影子",
+      "startSeconds": 1774.4,
+      "durationSeconds": 26.15,
+      "result": {
+        "matched": 1,
+        "trackSeconds": 3.8833333333333244,
+        "playbacks": 2,
+        "fruitReward": 2,
+        "staminaReward": 4
+      }
+    },
+    {
+      "activity": "村口至北桥河道竞渡",
+      "startSeconds": 1800.55,
+      "durationSeconds": 29.783,
+      "result": {
+        "voyages": 1,
+        "lamps": 14,
+        "perfect": 14,
+        "rowingSeconds": 21.15000000000008,
+        "jumps": 5,
+        "eddyCollisions": 0,
+        "fruitReward": 2
+      }
+    },
+    {
+      "activity": "北桥至村口河道竞渡",
+      "startSeconds": 1830.333,
+      "durationSeconds": 23.45,
+      "result": {
+        "voyages": 1,
+        "lamps": 14,
+        "perfect": 14,
+        "rowingSeconds": 21.15000000000008,
+        "jumps": 5,
+        "eddyCollisions": 0,
+        "fruitReward": 2
+      }
+    },
+    {
+      "activity": "护送小糯",
+      "startSeconds": 1853.783,
+      "durationSeconds": 50.817,
+      "result": {
+        "rescued": [
+          0
+        ],
+        "fruitReward": 2,
+        "canToggleCompanion": true
+      }
+    },
+    {
+      "activity": "fishMarket 钓到红灯鳍",
+      "startSeconds": 1994.367,
+      "durationSeconds": 12.983,
+      "result": {
+        "attempt": 1,
+        "weight": 663,
+        "count": 2,
+        "bestGrams": 663
+      }
+    },
+    {
+      "activity": "地图回访 crag",
+      "startSeconds": 2007.367,
+      "durationSeconds": 0.017,
+      "result": {
+        "x": -181,
+        "z": 102
+      }
+    },
+    {
+      "activity": "护送芝麻",
+      "startSeconds": 2007.383,
+      "durationSeconds": 16.683,
+      "result": {
+        "rescued": [
+          0,
+          1
+        ],
+        "fruitReward": 2,
+        "canToggleCompanion": true
+      }
+    },
+    {
+      "activity": "蘑菇林上空",
+      "startSeconds": 2024.067,
+      "durationSeconds": 17.367,
+      "result": {
+        "stars": 3,
+        "fruitReward": 1
+      }
+    },
+    {
+      "activity": "双人节奏合奏",
+      "startSeconds": 2041.433,
+      "durationSeconds": 54.067,
+      "result": {
+        "points": 100,
+        "hits": 15,
+        "extra": 0,
+        "practiceHits": 4,
+        "officialDurationSeconds": 31.967,
+        "fruitReward": 1
+      }
+    },
+    {
+      "activity": "地图回访 shelter1",
+      "startSeconds": 2095.5,
+      "durationSeconds": 0.017,
+      "result": {
+        "x": 31,
+        "z": 227.78
+      }
+    },
+    {
+      "activity": "绕树两步",
+      "startSeconds": 2095.517,
+      "durationSeconds": 53.45,
+      "result": {
+        "matched": 2,
+        "trackSeconds": 7.916666666666742,
+        "playbacks": 1,
+        "fruitReward": 2,
+        "staminaReward": 4
+      }
+    },
+    {
+      "activity": "fishBridge 钓到银肚泡尾",
+      "startSeconds": 2176.2,
+      "durationSeconds": 13.167,
+      "result": {
+        "attempt": 1,
+        "weight": 404,
+        "count": 1,
+        "bestGrams": 404
+      }
+    },
+    {
+      "activity": "地图回访 shelter1",
+      "startSeconds": 2189.383,
+      "durationSeconds": 0.017,
+      "result": {
+        "x": 31,
+        "z": 227.78
+      }
+    },
+    {
+      "activity": "fishBridge 钓到长叶青",
+      "startSeconds": 2199.467,
+      "durationSeconds": 12.5,
+      "result": {
+        "attempt": 1,
+        "weight": 931,
+        "count": 1,
+        "bestGrams": 931
+      }
+    },
+    {
+      "activity": "地图回访 camp",
+      "startSeconds": 2211.983,
+      "durationSeconds": 0.017,
+      "result": {
+        "x": 3,
+        "z": -44
+      }
+    },
+    {
+      "activity": "野菌清汤",
+      "startSeconds": 2213.917,
+      "durationSeconds": 2.167,
+      "result": {
+        "stars": 3,
+        "remainingFruit": 49,
+        "remainingFish": 4
+      }
+    },
+    {
+      "activity": "蜜果热露",
+      "startSeconds": 2216.433,
+      "durationSeconds": 2.05,
+      "result": {
+        "stars": 3,
+        "remainingFruit": 48,
+        "remainingFish": 4
+      }
+    },
+    {
+      "activity": "河鲜浓汤",
+      "startSeconds": 2218.833,
+      "durationSeconds": 3.15,
+      "result": {
+        "stars": 3,
+        "remainingFruit": 48,
+        "remainingFish": 3
+      }
+    },
+    {
+      "activity": "地图回访 shelter1",
+      "startSeconds": 2222,
+      "durationSeconds": 0.017,
+      "result": {
+        "x": 31,
+        "z": 227.78
+      }
+    },
+    {
+      "activity": "飞过双桥路",
+      "startSeconds": 2222.017,
+      "durationSeconds": 6.717,
+      "result": {
+        "stars": 3,
+        "fruitReward": 1
+      }
+    },
+    {
+      "activity": "护送卷卷",
+      "startSeconds": 2228.733,
+      "durationSeconds": 11.483,
+      "result": {
+        "rescued": [
+          0,
+          1,
+          2
+        ],
+        "fruitReward": 2,
+        "canToggleCompanion": true
+      }
+    },
+    {
+      "activity": "交谈 呼呼",
+      "startSeconds": 2246.533,
+      "durationSeconds": 0.2,
+      "result": {
+        "id": "huhu"
+      }
+    },
+    {
+      "activity": "直上钟庭坡",
+      "startSeconds": 2246.733,
+      "durationSeconds": 27.7,
+      "result": {
+        "stars": 3,
+        "fruitReward": 1
+      }
+    },
+    {
+      "activity": "风里的交叉步",
+      "startSeconds": 2274.433,
+      "durationSeconds": 41.783,
+      "result": {
+        "matched": 3,
+        "trackSeconds": 11.926666666667,
+        "playbacks": 1,
+        "fruitReward": 2,
+        "staminaReward": 4
+      }
+    },
+    {
+      "activity": "地图回访 bell",
+      "startSeconds": 2316.217,
+      "durationSeconds": 0.017,
+      "result": {
+        "x": 5,
+        "z": 414
+      }
+    },
+    {
+      "activity": "饭后切磋",
+      "startSeconds": 2318.6,
+      "durationSeconds": 27.283,
+      "result": {
+        "bossHp": 0,
+        "remainingSeals": 0
+      }
+    },
+    {
+      "activity": "饭后切磋留档",
+      "startSeconds": 2316.233,
+      "durationSeconds": 29.65,
+      "result": {
+        "bestSeconds": 27.28333333368073
+      }
+    }
+  ],
+  "drumTrials": [
+    {
+      "name": "首次守卫战",
+      "waves": [
+        {
+          "raisedAt": 1664.317,
+          "lit": [
+            "drum0",
+            "drum1"
+          ],
+          "extinguished": [
+            "drum1",
+            "drum0"
+          ]
+        },
+        {
+          "raisedAt": 1678.317,
+          "lit": [
+            "drum0",
+            "drum1",
+            "drum2"
+          ],
+          "extinguished": [
+            "drum1",
+            "drum2",
+            "drum0"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "饭后切磋",
+      "waves": [
+        {
+          "raisedAt": 2324.533,
+          "lit": [
+            "drum0",
+            "drum1"
+          ],
+          "extinguished": [
+            "drum0",
+            "drum1"
+          ]
+        },
+        {
+          "raisedAt": 2334.917,
+          "lit": [
+            "drum0",
+            "drum1",
+            "drum2"
+          ],
+          "extinguished": [
+            "drum2",
+            "drum0",
+            "drum1"
+          ]
+        }
+      ]
+    }
+  ]
+}

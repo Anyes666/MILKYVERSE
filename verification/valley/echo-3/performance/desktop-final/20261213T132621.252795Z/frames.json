@@ -1,0 +1,397 @@
+{
+  "browser": "161.0.8212.0",
+  "mode": "desktop-chromium",
+  "createdUtc": "2026-12-13T13:26:21.252795+00:00",
+  "gameUrl": "http://127.0.0.1:8765/game/",
+  "samples": [
+    {
+      "repeat": 1,
+      "requested": {
+        "trial": "frames",
+        "area": "camp",
+        "character": "frog",
+        "seconds": 20,
+        "quality": "high",
+        "fps": 60
+      },
+      "status": "passed",
+      "combatHitsVerified": null,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "failures": [],
+      "loadMs": 1832,
+      "loadObservedMs": 1918.06,
+      "frameReport": "{\"frames\":1201,\"elapsedMs\":20016,\"fps\":60,\"medianMs\":16.7,\"p95Ms\":16.8,\"over33ms\":0,\"over50ms\":0,\"minOneSecond\":59,\"worstMs\":21.4,\"over20ms\":1,\"sampleNs\":null,\"targetFps\":60,\"display\":{\"modes\":[],\"current\":null},\"swings\":0,\"casts\":0,\"hitsTaken\":0,\"hitsDealt\":0,\"character\":\"frog\",\"area\":\"camp\",\"quality\":\"high\",\"weights\":4,\"importedInfluences\":4,\"joints\":39,\"bodyVertices\":5572,\"terrainTriangles\":122670,\"render\":[1920,1080],\"viewport\":[1920,1080],\"gpu\":{\"vendor\":\"Google Inc. (NVIDIA)\",\"renderer\":\"ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D19) Direct3D11 vs_5_0 ps_5_0, D3D11)\",\"version\":\"WebGL 2.0 (OpenGL ES 3.0 Chromium)\"},\"userAgent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/161.0.0.0 Safari/537.36\"}",
+      "frames": 1201,
+      "elapsedMs": 20016,
+      "fps": 60,
+      "medianMs": 16.7,
+      "p95Ms": 16.8,
+      "over33ms": 0,
+      "over50ms": 0,
+      "minOneSecond": 59,
+      "worstMs": 21.4,
+      "over20ms": 1,
+      "sampleNs": null,
+      "targetFps": 60,
+      "display": {
+        "modes": [],
+        "current": null
+      },
+      "swings": 0,
+      "casts": 0,
+      "hitsTaken": 0,
+      "hitsDealt": 0,
+      "character": "frog",
+      "area": "camp",
+      "quality": "high",
+      "weights": 4,
+      "importedInfluences": 4,
+      "joints": 39,
+      "bodyVertices": 5572,
+      "terrainTriangles": 122670,
+      "render": [
+        1920,
+        1080
+      ],
+      "viewport": [
+        1920,
+        1080
+      ],
+      "gpu": {
+        "vendor": "Google Inc. (NVIDIA)",
+        "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D19) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+      },
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/161.0.0.0 Safari/537.36",
+      "screenshot": "01-camp-frog.jpg"
+    },
+    {
+      "repeat": 1,
+      "requested": {
+        "trial": "frames",
+        "area": "forest",
+        "character": "frog",
+        "seconds": 20,
+        "quality": "high",
+        "fps": 60
+      },
+      "status": "passed",
+      "combatHitsVerified": true,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "failures": [],
+      "loadMs": 1398.699999999255,
+      "loadObservedMs": 1470.4,
+      "frameReport": "{\"frames\":1201,\"elapsedMs\":20016,\"fps\":60,\"medianMs\":16.7,\"p95Ms\":16.8,\"over33ms\":0,\"over50ms\":0,\"minOneSecond\":59,\"worstMs\":19.9,\"over20ms\":0,\"sampleNs\":null,\"targetFps\":60,\"display\":{\"modes\":[],\"current\":null},\"swings\":28,\"casts\":3,\"hitsTaken\":9,\"hitsDealt\":18,\"character\":\"frog\",\"area\":\"forest\",\"quality\":\"high\",\"weights\":4,\"importedInfluences\":4,\"joints\":39,\"bodyVertices\":5572,\"terrainTriangles\":122670,\"render\":[1920,1080],\"viewport\":[1920,1080],\"gpu\":{\"vendor\":\"Google Inc. (NVIDIA)\",\"renderer\":\"ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D19) Direct3D11 vs_5_0 ps_5_0, D3D11)\",\"version\":\"WebGL 2.0 (OpenGL ES 3.0 Chromium)\"},\"userAgent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/161.0.0.0 Safari/537.36\"}",
+      "frames": 1201,
+      "elapsedMs": 20016,
+      "fps": 60,
+      "medianMs": 16.7,
+      "p95Ms": 16.8,
+      "over33ms": 0,
+      "over50ms": 0,
+      "minOneSecond": 59,
+      "worstMs": 19.9,
+      "over20ms": 0,
+      "sampleNs": null,
+      "targetFps": 60,
+      "display": {
+        "modes": [],
+        "current": null
+      },
+      "swings": 28,
+      "casts": 3,
+      "hitsTaken": 9,
+      "hitsDealt": 18,
+      "character": "frog",
+      "area": "forest",
+      "quality": "high",
+      "weights": 4,
+      "importedInfluences": 4,
+      "joints": 39,
+      "bodyVertices": 5572,
+      "terrainTriangles": 122670,
+      "render": [
+        1920,
+        1080
+      ],
+      "viewport": [
+        1920,
+        1080
+      ],
+      "gpu": {
+        "vendor": "Google Inc. (NVIDIA)",
+        "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D19) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+      },
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/161.0.0.0 Safari/537.36",
+      "screenshot": "01-forest-frog.jpg"
+    },
+    {
+      "repeat": 1,
+      "requested": {
+        "trial": "frames",
+        "area": "boss",
+        "character": "frog",
+        "seconds": 20,
+        "quality": "high",
+        "fps": 60
+      },
+      "status": "passed",
+      "combatHitsVerified": true,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "failures": [],
+      "loadMs": 1407.199999999255,
+      "loadObservedMs": 1475.48,
+      "frameReport": "{\"frames\":1201,\"elapsedMs\":20016,\"fps\":60,\"medianMs\":16.7,\"p95Ms\":16.8,\"over33ms\":0,\"over50ms\":0,\"minOneSecond\":59,\"worstMs\":17.4,\"over20ms\":0,\"sampleNs\":null,\"targetFps\":60,\"display\":{\"modes\":[],\"current\":null},\"swings\":28,\"casts\":3,\"hitsTaken\":7,\"hitsDealt\":17,\"character\":\"frog\",\"area\":\"boss\",\"quality\":\"high\",\"weights\":4,\"importedInfluences\":4,\"joints\":39,\"bodyVertices\":5572,\"terrainTriangles\":122670,\"render\":[1920,1080],\"viewport\":[1920,1080],\"gpu\":{\"vendor\":\"Google Inc. (NVIDIA)\",\"renderer\":\"ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D19) Direct3D11 vs_5_0 ps_5_0, D3D11)\",\"version\":\"WebGL 2.0 (OpenGL ES 3.0 Chromium)\"},\"userAgent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/161.0.0.0 Safari/537.36\"}",
+      "frames": 1201,
+      "elapsedMs": 20016,
+      "fps": 60,
+      "medianMs": 16.7,
+      "p95Ms": 16.8,
+      "over33ms": 0,
+      "over50ms": 0,
+      "minOneSecond": 59,
+      "worstMs": 17.4,
+      "over20ms": 0,
+      "sampleNs": null,
+      "targetFps": 60,
+      "display": {
+        "modes": [],
+        "current": null
+      },
+      "swings": 28,
+      "casts": 3,
+      "hitsTaken": 7,
+      "hitsDealt": 17,
+      "character": "frog",
+      "area": "boss",
+      "quality": "high",
+      "weights": 4,
+      "importedInfluences": 4,
+      "joints": 39,
+      "bodyVertices": 5572,
+      "terrainTriangles": 122670,
+      "render": [
+        1920,
+        1080
+      ],
+      "viewport": [
+        1920,
+        1080
+      ],
+      "gpu": {
+        "vendor": "Google Inc. (NVIDIA)",
+        "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D19) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+      },
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/161.0.0.0 Safari/537.36",
+      "screenshot": "01-boss-frog.jpg"
+    },
+    {
+      "repeat": 2,
+      "requested": {
+        "trial": "frames",
+        "area": "camp",
+        "character": "frog",
+        "seconds": 20,
+        "quality": "high",
+        "fps": 60
+      },
+      "status": "passed",
+      "combatHitsVerified": null,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "failures": [],
+      "loadMs": 1398.800000000745,
+      "loadObservedMs": 1476.83,
+      "frameReport": "{\"frames\":1201,\"elapsedMs\":20016,\"fps\":60,\"medianMs\":16.7,\"p95Ms\":16.8,\"over33ms\":0,\"over50ms\":0,\"minOneSecond\":59,\"worstMs\":23.4,\"over20ms\":1,\"sampleNs\":null,\"targetFps\":60,\"display\":{\"modes\":[],\"current\":null},\"swings\":0,\"casts\":0,\"hitsTaken\":0,\"hitsDealt\":0,\"character\":\"frog\",\"area\":\"camp\",\"quality\":\"high\",\"weights\":4,\"importedInfluences\":4,\"joints\":39,\"bodyVertices\":5572,\"terrainTriangles\":122670,\"render\":[1920,1080],\"viewport\":[1920,1080],\"gpu\":{\"vendor\":\"Google Inc. (NVIDIA)\",\"renderer\":\"ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D19) Direct3D11 vs_5_0 ps_5_0, D3D11)\",\"version\":\"WebGL 2.0 (OpenGL ES 3.0 Chromium)\"},\"userAgent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/161.0.0.0 Safari/537.36\"}",
+      "frames": 1201,
+      "elapsedMs": 20016,
+      "fps": 60,
+      "medianMs": 16.7,
+      "p95Ms": 16.8,
+      "over33ms": 0,
+      "over50ms": 0,
+      "minOneSecond": 59,
+      "worstMs": 23.4,
+      "over20ms": 1,
+      "sampleNs": null,
+      "targetFps": 60,
+      "display": {
+        "modes": [],
+        "current": null
+      },
+      "swings": 0,
+      "casts": 0,
+      "hitsTaken": 0,
+      "hitsDealt": 0,
+      "character": "frog",
+      "area": "camp",
+      "quality": "high",
+      "weights": 4,
+      "importedInfluences": 4,
+      "joints": 39,
+      "bodyVertices": 5572,
+      "terrainTriangles": 122670,
+      "render": [
+        1920,
+        1080
+      ],
+      "viewport": [
+        1920,
+        1080
+      ],
+      "gpu": {
+        "vendor": "Google Inc. (NVIDIA)",
+        "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D19) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+      },
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/161.0.0.0 Safari/537.36",
+      "screenshot": "02-camp-frog.jpg"
+    },
+    {
+      "repeat": 2,
+      "requested": {
+        "trial": "frames",
+        "area": "forest",
+        "character": "frog",
+        "seconds": 20,
+        "quality": "high",
+        "fps": 60
+      },
+      "status": "passed",
+      "combatHitsVerified": true,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "failures": [],
+      "loadMs": 1389.1000000014901,
+      "loadObservedMs": 1461.04,
+      "frameReport": "{\"frames\":1195,\"elapsedMs\":20003,\"fps\":59.74,\"medianMs\":16.7,\"p95Ms\":16.8,\"over33ms\":1,\"over50ms\":1,\"minOneSecond\":53,\"worstMs\":118.8,\"over20ms\":6,\"sampleNs\":null,\"targetFps\":60,\"display\":{\"modes\":[],\"current\":null},\"swings\":28,\"casts\":3,\"hitsTaken\":9,\"hitsDealt\":18,\"character\":\"frog\",\"area\":\"forest\",\"quality\":\"high\",\"weights\":4,\"importedInfluences\":4,\"joints\":39,\"bodyVertices\":5572,\"terrainTriangles\":122670,\"render\":[1920,1080],\"viewport\":[1920,1080],\"gpu\":{\"vendor\":\"Google Inc. (NVIDIA)\",\"renderer\":\"ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D19) Direct3D11 vs_5_0 ps_5_0, D3D11)\",\"version\":\"WebGL 2.0 (OpenGL ES 3.0 Chromium)\"},\"userAgent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/161.0.0.0 Safari/537.36\"}",
+      "frames": 1195,
+      "elapsedMs": 20003,
+      "fps": 59.74,
+      "medianMs": 16.7,
+      "p95Ms": 16.8,
+      "over33ms": 1,
+      "over50ms": 1,
+      "minOneSecond": 53,
+      "worstMs": 118.8,
+      "over20ms": 6,
+      "sampleNs": null,
+      "targetFps": 60,
+      "display": {
+        "modes": [],
+        "current": null
+      },
+      "swings": 28,
+      "casts": 3,
+      "hitsTaken": 9,
+      "hitsDealt": 18,
+      "character": "frog",
+      "area": "forest",
+      "quality": "high",
+      "weights": 4,
+      "importedInfluences": 4,
+      "joints": 39,
+      "bodyVertices": 5572,
+      "terrainTriangles": 122670,
+      "render": [
+        1920,
+        1080
+      ],
+      "viewport": [
+        1920,
+        1080
+      ],
+      "gpu": {
+        "vendor": "Google Inc. (NVIDIA)",
+        "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D19) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+      },
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/161.0.0.0 Safari/537.36",
+      "screenshot": "02-forest-frog.jpg"
+    },
+    {
+      "repeat": 2,
+      "requested": {
+        "trial": "frames",
+        "area": "boss",
+        "character": "frog",
+        "seconds": 20,
+        "quality": "high",
+        "fps": 60
+      },
+      "status": "passed",
+      "combatHitsVerified": true,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "failures": [],
+      "loadMs": 1401.1000000014901,
+      "loadObservedMs": 1466.77,
+      "frameReport": "{\"frames\":1201,\"elapsedMs\":20016,\"fps\":60,\"medianMs\":16.7,\"p95Ms\":16.8,\"over33ms\":0,\"over50ms\":0,\"minOneSecond\":59,\"worstMs\":19.7,\"over20ms\":0,\"sampleNs\":null,\"targetFps\":60,\"display\":{\"modes\":[],\"current\":null},\"swings\":28,\"casts\":3,\"hitsTaken\":7,\"hitsDealt\":17,\"character\":\"frog\",\"area\":\"boss\",\"quality\":\"high\",\"weights\":4,\"importedInfluences\":4,\"joints\":39,\"bodyVertices\":5572,\"terrainTriangles\":122670,\"render\":[1920,1080],\"viewport\":[1920,1080],\"gpu\":{\"vendor\":\"Google Inc. (NVIDIA)\",\"renderer\":\"ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D19) Direct3D11 vs_5_0 ps_5_0, D3D11)\",\"version\":\"WebGL 2.0 (OpenGL ES 3.0 Chromium)\"},\"userAgent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/161.0.0.0 Safari/537.36\"}",
+      "frames": 1201,
+      "elapsedMs": 20016,
+      "fps": 60,
+      "medianMs": 16.7,
+      "p95Ms": 16.8,
+      "over33ms": 0,
+      "over50ms": 0,
+      "minOneSecond": 59,
+      "worstMs": 19.7,
+      "over20ms": 0,
+      "sampleNs": null,
+      "targetFps": 60,
+      "display": {
+        "modes": [],
+        "current": null
+      },
+      "swings": 28,
+      "casts": 3,
+      "hitsTaken": 7,
+      "hitsDealt": 17,
+      "character": "frog",
+      "area": "boss",
+      "quality": "high",
+      "weights": 4,
+      "importedInfluences": 4,
+      "joints": 39,
+      "bodyVertices": 5572,
+      "terrainTriangles": 122670,
+      "render": [
+        1920,
+        1080
+      ],
+      "viewport": [
+        1920,
+        1080
+      ],
+      "gpu": {
+        "vendor": "Google Inc. (NVIDIA)",
+        "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D19) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+      },
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/161.0.0.0 Safari/537.36",
+      "screenshot": "02-boss-frog.jpg"
+    }
+  ],
+  "consoleErrors": [],
+  "runErrors": [],
+  "status": "passed",
+  "requested": {
+    "areas": [
+      "camp",
+      "forest",
+      "boss"
+    ],
+    "characters": [
+      "frog"
+    ],
+    "quality": "high",
+    "fps": 60,
+    "seconds": 20,
+    "repeats": 2
+  }
+}

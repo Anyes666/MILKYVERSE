@@ -1,0 +1,397 @@
+{
+  "browser": "133.0.6943.137",
+  "mode": "android-chrome-cdp",
+  "createdUtc": "2026-12-13T13:41:50.671501+00:00",
+  "gameUrl": "http://127.0.0.1:8765/game/",
+  "samples": [
+    {
+      "repeat": 1,
+      "requested": {
+        "trial": "frames",
+        "area": "camp",
+        "character": "frog",
+        "seconds": 20,
+        "quality": "low",
+        "fps": 30
+      },
+      "status": "passed",
+      "combatHitsVerified": null,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "failures": [],
+      "loadMs": 5404.200000001118,
+      "loadObservedMs": 5813.77,
+      "frameReport": "{\"frames\":600,\"elapsedMs\":20001,\"fps\":30,\"medianMs\":33.2,\"p95Ms\":49.7,\"over33ms\":270,\"over50ms\":15,\"minOneSecond\":29,\"worstMs\":59.6,\"over20ms\":541,\"sampleNs\":null,\"targetFps\":30,\"display\":{\"modes\":[],\"current\":null},\"swings\":0,\"casts\":0,\"hitsTaken\":0,\"hitsDealt\":0,\"character\":\"frog\",\"area\":\"camp\",\"quality\":\"low\",\"weights\":4,\"importedInfluences\":4,\"joints\":39,\"bodyVertices\":5572,\"terrainTriangles\":89262,\"render\":[641,228],\"viewport\":[866,308],\"gpu\":{\"vendor\":\"Google (NVIDIA Corporation)\",\"renderer\":\"Android Emulator OpenGL ES Translator (NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2)\",\"version\":\"WebGL 2.0 (OpenGL ES 3.0 Chromium)\"},\"userAgent\":\"Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Mobile Safari/537.36\"}",
+      "frames": 600,
+      "elapsedMs": 20001,
+      "fps": 30,
+      "medianMs": 33.2,
+      "p95Ms": 49.7,
+      "over33ms": 270,
+      "over50ms": 15,
+      "minOneSecond": 29,
+      "worstMs": 59.6,
+      "over20ms": 541,
+      "sampleNs": null,
+      "targetFps": 30,
+      "display": {
+        "modes": [],
+        "current": null
+      },
+      "swings": 0,
+      "casts": 0,
+      "hitsTaken": 0,
+      "hitsDealt": 0,
+      "character": "frog",
+      "area": "camp",
+      "quality": "low",
+      "weights": 4,
+      "importedInfluences": 4,
+      "joints": 39,
+      "bodyVertices": 5572,
+      "terrainTriangles": 89262,
+      "render": [
+        641,
+        228
+      ],
+      "viewport": [
+        866,
+        308
+      ],
+      "gpu": {
+        "vendor": "Google (NVIDIA Corporation)",
+        "renderer": "Android Emulator OpenGL ES Translator (NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2)",
+        "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+      },
+      "userAgent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Mobile Safari/537.36",
+      "screenshot": "01-camp-frog.jpg"
+    },
+    {
+      "repeat": 1,
+      "requested": {
+        "trial": "frames",
+        "area": "forest",
+        "character": "frog",
+        "seconds": 20,
+        "quality": "low",
+        "fps": 30
+      },
+      "status": "passed",
+      "combatHitsVerified": true,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "failures": [],
+      "loadMs": 4977.0999999996275,
+      "loadObservedMs": 5317.07,
+      "frameReport": "{\"frames\":601,\"elapsedMs\":20031,\"fps\":30,\"medianMs\":33.4,\"p95Ms\":47.3,\"over33ms\":297,\"over50ms\":18,\"minOneSecond\":28,\"worstMs\":68.4,\"over20ms\":570,\"sampleNs\":null,\"targetFps\":30,\"display\":{\"modes\":[],\"current\":null},\"swings\":28,\"casts\":3,\"hitsTaken\":9,\"hitsDealt\":18,\"character\":\"frog\",\"area\":\"forest\",\"quality\":\"low\",\"weights\":4,\"importedInfluences\":4,\"joints\":39,\"bodyVertices\":5572,\"terrainTriangles\":90990,\"render\":[641,228],\"viewport\":[866,308],\"gpu\":{\"vendor\":\"Google (NVIDIA Corporation)\",\"renderer\":\"Android Emulator OpenGL ES Translator (NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2)\",\"version\":\"WebGL 2.0 (OpenGL ES 3.0 Chromium)\"},\"userAgent\":\"Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Mobile Safari/537.36\"}",
+      "frames": 601,
+      "elapsedMs": 20031,
+      "fps": 30,
+      "medianMs": 33.4,
+      "p95Ms": 47.3,
+      "over33ms": 297,
+      "over50ms": 18,
+      "minOneSecond": 28,
+      "worstMs": 68.4,
+      "over20ms": 570,
+      "sampleNs": null,
+      "targetFps": 30,
+      "display": {
+        "modes": [],
+        "current": null
+      },
+      "swings": 28,
+      "casts": 3,
+      "hitsTaken": 9,
+      "hitsDealt": 18,
+      "character": "frog",
+      "area": "forest",
+      "quality": "low",
+      "weights": 4,
+      "importedInfluences": 4,
+      "joints": 39,
+      "bodyVertices": 5572,
+      "terrainTriangles": 90990,
+      "render": [
+        641,
+        228
+      ],
+      "viewport": [
+        866,
+        308
+      ],
+      "gpu": {
+        "vendor": "Google (NVIDIA Corporation)",
+        "renderer": "Android Emulator OpenGL ES Translator (NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2)",
+        "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+      },
+      "userAgent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Mobile Safari/537.36",
+      "screenshot": "01-forest-frog.jpg"
+    },
+    {
+      "repeat": 1,
+      "requested": {
+        "trial": "frames",
+        "area": "boss",
+        "character": "frog",
+        "seconds": 20,
+        "quality": "low",
+        "fps": 30
+      },
+      "status": "passed",
+      "combatHitsVerified": true,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "failures": [],
+      "loadMs": 4799.699999999255,
+      "loadObservedMs": 5092.14,
+      "frameReport": "{\"frames\":599,\"elapsedMs\":20014,\"fps\":29.93,\"medianMs\":33.3,\"p95Ms\":51.1,\"over33ms\":291,\"over50ms\":39,\"minOneSecond\":28,\"worstMs\":67.2,\"over20ms\":533,\"sampleNs\":null,\"targetFps\":30,\"display\":{\"modes\":[],\"current\":null},\"swings\":28,\"casts\":3,\"hitsTaken\":7,\"hitsDealt\":17,\"character\":\"frog\",\"area\":\"boss\",\"quality\":\"low\",\"weights\":4,\"importedInfluences\":4,\"joints\":39,\"bodyVertices\":5572,\"terrainTriangles\":89598,\"render\":[641,228],\"viewport\":[866,308],\"gpu\":{\"vendor\":\"Google (NVIDIA Corporation)\",\"renderer\":\"Android Emulator OpenGL ES Translator (NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2)\",\"version\":\"WebGL 2.0 (OpenGL ES 3.0 Chromium)\"},\"userAgent\":\"Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Mobile Safari/537.36\"}",
+      "frames": 599,
+      "elapsedMs": 20014,
+      "fps": 29.93,
+      "medianMs": 33.3,
+      "p95Ms": 51.1,
+      "over33ms": 291,
+      "over50ms": 39,
+      "minOneSecond": 28,
+      "worstMs": 67.2,
+      "over20ms": 533,
+      "sampleNs": null,
+      "targetFps": 30,
+      "display": {
+        "modes": [],
+        "current": null
+      },
+      "swings": 28,
+      "casts": 3,
+      "hitsTaken": 7,
+      "hitsDealt": 17,
+      "character": "frog",
+      "area": "boss",
+      "quality": "low",
+      "weights": 4,
+      "importedInfluences": 4,
+      "joints": 39,
+      "bodyVertices": 5572,
+      "terrainTriangles": 89598,
+      "render": [
+        641,
+        228
+      ],
+      "viewport": [
+        866,
+        308
+      ],
+      "gpu": {
+        "vendor": "Google (NVIDIA Corporation)",
+        "renderer": "Android Emulator OpenGL ES Translator (NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2)",
+        "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+      },
+      "userAgent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Mobile Safari/537.36",
+      "screenshot": "01-boss-frog.jpg"
+    },
+    {
+      "repeat": 2,
+      "requested": {
+        "trial": "frames",
+        "area": "camp",
+        "character": "frog",
+        "seconds": 20,
+        "quality": "low",
+        "fps": 30
+      },
+      "status": "passed",
+      "combatHitsVerified": null,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "failures": [],
+      "loadMs": 5197,
+      "loadObservedMs": 5492.55,
+      "frameReport": "{\"frames\":588,\"elapsedMs\":20002,\"fps\":29.4,\"medianMs\":33.3,\"p95Ms\":49.5,\"over33ms\":286,\"over50ms\":27,\"minOneSecond\":21,\"worstMs\":174,\"over20ms\":546,\"sampleNs\":null,\"targetFps\":30,\"display\":{\"modes\":[],\"current\":null},\"swings\":0,\"casts\":0,\"hitsTaken\":0,\"hitsDealt\":0,\"character\":\"frog\",\"area\":\"camp\",\"quality\":\"low\",\"weights\":4,\"importedInfluences\":4,\"joints\":39,\"bodyVertices\":5572,\"terrainTriangles\":89262,\"render\":[641,228],\"viewport\":[866,308],\"gpu\":{\"vendor\":\"Google (NVIDIA Corporation)\",\"renderer\":\"Android Emulator OpenGL ES Translator (NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2)\",\"version\":\"WebGL 2.0 (OpenGL ES 3.0 Chromium)\"},\"userAgent\":\"Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Mobile Safari/537.36\"}",
+      "frames": 588,
+      "elapsedMs": 20002,
+      "fps": 29.4,
+      "medianMs": 33.3,
+      "p95Ms": 49.5,
+      "over33ms": 286,
+      "over50ms": 27,
+      "minOneSecond": 21,
+      "worstMs": 174,
+      "over20ms": 546,
+      "sampleNs": null,
+      "targetFps": 30,
+      "display": {
+        "modes": [],
+        "current": null
+      },
+      "swings": 0,
+      "casts": 0,
+      "hitsTaken": 0,
+      "hitsDealt": 0,
+      "character": "frog",
+      "area": "camp",
+      "quality": "low",
+      "weights": 4,
+      "importedInfluences": 4,
+      "joints": 39,
+      "bodyVertices": 5572,
+      "terrainTriangles": 89262,
+      "render": [
+        641,
+        228
+      ],
+      "viewport": [
+        866,
+        308
+      ],
+      "gpu": {
+        "vendor": "Google (NVIDIA Corporation)",
+        "renderer": "Android Emulator OpenGL ES Translator (NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2)",
+        "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+      },
+      "userAgent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Mobile Safari/537.36",
+      "screenshot": "02-camp-frog.jpg"
+    },
+    {
+      "repeat": 2,
+      "requested": {
+        "trial": "frames",
+        "area": "forest",
+        "character": "frog",
+        "seconds": 20,
+        "quality": "low",
+        "fps": 30
+      },
+      "status": "passed",
+      "combatHitsVerified": true,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "failures": [],
+      "loadMs": 5178.200000001118,
+      "loadObservedMs": 5466.54,
+      "frameReport": "{\"frames\":598,\"elapsedMs\":20010,\"fps\":29.88,\"medianMs\":33.1,\"p95Ms\":51.8,\"over33ms\":284,\"over50ms\":49,\"minOneSecond\":27,\"worstMs\":71.6,\"over20ms\":526,\"sampleNs\":null,\"targetFps\":30,\"display\":{\"modes\":[],\"current\":null},\"swings\":28,\"casts\":3,\"hitsTaken\":9,\"hitsDealt\":18,\"character\":\"frog\",\"area\":\"forest\",\"quality\":\"low\",\"weights\":4,\"importedInfluences\":4,\"joints\":39,\"bodyVertices\":5572,\"terrainTriangles\":90990,\"render\":[641,228],\"viewport\":[866,308],\"gpu\":{\"vendor\":\"Google (NVIDIA Corporation)\",\"renderer\":\"Android Emulator OpenGL ES Translator (NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2)\",\"version\":\"WebGL 2.0 (OpenGL ES 3.0 Chromium)\"},\"userAgent\":\"Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Mobile Safari/537.36\"}",
+      "frames": 598,
+      "elapsedMs": 20010,
+      "fps": 29.88,
+      "medianMs": 33.1,
+      "p95Ms": 51.8,
+      "over33ms": 284,
+      "over50ms": 49,
+      "minOneSecond": 27,
+      "worstMs": 71.6,
+      "over20ms": 526,
+      "sampleNs": null,
+      "targetFps": 30,
+      "display": {
+        "modes": [],
+        "current": null
+      },
+      "swings": 28,
+      "casts": 3,
+      "hitsTaken": 9,
+      "hitsDealt": 18,
+      "character": "frog",
+      "area": "forest",
+      "quality": "low",
+      "weights": 4,
+      "importedInfluences": 4,
+      "joints": 39,
+      "bodyVertices": 5572,
+      "terrainTriangles": 90990,
+      "render": [
+        641,
+        228
+      ],
+      "viewport": [
+        866,
+        308
+      ],
+      "gpu": {
+        "vendor": "Google (NVIDIA Corporation)",
+        "renderer": "Android Emulator OpenGL ES Translator (NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2)",
+        "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+      },
+      "userAgent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Mobile Safari/537.36",
+      "screenshot": "02-forest-frog.jpg"
+    },
+    {
+      "repeat": 2,
+      "requested": {
+        "trial": "frames",
+        "area": "boss",
+        "character": "frog",
+        "seconds": 20,
+        "quality": "low",
+        "fps": 30
+      },
+      "status": "passed",
+      "combatHitsVerified": true,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "failures": [],
+      "loadMs": 4870.799999998882,
+      "loadObservedMs": 5115.57,
+      "frameReport": "{\"frames\":588,\"elapsedMs\":20001,\"fps\":29.4,\"medianMs\":33.2,\"p95Ms\":52,\"over33ms\":284,\"over50ms\":41,\"minOneSecond\":22,\"worstMs\":113.5,\"over20ms\":523,\"sampleNs\":null,\"targetFps\":30,\"display\":{\"modes\":[],\"current\":null},\"swings\":28,\"casts\":3,\"hitsTaken\":7,\"hitsDealt\":17,\"character\":\"frog\",\"area\":\"boss\",\"quality\":\"low\",\"weights\":4,\"importedInfluences\":4,\"joints\":39,\"bodyVertices\":5572,\"terrainTriangles\":89598,\"render\":[641,228],\"viewport\":[866,308],\"gpu\":{\"vendor\":\"Google (NVIDIA Corporation)\",\"renderer\":\"Android Emulator OpenGL ES Translator (NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2)\",\"version\":\"WebGL 2.0 (OpenGL ES 3.0 Chromium)\"},\"userAgent\":\"Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Mobile Safari/537.36\"}",
+      "frames": 588,
+      "elapsedMs": 20001,
+      "fps": 29.4,
+      "medianMs": 33.2,
+      "p95Ms": 52,
+      "over33ms": 284,
+      "over50ms": 41,
+      "minOneSecond": 22,
+      "worstMs": 113.5,
+      "over20ms": 523,
+      "sampleNs": null,
+      "targetFps": 30,
+      "display": {
+        "modes": [],
+        "current": null
+      },
+      "swings": 28,
+      "casts": 3,
+      "hitsTaken": 7,
+      "hitsDealt": 17,
+      "character": "frog",
+      "area": "boss",
+      "quality": "low",
+      "weights": 4,
+      "importedInfluences": 4,
+      "joints": 39,
+      "bodyVertices": 5572,
+      "terrainTriangles": 89598,
+      "render": [
+        641,
+        228
+      ],
+      "viewport": [
+        866,
+        308
+      ],
+      "gpu": {
+        "vendor": "Google (NVIDIA Corporation)",
+        "renderer": "Android Emulator OpenGL ES Translator (NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2)",
+        "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+      },
+      "userAgent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Mobile Safari/537.36",
+      "screenshot": "02-boss-frog.jpg"
+    }
+  ],
+  "consoleErrors": [],
+  "runErrors": [],
+  "status": "passed",
+  "requested": {
+    "areas": [
+      "camp",
+      "forest",
+      "boss"
+    ],
+    "characters": [
+      "frog"
+    ],
+    "quality": "low",
+    "fps": 30,
+    "seconds": 20,
+    "repeats": 2
+  }
+}

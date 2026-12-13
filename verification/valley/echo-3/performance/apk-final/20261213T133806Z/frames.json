@@ -1,0 +1,318 @@
+{
+  "createdUtc": "2026-12-13T13:38:06.725504+00:00",
+  "apkSha256": "25cc4361a036387bccd4fff82d00ce2932887e4a63f4ce0aee34e38f9112e770",
+  "avd": "EchoValleyQA",
+  "airplane": true,
+  "android": "16",
+  "repeats": 2,
+  "fps": 30,
+  "samples": [
+    {
+      "repeat": 1,
+      "frames": 601,
+      "elapsedMs": 20027,
+      "fps": 30.01,
+      "medianMs": 33.3,
+      "p95Ms": 35,
+      "over33ms": 289,
+      "over50ms": 0,
+      "minOneSecond": 29,
+      "worstMs": 42.1,
+      "over20ms": 601,
+      "sampleNs": [
+        11306427210000,
+        11326454610000
+      ],
+      "targetFps": 30,
+      "display": {
+        "modes": [
+          60
+        ],
+        "current": 60,
+        "version": "3.0"
+      },
+      "swings": 0,
+      "casts": 0,
+      "hitsTaken": 0,
+      "hitsDealt": 0,
+      "character": "frog",
+      "area": "camp",
+      "quality": "high",
+      "weights": 4,
+      "importedInfluences": 4,
+      "joints": 39,
+      "bodyVertices": 5572,
+      "terrainTriangles": 122670,
+      "render": [
+        1372,
+        618
+      ],
+      "viewport": [
+        915,
+        412
+      ],
+      "gpu": {
+        "vendor": "Google (NVIDIA Corporation)",
+        "renderer": "Android Emulator OpenGL ES Translator (NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2)",
+        "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+      },
+      "userAgent": "Mozilla/5.0 (Linux; Android 16; sdk_gphone64_x86_64 Build/BE2A.250530.026.F3; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/133.0.6943.137 Mobile Safari/537.36"
+    },
+    {
+      "repeat": 1,
+      "frames": 599,
+      "elapsedMs": 20001,
+      "fps": 29.95,
+      "medianMs": 33.4,
+      "p95Ms": 36.5,
+      "over33ms": 309,
+      "over50ms": 0,
+      "minOneSecond": 29,
+      "worstMs": 45.6,
+      "over20ms": 599,
+      "sampleNs": [
+        11338887600500,
+        11358888500500
+      ],
+      "targetFps": 30,
+      "display": {
+        "modes": [
+          60
+        ],
+        "current": 60,
+        "version": "3.0"
+      },
+      "swings": 29,
+      "casts": 3,
+      "hitsTaken": 9,
+      "hitsDealt": 19,
+      "character": "frog",
+      "area": "forest",
+      "quality": "high",
+      "weights": 4,
+      "importedInfluences": 4,
+      "joints": 39,
+      "bodyVertices": 5572,
+      "terrainTriangles": 122670,
+      "render": [
+        1372,
+        618
+      ],
+      "viewport": [
+        915,
+        412
+      ],
+      "gpu": {
+        "vendor": "Google (NVIDIA Corporation)",
+        "renderer": "Android Emulator OpenGL ES Translator (NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2)",
+        "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+      },
+      "userAgent": "Mozilla/5.0 (Linux; Android 16; sdk_gphone64_x86_64 Build/BE2A.250530.026.F3; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/133.0.6943.137 Mobile Safari/537.36"
+    },
+    {
+      "repeat": 1,
+      "frames": 601,
+      "elapsedMs": 20032,
+      "fps": 30,
+      "medianMs": 33.4,
+      "p95Ms": 35.4,
+      "over33ms": 295,
+      "over50ms": 0,
+      "minOneSecond": 29,
+      "worstMs": 42,
+      "over20ms": 601,
+      "sampleNs": [
+        11369623114100,
+        11389655414100
+      ],
+      "targetFps": 30,
+      "display": {
+        "modes": [
+          60
+        ],
+        "current": 60,
+        "version": "3.0"
+      },
+      "swings": 28,
+      "casts": 3,
+      "hitsTaken": 7,
+      "hitsDealt": 17,
+      "character": "frog",
+      "area": "boss",
+      "quality": "high",
+      "weights": 4,
+      "importedInfluences": 4,
+      "joints": 39,
+      "bodyVertices": 5572,
+      "terrainTriangles": 122670,
+      "render": [
+        1372,
+        618
+      ],
+      "viewport": [
+        915,
+        412
+      ],
+      "gpu": {
+        "vendor": "Google (NVIDIA Corporation)",
+        "renderer": "Android Emulator OpenGL ES Translator (NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2)",
+        "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+      },
+      "userAgent": "Mozilla/5.0 (Linux; Android 16; sdk_gphone64_x86_64 Build/BE2A.250530.026.F3; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/133.0.6943.137 Mobile Safari/537.36"
+    },
+    {
+      "repeat": 2,
+      "frames": 600,
+      "elapsedMs": 20015,
+      "fps": 29.98,
+      "medianMs": 33.3,
+      "p95Ms": 35.6,
+      "over33ms": 279,
+      "over50ms": 0,
+      "minOneSecond": 29,
+      "worstMs": 47.3,
+      "over20ms": 600,
+      "sampleNs": [
+        11400588758900,
+        11420603758900
+      ],
+      "targetFps": 30,
+      "display": {
+        "modes": [
+          60
+        ],
+        "current": 60,
+        "version": "3.0"
+      },
+      "swings": 0,
+      "casts": 0,
+      "hitsTaken": 0,
+      "hitsDealt": 0,
+      "character": "frog",
+      "area": "camp",
+      "quality": "high",
+      "weights": 4,
+      "importedInfluences": 4,
+      "joints": 39,
+      "bodyVertices": 5572,
+      "terrainTriangles": 122670,
+      "render": [
+        1372,
+        618
+      ],
+      "viewport": [
+        915,
+        412
+      ],
+      "gpu": {
+        "vendor": "Google (NVIDIA Corporation)",
+        "renderer": "Android Emulator OpenGL ES Translator (NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2)",
+        "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+      },
+      "userAgent": "Mozilla/5.0 (Linux; Android 16; sdk_gphone64_x86_64 Build/BE2A.250530.026.F3; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/133.0.6943.137 Mobile Safari/537.36"
+    },
+    {
+      "repeat": 2,
+      "frames": 600,
+      "elapsedMs": 20034,
+      "fps": 29.95,
+      "medianMs": 33.4,
+      "p95Ms": 35.4,
+      "over33ms": 299,
+      "over50ms": 0,
+      "minOneSecond": 29,
+      "worstMs": 40.1,
+      "over20ms": 600,
+      "sampleNs": [
+        11432988338100,
+        11453022038100
+      ],
+      "targetFps": 30,
+      "display": {
+        "modes": [
+          60
+        ],
+        "current": 60,
+        "version": "3.0"
+      },
+      "swings": 28,
+      "casts": 3,
+      "hitsTaken": 9,
+      "hitsDealt": 18,
+      "character": "frog",
+      "area": "forest",
+      "quality": "high",
+      "weights": 4,
+      "importedInfluences": 4,
+      "joints": 39,
+      "bodyVertices": 5572,
+      "terrainTriangles": 122670,
+      "render": [
+        1372,
+        618
+      ],
+      "viewport": [
+        915,
+        412
+      ],
+      "gpu": {
+        "vendor": "Google (NVIDIA Corporation)",
+        "renderer": "Android Emulator OpenGL ES Translator (NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2)",
+        "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+      },
+      "userAgent": "Mozilla/5.0 (Linux; Android 16; sdk_gphone64_x86_64 Build/BE2A.250530.026.F3; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/133.0.6943.137 Mobile Safari/537.36"
+    },
+    {
+      "repeat": 2,
+      "frames": 600,
+      "elapsedMs": 20015,
+      "fps": 29.98,
+      "medianMs": 33.4,
+      "p95Ms": 35.2,
+      "over33ms": 296,
+      "over50ms": 0,
+      "minOneSecond": 29,
+      "worstMs": 41.6,
+      "over20ms": 600,
+      "sampleNs": [
+        11464656154100,
+        11484670954100
+      ],
+      "targetFps": 30,
+      "display": {
+        "modes": [
+          60
+        ],
+        "current": 60,
+        "version": "3.0"
+      },
+      "swings": 28,
+      "casts": 3,
+      "hitsTaken": 7,
+      "hitsDealt": 17,
+      "character": "frog",
+      "area": "boss",
+      "quality": "high",
+      "weights": 4,
+      "importedInfluences": 4,
+      "joints": 39,
+      "bodyVertices": 5572,
+      "terrainTriangles": 122670,
+      "render": [
+        1372,
+        618
+      ],
+      "viewport": [
+        915,
+        412
+      ],
+      "gpu": {
+        "vendor": "Google (NVIDIA Corporation)",
+        "renderer": "Android Emulator OpenGL ES Translator (NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2)",
+        "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+      },
+      "userAgent": "Mozilla/5.0 (Linux; Android 16; sdk_gphone64_x86_64 Build/BE2A.250530.026.F3; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/133.0.6943.137 Mobile Safari/537.36"
+    }
+  ],
+  "status": "passed"
+}

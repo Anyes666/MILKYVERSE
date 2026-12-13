@@ -4,6 +4,12 @@ game/** -text whitespace=cr-at-eol
 valley/src/*.html -text whitespace=cr-at-eol
 valley/src/*.css -text whitespace=cr-at-eol
 valley/src/journeyMenu.js -text whitespace=cr-at-eol
+# Installation QA records the byte digest of each input driver.
+valley/tests/adventure_browser.py -text whitespace=cr-at-eol
+valley/tests/browser_route.ts -text whitespace=cr-at-eol
+valley/tests/touch_campaign.py -text whitespace=cr-at-eol
+valley/tests/apk_campaign/*.py -text whitespace=cr-at-eol
+valley/tests/apk_campaign/CampaignRunner.java -text whitespace=cr-at-eol
 *.blend binary
 *.glb binary
 *.apk binary
