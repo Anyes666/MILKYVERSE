@@ -1,0 +1,506 @@
+{
+  "browser": "161.0.8212.0",
+  "method": "系统 Chrome 独立槽。局部检查点。触摸为桌面仿真。",
+  "scope": "preview,bench",
+  "bundle": "33551353349b6229fad82fa7543a3340db3c0d27eee14a6d1f202a532e19c680",
+  "captures": {
+    "dock": {
+      "time": 0.9833333333333347,
+      "x": -5.504,
+      "y": 1.015340000000004,
+      "z": -18.1,
+      "cameraYaw": -1.569999938964844,
+      "near": "dock0",
+      "target": null,
+      "mode": "ground",
+      "quest": {
+        "x": -5.201598872866917,
+        "z": -32,
+        "y": 0.9316162705119382,
+        "id": "ford",
+        "title": "溪边踏石",
+        "kind": "waypoint"
+      },
+      "battle": false,
+      "meal": false,
+      "fish": {
+        "phase": "idle",
+        "tension": 0.37,
+        "rush": false,
+        "progress": 0
+      },
+      "pan": {
+        "phase": "idle",
+        "heat": 0.12,
+        "goal": 0.37,
+        "round": 0
+      },
+      "spring": {
+        "active": false,
+        "stars": 0,
+        "leg": 0,
+        "ready": false
+      },
+      "picnic": {
+        "charm": 0,
+        "dusk": false,
+        "flies": [],
+        "tracks": [
+          0,
+          0,
+          0
+        ],
+        "voyages": [
+          0,
+          0
+        ],
+        "lamps": [
+          0,
+          0
+        ],
+        "perfect": [
+          0,
+          0
+        ],
+        "rowing": [
+          0,
+          0
+        ],
+        "fish": 0,
+        "catches": [
+          0,
+          0,
+          0
+        ],
+        "largest": [
+          0,
+          0,
+          0
+        ],
+        "soups": [
+          0,
+          0,
+          0
+        ],
+        "meal": -1,
+        "rescued": [],
+        "pet": -1,
+        "jumps": [
+          0,
+          0,
+          0
+        ],
+        "encore": 0,
+        "duets": 0
+      },
+      "follow": -1,
+      "hp": 110,
+      "character": "frog",
+      "model": "frog",
+      "drum": {
+        "pads": [],
+        "encore": false
+      },
+      "duo": {
+        "stage": -1,
+        "part": "record",
+        "index": 0,
+        "near": false,
+        "inBeat": false,
+        "clock": 0,
+        "marks": [],
+        "ghost": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "yaw": 0,
+          "clip": "Idle",
+          "at": 0
+        }
+      },
+      "light": 0,
+      "sail": {
+        "port": -1,
+        "remaining": 0,
+        "along": 0,
+        "lane": 0,
+        "drift": 0,
+        "next": 0,
+        "elapsed": 0,
+        "ready": false,
+        "warning": false,
+        "perfect": 0,
+        "total": 0,
+        "lift": 0,
+        "misses": 0
+      },
+      "fireflies": {
+        "target": -1,
+        "trust": 0,
+        "flash": false,
+        "shy": false,
+        "distance": null
+      }
+    },
+    "start": {
+      "time": 1.8333333333333317,
+      "x": -9.804423803651046,
+      "y": 0.6370665817260742,
+      "z": -18,
+      "cameraYaw": 0,
+      "near": null,
+      "target": null,
+      "mode": "air",
+      "quest": {
+        "id": "dock1",
+        "kind": "dock",
+        "title": "北桥渡口",
+        "x": 1.194,
+        "z": 217,
+        "y": 2.069
+      },
+      "battle": false,
+      "meal": false,
+      "fish": {
+        "phase": "idle",
+        "tension": 0.37,
+        "rush": false,
+        "progress": 0
+      },
+      "pan": {
+        "phase": "idle",
+        "heat": 0.12,
+        "goal": 0.37,
+        "round": 0
+      },
+      "spring": {
+        "active": false,
+        "stars": 0,
+        "leg": 0,
+        "ready": false
+      },
+      "picnic": {
+        "charm": 0,
+        "dusk": false,
+        "flies": [],
+        "tracks": [
+          0,
+          0,
+          0
+        ],
+        "voyages": [
+          0,
+          0
+        ],
+        "lamps": [
+          0,
+          0
+        ],
+        "perfect": [
+          0,
+          0
+        ],
+        "rowing": [
+          0,
+          0
+        ],
+        "fish": 0,
+        "catches": [
+          0,
+          0,
+          0
+        ],
+        "largest": [
+          0,
+          0,
+          0
+        ],
+        "soups": [
+          0,
+          0,
+          0
+        ],
+        "meal": -1,
+        "rescued": [],
+        "pet": -1,
+        "jumps": [
+          0,
+          0,
+          0
+        ],
+        "encore": 0,
+        "duets": 0
+      },
+      "follow": -1,
+      "hp": 110,
+      "character": "frog",
+      "model": "frog",
+      "drum": {
+        "pads": [],
+        "encore": false
+      },
+      "duo": {
+        "stage": -1,
+        "part": "record",
+        "index": 0,
+        "near": false,
+        "inBeat": false,
+        "clock": 0,
+        "marks": [],
+        "ghost": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "yaw": 0,
+          "clip": "Idle",
+          "at": 0
+        }
+      },
+      "light": 0,
+      "sail": {
+        "port": 0,
+        "remaining": 1.566666666666669,
+        "along": 0,
+        "lane": 1.95,
+        "drift": 0,
+        "next": 0,
+        "aim": 0.7,
+        "eddy": {
+          "x": -13.298770485877919,
+          "z": 19.18,
+          "y": 0.5423752786254883,
+          "s": 37.18,
+          "lane": -0.99
+        },
+        "elapsed": 0,
+        "ready": false,
+        "warning": false,
+        "perfect": 0,
+        "total": 0,
+        "lift": 0,
+        "misses": 0
+      },
+      "fireflies": {
+        "target": -1,
+        "trust": 0,
+        "flash": false,
+        "shy": false,
+        "distance": null
+      }
+    },
+    "bench-end": {
+      "time": 12.150000000000183,
+      "x": -10.94995819474365,
+      "y": 0.7249897036234525,
+      "z": 50.37749614825587,
+      "cameraYaw": 0,
+      "near": null,
+      "target": null,
+      "mode": "air",
+      "quest": {
+        "id": "dock1",
+        "kind": "dock",
+        "title": "北桥渡口",
+        "x": 1.194,
+        "z": 217,
+        "y": 2.069
+      },
+      "battle": false,
+      "meal": false,
+      "fish": {
+        "phase": "idle",
+        "tension": 0.37,
+        "rush": false,
+        "progress": 0
+      },
+      "pan": {
+        "phase": "idle",
+        "heat": 0.12,
+        "goal": 0.37,
+        "round": 0
+      },
+      "spring": {
+        "active": false,
+        "stars": 0,
+        "leg": 0,
+        "ready": false
+      },
+      "picnic": {
+        "charm": 0,
+        "dusk": false,
+        "flies": [],
+        "tracks": [
+          0,
+          0,
+          0
+        ],
+        "voyages": [
+          0,
+          0
+        ],
+        "lamps": [
+          0,
+          0
+        ],
+        "perfect": [
+          0,
+          0
+        ],
+        "rowing": [
+          0,
+          0
+        ],
+        "fish": 0,
+        "catches": [
+          0,
+          0,
+          0
+        ],
+        "largest": [
+          0,
+          0,
+          0
+        ],
+        "soups": [
+          0,
+          0,
+          0
+        ],
+        "meal": -1,
+        "rescued": [],
+        "pet": -1,
+        "jumps": [
+          0,
+          0,
+          0
+        ],
+        "encore": 0,
+        "duets": 0
+      },
+      "follow": -1,
+      "hp": 110,
+      "character": "frog",
+      "model": "frog",
+      "drum": {
+        "pads": [],
+        "encore": false
+      },
+      "duo": {
+        "stage": -1,
+        "part": "record",
+        "index": 0,
+        "near": false,
+        "inBeat": false,
+        "clock": 0,
+        "marks": [],
+        "ghost": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "yaw": 0,
+          "clip": "Idle",
+          "at": 0
+        }
+      },
+      "light": 0,
+      "sail": {
+        "port": 0,
+        "remaining": 0,
+        "along": 68.37749614825587,
+        "lane": 1.7664411223154217,
+        "drift": 0.06331999366282909,
+        "next": 4,
+        "aim": 1.25,
+        "eddy": {
+          "x": -12.666307185366398,
+          "z": 66.75999999999999,
+          "y": 0.5793882376098631,
+          "s": 84.75999999999999,
+          "lane": 0.27
+        },
+        "elapsed": 8.866666666666687,
+        "ready": false,
+        "warning": false,
+        "perfect": 0,
+        "total": 1,
+        "lift": 0,
+        "misses": 0
+      },
+      "fireflies": {
+        "target": -1,
+        "trust": 0,
+        "flash": false,
+        "shy": false,
+        "distance": null
+      }
+    }
+  },
+  "errors": [],
+  "throughput": {
+    "frames": 588,
+    "elapsedMs": 10016,
+    "fps": 58.7,
+    "medianMs": 16.7,
+    "p95Ms": 20,
+    "over33ms": 2,
+    "over50ms": 2,
+    "minOneSecond": 51,
+    "worstMs": 158.9,
+    "over20ms": 9,
+    "sampleNs": null,
+    "targetFps": 60,
+    "display": {
+      "modes": [],
+      "current": null
+    },
+    "swings": 0,
+    "casts": 0,
+    "hitsTaken": 0,
+    "hitsDealt": 0,
+    "character": "frog",
+    "area": "camp",
+    "quality": "low",
+    "weights": 4,
+    "importedInfluences": 4,
+    "joints": 39,
+    "bodyVertices": 5572,
+    "terrainTriangles": 90030,
+    "render": [
+      625,
+      288
+    ],
+    "viewport": [
+      844,
+      390
+    ],
+    "gpu": {
+      "vendor": "Google Inc. (NVIDIA)",
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D19) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+    },
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/161.0.0.0 Safari/537.36"
+  },
+  "sampleEnd": {
+    "port": 0,
+    "remaining": 0,
+    "along": 68.37749614825587,
+    "lane": 1.7664411223154217,
+    "drift": 0.06331999366282909,
+    "next": 4,
+    "aim": 1.25,
+    "eddy": {
+      "x": -12.666307185366398,
+      "z": 66.75999999999999,
+      "y": 0.5793882376098631,
+      "s": 84.75999999999999,
+      "lane": 0.27
+    },
+    "elapsed": 8.866666666666687,
+    "ready": false,
+    "warning": false,
+    "perfect": 0,
+    "total": 1,
+    "lift": 0,
+    "misses": 0
+  }
+}

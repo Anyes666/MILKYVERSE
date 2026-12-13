@@ -1,0 +1,107 @@
+{
+  "browser": "161.0.8212.0",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "input": "desktop",
+  "method": "邮筒旁独立检查点，其后全部使用浏览器真实输入事件，不调用模拟器移动或交互接口",
+  "bundleSha256": "c5e6c14b6d3c9d7503c2451be80677976012a36f7afe86b81c5f637f06071e18",
+  "worldSha256": "dfeedaf049bc5643d5eecd1381ba9b05b8068c55665e5d08ceb623cedde73dc8",
+  "errors": [],
+  "splits": [
+    {
+      "gate": 1,
+      "seconds": 1.483,
+      "gap": 0.26,
+      "letters": 0,
+      "stamina": 90.08
+    },
+    {
+      "gate": 2,
+      "seconds": 4.633,
+      "gap": -0.162,
+      "letters": 0,
+      "stamina": 68.03
+    },
+    {
+      "gate": 3,
+      "seconds": 7.633,
+      "gap": -0.282,
+      "letters": 1,
+      "stamina": 84.03
+    },
+    {
+      "gate": 4,
+      "seconds": 10.9,
+      "gap": -0.457,
+      "letters": 1,
+      "stamina": 61.17
+    },
+    {
+      "gate": 5,
+      "seconds": 14.133,
+      "gap": -0.768,
+      "letters": 1,
+      "stamina": 38.53
+    },
+    {
+      "gate": 6,
+      "seconds": 17.867,
+      "gap": -1.009,
+      "letters": 2,
+      "stamina": 49.4
+    },
+    {
+      "gate": 7,
+      "seconds": 21.933,
+      "gap": -1.683,
+      "letters": 2,
+      "stamina": 20.93
+    }
+  ],
+  "captures": [
+    "desktop-mailbox.jpg",
+    "desktop-chase.jpg",
+    "desktop-letter.jpg",
+    "desktop-overtake.jpg",
+    "desktop-finish.jpg"
+  ],
+  "lastInRace": {
+    "x": -134.16445077533015,
+    "z": 24.813583319621856,
+    "time": 24.749999999999876,
+    "cameraYaw": -1.048254639860114,
+    "mode": "ground",
+    "race": {
+      "index": 7,
+      "start": 0.733333333333334,
+      "gap": -1.6833008485378933,
+      "rival": {
+        "x": -125.28338635243828,
+        "z": 21.69137114950134,
+        "yaw": -0.9485310217391795,
+        "speed": 4.44
+      },
+      "stamp": null,
+      "stamps": 2,
+      "pickedGate": 5,
+      "pickup": {
+        "x": -105.62219654103767,
+        "z": 6.639414785649568,
+        "y": 0.7915012966024929
+      },
+      "pickedAt": 18.00000000000026
+    }
+  },
+  "letters": 2,
+  "best": 27.21666666666636,
+  "fruit": 3,
+  "summary": "飞信送到 27.22 秒 · 比阿鼠快 1.03 秒 · 新纪录",
+  "finishGapSeconds": -1.03,
+  "cancelAndRestart": true,
+  "character": "frog",
+  "reloadBestAndFruit": true,
+  "fieldbookTracksMailbox": true,
+  "video": "recordings/desktop.webm"
+}

@@ -1,0 +1,203 @@
+{
+  "case": "touch-866",
+  "viewport": [
+    866,
+    308
+  ],
+  "chrome": "161.0.8212.0",
+  "slot": "song-touch-866-1797166875432863200",
+  "errors": [],
+  "screens": [
+    "touch-866-new.jpg",
+    "touch-866-playback.jpg",
+    "touch-866-first.jpg",
+    "touch-866-repeat.jpg"
+  ],
+  "dragOffCancelled": true,
+  "gestureNotes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    1,
+    4
+  ],
+  "improv": {
+    "peak": 0.0187809,
+    "rms": 0.0054214,
+    "windows": 18,
+    "nodes": [
+      {
+        "state": "running",
+        "sampleRate": 48000,
+        "oscillator": 0,
+        "buffer": 1
+      }
+    ]
+  },
+  "tapStage": {
+    "open": true,
+    "custom": false,
+    "partner": "moomoo",
+    "rings": [
+      false,
+      false,
+      false,
+      true,
+      false,
+      false
+    ],
+    "answer": false
+  },
+  "reply": {
+    "peak": 0.0237744,
+    "rms": 0.0044809,
+    "windows": 20,
+    "nodes": [
+      {
+        "state": "running",
+        "sampleRate": 48000,
+        "oscillator": 3,
+        "buffer": 2
+      }
+    ]
+  },
+  "replyStage": {
+    "open": true,
+    "custom": false,
+    "partner": "moomoo",
+    "rings": [
+      false,
+      true,
+      false,
+      false,
+      false,
+      false
+    ],
+    "answer": true
+  },
+  "muted": {
+    "peak": 0,
+    "rms": 0,
+    "windows": 0,
+    "nodes": [
+      {
+        "state": "suspended",
+        "sampleRate": 48000,
+        "oscillator": 3,
+        "buffer": 2
+      }
+    ]
+  },
+  "slotIsolation": true,
+  "saved": {
+    "selected": true,
+    "tone": 2,
+    "notes": [
+      {
+        "key": 0,
+        "ms": 0
+      },
+      {
+        "key": 1,
+        "ms": 287
+      },
+      {
+        "key": 3,
+        "ms": 497
+      },
+      {
+        "key": 2,
+        "ms": 927
+      },
+      {
+        "key": 5,
+        "ms": 1180
+      }
+    ]
+  },
+  "paused": true,
+  "stage": {
+    "open": true,
+    "custom": true,
+    "partner": "mouse",
+    "rings": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      true
+    ],
+    "answer": false
+  },
+  "previewWave": {
+    "duration": 3.508,
+    "digest": "478d6af4"
+  },
+  "preview": {
+    "peak": 0.0169736,
+    "rms": 0.0051271,
+    "windows": 21,
+    "nodes": [
+      {
+        "state": "running",
+        "sampleRate": 48000,
+        "oscillator": 12,
+        "buffer": 8
+      }
+    ]
+  },
+  "reloaded": true,
+  "firstWave": {
+    "duration": 3.508,
+    "digest": "478d6af4"
+  },
+  "firstMix": {
+    "peak": 0.0169994,
+    "rms": 0.0051567,
+    "windows": 20,
+    "nodes": [
+      {
+        "state": "running",
+        "sampleRate": 48000,
+        "oscillator": 12,
+        "buffer": 3
+      }
+    ]
+  },
+  "repeatWave": {
+    "duration": 3.508,
+    "digest": "478d6af4"
+  },
+  "repeatMix": {
+    "peak": 0.0168147,
+    "rms": 0.0047416,
+    "windows": 19,
+    "nodes": [
+      {
+        "state": "running",
+        "sampleRate": 48000,
+        "oscillator": 12,
+        "buffer": 3
+      }
+    ]
+  },
+  "originalMix": {
+    "peak": 0.0406662,
+    "rms": 0.0078069,
+    "windows": 60,
+    "nodes": [
+      {
+        "state": "running",
+        "sampleRate": 48000,
+        "oscillator": 16,
+        "buffer": 2
+      }
+    ]
+  },
+  "restoredOriginal": true,
+  "passed": true
+}

@@ -1,0 +1,24 @@
+BJS - [19:25:38]: Babylon.js v9.38.1 - Null engine
+[
+  {
+    "triangles": 890,
+    "sprayTriangles": 76,
+    "clearance": 0.042,
+    "buriedBy": 0.043,
+    "visibleCenterSamples": 19
+  },
+  {
+    "triangles": 902,
+    "sprayTriangles": 76,
+    "clearance": 0.231,
+    "buriedBy": 0.049,
+    "visibleCenterSamples": 15
+  },
+  {
+    "triangles": 1070,
+    "sprayTriangles": 76,
+    "clearance": 0.233,
+    "buriedBy": 0.006,
+    "visibleCenterSamples": 29
+  }
+]

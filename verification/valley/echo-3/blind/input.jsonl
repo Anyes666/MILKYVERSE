@@ -1,0 +1,665 @@
+{"when": "2026-12-13T19:09:34.188", "elapsed": 0.859, "action": "open", "url": "http://127.0.0.1:8765/game/"}
+{"when": "2026-12-13T19:09:36.401", "elapsed": 3.078, "action": "image", "file": "001.jpg", "cost": 0.078}
+{"when": "2026-12-13T19:09:47.653", "elapsed": 14.328, "action": "command", "keys": "?"}
+{"when": "2026-12-13T19:09:50.820", "elapsed": 17.484, "action": "command", "keys": "@855,365 700 . ?"}
+{"when": "2026-12-13T19:09:50.832", "elapsed": 17.5, "action": "step", "key": "@855,365", "cost": 0.016}
+{"when": "2026-12-13T19:09:51.537", "elapsed": 18.203, "action": "step", "key": "700", "cost": 0.703}
+{"when": "2026-12-13T19:09:51.692", "elapsed": 18.359, "action": "image", "file": "002.jpg", "cost": 0.156}
+{"when": "2026-12-13T19:09:54.767", "elapsed": 21.437, "action": "command", "keys": ". ?"}
+{"when": "2026-12-13T19:09:54.798", "elapsed": 21.469, "action": "image", "file": "003.jpg", "cost": 0.032}
+{"when": "2026-12-13T19:09:58.790", "elapsed": 25.469, "action": "command", "keys": ". ?"}
+{"when": "2026-12-13T19:09:58.809", "elapsed": 25.484, "action": "image", "file": "004.jpg", "cost": 0.015}
+{"when": "2026-12-13T19:10:02.220", "elapsed": 28.891, "action": "command", "keys": ". ?"}
+{"when": "2026-12-13T19:10:02.290", "elapsed": 28.953, "action": "image", "file": "005.jpg", "cost": 0.062}
+{"when": "2026-12-13T19:10:07.644", "elapsed": 34.312, "action": "command", "keys": ". ?"}
+{"when": "2026-12-13T19:10:07.673", "elapsed": 34.344, "action": "image", "file": "006.jpg", "cost": 0.032}
+{"when": "2026-12-13T19:10:12.319", "elapsed": 38.984, "action": "command", "keys": "d:530 . ?"}
+{"when": "2026-12-13T19:10:13.254", "elapsed": 39.922, "action": "step", "key": "d:530", "cost": 0.938}
+{"when": "2026-12-13T19:10:13.319", "elapsed": 39.984, "action": "image", "file": "007.jpg", "cost": 0.062}
+{"when": "2026-12-13T19:10:18.105", "elapsed": 44.781, "action": "command", "keys": "f 500 . ?"}
+{"when": "2026-12-13T19:10:18.199", "elapsed": 44.875, "action": "step", "key": "f", "cost": 0.094}
+{"when": "2026-12-13T19:10:18.700", "elapsed": 45.375, "action": "step", "key": "500", "cost": 0.5}
+{"when": "2026-12-13T19:10:18.729", "elapsed": 45.406, "action": "image", "file": "008.jpg", "cost": 0.031}
+{"when": "2026-12-13T19:10:22.303", "elapsed": 48.969, "action": "command", "keys": "f 400 ? w:1050 . ?"}
+{"when": "2026-12-13T19:10:22.396", "elapsed": 49.062, "action": "step", "key": "f", "cost": 0.093}
+{"when": "2026-12-13T19:10:22.809", "elapsed": 49.484, "action": "step", "key": "400", "cost": 0.422}
+{"when": "2026-12-13T19:10:23.884", "elapsed": 50.562, "action": "step", "key": "w:1050", "cost": 1.078}
+{"when": "2026-12-13T19:10:23.924", "elapsed": 50.594, "action": "image", "file": "009.jpg", "cost": 0.032}
+{"when": "2026-12-13T19:10:29.090", "elapsed": 55.766, "action": "command", "keys": "f 400 . g 350 ."}
+{"when": "2026-12-13T19:10:29.179", "elapsed": 55.844, "action": "step", "key": "f", "cost": 0.078}
+{"when": "2026-12-13T19:10:29.592", "elapsed": 56.266, "action": "step", "key": "400", "cost": 0.422}
+{"when": "2026-12-13T19:10:29.612", "elapsed": 56.281, "action": "image", "file": "010.jpg", "cost": 0.015}
+{"when": "2026-12-13T19:10:29.700", "elapsed": 56.375, "action": "step", "key": "g", "cost": 0.094}
+{"when": "2026-12-13T19:10:30.057", "elapsed": 56.734, "action": "step", "key": "350", "cost": 0.359}
+{"when": "2026-12-13T19:10:30.079", "elapsed": 56.75, "action": "image", "file": "011.jpg", "cost": 0.016}
+{"when": "2026-12-13T19:10:34.191", "elapsed": 60.859, "action": "command", "keys": "g 450 . 1200 ."}
+{"when": "2026-12-13T19:10:34.287", "elapsed": 60.953, "action": "step", "key": "g", "cost": 0.094}
+{"when": "2026-12-13T19:10:34.751", "elapsed": 61.422, "action": "step", "key": "450", "cost": 0.469}
+{"when": "2026-12-13T19:10:34.778", "elapsed": 61.453, "action": "image", "file": "012.jpg", "cost": 0.031}
+{"when": "2026-12-13T19:10:35.985", "elapsed": 62.656, "action": "step", "key": "1200", "cost": 1.203}
+{"when": "2026-12-13T19:10:36.007", "elapsed": 62.672, "action": "image", "file": "013.jpg", "cost": 0.016}
+{"when": "2026-12-13T19:10:40.335", "elapsed": 67.0, "action": "command", "keys": "m 250 . ?"}
+{"when": "2026-12-13T19:10:40.435", "elapsed": 67.109, "action": "step", "key": "m", "cost": 0.109}
+{"when": "2026-12-13T19:10:40.693", "elapsed": 67.359, "action": "step", "key": "250", "cost": 0.25}
+{"when": "2026-12-13T19:10:40.713", "elapsed": 67.391, "action": "image", "file": "014.jpg", "cost": 0.032}
+{"when": "2026-12-13T19:10:44.064", "elapsed": 70.734, "action": "command", "keys": "@794,143 . @877,143 . @941,143 ."}
+{"when": "2026-12-13T19:10:44.086", "elapsed": 70.75, "action": "step", "key": "@794,143", "cost": 0.016}
+{"when": "2026-12-13T19:10:44.111", "elapsed": 70.781, "action": "image", "file": "015.jpg", "cost": 0.015}
+{"when": "2026-12-13T19:10:44.121", "elapsed": 70.797, "action": "step", "key": "@877,143", "cost": 0.016}
+{"when": "2026-12-13T19:10:44.143", "elapsed": 70.812, "action": "image", "file": "016.jpg", "cost": 0.015}
+{"when": "2026-12-13T19:10:44.148", "elapsed": 70.812, "action": "step", "key": "@941,143", "cost": 0.0}
+{"when": "2026-12-13T19:10:44.172", "elapsed": 70.844, "action": "image", "file": "017.jpg", "cost": 0.016}
+{"when": "2026-12-13T19:10:50.055", "elapsed": 76.719, "action": "command", "keys": "@794,143 @762,273 300 . ?"}
+{"when": "2026-12-13T19:10:50.080", "elapsed": 76.75, "action": "step", "key": "@794,143", "cost": 0.031}
+{"when": "2026-12-13T19:10:50.095", "elapsed": 76.766, "action": "step", "key": "@762,273", "cost": 0.016}
+{"when": "2026-12-13T19:10:50.401", "elapsed": 77.078, "action": "step", "key": "300", "cost": 0.312}
+{"when": "2026-12-13T19:10:50.429", "elapsed": 77.094, "action": "image", "file": "018.jpg", "cost": 0.016}
+{"when": "2026-12-13T19:10:54.579", "elapsed": 81.25, "action": "command", "keys": "w+a+t:1880 g 200 ."}
+{"when": "2026-12-13T19:10:56.491", "elapsed": 83.156, "action": "step", "key": "w+a+t:1880", "cost": 1.906}
+{"when": "2026-12-13T19:10:56.579", "elapsed": 83.25, "action": "step", "key": "g", "cost": 0.094}
+{"when": "2026-12-13T19:10:56.794", "elapsed": 83.469, "action": "step", "key": "200", "cost": 0.219}
+{"when": "2026-12-13T19:10:56.818", "elapsed": 83.484, "action": "image", "file": "019.jpg", "cost": 0.015}
+{"when": "2026-12-13T19:11:00.778", "elapsed": 87.453, "action": "command", "keys": "f 240 . w+t:1540 ."}
+{"when": "2026-12-13T19:11:00.869", "elapsed": 87.547, "action": "step", "key": "f", "cost": 0.094}
+{"when": "2026-12-13T19:11:01.112", "elapsed": 87.781, "action": "step", "key": "240", "cost": 0.234}
+{"when": "2026-12-13T19:11:01.139", "elapsed": 87.812, "action": "image", "file": "020.jpg", "cost": 0.031}
+{"when": "2026-12-13T19:11:02.704", "elapsed": 89.375, "action": "step", "key": "w+t:1540", "cost": 1.563}
+{"when": "2026-12-13T19:11:02.728", "elapsed": 89.391, "action": "image", "file": "021.jpg", "cost": 0.016}
+{"when": "2026-12-13T19:11:09.926", "elapsed": 96.594, "action": "command", "keys": "w+a+t:1100 w:520 . ?"}
+{"when": "2026-12-13T19:11:11.061", "elapsed": 97.734, "action": "step", "key": "w+a+t:1100", "cost": 1.14}
+{"when": "2026-12-13T19:11:11.589", "elapsed": 98.266, "action": "step", "key": "w:520", "cost": 0.532}
+{"when": "2026-12-13T19:11:11.623", "elapsed": 98.297, "action": "image", "file": "022.jpg", "cost": 0.031}
+{"when": "2026-12-13T19:11:15.118", "elapsed": 101.781, "action": "command", "keys": "f 350 . ?"}
+{"when": "2026-12-13T19:11:15.215", "elapsed": 101.891, "action": "step", "key": "f", "cost": 0.094}
+{"when": "2026-12-13T19:11:15.567", "elapsed": 102.234, "action": "step", "key": "350", "cost": 0.343}
+{"when": "2026-12-13T19:11:15.630", "elapsed": 102.297, "action": "image", "file": "023.jpg", "cost": 0.063}
+{"when": "2026-12-13T19:11:19.591", "elapsed": 106.266, "action": "command", "keys": "g 420 g 420 g . ?"}
+{"when": "2026-12-13T19:11:19.715", "elapsed": 106.391, "action": "step", "key": "g", "cost": 0.125}
+{"when": "2026-12-13T19:11:20.143", "elapsed": 106.812, "action": "step", "key": "420", "cost": 0.421}
+{"when": "2026-12-13T19:11:20.237", "elapsed": 106.906, "action": "step", "key": "g", "cost": 0.094}
+{"when": "2026-12-13T19:11:20.673", "elapsed": 107.344, "action": "step", "key": "420", "cost": 0.438}
+{"when": "2026-12-13T19:11:20.768", "elapsed": 107.437, "action": "step", "key": "g", "cost": 0.093}
+{"when": "2026-12-13T19:11:20.789", "elapsed": 107.453, "action": "image", "file": "024.jpg", "cost": 0.016}
+{"when": "2026-12-13T19:11:24.489", "elapsed": 111.156, "action": "command", "keys": "a+g:400 g 300 g . ?"}
+{"when": "2026-12-13T19:11:24.914", "elapsed": 111.578, "action": "step", "key": "a+g:400", "cost": 0.422}
+{"when": "2026-12-13T19:11:25.008", "elapsed": 111.672, "action": "step", "key": "g", "cost": 0.094}
+{"when": "2026-12-13T19:11:25.310", "elapsed": 111.984, "action": "step", "key": "300", "cost": 0.297}
+{"when": "2026-12-13T19:11:25.409", "elapsed": 112.078, "action": "step", "key": "g", "cost": 0.094}
+{"when": "2026-12-13T19:11:25.429", "elapsed": 112.094, "action": "image", "file": "025.jpg", "cost": 0.016}
+{"when": "2026-12-13T19:11:30.078", "elapsed": 116.75, "action": "command", "keys": "g 240 g 240 g 240 g 240 g 240 g 240 g 240 g ."}
+{"when": "2026-12-13T19:11:30.170", "elapsed": 116.844, "action": "step", "key": "g", "cost": 0.094}
+{"when": "2026-12-13T19:11:30.412", "elapsed": 117.078, "action": "step", "key": "240", "cost": 0.234}
+{"when": "2026-12-13T19:11:30.504", "elapsed": 117.172, "action": "step", "key": "g", "cost": 0.094}
+{"when": "2026-12-13T19:11:30.747", "elapsed": 117.422, "action": "step", "key": "240", "cost": 0.25}
+{"when": "2026-12-13T19:11:30.841", "elapsed": 117.516, "action": "step", "key": "g", "cost": 0.094}
+{"when": "2026-12-13T19:11:31.084", "elapsed": 117.75, "action": "step", "key": "240", "cost": 0.234}
+{"when": "2026-12-13T19:11:31.177", "elapsed": 117.844, "action": "step", "key": "g", "cost": 0.094}
+{"when": "2026-12-13T19:11:31.420", "elapsed": 118.094, "action": "step", "key": "240", "cost": 0.25}
+{"when": "2026-12-13T19:11:31.514", "elapsed": 118.187, "action": "step", "key": "g", "cost": 0.093}
+{"when": "2026-12-13T19:11:31.759", "elapsed": 118.422, "action": "step", "key": "240", "cost": 0.235}
+{"when": "2026-12-13T19:11:31.852", "elapsed": 118.516, "action": "step", "key": "g", "cost": 0.079}
+{"when": "2026-12-13T19:11:32.093", "elapsed": 118.766, "action": "step", "key": "240", "cost": 0.25}
+{"when": "2026-12-13T19:11:32.188", "elapsed": 118.859, "action": "step", "key": "g", "cost": 0.093}
+{"when": "2026-12-13T19:11:32.430", "elapsed": 119.094, "action": "step", "key": "240", "cost": 0.235}
+{"when": "2026-12-13T19:11:32.525", "elapsed": 119.203, "action": "step", "key": "g", "cost": 0.109}
+{"when": "2026-12-13T19:11:32.548", "elapsed": 119.219, "action": "image", "file": "026.jpg", "cost": 0.016}
+{"when": "2026-12-13T19:11:37.252", "elapsed": 123.922, "action": "command", "keys": "g Space g 230 g 230 g 230 g 230 g 230 g 230 g ."}
+{"when": "2026-12-13T19:11:37.337", "elapsed": 124.016, "action": "step", "key": "g", "cost": 0.094}
+{"when": "2026-12-13T19:11:37.430", "elapsed": 124.094, "action": "step", "key": "Space", "cost": 0.078}
+{"when": "2026-12-13T19:11:37.524", "elapsed": 124.187, "action": "step", "key": "g", "cost": 0.078}
+{"when": "2026-12-13T19:11:37.756", "elapsed": 124.422, "action": "step", "key": "230", "cost": 0.219}
+{"when": "2026-12-13T19:11:37.852", "elapsed": 124.516, "action": "step", "key": "g", "cost": 0.094}
+{"when": "2026-12-13T19:11:38.094", "elapsed": 124.766, "action": "step", "key": "230", "cost": 0.25}
+{"when": "2026-12-13T19:11:38.191", "elapsed": 124.859, "action": "step", "key": "g", "cost": 0.093}
+{"when": "2026-12-13T19:11:38.435", "elapsed": 125.109, "action": "step", "key": "230", "cost": 0.25}
+{"when": "2026-12-13T19:11:38.532", "elapsed": 125.203, "action": "step", "key": "g", "cost": 0.094}
+{"when": "2026-12-13T19:11:38.774", "elapsed": 125.437, "action": "step", "key": "230", "cost": 0.234}
+{"when": "2026-12-13T19:11:38.871", "elapsed": 125.547, "action": "step", "key": "g", "cost": 0.11}
+{"when": "2026-12-13T19:11:39.115", "elapsed": 125.781, "action": "step", "key": "230", "cost": 0.234}
+{"when": "2026-12-13T19:11:39.209", "elapsed": 125.875, "action": "step", "key": "g", "cost": 0.094}
+{"when": "2026-12-13T19:11:39.441", "elapsed": 126.109, "action": "step", "key": "230", "cost": 0.234}
+{"when": "2026-12-13T19:11:39.537", "elapsed": 126.203, "action": "step", "key": "g", "cost": 0.094}
+{"when": "2026-12-13T19:11:39.557", "elapsed": 126.234, "action": "image", "file": "027.jpg", "cost": 0.031}
+{"when": "2026-12-13T19:11:43.722", "elapsed": 130.391, "action": "command", "keys": "g 230 g 230 g 230 g 230 g 230 g 230 g 230 g ."}
+{"when": "2026-12-13T19:11:43.815", "elapsed": 130.484, "action": "step", "key": "g", "cost": 0.093}
+{"when": "2026-12-13T19:11:44.060", "elapsed": 130.734, "action": "step", "key": "230", "cost": 0.25}
+{"when": "2026-12-13T19:11:44.154", "elapsed": 130.828, "action": "step", "key": "g", "cost": 0.094}
+{"when": "2026-12-13T19:11:44.385", "elapsed": 131.062, "action": "step", "key": "230", "cost": 0.234}
+{"when": "2026-12-13T19:11:44.482", "elapsed": 131.156, "action": "step", "key": "g", "cost": 0.094}
+{"when": "2026-12-13T19:11:44.726", "elapsed": 131.391, "action": "step", "key": "230", "cost": 0.235}
+{"when": "2026-12-13T19:11:44.819", "elapsed": 131.484, "action": "step", "key": "g", "cost": 0.093}
+{"when": "2026-12-13T19:11:45.050", "elapsed": 131.719, "action": "step", "key": "230", "cost": 0.235}
+{"when": "2026-12-13T19:11:45.150", "elapsed": 131.828, "action": "step", "key": "g", "cost": 0.109}
+{"when": "2026-12-13T19:11:45.390", "elapsed": 132.062, "action": "step", "key": "230", "cost": 0.234}
+{"when": "2026-12-13T19:11:45.485", "elapsed": 132.156, "action": "step", "key": "g", "cost": 0.094}
+{"when": "2026-12-13T19:11:45.731", "elapsed": 132.406, "action": "step", "key": "230", "cost": 0.25}
+{"when": "2026-12-13T19:11:45.825", "elapsed": 132.5, "action": "step", "key": "g", "cost": 0.094}
+{"when": "2026-12-13T19:11:46.068", "elapsed": 132.734, "action": "step", "key": "230", "cost": 0.234}
+{"when": "2026-12-13T19:11:46.165", "elapsed": 132.828, "action": "step", "key": "g", "cost": 0.094}
+{"when": "2026-12-13T19:11:46.185", "elapsed": 132.859, "action": "image", "file": "028.jpg", "cost": 0.031}
+{"when": "2026-12-13T19:11:50.480", "elapsed": 137.156, "action": "command", "keys": ". ?"}
+{"when": "2026-12-13T19:11:50.501", "elapsed": 137.172, "action": "image", "file": "029.jpg", "cost": 0.016}
+{"when": "2026-12-13T19:11:54.753", "elapsed": 141.422, "action": "command", "keys": "g 250 . d+t:1900 ."}
+{"when": "2026-12-13T19:11:54.847", "elapsed": 141.516, "action": "step", "key": "g", "cost": 0.094}
+{"when": "2026-12-13T19:11:55.107", "elapsed": 141.781, "action": "step", "key": "250", "cost": 0.265}
+{"when": "2026-12-13T19:11:55.136", "elapsed": 141.812, "action": "image", "file": "030.jpg", "cost": 0.031}
+{"when": "2026-12-13T19:11:57.064", "elapsed": 143.734, "action": "step", "key": "d+t:1900", "cost": 1.922}
+{"when": "2026-12-13T19:11:57.090", "elapsed": 143.766, "action": "image", "file": "031.jpg", "cost": 0.032}
+{"when": "2026-12-13T19:12:02.416", "elapsed": 149.094, "action": "command", "keys": "f g 350 . ?"}
+{"when": "2026-12-13T19:12:02.515", "elapsed": 149.187, "action": "step", "key": "f", "cost": 0.093}
+{"when": "2026-12-13T19:12:02.608", "elapsed": 149.281, "action": "step", "key": "g", "cost": 0.094}
+{"when": "2026-12-13T19:12:02.960", "elapsed": 149.625, "action": "step", "key": "350", "cost": 0.344}
+{"when": "2026-12-13T19:12:02.988", "elapsed": 149.656, "action": "image", "file": "032.jpg", "cost": 0.031}
+{"when": "2026-12-13T19:12:06.879", "elapsed": 153.547, "action": "command", "keys": "d+t:1100 . f 250 ."}
+{"when": "2026-12-13T19:12:08.000", "elapsed": 154.672, "action": "step", "key": "d+t:1100", "cost": 1.125}
+{"when": "2026-12-13T19:12:08.024", "elapsed": 154.687, "action": "image", "file": "033.jpg", "cost": 0.015}
+{"when": "2026-12-13T19:12:08.122", "elapsed": 154.797, "action": "step", "key": "f", "cost": 0.094}
+{"when": "2026-12-13T19:12:08.383", "elapsed": 155.047, "action": "step", "key": "250", "cost": 0.25}
+{"when": "2026-12-13T19:12:08.409", "elapsed": 155.078, "action": "image", "file": "034.jpg", "cost": 0.031}
+{"when": "2026-12-13T19:12:13.846", "elapsed": 160.516, "action": "command", "keys": "f 230 . d+t:870 f 280 ."}
+{"when": "2026-12-13T19:12:13.947", "elapsed": 160.625, "action": "step", "key": "f", "cost": 0.109}
+{"when": "2026-12-13T19:12:14.192", "elapsed": 160.859, "action": "step", "key": "230", "cost": 0.234}
+{"when": "2026-12-13T19:12:14.219", "elapsed": 160.891, "action": "image", "file": "035.jpg", "cost": 0.032}
+{"when": "2026-12-13T19:12:15.109", "elapsed": 161.781, "action": "step", "key": "d+t:870", "cost": 0.89}
+{"when": "2026-12-13T19:12:15.201", "elapsed": 161.875, "action": "step", "key": "f", "cost": 0.094}
+{"when": "2026-12-13T19:12:15.492", "elapsed": 162.156, "action": "step", "key": "280", "cost": 0.281}
+{"when": "2026-12-13T19:12:15.517", "elapsed": 162.187, "action": "image", "file": "036.jpg", "cost": 0.031}
+{"when": "2026-12-13T19:12:20.266", "elapsed": 166.937, "action": "command", "keys": "a+t:820 f 350 . 1000 ."}
+{"when": "2026-12-13T19:12:21.101", "elapsed": 167.766, "action": "step", "key": "a+t:820", "cost": 0.829}
+{"when": "2026-12-13T19:12:21.193", "elapsed": 167.859, "action": "step", "key": "f", "cost": 0.093}
+{"when": "2026-12-13T19:12:21.549", "elapsed": 168.219, "action": "step", "key": "350", "cost": 0.36}
+{"when": "2026-12-13T19:12:21.575", "elapsed": 168.25, "action": "image", "file": "037.jpg", "cost": 0.031}
+{"when": "2026-12-13T19:12:22.589", "elapsed": 169.266, "action": "step", "key": "1000", "cost": 1.016}
+{"when": "2026-12-13T19:12:22.617", "elapsed": 169.281, "action": "image", "file": "038.jpg", "cost": 0.015}
+{"when": "2026-12-13T19:12:34.981", "elapsed": 181.656, "action": "command", "keys": "a:310 w+t:2150 g 220 . ?"}
+{"when": "2026-12-13T19:12:35.297", "elapsed": 181.969, "action": "step", "key": "a:310", "cost": 0.313}
+{"when": "2026-12-13T19:12:37.465", "elapsed": 184.141, "action": "step", "key": "w+t:2150", "cost": 2.172}
+{"when": "2026-12-13T19:12:37.557", "elapsed": 184.234, "action": "step", "key": "g", "cost": 0.093}
+{"when": "2026-12-13T19:12:37.788", "elapsed": 184.453, "action": "step", "key": "220", "cost": 0.219}
+{"when": "2026-12-13T19:12:37.816", "elapsed": 184.484, "action": "image", "file": "039.jpg", "cost": 0.031}
+{"when": "2026-12-13T19:12:41.678", "elapsed": 188.344, "action": "command", "keys": "w+t:2630 . ?"}
+{"when": "2026-12-13T19:12:44.323", "elapsed": 191.0, "action": "step", "key": "w+t:2630", "cost": 2.656}
+{"when": "2026-12-13T19:12:44.357", "elapsed": 191.031, "action": "image", "file": "040.jpg", "cost": 0.031}
+{"when": "2026-12-13T19:12:48.437", "elapsed": 195.109, "action": "command", "keys": "w:1200 . a:500 w+t:2100 ."}
+{"when": "2026-12-13T19:12:49.646", "elapsed": 196.312, "action": "step", "key": "w:1200", "cost": 1.203}
+{"when": "2026-12-13T19:12:49.671", "elapsed": 196.344, "action": "image", "file": "041.jpg", "cost": 0.032}
+{"when": "2026-12-13T19:12:50.190", "elapsed": 196.859, "action": "step", "key": "a:500", "cost": 0.515}
+{"when": "2026-12-13T19:12:52.303", "elapsed": 198.969, "action": "step", "key": "w+t:2100", "cost": 2.11}
+{"when": "2026-12-13T19:12:52.328", "elapsed": 199.0, "action": "image", "file": "042.jpg", "cost": 0.031}
+{"when": "2026-12-13T19:13:04.053", "elapsed": 210.719, "action": "command", "keys": "g 300 . w+d:1260 f 280 ."}
+{"when": "2026-12-13T19:13:04.151", "elapsed": 210.828, "action": "step", "key": "g", "cost": 0.109}
+{"when": "2026-12-13T19:13:04.460", "elapsed": 211.125, "action": "step", "key": "300", "cost": 0.297}
+{"when": "2026-12-13T19:13:04.480", "elapsed": 211.156, "action": "image", "file": "043.jpg", "cost": 0.031}
+{"when": "2026-12-13T19:13:05.755", "elapsed": 212.422, "action": "step", "key": "w+d:1260", "cost": 1.266}
+{"when": "2026-12-13T19:13:05.847", "elapsed": 212.516, "action": "step", "key": "f", "cost": 0.094}
+{"when": "2026-12-13T19:13:06.143", "elapsed": 212.812, "action": "step", "key": "280", "cost": 0.296}
+{"when": "2026-12-13T19:13:06.165", "elapsed": 212.828, "action": "image", "file": "044.jpg", "cost": 0.016}
+{"when": "2026-12-13T19:13:14.506", "elapsed": 221.172, "action": "command", "keys": "a+t:1630 w:670 . f 250 ."}
+{"when": "2026-12-13T19:13:16.163", "elapsed": 222.828, "action": "step", "key": "a+t:1630", "cost": 1.656}
+{"when": "2026-12-13T19:13:16.846", "elapsed": 223.516, "action": "step", "key": "w:670", "cost": 0.688}
+{"when": "2026-12-13T19:13:16.872", "elapsed": 223.547, "action": "image", "file": "045.jpg", "cost": 0.031}
+{"when": "2026-12-13T19:13:16.970", "elapsed": 223.641, "action": "step", "key": "f", "cost": 0.094}
+{"when": "2026-12-13T19:13:17.224", "elapsed": 223.891, "action": "step", "key": "250", "cost": 0.25}
+{"when": "2026-12-13T19:13:17.254", "elapsed": 223.922, "action": "image", "file": "046.jpg", "cost": 0.031}
+{"when": "2026-12-13T19:13:22.201", "elapsed": 228.875, "action": "command", "keys": "a 120 ? d d 120 ? Escape 300 w+t:2100 ."}
+{"when": "2026-12-13T19:13:22.290", "elapsed": 228.969, "action": "step", "key": "a", "cost": 0.094}
+{"when": "2026-12-13T19:13:22.411", "elapsed": 229.078, "action": "step", "key": "120", "cost": 0.109}
+{"when": "2026-12-13T19:13:22.505", "elapsed": 229.172, "action": "step", "key": "d", "cost": 0.078}
+{"when": "2026-12-13T19:13:22.599", "elapsed": 229.266, "action": "step", "key": "d", "cost": 0.094}
+{"when": "2026-12-13T19:13:22.733", "elapsed": 229.406, "action": "step", "key": "120", "cost": 0.14}
+{"when": "2026-12-13T19:13:22.828", "elapsed": 229.5, "action": "step", "key": "Escape", "cost": 0.094}
+{"when": "2026-12-13T19:13:23.136", "elapsed": 229.812, "action": "step", "key": "300", "cost": 0.312}
+{"when": "2026-12-13T19:13:25.261", "elapsed": 231.937, "action": "step", "key": "w+t:2100", "cost": 2.125}
+{"when": "2026-12-13T19:13:25.292", "elapsed": 231.969, "action": "image", "file": "047.jpg", "cost": 0.032}
+{"when": "2026-12-13T19:13:28.811", "elapsed": 235.484, "action": "command", "keys": "w+a:660 e 280 . j:1250 ."}
+{"when": "2026-12-13T19:13:29.491", "elapsed": 236.156, "action": "step", "key": "w+a:660", "cost": 0.672}
+{"when": "2026-12-13T19:13:29.582", "elapsed": 236.25, "action": "step", "key": "e", "cost": 0.094}
+{"when": "2026-12-13T19:13:29.876", "elapsed": 236.547, "action": "step", "key": "280", "cost": 0.297}
+{"when": "2026-12-13T19:13:29.901", "elapsed": 236.578, "action": "image", "file": "048.jpg", "cost": 0.031}
+{"when": "2026-12-13T19:13:31.161", "elapsed": 237.828, "action": "step", "key": "j:1250", "cost": 1.25}
+{"when": "2026-12-13T19:13:31.183", "elapsed": 237.859, "action": "image", "file": "049.jpg", "cost": 0.031}
+{"when": "2026-12-13T19:13:35.422", "elapsed": 242.094, "action": "command", "keys": "g j 300 j 300 j 300 . e j 330 . ?"}
+{"when": "2026-12-13T19:13:35.514", "elapsed": 242.187, "action": "step", "key": "g", "cost": 0.093}
+{"when": "2026-12-13T19:13:35.605", "elapsed": 242.281, "action": "step", "key": "j", "cost": 0.094}
+{"when": "2026-12-13T19:13:35.914", "elapsed": 242.578, "action": "step", "key": "300", "cost": 0.297}
+{"when": "2026-12-13T19:13:36.008", "elapsed": 242.672, "action": "step", "key": "j", "cost": 0.094}
+{"when": "2026-12-13T19:13:36.316", "elapsed": 242.984, "action": "step", "key": "300", "cost": 0.297}
+{"when": "2026-12-13T19:13:36.411", "elapsed": 243.078, "action": "step", "key": "j", "cost": 0.094}
+{"when": "2026-12-13T19:13:36.717", "elapsed": 243.391, "action": "step", "key": "300", "cost": 0.313}
+{"when": "2026-12-13T19:13:36.740", "elapsed": 243.406, "action": "image", "file": "050.jpg", "cost": 0.015}
+{"when": "2026-12-13T19:13:36.827", "elapsed": 243.5, "action": "step", "key": "e", "cost": 0.094}
+{"when": "2026-12-13T19:13:36.920", "elapsed": 243.594, "action": "step", "key": "j", "cost": 0.094}
+{"when": "2026-12-13T19:13:37.262", "elapsed": 243.937, "action": "step", "key": "330", "cost": 0.343}
+{"when": "2026-12-13T19:13:37.283", "elapsed": 243.953, "action": "image", "file": "051.jpg", "cost": 0.016}
+{"when": "2026-12-13T19:13:41.657", "elapsed": 248.328, "action": "command", "keys": "e 250 j 440 j 440 j 440 j . ?"}
+{"when": "2026-12-13T19:13:41.743", "elapsed": 248.406, "action": "step", "key": "e", "cost": 0.078}
+{"when": "2026-12-13T19:13:42.006", "elapsed": 248.672, "action": "step", "key": "250", "cost": 0.266}
+{"when": "2026-12-13T19:13:42.102", "elapsed": 248.766, "action": "step", "key": "j", "cost": 0.094}
+{"when": "2026-12-13T19:13:42.548", "elapsed": 249.219, "action": "step", "key": "440", "cost": 0.453}
+{"when": "2026-12-13T19:13:42.641", "elapsed": 249.312, "action": "step", "key": "j", "cost": 0.093}
+{"when": "2026-12-13T19:13:43.085", "elapsed": 249.75, "action": "step", "key": "440", "cost": 0.438}
+{"when": "2026-12-13T19:13:43.182", "elapsed": 249.859, "action": "step", "key": "j", "cost": 0.109}
+{"when": "2026-12-13T19:13:43.638", "elapsed": 250.312, "action": "step", "key": "440", "cost": 0.453}
+{"when": "2026-12-13T19:13:43.733", "elapsed": 250.406, "action": "step", "key": "j", "cost": 0.094}
+{"when": "2026-12-13T19:13:43.753", "elapsed": 250.422, "action": "image", "file": "052.jpg", "cost": 0.016}
+{"when": "2026-12-13T19:13:47.320", "elapsed": 253.984, "action": "command", "keys": "j 300 j 300 j 300 q 400 . ?"}
+{"when": "2026-12-13T19:13:47.414", "elapsed": 254.078, "action": "step", "key": "j", "cost": 0.094}
+{"when": "2026-12-13T19:13:47.720", "elapsed": 254.391, "action": "step", "key": "300", "cost": 0.297}
+{"when": "2026-12-13T19:13:47.815", "elapsed": 254.484, "action": "step", "key": "j", "cost": 0.093}
+{"when": "2026-12-13T19:13:48.120", "elapsed": 254.797, "action": "step", "key": "300", "cost": 0.313}
+{"when": "2026-12-13T19:13:48.214", "elapsed": 254.891, "action": "step", "key": "j", "cost": 0.094}
+{"when": "2026-12-13T19:13:48.523", "elapsed": 255.187, "action": "step", "key": "300", "cost": 0.296}
+{"when": "2026-12-13T19:13:48.618", "elapsed": 255.281, "action": "step", "key": "q", "cost": 0.094}
+{"when": "2026-12-13T19:13:49.032", "elapsed": 255.703, "action": "step", "key": "400", "cost": 0.422}
+{"when": "2026-12-13T19:13:49.053", "elapsed": 255.719, "action": "image", "file": "053.jpg", "cost": 0.016}
+{"when": "2026-12-13T19:13:53.226", "elapsed": 259.891, "action": "command", "keys": "s+t:2230 . f 360 ."}
+{"when": "2026-12-13T19:13:55.469", "elapsed": 262.141, "action": "step", "key": "s+t:2230", "cost": 2.25}
+{"when": "2026-12-13T19:13:55.494", "elapsed": 262.172, "action": "image", "file": "054.jpg", "cost": 0.031}
+{"when": "2026-12-13T19:13:55.593", "elapsed": 262.266, "action": "step", "key": "f", "cost": 0.094}
+{"when": "2026-12-13T19:13:55.966", "elapsed": 262.641, "action": "step", "key": "360", "cost": 0.375}
+{"when": "2026-12-13T19:13:55.986", "elapsed": 262.656, "action": "image", "file": "055.jpg", "cost": 0.015}
+{"when": "2026-12-13T19:14:01.370", "elapsed": 268.047, "action": "command", "keys": "d:1050 . ?"}
+{"when": "2026-12-13T19:14:02.437", "elapsed": 269.109, "action": "step", "key": "d:1050", "cost": 1.062}
+{"when": "2026-12-13T19:14:02.475", "elapsed": 269.141, "action": "image", "file": "056.jpg", "cost": 0.032}
+{"when": "2026-12-13T19:14:05.938", "elapsed": 272.609, "action": "command", "keys": "s+d:670 f 280 f 340 . ?"}
+{"when": "2026-12-13T19:14:06.637", "elapsed": 273.312, "action": "step", "key": "s+d:670", "cost": 0.703}
+{"when": "2026-12-13T19:14:06.727", "elapsed": 273.391, "action": "step", "key": "f", "cost": 0.079}
+{"when": "2026-12-13T19:14:07.015", "elapsed": 273.687, "action": "step", "key": "280", "cost": 0.281}
+{"when": "2026-12-13T19:14:07.109", "elapsed": 273.781, "action": "step", "key": "f", "cost": 0.094}
+{"when": "2026-12-13T19:14:07.460", "elapsed": 274.125, "action": "step", "key": "340", "cost": 0.344}
+{"when": "2026-12-13T19:14:07.483", "elapsed": 274.156, "action": "image", "file": "057.jpg", "cost": 0.031}
+{"when": "2026-12-13T19:14:12.281", "elapsed": 278.953, "action": "command", "keys": "j:700 f ."}
+{"when": "2026-12-13T19:14:12.990", "elapsed": 279.656, "action": "step", "key": "j:700", "cost": 0.703}
+{"when": "2026-12-13T19:14:13.082", "elapsed": 279.75, "action": "step", "key": "f", "cost": 0.094}
+{"when": "2026-12-13T19:14:13.105", "elapsed": 279.781, "action": "image", "file": "058.jpg", "cost": 0.031}
+{"when": "2026-12-13T19:14:16.510", "elapsed": 283.187, "action": "command", "keys": ". ?"}
+{"when": "2026-12-13T19:14:16.539", "elapsed": 283.203, "action": "image", "file": "059.jpg", "cost": 0.016}
+{"when": "2026-12-13T19:14:20.979", "elapsed": 287.656, "action": "command", "keys": "f 170 . ?"}
+{"when": "2026-12-13T19:14:21.071", "elapsed": 287.734, "action": "step", "key": "f", "cost": 0.078}
+{"when": "2026-12-13T19:14:21.252", "elapsed": 287.922, "action": "step", "key": "170", "cost": 0.188}
+{"when": "2026-12-13T19:14:21.270", "elapsed": 287.937, "action": "image", "file": "060.jpg", "cost": 0.015}
+{"when": "2026-12-13T19:14:26.657", "elapsed": 293.328, "action": "command", "keys": "f j:720 f 120 . j:400 f 100 ."}
+{"when": "2026-12-13T19:14:26.755", "elapsed": 293.422, "action": "step", "key": "f", "cost": 0.094}
+{"when": "2026-12-13T19:14:27.493", "elapsed": 294.156, "action": "step", "key": "j:720", "cost": 0.734}
+{"when": "2026-12-13T19:14:27.586", "elapsed": 294.25, "action": "step", "key": "f", "cost": 0.094}
+{"when": "2026-12-13T19:14:27.706", "elapsed": 294.375, "action": "step", "key": "120", "cost": 0.125}
+{"when": "2026-12-13T19:14:27.733", "elapsed": 294.406, "action": "image", "file": "061.jpg", "cost": 0.031}
+{"when": "2026-12-13T19:14:28.155", "elapsed": 294.828, "action": "step", "key": "j:400", "cost": 0.422}
+{"when": "2026-12-13T19:14:28.248", "elapsed": 294.922, "action": "step", "key": "f", "cost": 0.094}
+{"when": "2026-12-13T19:14:28.354", "elapsed": 295.031, "action": "step", "key": "100", "cost": 0.109}
+{"when": "2026-12-13T19:14:28.375", "elapsed": 295.047, "action": "image", "file": "062.jpg", "cost": 0.016}
+{"when": "2026-12-13T19:14:33.168", "elapsed": 299.844, "action": "command", "keys": "f 240 ."}
+{"when": "2026-12-13T19:14:33.256", "elapsed": 299.922, "action": "step", "key": "f", "cost": 0.078}
+{"when": "2026-12-13T19:14:33.498", "elapsed": 300.172, "action": "step", "key": "240", "cost": 0.25}
+{"when": "2026-12-13T19:14:33.515", "elapsed": 300.187, "action": "image", "file": "063.jpg", "cost": 0.015}
+{"when": "2026-12-13T19:14:39.051", "elapsed": 305.719, "action": "command", "keys": "f 180 f j:670 f 920 f 120 . j:510 f 120 ."}
+{"when": "2026-12-13T19:14:39.146", "elapsed": 305.812, "action": "step", "key": "f", "cost": 0.093}
+{"when": "2026-12-13T19:14:39.330", "elapsed": 306.0, "action": "step", "key": "180", "cost": 0.188}
+{"when": "2026-12-13T19:14:39.425", "elapsed": 306.094, "action": "step", "key": "f", "cost": 0.094}
+{"when": "2026-12-13T19:14:40.103", "elapsed": 306.781, "action": "step", "key": "j:670", "cost": 0.687}
+{"when": "2026-12-13T19:14:40.197", "elapsed": 306.875, "action": "step", "key": "f", "cost": 0.094}
+{"when": "2026-12-13T19:14:41.119", "elapsed": 307.797, "action": "step", "key": "920", "cost": 0.922}
+{"when": "2026-12-13T19:14:41.215", "elapsed": 307.891, "action": "step", "key": "f", "cost": 0.094}
+{"when": "2026-12-13T19:14:41.350", "elapsed": 308.016, "action": "step", "key": "120", "cost": 0.125}
+{"when": "2026-12-13T19:14:41.368", "elapsed": 308.047, "action": "image", "file": "064.jpg", "cost": 0.031}
+{"when": "2026-12-13T19:14:41.889", "elapsed": 308.562, "action": "step", "key": "j:510", "cost": 0.515}
+{"when": "2026-12-13T19:14:41.983", "elapsed": 308.656, "action": "step", "key": "f", "cost": 0.094}
+{"when": "2026-12-13T19:14:42.104", "elapsed": 308.781, "action": "step", "key": "120", "cost": 0.125}
+{"when": "2026-12-13T19:14:42.124", "elapsed": 308.797, "action": "image", "file": "065.jpg", "cost": 0.016}
+{"when": "2026-12-13T19:14:47.465", "elapsed": 314.141, "action": "command", "keys": "f 180 f j:670 f 830 f 150 j:520 f 200 . ?"}
+{"when": "2026-12-13T19:14:47.563", "elapsed": 314.234, "action": "step", "key": "f", "cost": 0.093}
+{"when": "2026-12-13T19:14:47.749", "elapsed": 314.422, "action": "step", "key": "180", "cost": 0.188}
+{"when": "2026-12-13T19:14:47.842", "elapsed": 314.516, "action": "step", "key": "f", "cost": 0.094}
+{"when": "2026-12-13T19:14:48.521", "elapsed": 315.187, "action": "step", "key": "j:670", "cost": 0.671}
+{"when": "2026-12-13T19:14:48.613", "elapsed": 315.281, "action": "step", "key": "f", "cost": 0.094}
+{"when": "2026-12-13T19:14:49.457", "elapsed": 316.125, "action": "step", "key": "830", "cost": 0.844}
+{"when": "2026-12-13T19:14:49.552", "elapsed": 316.219, "action": "step", "key": "f", "cost": 0.094}
+{"when": "2026-12-13T19:14:49.718", "elapsed": 316.391, "action": "step", "key": "150", "cost": 0.172}
+{"when": "2026-12-13T19:14:50.248", "elapsed": 316.922, "action": "step", "key": "j:520", "cost": 0.531}
+{"when": "2026-12-13T19:14:50.340", "elapsed": 317.016, "action": "step", "key": "f", "cost": 0.094}
+{"when": "2026-12-13T19:14:50.555", "elapsed": 317.219, "action": "step", "key": "200", "cost": 0.203}
+{"when": "2026-12-13T19:14:50.575", "elapsed": 317.25, "action": "image", "file": "066.jpg", "cost": 0.031}
+{"when": "2026-12-13T19:14:54.585", "elapsed": 321.25, "action": "command", "keys": ". ?"}
+{"when": "2026-12-13T19:14:54.610", "elapsed": 321.281, "action": "image", "file": "067.jpg", "cost": 0.031}
+{"when": "2026-12-13T19:14:59.543", "elapsed": 326.219, "action": "command", "keys": "f 330 f j:690 f 830 f 150 j:540 f 240 . ?"}
+{"when": "2026-12-13T19:14:59.634", "elapsed": 326.312, "action": "step", "key": "f", "cost": 0.093}
+{"when": "2026-12-13T19:14:59.971", "elapsed": 326.641, "action": "step", "key": "330", "cost": 0.329}
+{"when": "2026-12-13T19:15:00.065", "elapsed": 326.734, "action": "step", "key": "f", "cost": 0.093}
+{"when": "2026-12-13T19:15:00.763", "elapsed": 327.437, "action": "step", "key": "j:690", "cost": 0.703}
+{"when": "2026-12-13T19:15:00.855", "elapsed": 327.531, "action": "step", "key": "f", "cost": 0.094}
+{"when": "2026-12-13T19:15:01.701", "elapsed": 328.375, "action": "step", "key": "830", "cost": 0.844}
+{"when": "2026-12-13T19:15:01.796", "elapsed": 328.469, "action": "step", "key": "f", "cost": 0.094}
+{"when": "2026-12-13T19:15:01.949", "elapsed": 328.625, "action": "step", "key": "150", "cost": 0.156}
+{"when": "2026-12-13T19:15:02.505", "elapsed": 329.172, "action": "step", "key": "j:540", "cost": 0.547}
+{"when": "2026-12-13T19:15:02.598", "elapsed": 329.266, "action": "step", "key": "f", "cost": 0.094}
+{"when": "2026-12-13T19:15:02.842", "elapsed": 329.516, "action": "step", "key": "240", "cost": 0.25}
+{"when": "2026-12-13T19:15:02.864", "elapsed": 329.531, "action": "image", "file": "068.jpg", "cost": 0.015}
+{"when": "2026-12-13T19:15:07.824", "elapsed": 334.5, "action": "command", "keys": "f 330 f j:680 f 770 f 130 j:520 f 200 f 100 . ?"}
+{"when": "2026-12-13T19:15:07.923", "elapsed": 334.594, "action": "step", "key": "f", "cost": 0.094}
+{"when": "2026-12-13T19:15:08.259", "elapsed": 334.937, "action": "step", "key": "330", "cost": 0.343}
+{"when": "2026-12-13T19:15:08.353", "elapsed": 335.031, "action": "step", "key": "f", "cost": 0.094}
+{"when": "2026-12-13T19:15:09.049", "elapsed": 335.719, "action": "step", "key": "j:680", "cost": 0.688}
+{"when": "2026-12-13T19:15:09.140", "elapsed": 335.812, "action": "step", "key": "f", "cost": 0.093}
+{"when": "2026-12-13T19:15:09.919", "elapsed": 336.594, "action": "step", "key": "770", "cost": 0.782}
+{"when": "2026-12-13T19:15:10.014", "elapsed": 336.687, "action": "step", "key": "f", "cost": 0.093}
+{"when": "2026-12-13T19:15:10.152", "elapsed": 336.828, "action": "step", "key": "130", "cost": 0.141}
+{"when": "2026-12-13T19:15:10.680", "elapsed": 337.344, "action": "step", "key": "j:520", "cost": 0.516}
+{"when": "2026-12-13T19:15:10.771", "elapsed": 337.437, "action": "step", "key": "f", "cost": 0.093}
+{"when": "2026-12-13T19:15:10.981", "elapsed": 337.656, "action": "step", "key": "200", "cost": 0.219}
+{"when": "2026-12-13T19:15:11.079", "elapsed": 337.75, "action": "step", "key": "f", "cost": 0.094}
+{"when": "2026-12-13T19:15:11.183", "elapsed": 337.859, "action": "step", "key": "100", "cost": 0.109}
+{"when": "2026-12-13T19:15:11.213", "elapsed": 337.891, "action": "image", "file": "069.jpg", "cost": 0.032}
+{"when": "2026-12-13T19:15:19.289", "elapsed": 345.953, "action": "command", "keys": ". f 330 f j:675 f 775 f 160 j:520 120 f 280 . ?"}
+{"when": "2026-12-13T19:15:19.312", "elapsed": 345.984, "action": "image", "file": "070.jpg", "cost": 0.031}
+{"when": "2026-12-13T19:15:19.408", "elapsed": 346.078, "action": "step", "key": "f", "cost": 0.094}
+{"when": "2026-12-13T19:15:19.742", "elapsed": 346.406, "action": "step", "key": "330", "cost": 0.328}
+{"when": "2026-12-13T19:15:19.834", "elapsed": 346.5, "action": "step", "key": "f", "cost": 0.094}
+{"when": "2026-12-13T19:15:20.528", "elapsed": 347.203, "action": "step", "key": "j:675", "cost": 0.703}
+{"when": "2026-12-13T19:15:20.620", "elapsed": 347.297, "action": "step", "key": "f", "cost": 0.094}
+{"when": "2026-12-13T19:15:21.404", "elapsed": 348.078, "action": "step", "key": "775", "cost": 0.781}
+{"when": "2026-12-13T19:15:21.500", "elapsed": 348.172, "action": "step", "key": "f", "cost": 0.094}
+{"when": "2026-12-13T19:15:21.668", "elapsed": 348.344, "action": "step", "key": "160", "cost": 0.172}
+{"when": "2026-12-13T19:15:22.208", "elapsed": 348.875, "action": "step", "key": "j:520", "cost": 0.531}
+{"when": "2026-12-13T19:15:22.329", "elapsed": 349.0, "action": "step", "key": "120", "cost": 0.125}
+{"when": "2026-12-13T19:15:22.427", "elapsed": 349.094, "action": "step", "key": "f", "cost": 0.094}
+{"when": "2026-12-13T19:15:22.715", "elapsed": 349.391, "action": "step", "key": "280", "cost": 0.297}
+{"when": "2026-12-13T19:15:22.750", "elapsed": 349.422, "action": "image", "file": "071.jpg", "cost": 0.031}
+{"when": "2026-12-13T19:15:29.036", "elapsed": 355.703, "action": "command", "keys": "Escape 220 . c 220 ."}
+{"when": "2026-12-13T19:15:29.131", "elapsed": 355.797, "action": "step", "key": "Escape", "cost": 0.094}
+{"when": "2026-12-13T19:15:29.359", "elapsed": 356.031, "action": "step", "key": "220", "cost": 0.234}
+{"when": "2026-12-13T19:15:29.386", "elapsed": 356.062, "action": "image", "file": "072.jpg", "cost": 0.031}
+{"when": "2026-12-13T19:15:29.494", "elapsed": 356.172, "action": "step", "key": "c", "cost": 0.11}
+{"when": "2026-12-13T19:15:29.729", "elapsed": 356.406, "action": "step", "key": "220", "cost": 0.234}
+{"when": "2026-12-13T19:15:29.754", "elapsed": 356.422, "action": "image", "file": "073.jpg", "cost": 0.016}
+{"when": "2026-12-13T19:15:35.338", "elapsed": 362.016, "action": "command", "keys": "@361,312 220 . @277,491 150 ."}
+{"when": "2026-12-13T19:15:35.344", "elapsed": 362.016, "action": "step", "key": "@361,312", "cost": 0.0}
+{"when": "2026-12-13T19:15:35.579", "elapsed": 362.25, "action": "step", "key": "220", "cost": 0.234}
+{"when": "2026-12-13T19:15:35.601", "elapsed": 362.266, "action": "image", "file": "074.jpg", "cost": 0.016}
+{"when": "2026-12-13T19:15:35.607", "elapsed": 362.281, "action": "step", "key": "@277,491", "cost": 0.015}
+{"when": "2026-12-13T19:15:35.764", "elapsed": 362.437, "action": "step", "key": "150", "cost": 0.156}
+{"when": "2026-12-13T19:15:35.787", "elapsed": 362.453, "action": "image", "file": "075.jpg", "cost": 0.016}
+{"when": "2026-12-13T19:15:41.111", "elapsed": 367.781, "action": "command", "keys": "Escape a+t:5400 g ."}
+{"when": "2026-12-13T19:15:41.200", "elapsed": 367.875, "action": "step", "key": "Escape", "cost": 0.094}
+{"when": "2026-12-13T19:15:46.624", "elapsed": 373.297, "action": "step", "key": "a+t:5400", "cost": 5.422}
+{"when": "2026-12-13T19:15:46.717", "elapsed": 373.391, "action": "step", "key": "g", "cost": 0.094}
+{"when": "2026-12-13T19:15:46.735", "elapsed": 373.406, "action": "image", "file": "076.jpg", "cost": 0.015}
+{"when": "2026-12-13T19:15:51.889", "elapsed": 378.562, "action": "command", "keys": "a+t:9200 ."}
+{"when": "2026-12-13T19:16:01.103", "elapsed": 387.781, "action": "step", "key": "a+t:9200", "cost": 9.219}
+{"when": "2026-12-13T19:16:01.122", "elapsed": 387.797, "action": "image", "file": "077.jpg", "cost": 0.016}
+{"when": "2026-12-13T19:16:06.698", "elapsed": 393.375, "action": "command", "keys": "a+s+t:4100 . a+t:8100 g 200 ."}
+{"when": "2026-12-13T19:16:10.820", "elapsed": 397.484, "action": "step", "key": "a+s+t:4100", "cost": 4.109}
+{"when": "2026-12-13T19:16:10.845", "elapsed": 397.516, "action": "image", "file": "078.jpg", "cost": 0.032}
+{"when": "2026-12-13T19:16:18.965", "elapsed": 405.641, "action": "step", "key": "a+t:8100", "cost": 8.125}
+{"when": "2026-12-13T19:16:19.056", "elapsed": 405.734, "action": "step", "key": "g", "cost": 0.093}
+{"when": "2026-12-13T19:16:19.271", "elapsed": 405.937, "action": "step", "key": "200", "cost": 0.203}
+{"when": "2026-12-13T19:16:19.294", "elapsed": 405.969, "action": "image", "file": "079.jpg", "cost": 0.032}
+{"when": "2026-12-13T19:16:27.974", "elapsed": 414.641, "action": "command", "keys": "w+a+t:3270 ."}
+{"when": "2026-12-13T19:16:31.268", "elapsed": 417.937, "action": "step", "key": "w+a+t:3270", "cost": 3.296}
+{"when": "2026-12-13T19:16:31.288", "elapsed": 417.953, "action": "image", "file": "080.jpg", "cost": 0.016}
+{"when": "2026-12-13T19:16:36.194", "elapsed": 422.859, "action": "command", "keys": "w+d+t:1250 . f 250 ."}
+{"when": "2026-12-13T19:16:37.458", "elapsed": 424.125, "action": "step", "key": "w+d+t:1250", "cost": 1.266}
+{"when": "2026-12-13T19:16:37.484", "elapsed": 424.156, "action": "image", "file": "081.jpg", "cost": 0.031}
+{"when": "2026-12-13T19:16:37.579", "elapsed": 424.25, "action": "step", "key": "f", "cost": 0.094}
+{"when": "2026-12-13T19:16:37.839", "elapsed": 424.516, "action": "step", "key": "250", "cost": 0.266}
+{"when": "2026-12-13T19:16:37.859", "elapsed": 424.531, "action": "image", "file": "082.jpg", "cost": 0.015}
+{"when": "2026-12-13T19:16:46.012", "elapsed": 432.687, "action": "command", "keys": "s+a+t:12400 g ."}
+{"when": "2026-12-13T19:16:58.431", "elapsed": 445.109, "action": "step", "key": "s+a+t:12400", "cost": 12.422}
+{"when": "2026-12-13T19:16:58.520", "elapsed": 445.187, "action": "step", "key": "g", "cost": 0.078}
+{"when": "2026-12-13T19:16:58.549", "elapsed": 445.219, "action": "image", "file": "083.jpg", "cost": 0.032}
+{"when": "2026-12-13T19:17:03.642", "elapsed": 450.312, "action": "command", "keys": "s+a+t:7930 g 260 ."}
+{"when": "2026-12-13T19:17:11.595", "elapsed": 458.266, "action": "step", "key": "s+a+t:7930", "cost": 7.954}
+{"when": "2026-12-13T19:17:11.686", "elapsed": 458.359, "action": "step", "key": "g", "cost": 0.093}
+{"when": "2026-12-13T19:17:11.946", "elapsed": 458.625, "action": "step", "key": "260", "cost": 0.266}
+{"when": "2026-12-13T19:17:11.968", "elapsed": 458.641, "action": "image", "file": "084.jpg", "cost": 0.016}
+{"when": "2026-12-13T19:17:18.251", "elapsed": 464.922, "action": "command", "keys": "a+t:2530 ."}
+{"when": "2026-12-13T19:17:20.790", "elapsed": 467.469, "action": "step", "key": "a+t:2530", "cost": 2.547}
+{"when": "2026-12-13T19:17:20.810", "elapsed": 467.484, "action": "image", "file": "085.jpg", "cost": 0.015}
+{"when": "2026-12-13T19:17:24.986", "elapsed": 471.656, "action": "command", "keys": "g 550 . w+a+t:1720 ."}
+{"when": "2026-12-13T19:17:25.074", "elapsed": 471.75, "action": "step", "key": "g", "cost": 0.094}
+{"when": "2026-12-13T19:17:25.628", "elapsed": 472.297, "action": "step", "key": "550", "cost": 0.547}
+{"when": "2026-12-13T19:17:25.647", "elapsed": 472.312, "action": "image", "file": "086.jpg", "cost": 0.015}
+{"when": "2026-12-13T19:17:27.382", "elapsed": 474.047, "action": "step", "key": "w+a+t:1720", "cost": 1.735}
+{"when": "2026-12-13T19:17:27.403", "elapsed": 474.078, "action": "image", "file": "087.jpg", "cost": 0.031}
+{"when": "2026-12-13T19:17:31.957", "elapsed": 478.625, "action": "command", "keys": "w+t:2610 . g 330 ."}
+{"when": "2026-12-13T19:17:34.589", "elapsed": 481.266, "action": "step", "key": "w+t:2610", "cost": 2.641}
+{"when": "2026-12-13T19:17:34.611", "elapsed": 481.281, "action": "image", "file": "088.jpg", "cost": 0.015}
+{"when": "2026-12-13T19:17:34.715", "elapsed": 481.391, "action": "step", "key": "g", "cost": 0.11}
+{"when": "2026-12-13T19:17:35.053", "elapsed": 481.719, "action": "step", "key": "330", "cost": 0.328}
+{"when": "2026-12-13T19:17:35.074", "elapsed": 481.75, "action": "image", "file": "089.jpg", "cost": 0.031}
+{"when": "2026-12-13T19:17:46.582", "elapsed": 493.25, "action": "command", "keys": "a+t:4350 g 280 ."}
+{"when": "2026-12-13T19:17:50.950", "elapsed": 497.625, "action": "step", "key": "a+t:4350", "cost": 4.375}
+{"when": "2026-12-13T19:17:51.036", "elapsed": 497.703, "action": "step", "key": "g", "cost": 0.078}
+{"when": "2026-12-13T19:17:51.327", "elapsed": 498.0, "action": "step", "key": "280", "cost": 0.297}
+{"when": "2026-12-13T19:17:51.349", "elapsed": 498.016, "action": "image", "file": "090.jpg", "cost": 0.016}
+{"when": "2026-12-13T19:17:55.577", "elapsed": 502.25, "action": "command", "keys": "w+t:2200 a+t:5780 g 240 ."}
+{"when": "2026-12-13T19:17:57.794", "elapsed": 504.469, "action": "step", "key": "w+t:2200", "cost": 2.219}
+{"when": "2026-12-13T19:18:03.611", "elapsed": 510.281, "action": "step", "key": "a+t:5780", "cost": 5.812}
+{"when": "2026-12-13T19:18:03.717", "elapsed": 510.391, "action": "step", "key": "g", "cost": 0.11}
+{"when": "2026-12-13T19:18:03.969", "elapsed": 510.641, "action": "step", "key": "240", "cost": 0.25}
+{"when": "2026-12-13T19:18:03.990", "elapsed": 510.656, "action": "image", "file": "091.jpg", "cost": 0.015}
+{"when": "2026-12-13T19:18:11.477", "elapsed": 518.141, "action": "command", "keys": "s+t:7100 g 300 ."}
+{"when": "2026-12-13T19:18:18.586", "elapsed": 525.25, "action": "step", "key": "s+t:7100", "cost": 7.109}
+{"when": "2026-12-13T19:18:18.677", "elapsed": 525.344, "action": "step", "key": "g", "cost": 0.094}
+{"when": "2026-12-13T19:18:18.986", "elapsed": 525.656, "action": "step", "key": "300", "cost": 0.312}
+{"when": "2026-12-13T19:18:19.007", "elapsed": 525.672, "action": "image", "file": "092.jpg", "cost": 0.016}
+{"when": "2026-12-13T19:18:23.513", "elapsed": 530.187, "action": "command", "keys": "s+d+t:1950 . f 230 ."}
+{"when": "2026-12-13T19:18:25.486", "elapsed": 532.156, "action": "step", "key": "s+d+t:1950", "cost": 1.969}
+{"when": "2026-12-13T19:18:25.506", "elapsed": 532.172, "action": "image", "file": "093.jpg", "cost": 0.016}
+{"when": "2026-12-13T19:18:25.591", "elapsed": 532.266, "action": "step", "key": "f", "cost": 0.094}
+{"when": "2026-12-13T19:18:25.826", "elapsed": 532.5, "action": "step", "key": "230", "cost": 0.234}
+{"when": "2026-12-13T19:18:25.849", "elapsed": 532.516, "action": "image", "file": "094.jpg", "cost": 0.016}
+{"when": "2026-12-13T19:18:37.792", "elapsed": 544.469, "action": "command", "keys": "w+d:900 f 330 . ?"}
+{"when": "2026-12-13T19:18:38.703", "elapsed": 545.375, "action": "step", "key": "w+d:900", "cost": 0.906}
+{"when": "2026-12-13T19:18:38.796", "elapsed": 545.469, "action": "step", "key": "f", "cost": 0.094}
+{"when": "2026-12-13T19:18:39.134", "elapsed": 545.812, "action": "step", "key": "330", "cost": 0.343}
+{"when": "2026-12-13T19:18:39.155", "elapsed": 545.828, "action": "image", "file": "095.jpg", "cost": 0.016}
+{"when": "2026-12-13T19:18:43.754", "elapsed": 550.422, "action": "command", "keys": "w:1040 f 270 . 1250 ."}
+{"when": "2026-12-13T19:18:44.812", "elapsed": 551.484, "action": "step", "key": "w:1040", "cost": 1.062}
+{"when": "2026-12-13T19:18:44.906", "elapsed": 551.578, "action": "step", "key": "f", "cost": 0.094}
+{"when": "2026-12-13T19:18:45.185", "elapsed": 551.859, "action": "step", "key": "270", "cost": 0.281}
+{"when": "2026-12-13T19:18:45.204", "elapsed": 551.875, "action": "image", "file": "096.jpg", "cost": 0.016}
+{"when": "2026-12-13T19:18:46.470", "elapsed": 553.141, "action": "step", "key": "1250", "cost": 1.266}
+{"when": "2026-12-13T19:18:46.490", "elapsed": 553.156, "action": "image", "file": "097.jpg", "cost": 0.015}
+{"when": "2026-12-13T19:18:52.861", "elapsed": 559.531, "action": "command", "keys": "2 550 . a:770 w:340 ."}
+{"when": "2026-12-13T19:18:52.865", "elapsed": 559.531, "action": "step", "key": "2", "cost": 0.0}
+{"when": "2026-12-13T19:18:53.421", "elapsed": 560.094, "action": "step", "key": "550", "cost": 0.563}
+{"when": "2026-12-13T19:18:53.443", "elapsed": 560.109, "action": "image", "file": "098.jpg", "cost": 0.015}
+{"when": "2026-12-13T19:18:54.224", "elapsed": 560.891, "action": "step", "key": "a:770", "cost": 0.782}
+{"when": "2026-12-13T19:18:54.579", "elapsed": 561.25, "action": "step", "key": "w:340", "cost": 0.359}
+{"when": "2026-12-13T19:18:54.594", "elapsed": 561.266, "action": "image", "file": "099.jpg", "cost": 0.016}
+{"when": "2026-12-13T19:19:00.153", "elapsed": 566.828, "action": "command", "keys": "2:300 530 . @1107,297 470 ."}
+{"when": "2026-12-13T19:19:00.475", "elapsed": 567.141, "action": "step", "key": "2:300", "cost": 0.313}
+{"when": "2026-12-13T19:19:01.012", "elapsed": 567.687, "action": "step", "key": "530", "cost": 0.546}
+{"when": "2026-12-13T19:19:01.043", "elapsed": 567.719, "action": "image", "file": "100.jpg", "cost": 0.032}
+{"when": "2026-12-13T19:19:01.047", "elapsed": 567.719, "action": "step", "key": "@1107,297", "cost": 0.0}
+{"when": "2026-12-13T19:19:01.527", "elapsed": 568.203, "action": "step", "key": "470", "cost": 0.484}
+{"when": "2026-12-13T19:19:01.545", "elapsed": 568.219, "action": "image", "file": "101.jpg", "cost": 0.016}
+{"when": "2026-12-13T19:19:06.674", "elapsed": 573.344, "action": "command", "keys": "f 330 . w+t:3800 ."}
+{"when": "2026-12-13T19:19:06.770", "elapsed": 573.437, "action": "step", "key": "f", "cost": 0.093}
+{"when": "2026-12-13T19:19:07.108", "elapsed": 573.781, "action": "step", "key": "330", "cost": 0.344}
+{"when": "2026-12-13T19:19:07.131", "elapsed": 573.797, "action": "image", "file": "102.jpg", "cost": 0.016}
+{"when": "2026-12-13T19:19:10.952", "elapsed": 577.625, "action": "step", "key": "w+t:3800", "cost": 3.828}
+{"when": "2026-12-13T19:19:10.977", "elapsed": 577.641, "action": "image", "file": "103.jpg", "cost": 0.016}
+{"when": "2026-12-13T19:19:16.053", "elapsed": 582.719, "action": "command", "keys": "w+a+t:1430 w+t:2650 ."}
+{"when": "2026-12-13T19:19:17.507", "elapsed": 584.172, "action": "step", "key": "w+a+t:1430", "cost": 1.453}
+{"when": "2026-12-13T19:19:20.170", "elapsed": 586.844, "action": "step", "key": "w+t:2650", "cost": 2.672}
+{"when": "2026-12-13T19:19:20.198", "elapsed": 586.875, "action": "image", "file": "104.jpg", "cost": 0.031}
+{"when": "2026-12-13T19:19:25.386", "elapsed": 592.062, "action": "command", "keys": "a:640 . w+t:3460 ."}
+{"when": "2026-12-13T19:19:26.034", "elapsed": 592.703, "action": "step", "key": "a:640", "cost": 0.641}
+{"when": "2026-12-13T19:19:26.056", "elapsed": 592.719, "action": "image", "file": "105.jpg", "cost": 0.016}
+{"when": "2026-12-13T19:19:29.531", "elapsed": 596.203, "action": "step", "key": "w+t:3460", "cost": 3.484}
+{"when": "2026-12-13T19:19:29.555", "elapsed": 596.219, "action": "image", "file": "106.jpg", "cost": 0.016}
+{"when": "2026-12-13T19:19:35.758", "elapsed": 602.422, "action": "command", "keys": "s+a+t:925 . w+t:3150 ."}
+{"when": "2026-12-13T19:19:36.703", "elapsed": 603.375, "action": "step", "key": "s+a+t:925", "cost": 0.953}
+{"when": "2026-12-13T19:19:36.734", "elapsed": 603.406, "action": "image", "file": "107.jpg", "cost": 0.031}
+{"when": "2026-12-13T19:19:39.909", "elapsed": 606.578, "action": "step", "key": "w+t:3150", "cost": 3.172}
+{"when": "2026-12-13T19:19:39.935", "elapsed": 606.609, "action": "image", "file": "108.jpg", "cost": 0.031}
+{"when": "2026-12-13T19:19:52.211", "elapsed": 618.875, "action": "command", "keys": "w+d+t:490 w+t:3080 ."}
+{"when": "2026-12-13T19:19:52.719", "elapsed": 619.391, "action": "step", "key": "w+d+t:490", "cost": 0.516}
+{"when": "2026-12-13T19:19:55.809", "elapsed": 622.484, "action": "step", "key": "w+t:3080", "cost": 3.093}
+{"when": "2026-12-13T19:19:55.835", "elapsed": 622.5, "action": "image", "file": "109.jpg", "cost": 0.016}
+{"when": "2026-12-13T19:20:00.490", "elapsed": 627.156, "action": "command", "keys": "d:1150 w+t:3580 ."}
+{"when": "2026-12-13T19:20:01.658", "elapsed": 628.328, "action": "step", "key": "d:1150", "cost": 1.172}
+{"when": "2026-12-13T19:20:05.249", "elapsed": 631.922, "action": "step", "key": "w+t:3580", "cost": 3.594}
+{"when": "2026-12-13T19:20:05.276", "elapsed": 631.953, "action": "image", "file": "110.jpg", "cost": 0.031}
+{"when": "2026-12-13T19:20:09.346", "elapsed": 636.016, "action": "command", "keys": "w+d+t:940 w+t:3150 ."}
+{"when": "2026-12-13T19:20:10.304", "elapsed": 636.969, "action": "step", "key": "w+d+t:940", "cost": 0.953}
+{"when": "2026-12-13T19:20:13.469", "elapsed": 640.141, "action": "step", "key": "w+t:3150", "cost": 3.172}
+{"when": "2026-12-13T19:20:13.490", "elapsed": 640.156, "action": "image", "file": "111.jpg", "cost": 0.015}
+{"when": "2026-12-13T19:20:17.521", "elapsed": 644.187, "action": "command", "keys": "d+t:1510 . 1100 ."}
+{"when": "2026-12-13T19:20:19.049", "elapsed": 645.719, "action": "step", "key": "d+t:1510", "cost": 1.532}
+{"when": "2026-12-13T19:20:19.075", "elapsed": 645.75, "action": "image", "file": "112.jpg", "cost": 0.031}
+{"when": "2026-12-13T19:20:20.181", "elapsed": 646.859, "action": "step", "key": "1100", "cost": 1.109}
+{"when": "2026-12-13T19:20:20.201", "elapsed": 646.875, "action": "image", "file": "113.jpg", "cost": 0.016}
+{"when": "2026-12-13T19:20:27.062", "elapsed": 653.734, "action": "command", "keys": "m 350 @873,143 200 . ?"}
+{"when": "2026-12-13T19:20:27.169", "elapsed": 653.844, "action": "step", "key": "m", "cost": 0.11}
+{"when": "2026-12-13T19:20:27.522", "elapsed": 654.187, "action": "step", "key": "350", "cost": 0.343}
+{"when": "2026-12-13T19:20:27.527", "elapsed": 654.203, "action": "step", "key": "@873,143", "cost": 0.016}
+{"when": "2026-12-13T19:20:27.737", "elapsed": 654.406, "action": "step", "key": "200", "cost": 0.203}
+{"when": "2026-12-13T19:20:27.766", "elapsed": 654.437, "action": "image", "file": "114.jpg", "cost": 0.031}
+{"when": "2026-12-13T19:20:40.652", "elapsed": 667.328, "action": "command", "keys": "Escape v 280 . w+d+t:6580 g 180 ."}
+{"when": "2026-12-13T19:20:40.754", "elapsed": 667.422, "action": "step", "key": "Escape", "cost": 0.094}
+{"when": "2026-12-13T19:20:40.849", "elapsed": 667.516, "action": "step", "key": "v", "cost": 0.094}
+{"when": "2026-12-13T19:20:41.134", "elapsed": 667.812, "action": "step", "key": "280", "cost": 0.296}
+{"when": "2026-12-13T19:20:41.177", "elapsed": 667.844, "action": "image", "file": "115.jpg", "cost": 0.032}
+{"when": "2026-12-13T19:20:47.790", "elapsed": 674.453, "action": "step", "key": "w+d+t:6580", "cost": 6.594}
+{"when": "2026-12-13T19:20:47.890", "elapsed": 674.562, "action": "step", "key": "g", "cost": 0.093}
+{"when": "2026-12-13T19:20:48.075", "elapsed": 674.75, "action": "step", "key": "180", "cost": 0.188}
+{"when": "2026-12-13T19:20:48.114", "elapsed": 674.781, "action": "image", "file": "116.jpg", "cost": 0.031}
+{"when": "2026-12-13T19:21:07.179", "elapsed": 693.844, "action": "command", "keys": "d+t:860 w+t:5750 ."}
+{"when": "2026-12-13T19:21:08.064", "elapsed": 694.734, "action": "step", "key": "d+t:860", "cost": 0.89}
+{"when": "2026-12-13T19:21:13.841", "elapsed": 700.516, "action": "step", "key": "w+t:5750", "cost": 5.782}
+{"when": "2026-12-13T19:21:13.871", "elapsed": 700.547, "action": "image", "file": "117.jpg", "cost": 0.031}
+{"when": "2026-12-13T19:21:45.585", "elapsed": 732.25, "action": "command", "keys": "w+d:1110 . f 320 ."}
+{"when": "2026-12-13T19:21:46.724", "elapsed": 733.391, "action": "step", "key": "w+d:1110", "cost": 1.141}
+{"when": "2026-12-13T19:21:46.762", "elapsed": 733.437, "action": "image", "file": "118.jpg", "cost": 0.046}
+{"when": "2026-12-13T19:21:46.853", "elapsed": 733.531, "action": "step", "key": "f", "cost": 0.094}
+{"when": "2026-12-13T19:21:47.188", "elapsed": 733.859, "action": "step", "key": "320", "cost": 0.328}
+{"when": "2026-12-13T19:21:47.230", "elapsed": 733.906, "action": "image", "file": "119.jpg", "cost": 0.047}
+{"when": "2026-12-13T19:22:20.159", "elapsed": 766.828, "action": "command", "keys": "s+t:1270 . f 300 ."}
+{"when": "2026-12-13T19:22:21.462", "elapsed": 768.141, "action": "step", "key": "s+t:1270", "cost": 1.313}
+{"when": "2026-12-13T19:22:21.497", "elapsed": 768.172, "action": "image", "file": "120.jpg", "cost": 0.031}
+{"when": "2026-12-13T19:22:21.597", "elapsed": 768.266, "action": "step", "key": "f", "cost": 0.094}
+{"when": "2026-12-13T19:22:21.904", "elapsed": 768.578, "action": "step", "key": "300", "cost": 0.312}
+{"when": "2026-12-13T19:22:21.938", "elapsed": 768.609, "action": "image", "file": "121.jpg", "cost": 0.031}
+{"when": "2026-12-13T19:24:40.640", "elapsed": 907.312, "action": "command", "keys": "d+t:1800 f 400 ."}
+{"when": "2026-12-13T19:24:42.471", "elapsed": 909.141, "action": "step", "key": "d+t:1800", "cost": 1.829}
+{"when": "2026-12-13T19:24:42.571", "elapsed": 909.234, "action": "step", "key": "f", "cost": 0.093}
+{"when": "2026-12-13T19:24:42.986", "elapsed": 909.656, "action": "step", "key": "400", "cost": 0.406}
+{"when": "2026-12-13T19:24:43.024", "elapsed": 909.687, "action": "image", "file": "122.jpg", "cost": 0.031}
+{"when": "2026-12-13T19:24:47.517", "elapsed": 914.187, "action": "command", "keys": "w:690 f 600 . f 330 ."}
+{"when": "2026-12-13T19:24:48.219", "elapsed": 914.891, "action": "step", "key": "w:690", "cost": 0.704}
+{"when": "2026-12-13T19:24:48.311", "elapsed": 914.984, "action": "step", "key": "f", "cost": 0.093}
+{"when": "2026-12-13T19:24:48.926", "elapsed": 915.594, "action": "step", "key": "600", "cost": 0.61}
+{"when": "2026-12-13T19:24:48.956", "elapsed": 915.625, "action": "image", "file": "123.jpg", "cost": 0.031}
+{"when": "2026-12-13T19:24:49.053", "elapsed": 915.719, "action": "step", "key": "f", "cost": 0.094}
+{"when": "2026-12-13T19:24:49.393", "elapsed": 916.062, "action": "step", "key": "330", "cost": 0.343}
+{"when": "2026-12-13T19:24:49.429", "elapsed": 916.094, "action": "image", "file": "124.jpg", "cost": 0.032}
+{"when": "2026-12-13T19:24:55.393", "elapsed": 922.062, "action": "command", "keys": "w+d+t:1420 . e 450 ."}
+{"when": "2026-12-13T19:24:56.851", "elapsed": 923.516, "action": "step", "key": "w+d+t:1420", "cost": 1.454}
+{"when": "2026-12-13T19:24:56.897", "elapsed": 923.562, "action": "image", "file": "125.jpg", "cost": 0.046}
+{"when": "2026-12-13T19:24:57.005", "elapsed": 923.672, "action": "step", "key": "e", "cost": 0.094}
+{"when": "2026-12-13T19:24:57.469", "elapsed": 924.141, "action": "step", "key": "450", "cost": 0.469}
+{"when": "2026-12-13T19:24:57.494", "elapsed": 924.172, "action": "image", "file": "126.jpg", "cost": 0.031}
+{"when": "2026-12-13T19:25:02.084", "elapsed": 928.75, "action": "command", "keys": "g 1:230 q:200 220 . e:200 j:220 250 j:150 240 ."}
+{"when": "2026-12-13T19:25:02.181", "elapsed": 928.859, "action": "step", "key": "g", "cost": 0.109}
+{"when": "2026-12-13T19:25:02.434", "elapsed": 929.109, "action": "step", "key": "1:230", "cost": 0.25}
+{"when": "2026-12-13T19:25:02.653", "elapsed": 929.328, "action": "step", "key": "q:200", "cost": 0.219}
+{"when": "2026-12-13T19:25:02.877", "elapsed": 929.547, "action": "step", "key": "220", "cost": 0.219}
+{"when": "2026-12-13T19:25:02.906", "elapsed": 929.578, "action": "image", "file": "127.jpg", "cost": 0.031}
+{"when": "2026-12-13T19:25:03.116", "elapsed": 929.781, "action": "step", "key": "e:200", "cost": 0.203}
+{"when": "2026-12-13T19:25:03.346", "elapsed": 930.016, "action": "step", "key": "j:220", "cost": 0.235}
+{"when": "2026-12-13T19:25:03.607", "elapsed": 930.281, "action": "step", "key": "250", "cost": 0.265}
+{"when": "2026-12-13T19:25:03.769", "elapsed": 930.437, "action": "step", "key": "j:150", "cost": 0.156}
+{"when": "2026-12-13T19:25:04.010", "elapsed": 930.687, "action": "step", "key": "240", "cost": 0.25}
+{"when": "2026-12-13T19:25:04.039", "elapsed": 930.703, "action": "image", "file": "128.jpg", "cost": 0.016}
+{"when": "2026-12-13T19:25:08.940", "elapsed": 935.609, "action": "command", "keys": "d:650 g e:210 j 250 j 280 j 300 ."}
+{"when": "2026-12-13T19:25:09.612", "elapsed": 936.281, "action": "step", "key": "d:650", "cost": 0.672}
+{"when": "2026-12-13T19:25:09.705", "elapsed": 936.375, "action": "step", "key": "g", "cost": 0.094}
+{"when": "2026-12-13T19:25:09.925", "elapsed": 936.594, "action": "step", "key": "e:210", "cost": 0.219}
+{"when": "2026-12-13T19:25:10.025", "elapsed": 936.703, "action": "step", "key": "j", "cost": 0.109}
+{"when": "2026-12-13T19:25:10.296", "elapsed": 936.969, "action": "step", "key": "250", "cost": 0.266}
+{"when": "2026-12-13T19:25:10.406", "elapsed": 937.078, "action": "step", "key": "j", "cost": 0.109}
+{"when": "2026-12-13T19:25:10.692", "elapsed": 937.359, "action": "step", "key": "280", "cost": 0.281}
+{"when": "2026-12-13T19:25:10.791", "elapsed": 937.469, "action": "step", "key": "j", "cost": 0.11}
+{"when": "2026-12-13T19:25:11.096", "elapsed": 937.766, "action": "step", "key": "300", "cost": 0.297}
+{"when": "2026-12-13T19:25:11.126", "elapsed": 937.797, "action": "image", "file": "129.jpg", "cost": 0.031}
+{"when": "2026-12-13T19:25:17.102", "elapsed": 943.766, "action": "command", "keys": "g a:250 j 260 j 240 j 240 j 250 e 220 ."}
+{"when": "2026-12-13T19:25:17.193", "elapsed": 943.859, "action": "step", "key": "g", "cost": 0.078}
+{"when": "2026-12-13T19:25:17.456", "elapsed": 944.125, "action": "step", "key": "a:250", "cost": 0.266}
+{"when": "2026-12-13T19:25:17.548", "elapsed": 944.219, "action": "step", "key": "j", "cost": 0.094}
+{"when": "2026-12-13T19:25:17.823", "elapsed": 944.5, "action": "step", "key": "260", "cost": 0.281}
+{"when": "2026-12-13T19:25:17.923", "elapsed": 944.594, "action": "step", "key": "j", "cost": 0.094}
+{"when": "2026-12-13T19:25:18.165", "elapsed": 944.828, "action": "step", "key": "240", "cost": 0.234}
+{"when": "2026-12-13T19:25:18.262", "elapsed": 944.937, "action": "step", "key": "j", "cost": 0.093}
+{"when": "2026-12-13T19:25:18.505", "elapsed": 945.172, "action": "step", "key": "240", "cost": 0.235}
+{"when": "2026-12-13T19:25:18.602", "elapsed": 945.266, "action": "step", "key": "j", "cost": 0.094}
+{"when": "2026-12-13T19:25:18.858", "elapsed": 945.531, "action": "step", "key": "250", "cost": 0.25}
+{"when": "2026-12-13T19:25:18.954", "elapsed": 945.625, "action": "step", "key": "e", "cost": 0.094}
+{"when": "2026-12-13T19:25:19.183", "elapsed": 945.859, "action": "step", "key": "220", "cost": 0.234}
+{"when": "2026-12-13T19:25:19.214", "elapsed": 945.891, "action": "image", "file": "130.jpg", "cost": 0.032}
+{"when": "2026-12-13T19:25:23.903", "elapsed": 950.578, "action": "command", "keys": "v 170 g 220 j:130 230 j:140 230 j 260 e 230 j:140 240 ."}
+{"when": "2026-12-13T19:25:23.993", "elapsed": 950.656, "action": "step", "key": "v", "cost": 0.078}
+{"when": "2026-12-13T19:25:24.174", "elapsed": 950.844, "action": "step", "key": "170", "cost": 0.188}
+{"when": "2026-12-13T19:25:24.271", "elapsed": 950.937, "action": "step", "key": "g", "cost": 0.093}
+{"when": "2026-12-13T19:25:24.498", "elapsed": 951.172, "action": "step", "key": "220", "cost": 0.235}
+{"when": "2026-12-13T19:25:24.643", "elapsed": 951.312, "action": "step", "key": "j:130", "cost": 0.14}
+{"when": "2026-12-13T19:25:24.887", "elapsed": 951.562, "action": "step", "key": "230", "cost": 0.25}
+{"when": "2026-12-13T19:25:25.045", "elapsed": 951.719, "action": "step", "key": "j:140", "cost": 0.157}
+{"when": "2026-12-13T19:25:25.288", "elapsed": 951.953, "action": "step", "key": "230", "cost": 0.234}
+{"when": "2026-12-13T19:25:25.386", "elapsed": 952.062, "action": "step", "key": "j", "cost": 0.109}
+{"when": "2026-12-13T19:25:25.656", "elapsed": 952.328, "action": "step", "key": "260", "cost": 0.266}
+{"when": "2026-12-13T19:25:25.753", "elapsed": 952.422, "action": "step", "key": "e", "cost": 0.094}
+{"when": "2026-12-13T19:25:25.998", "elapsed": 952.672, "action": "step", "key": "230", "cost": 0.25}
+{"when": "2026-12-13T19:25:26.156", "elapsed": 952.828, "action": "step", "key": "j:140", "cost": 0.156}
+{"when": "2026-12-13T19:25:26.400", "elapsed": 953.078, "action": "step", "key": "240", "cost": 0.25}
+{"when": "2026-12-13T19:25:26.428", "elapsed": 953.094, "action": "image", "file": "131.jpg", "cost": 0.016}
+{"when": "2026-12-13T19:25:31.489", "elapsed": 958.156, "action": "command", "keys": "v 150 g 120 e:340 120 j:140 350 j:140 350 j:140 340 q 200 ."}
+{"when": "2026-12-13T19:25:31.593", "elapsed": 958.266, "action": "step", "key": "v", "cost": 0.11}
+{"when": "2026-12-13T19:25:31.757", "elapsed": 958.422, "action": "step", "key": "150", "cost": 0.156}
+{"when": "2026-12-13T19:25:31.854", "elapsed": 958.531, "action": "step", "key": "g", "cost": 0.109}
+{"when": "2026-12-13T19:25:31.988", "elapsed": 958.656, "action": "step", "key": "120", "cost": 0.125}
+{"when": "2026-12-13T19:25:32.346", "elapsed": 959.016, "action": "step", "key": "e:340", "cost": 0.36}
+{"when": "2026-12-13T19:25:32.468", "elapsed": 959.141, "action": "step", "key": "120", "cost": 0.125}
+{"when": "2026-12-13T19:25:32.624", "elapsed": 959.297, "action": "step", "key": "j:140", "cost": 0.156}
+{"when": "2026-12-13T19:25:32.976", "elapsed": 959.641, "action": "step", "key": "350", "cost": 0.344}
+{"when": "2026-12-13T19:25:33.136", "elapsed": 959.812, "action": "step", "key": "j:140", "cost": 0.171}
+{"when": "2026-12-13T19:25:33.499", "elapsed": 960.172, "action": "step", "key": "350", "cost": 0.36}
+{"when": "2026-12-13T19:25:33.654", "elapsed": 960.328, "action": "step", "key": "j:140", "cost": 0.156}
+{"when": "2026-12-13T19:25:34.008", "elapsed": 960.672, "action": "step", "key": "340", "cost": 0.344}
+{"when": "2026-12-13T19:25:34.102", "elapsed": 960.766, "action": "step", "key": "q", "cost": 0.094}
+{"when": "2026-12-13T19:25:34.317", "elapsed": 960.984, "action": "step", "key": "200", "cost": 0.203}
+{"when": "2026-12-13T19:25:34.352", "elapsed": 961.016, "action": "image", "file": "132.jpg", "cost": 0.032}
+{"when": "2026-12-13T19:25:38.844", "elapsed": 965.516, "action": "command", "keys": "q:250 440 . e 300 j 300 j 350 ."}
+{"when": "2026-12-13T19:25:39.105", "elapsed": 965.781, "action": "step", "key": "q:250", "cost": 0.265}
+{"when": "2026-12-13T19:25:39.559", "elapsed": 966.234, "action": "step", "key": "440", "cost": 0.453}
+{"when": "2026-12-13T19:25:39.592", "elapsed": 966.266, "action": "image", "file": "133.jpg", "cost": 0.032}
+{"when": "2026-12-13T19:25:39.686", "elapsed": 966.359, "action": "step", "key": "e", "cost": 0.093}
+{"when": "2026-12-13T19:25:39.989", "elapsed": 966.656, "action": "step", "key": "300", "cost": 0.297}
+{"when": "2026-12-13T19:25:40.085", "elapsed": 966.75, "action": "step", "key": "j", "cost": 0.094}
+{"when": "2026-12-13T19:25:40.391", "elapsed": 967.062, "action": "step", "key": "300", "cost": 0.312}
+{"when": "2026-12-13T19:25:40.487", "elapsed": 967.156, "action": "step", "key": "j", "cost": 0.094}
+{"when": "2026-12-13T19:25:40.851", "elapsed": 967.516, "action": "step", "key": "350", "cost": 0.36}
+{"when": "2026-12-13T19:25:40.884", "elapsed": 967.547, "action": "image", "file": "134.jpg", "cost": 0.031}
+{"when": "2026-12-13T19:26:00.598", "elapsed": 987.266, "action": "command", "keys": "f:170 d+t:1080 . f:160 500 ."}
+{"when": "2026-12-13T19:26:00.790", "elapsed": 987.453, "action": "step", "key": "f:170", "cost": 0.187}
+{"when": "2026-12-13T19:26:01.895", "elapsed": 988.562, "action": "step", "key": "d+t:1080", "cost": 1.093}
+{"when": "2026-12-13T19:26:01.930", "elapsed": 988.594, "action": "image", "file": "135.jpg", "cost": 0.032}
+{"when": "2026-12-13T19:26:02.107", "elapsed": 988.781, "action": "step", "key": "f:160", "cost": 0.187}
+{"when": "2026-12-13T19:26:02.613", "elapsed": 989.281, "action": "step", "key": "500", "cost": 0.5}
+{"when": "2026-12-13T19:26:02.640", "elapsed": 989.312, "action": "image", "file": "136.jpg", "cost": 0.031}
+{"when": "2026-12-13T19:26:08.082", "elapsed": 994.75, "action": "command", "keys": "s+d:750 f:140 510 . 3000 3:220 490 . m 400 @869,141 330 ."}
+{"when": "2026-12-13T19:26:08.854", "elapsed": 995.531, "action": "step", "key": "s+d:750", "cost": 0.781}
+{"when": "2026-12-13T19:26:09.007", "elapsed": 995.672, "action": "step", "key": "f:140", "cost": 0.141}
+{"when": "2026-12-13T19:26:09.530", "elapsed": 996.203, "action": "step", "key": "510", "cost": 0.531}
+{"when": "2026-12-13T19:26:09.559", "elapsed": 996.234, "action": "image", "file": "137.jpg", "cost": 0.031}
+{"when": "2026-12-13T19:26:12.567", "elapsed": 999.234, "action": "step", "key": "3000", "cost": 3.0}
+{"when": "2026-12-13T19:26:12.805", "elapsed": 999.469, "action": "step", "key": "3:220", "cost": 0.235}
+{"when": "2026-12-13T19:26:13.310", "elapsed": 999.984, "action": "step", "key": "490", "cost": 0.515}
+{"when": "2026-12-13T19:26:13.337", "elapsed": 1000.0, "action": "image", "file": "138.jpg", "cost": 0.016}
+{"when": "2026-12-13T19:26:13.434", "elapsed": 1000.109, "action": "step", "key": "m", "cost": 0.109}
+{"when": "2026-12-13T19:26:13.836", "elapsed": 1000.5, "action": "step", "key": "400", "cost": 0.391}
+{"when": "2026-12-13T19:26:13.842", "elapsed": 1000.516, "action": "step", "key": "@869,141", "cost": 0.016}
+{"when": "2026-12-13T19:26:14.178", "elapsed": 1000.844, "action": "step", "key": "330", "cost": 0.328}
+{"when": "2026-12-13T19:26:14.206", "elapsed": 1000.875, "action": "image", "file": "139.jpg", "cost": 0.031}
+{"when": "2026-12-13T19:26:26.177", "elapsed": 1012.844, "action": "quit"}

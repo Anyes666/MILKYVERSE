@@ -1,0 +1,1054 @@
+{
+  "browser": "161.0.8212.0",
+  "method": "独立检查点，进入之后使用键鼠或触摸操作。仅用于局部场景验证。",
+  "scope": "duet",
+  "bundle": "9d07df4951d928164131eb06614f963183a21e537f63473f4958f3ceae3524a9",
+  "captures": {
+    "duet-ready": {
+      "time": 0.7166666666666672,
+      "x": -191,
+      "y": 5,
+      "z": 222.2,
+      "cameraYaw": 0,
+      "near": "score",
+      "target": null,
+      "mode": "ground",
+      "quest": {
+        "id": "chime-west",
+        "kind": "chime",
+        "x": -196,
+        "z": 236,
+        "y": 4.99,
+        "title": "林下风铃"
+      },
+      "battle": false,
+      "meal": false,
+      "fish": {
+        "phase": "idle",
+        "tension": 0.37,
+        "rush": false,
+        "progress": 0
+      },
+      "pan": {
+        "phase": "idle",
+        "heat": 0.12,
+        "goal": 0.37,
+        "round": 0
+      },
+      "spring": {
+        "active": false,
+        "stars": 0,
+        "leg": 0,
+        "ready": false
+      },
+      "picnic": {
+        "dusk": false,
+        "tracks": [
+          0,
+          0,
+          0
+        ],
+        "voyages": [
+          0,
+          0
+        ],
+        "lamps": [
+          0,
+          0
+        ],
+        "perfect": [
+          0,
+          0
+        ],
+        "rowing": [
+          0,
+          0
+        ],
+        "fish": 0,
+        "catches": [
+          0,
+          0,
+          0
+        ],
+        "largest": [
+          0,
+          0,
+          0
+        ],
+        "soups": [
+          0,
+          0,
+          0
+        ],
+        "meal": -1,
+        "rescued": [],
+        "pet": -1,
+        "jumps": [
+          0,
+          0,
+          0
+        ],
+        "encore": 0,
+        "duets": 0
+      },
+      "follow": -1,
+      "hp": 110,
+      "character": "frog",
+      "model": "frog",
+      "drum": {
+        "pads": [],
+        "encore": false
+      },
+      "duo": {
+        "stage": -1,
+        "part": "record",
+        "index": 0,
+        "near": false,
+        "inBeat": false,
+        "clock": 0,
+        "marks": [],
+        "ghost": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "yaw": 0,
+          "clip": "Idle",
+          "at": 0
+        }
+      },
+      "light": 0,
+      "duet": {
+        "phase": "ready",
+        "round": 0,
+        "index": 0,
+        "notes": [
+          0,
+          2,
+          1,
+          0
+        ],
+        "until": -0.21666666666666665,
+        "points": 0,
+        "hits": 0,
+        "extra": 0,
+        "practice": false
+      }
+    },
+    "duet-practice": {
+      "time": 5.6833333333333185,
+      "x": -191,
+      "y": 5,
+      "z": 222.2,
+      "cameraYaw": 0,
+      "near": "score",
+      "target": null,
+      "mode": "ground",
+      "quest": {
+        "id": "chime-west",
+        "kind": "chime",
+        "x": -196,
+        "z": 236,
+        "y": 4.99,
+        "title": "林下风铃"
+      },
+      "battle": false,
+      "meal": false,
+      "fish": {
+        "phase": "idle",
+        "tension": 0.37,
+        "rush": false,
+        "progress": 0
+      },
+      "pan": {
+        "phase": "idle",
+        "heat": 0.12,
+        "goal": 0.37,
+        "round": 0
+      },
+      "spring": {
+        "active": false,
+        "stars": 0,
+        "leg": 0,
+        "ready": false
+      },
+      "picnic": {
+        "dusk": false,
+        "tracks": [
+          0,
+          0,
+          0
+        ],
+        "voyages": [
+          0,
+          0
+        ],
+        "lamps": [
+          0,
+          0
+        ],
+        "perfect": [
+          0,
+          0
+        ],
+        "rowing": [
+          0,
+          0
+        ],
+        "fish": 0,
+        "catches": [
+          0,
+          0,
+          0
+        ],
+        "largest": [
+          0,
+          0,
+          0
+        ],
+        "soups": [
+          0,
+          0,
+          0
+        ],
+        "meal": -1,
+        "rescued": [],
+        "pet": -1,
+        "jumps": [
+          0,
+          0,
+          0
+        ],
+        "encore": 0,
+        "duets": 0
+      },
+      "follow": -1,
+      "hp": 110,
+      "character": "frog",
+      "model": "frog",
+      "drum": {
+        "pads": [],
+        "encore": false
+      },
+      "duo": {
+        "stage": -1,
+        "part": "record",
+        "index": 0,
+        "near": false,
+        "inBeat": false,
+        "clock": 0,
+        "marks": [],
+        "ghost": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "yaw": 0,
+          "clip": "Idle",
+          "at": 0
+        }
+      },
+      "light": 0,
+      "duet": {
+        "phase": "play",
+        "round": 0,
+        "index": 0,
+        "notes": [
+          0,
+          2,
+          1,
+          0
+        ],
+        "until": 1.5500000000000003,
+        "points": 0,
+        "hits": 0,
+        "extra": 0,
+        "practice": true
+      }
+    },
+    "duet-listen": {
+      "time": 8.433333333333332,
+      "x": -191,
+      "y": 5,
+      "z": 222.2,
+      "cameraYaw": 0,
+      "near": "score",
+      "target": null,
+      "mode": "ground",
+      "quest": {
+        "id": "chime-west",
+        "kind": "chime",
+        "x": -196,
+        "z": 236,
+        "y": 4.99,
+        "title": "林下风铃"
+      },
+      "battle": false,
+      "meal": false,
+      "fish": {
+        "phase": "idle",
+        "tension": 0.37,
+        "rush": false,
+        "progress": 0
+      },
+      "pan": {
+        "phase": "idle",
+        "heat": 0.12,
+        "goal": 0.37,
+        "round": 0
+      },
+      "spring": {
+        "active": false,
+        "stars": 0,
+        "leg": 0,
+        "ready": false
+      },
+      "picnic": {
+        "dusk": false,
+        "tracks": [
+          0,
+          0,
+          0
+        ],
+        "voyages": [
+          0,
+          0
+        ],
+        "lamps": [
+          0,
+          0
+        ],
+        "perfect": [
+          0,
+          0
+        ],
+        "rowing": [
+          0,
+          0
+        ],
+        "fish": 0,
+        "catches": [
+          0,
+          0,
+          0
+        ],
+        "largest": [
+          0,
+          0,
+          0
+        ],
+        "soups": [
+          0,
+          0,
+          0
+        ],
+        "meal": -1,
+        "rescued": [],
+        "pet": -1,
+        "jumps": [
+          0,
+          0,
+          0
+        ],
+        "encore": 0,
+        "duets": 0
+      },
+      "follow": -1,
+      "hp": 110,
+      "character": "frog",
+      "model": "frog",
+      "drum": {
+        "pads": [],
+        "encore": false
+      },
+      "duo": {
+        "stage": -1,
+        "part": "record",
+        "index": 0,
+        "near": false,
+        "inBeat": false,
+        "clock": 0,
+        "marks": [],
+        "ghost": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "yaw": 0,
+          "clip": "Idle",
+          "at": 0
+        }
+      },
+      "light": 0,
+      "duet": {
+        "phase": "listen",
+        "round": 0,
+        "index": 2,
+        "notes": [
+          0,
+          2,
+          1,
+          0
+        ],
+        "until": 0.7666666666666666,
+        "points": 0,
+        "hits": 0,
+        "extra": 0,
+        "practice": false
+      }
+    },
+    "duet-play": {
+      "time": 32.5666666666661,
+      "x": -191,
+      "y": 5,
+      "z": 222.2,
+      "cameraYaw": 0,
+      "near": "score",
+      "target": null,
+      "mode": "ground",
+      "quest": {
+        "id": "chime-west",
+        "kind": "chime",
+        "x": -196,
+        "z": 236,
+        "y": 4.99,
+        "title": "林下风铃"
+      },
+      "battle": false,
+      "meal": false,
+      "fish": {
+        "phase": "idle",
+        "tension": 0.37,
+        "rush": false,
+        "progress": 0
+      },
+      "pan": {
+        "phase": "idle",
+        "heat": 0.12,
+        "goal": 0.37,
+        "round": 0
+      },
+      "spring": {
+        "active": false,
+        "stars": 0,
+        "leg": 0,
+        "ready": false
+      },
+      "picnic": {
+        "dusk": false,
+        "tracks": [
+          0,
+          0,
+          0
+        ],
+        "voyages": [
+          0,
+          0
+        ],
+        "lamps": [
+          0,
+          0
+        ],
+        "perfect": [
+          0,
+          0
+        ],
+        "rowing": [
+          0,
+          0
+        ],
+        "fish": 0,
+        "catches": [
+          0,
+          0,
+          0
+        ],
+        "largest": [
+          0,
+          0,
+          0
+        ],
+        "soups": [
+          0,
+          0,
+          0
+        ],
+        "meal": -1,
+        "rescued": [],
+        "pet": -1,
+        "jumps": [
+          0,
+          0,
+          0
+        ],
+        "encore": 0,
+        "duets": 0
+      },
+      "follow": -1,
+      "hp": 110,
+      "character": "frog",
+      "model": "frog",
+      "drum": {
+        "pads": [],
+        "encore": false
+      },
+      "duo": {
+        "stage": -1,
+        "part": "record",
+        "index": 0,
+        "near": false,
+        "inBeat": false,
+        "clock": 0,
+        "marks": [],
+        "ghost": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "yaw": 0,
+          "clip": "Idle",
+          "at": 0
+        }
+      },
+      "light": 0,
+      "duet": {
+        "phase": "play",
+        "round": 2,
+        "index": 0,
+        "notes": [
+          2,
+          1,
+          2,
+          0,
+          1,
+          0
+        ],
+        "until": 1.1666666666666667,
+        "points": 0,
+        "hits": 9,
+        "extra": 0,
+        "practice": false
+      }
+    },
+    "duet-result": {
+      "time": 37.966666666665795,
+      "x": -191,
+      "y": 5,
+      "z": 222.2,
+      "cameraYaw": 0,
+      "near": "score",
+      "target": null,
+      "mode": "ground",
+      "quest": {
+        "id": "chime-west",
+        "kind": "chime",
+        "x": -196,
+        "z": 236,
+        "y": 4.99,
+        "title": "林下风铃"
+      },
+      "battle": false,
+      "meal": false,
+      "fish": {
+        "phase": "idle",
+        "tension": 0.37,
+        "rush": false,
+        "progress": 0
+      },
+      "pan": {
+        "phase": "idle",
+        "heat": 0.12,
+        "goal": 0.37,
+        "round": 0
+      },
+      "spring": {
+        "active": false,
+        "stars": 0,
+        "leg": 0,
+        "ready": false
+      },
+      "picnic": {
+        "dusk": false,
+        "tracks": [
+          0,
+          0,
+          0
+        ],
+        "voyages": [
+          0,
+          0
+        ],
+        "lamps": [
+          0,
+          0
+        ],
+        "perfect": [
+          0,
+          0
+        ],
+        "rowing": [
+          0,
+          0
+        ],
+        "fish": 0,
+        "catches": [
+          0,
+          0,
+          0
+        ],
+        "largest": [
+          0,
+          0,
+          0
+        ],
+        "soups": [
+          0,
+          0,
+          0
+        ],
+        "meal": -1,
+        "rescued": [],
+        "pet": -1,
+        "jumps": [
+          0,
+          0,
+          0
+        ],
+        "encore": 0,
+        "duets": 100
+      },
+      "follow": -1,
+      "hp": 110,
+      "character": "frog",
+      "model": "frog",
+      "drum": {
+        "pads": [],
+        "encore": false
+      },
+      "duo": {
+        "stage": -1,
+        "part": "record",
+        "index": 0,
+        "near": false,
+        "inBeat": false,
+        "clock": 0,
+        "marks": [],
+        "ghost": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "yaw": 0,
+          "clip": "Idle",
+          "at": 0
+        }
+      },
+      "light": 0,
+      "duet": {
+        "phase": "result",
+        "round": 2,
+        "index": 6,
+        "notes": [
+          2,
+          1,
+          2,
+          0,
+          1,
+          0
+        ],
+        "until": 0,
+        "points": 100,
+        "hits": 15,
+        "extra": 0,
+        "practice": false
+      }
+    },
+    "duet-exit": {
+      "time": 38.56666666666576,
+      "x": -191,
+      "y": 5,
+      "z": 222.2,
+      "cameraYaw": 0,
+      "near": "score",
+      "target": null,
+      "mode": "ground",
+      "quest": {
+        "id": "chime-west",
+        "kind": "chime",
+        "x": -196,
+        "z": 236,
+        "y": 4.99,
+        "title": "林下风铃"
+      },
+      "battle": false,
+      "meal": false,
+      "fish": {
+        "phase": "idle",
+        "tension": 0.37,
+        "rush": false,
+        "progress": 0
+      },
+      "pan": {
+        "phase": "idle",
+        "heat": 0.12,
+        "goal": 0.37,
+        "round": 0
+      },
+      "spring": {
+        "active": false,
+        "stars": 0,
+        "leg": 0,
+        "ready": false
+      },
+      "picnic": {
+        "dusk": false,
+        "tracks": [
+          0,
+          0,
+          0
+        ],
+        "voyages": [
+          0,
+          0
+        ],
+        "lamps": [
+          0,
+          0
+        ],
+        "perfect": [
+          0,
+          0
+        ],
+        "rowing": [
+          0,
+          0
+        ],
+        "fish": 0,
+        "catches": [
+          0,
+          0,
+          0
+        ],
+        "largest": [
+          0,
+          0,
+          0
+        ],
+        "soups": [
+          0,
+          0,
+          0
+        ],
+        "meal": -1,
+        "rescued": [],
+        "pet": -1,
+        "jumps": [
+          0,
+          0,
+          0
+        ],
+        "encore": 0,
+        "duets": 100
+      },
+      "follow": -1,
+      "hp": 110,
+      "character": "frog",
+      "model": "frog",
+      "drum": {
+        "pads": [],
+        "encore": false
+      },
+      "duo": {
+        "stage": -1,
+        "part": "record",
+        "index": 0,
+        "near": false,
+        "inBeat": false,
+        "clock": 0,
+        "marks": [],
+        "ghost": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "yaw": 0,
+          "clip": "Idle",
+          "at": 0
+        }
+      },
+      "light": 0,
+      "duet": {
+        "phase": "idle",
+        "round": 0,
+        "index": 0,
+        "notes": [
+          0,
+          2,
+          1,
+          0
+        ],
+        "until": 1.5500000000000003,
+        "points": 0,
+        "hits": 0,
+        "extra": 0,
+        "practice": false
+      }
+    },
+    "duet-aban": {
+      "time": 2.2333333333333303,
+      "x": -191,
+      "y": 5,
+      "z": 222.2,
+      "cameraYaw": 0,
+      "near": "score",
+      "target": null,
+      "mode": "ground",
+      "quest": {
+        "id": "chime-west",
+        "kind": "chime",
+        "x": -196,
+        "z": 236,
+        "y": 4.99,
+        "title": "林下风铃"
+      },
+      "battle": false,
+      "meal": false,
+      "fish": {
+        "phase": "idle",
+        "tension": 0.37,
+        "rush": false,
+        "progress": 0
+      },
+      "pan": {
+        "phase": "idle",
+        "heat": 0.12,
+        "goal": 0.37,
+        "round": 0
+      },
+      "spring": {
+        "active": false,
+        "stars": 0,
+        "leg": 0,
+        "ready": false
+      },
+      "picnic": {
+        "dusk": false,
+        "tracks": [
+          0,
+          0,
+          0
+        ],
+        "voyages": [
+          0,
+          0
+        ],
+        "lamps": [
+          0,
+          0
+        ],
+        "perfect": [
+          0,
+          0
+        ],
+        "rowing": [
+          0,
+          0
+        ],
+        "fish": 0,
+        "catches": [
+          0,
+          0,
+          0
+        ],
+        "largest": [
+          0,
+          0,
+          0
+        ],
+        "soups": [
+          0,
+          0,
+          0
+        ],
+        "meal": -1,
+        "rescued": [],
+        "pet": -1,
+        "jumps": [
+          0,
+          0,
+          0
+        ],
+        "encore": 0,
+        "duets": 0
+      },
+      "follow": -1,
+      "hp": 95,
+      "character": "aban",
+      "model": "aban",
+      "drum": {
+        "pads": [],
+        "encore": false
+      },
+      "duo": {
+        "stage": -1,
+        "part": "record",
+        "index": 0,
+        "near": false,
+        "inBeat": false,
+        "clock": 0,
+        "marks": [],
+        "ghost": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "yaw": 0,
+          "clip": "Idle",
+          "at": 0
+        }
+      },
+      "light": 0,
+      "duet": {
+        "phase": "listen",
+        "round": 0,
+        "index": 1,
+        "notes": [
+          0,
+          2,
+          1,
+          0
+        ],
+        "until": 0.7833333333333341,
+        "points": 0,
+        "hits": 0,
+        "extra": 0,
+        "practice": true
+      }
+    },
+    "duet-swap": {
+      "time": 2.4333333333333296,
+      "x": -191,
+      "y": 5,
+      "z": 222.2,
+      "cameraYaw": 0,
+      "near": "score",
+      "target": null,
+      "mode": "ground",
+      "quest": {
+        "id": "chime-west",
+        "kind": "chime",
+        "x": -196,
+        "z": 236,
+        "y": 4.99,
+        "title": "林下风铃"
+      },
+      "battle": false,
+      "meal": false,
+      "fish": {
+        "phase": "idle",
+        "tension": 0.37,
+        "rush": false,
+        "progress": 0
+      },
+      "pan": {
+        "phase": "idle",
+        "heat": 0.12,
+        "goal": 0.37,
+        "round": 0
+      },
+      "spring": {
+        "active": false,
+        "stars": 0,
+        "leg": 0,
+        "ready": false
+      },
+      "picnic": {
+        "dusk": false,
+        "tracks": [
+          0,
+          0,
+          0
+        ],
+        "voyages": [
+          0,
+          0
+        ],
+        "lamps": [
+          0,
+          0
+        ],
+        "perfect": [
+          0,
+          0
+        ],
+        "rowing": [
+          0,
+          0
+        ],
+        "fish": 0,
+        "catches": [
+          0,
+          0,
+          0
+        ],
+        "largest": [
+          0,
+          0,
+          0
+        ],
+        "soups": [
+          0,
+          0,
+          0
+        ],
+        "meal": -1,
+        "rescued": [],
+        "pet": -1,
+        "jumps": [
+          0,
+          0,
+          0
+        ],
+        "encore": 0,
+        "duets": 0
+      },
+      "follow": -1,
+      "hp": 110,
+      "character": "frog",
+      "model": "frog",
+      "drum": {
+        "pads": [],
+        "encore": false
+      },
+      "duo": {
+        "stage": -1,
+        "part": "record",
+        "index": 0,
+        "near": false,
+        "inBeat": false,
+        "clock": 0,
+        "marks": [],
+        "ghost": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "yaw": 0,
+          "clip": "Idle",
+          "at": 0
+        }
+      },
+      "light": 0,
+      "duet": {
+        "phase": "idle",
+        "round": 0,
+        "index": 1,
+        "notes": [
+          0,
+          2,
+          1,
+          0
+        ],
+        "until": 0.7000000000000008,
+        "points": 0,
+        "hits": 0,
+        "extra": 0,
+        "practice": true
+      }
+    }
+  },
+  "errors": [],
+  "reloaded": 100
+}

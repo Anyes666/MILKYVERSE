@@ -1,0 +1,8110 @@
+{
+  "started": "2026-12-13T19:48:50.700156+08:00",
+  "chrome": "133.0.6943.137",
+  "platform": "android",
+  "device": {
+    "avd": "EchoValleyQA",
+    "serial": "emulator-5574",
+    "android": "16",
+    "api": "36",
+    "resolution": "Physical size: 1080x2400",
+    "density": "Physical density: 420",
+    "airplane": true
+  },
+  "url": "http://127.0.0.1:8768/game/?trial=play&quality=low&fps=30&slot=touch-9be407f3baca",
+  "loads": [
+    {
+      "url": "http://127.0.0.1:8768/game/adventure.html?trial=play&quality=low&fps=30&slot=touch-9be407f3baca",
+      "wall": 6.828,
+      "sha256": {
+        "valley.js": "75ad871a2e9500d2f2c852001814ef24b247d744e80fcd55ea266c40d6ec1ef1",
+        "valley.json": "fa08403a8bbecbbcb8e61302fa5bdf1ebe3a0e8daccee65220c234bd8cb6d886",
+        "valley.css": "238a7f8c7728d5827d61b438de1dbcf0fd5437f7f03213debfcaed352f7e9881"
+      },
+      "resources": {
+        "valley.js": "http://127.0.0.1:8768/game/runtime/valley.js?v=75ad871a2e95",
+        "valley.json": "http://127.0.0.1:8768/game/assets/valley.json?v=fa08403a8bbe",
+        "valley.css": "http://127.0.0.1:8768/game/valley.css?v=238a7f8c7728"
+      },
+      "status": {
+        "valley.js": 200,
+        "valley.json": 200,
+        "valley.css": 200
+      },
+      "sources": {
+        "valley.js": "same URL, length and last-modified; browser body evicted",
+        "valley.json": "same URL, length and last-modified; browser body evicted",
+        "valley.css": "same URL, length and last-modified; browser body evicted"
+      }
+    },
+    {
+      "url": "http://127.0.0.1:8768/game/adventure.html?trial=play&quality=low&fps=30&slot=touch-9be407f3baca",
+      "wall": 408.234,
+      "sha256": {
+        "valley.js": "75ad871a2e9500d2f2c852001814ef24b247d744e80fcd55ea266c40d6ec1ef1",
+        "valley.json": "fa08403a8bbecbbcb8e61302fa5bdf1ebe3a0e8daccee65220c234bd8cb6d886",
+        "valley.css": "238a7f8c7728d5827d61b438de1dbcf0fd5437f7f03213debfcaed352f7e9881"
+      },
+      "resources": {
+        "valley.js": "http://127.0.0.1:8768/game/runtime/valley.js?v=75ad871a2e95",
+        "valley.json": "http://127.0.0.1:8768/game/assets/valley.json?v=fa08403a8bbe",
+        "valley.css": "http://127.0.0.1:8768/game/valley.css?v=238a7f8c7728"
+      },
+      "status": {
+        "valley.js": 200,
+        "valley.json": 200,
+        "valley.css": 200
+      },
+      "sources": {
+        "valley.js": "same URL, length and last-modified; browser body evicted",
+        "valley.json": "same URL, length and last-modified; browser body evicted",
+        "valley.css": "same URL, length and last-modified; browser body evicted"
+      }
+    }
+  ],
+  "events": [
+    {
+      "name": "start",
+      "wall": 6.828,
+      "game": 0.88,
+      "pos": [
+        3,
+        1.03,
+        -44
+      ],
+      "party": [
+        "frog"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 110,
+      "near": "camp",
+      "fruit": 1,
+      "stones": [],
+      "fallen": [],
+      "won": false,
+      "meal": false,
+      "revision": 0,
+      "bridge": false,
+      "rift": false,
+      "chimes": [],
+      "vines": [],
+      "gates": 0,
+      "hashes": {
+        "valley.js": "75ad871a2e9500d2f2c852001814ef24b247d744e80fcd55ea266c40d6ec1ef1",
+        "valley.json": "fa08403a8bbecbbcb8e61302fa5bdf1ebe3a0e8daccee65220c234bd8cb6d886",
+        "valley.css": "238a7f8c7728d5827d61b438de1dbcf0fd5437f7f03213debfcaed352f7e9881"
+      },
+      "photo": "00-start.jpg"
+    },
+    {
+      "name": "moomoo",
+      "wall": 8.359,
+      "game": 2.45,
+      "pos": [
+        4.37,
+        1.03,
+        -43.85
+      ],
+      "party": [
+        "frog"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 110,
+      "near": "moomoo",
+      "fruit": 1,
+      "stones": [],
+      "fallen": [],
+      "won": false,
+      "meal": false,
+      "revision": 0,
+      "bridge": false,
+      "rift": false,
+      "chimes": [],
+      "vines": [],
+      "gates": 0,
+      "before": 2.367,
+      "nearBefore": "moomoo",
+      "supper": {
+        "spouts": [
+          0,
+          3,
+          1
+        ],
+        "song": 0,
+        "heard": false,
+        "wind": false,
+        "memories": [],
+        "rest": [],
+        "best": 0,
+        "parcel": "none",
+        "lookout": false,
+        "invited": false,
+        "dinner": false,
+        "intro": false,
+        "mistakes": 0
+      },
+      "result": [
+        {
+          "kind": "dialogue",
+          "value": 0,
+          "label": "哞哞｜桌上那只蓝碗有多大？以前涨水，能装下四个奶家小孩。",
+          "time": 2.449999999999996
+        }
+      ],
+      "control": "use"
+    },
+    {
+      "name": "table",
+      "wall": 9.969,
+      "game": 3.93,
+      "pos": [
+        5.39,
+        1.03,
+        -40.43
+      ],
+      "party": [
+        "frog"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 110,
+      "near": "table",
+      "fruit": 1,
+      "stones": [],
+      "fallen": [],
+      "won": false,
+      "meal": false,
+      "revision": 1,
+      "bridge": false,
+      "rift": false,
+      "chimes": [],
+      "vines": [],
+      "gates": 0,
+      "before": 3.833,
+      "nearBefore": "table",
+      "supper": {
+        "spouts": [
+          0,
+          3,
+          1
+        ],
+        "song": 0,
+        "heard": false,
+        "wind": false,
+        "memories": [],
+        "rest": [],
+        "best": 0,
+        "parcel": "none",
+        "lookout": false,
+        "invited": false,
+        "dinner": false,
+        "intro": true,
+        "mistakes": 0
+      },
+      "result": [
+        {
+          "kind": "dialogue",
+          "value": 0,
+          "label": "奶蛙｜四只小的，一只大的……谁会用这么大的碗？哎，碗底压着阿鼠的邮戳。",
+          "time": 3.8833333333333244
+        }
+      ],
+      "control": "use",
+      "photo": "02-table.jpg"
+    },
+    {
+      "name": "fruit0",
+      "wall": 11.547,
+      "game": 5.67,
+      "pos": [
+        7.71,
+        1.04,
+        -41.44
+      ],
+      "party": [
+        "frog"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 110,
+      "near": null,
+      "fruit": 2,
+      "stones": [],
+      "fallen": [],
+      "won": false,
+      "meal": false,
+      "revision": 2,
+      "bridge": false,
+      "rift": false,
+      "chimes": [],
+      "vines": [],
+      "gates": 0,
+      "before": 5.483,
+      "nearBefore": "fruit0",
+      "supper": {
+        "spouts": [
+          0,
+          3,
+          1
+        ],
+        "song": 0,
+        "heard": false,
+        "wind": false,
+        "memories": [],
+        "rest": [],
+        "best": 0,
+        "parcel": "none",
+        "lookout": false,
+        "invited": false,
+        "dinner": false,
+        "intro": true,
+        "mistakes": 0
+      },
+      "result": [
+        {
+          "kind": "collect",
+          "value": 0,
+          "label": "",
+          "time": 5.666666666666652
+        }
+      ],
+      "control": "use"
+    },
+    {
+      "name": "chest0",
+      "wall": 23.172,
+      "game": 17.25,
+      "pos": [
+        -16.97,
+        0.36,
+        -9.79
+      ],
+      "party": [
+        "frog"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 110,
+      "near": null,
+      "fruit": 4,
+      "stones": [],
+      "fallen": [],
+      "won": false,
+      "meal": false,
+      "revision": 5,
+      "bridge": false,
+      "rift": false,
+      "chimes": [],
+      "vines": [],
+      "gates": 0,
+      "before": 17.083,
+      "nearBefore": "chest0",
+      "supper": {
+        "spouts": [
+          0,
+          3,
+          1
+        ],
+        "song": 0,
+        "heard": false,
+        "wind": false,
+        "memories": [],
+        "rest": [],
+        "best": 0,
+        "parcel": "none",
+        "lookout": false,
+        "invited": false,
+        "dinner": false,
+        "intro": true,
+        "mistakes": 0
+      },
+      "result": [
+        {
+          "kind": "dialogue",
+          "value": 0,
+          "label": "没写名字的信｜“涨水那天，多亏了你那双大手。今天的饭，也给你留了一份。”",
+          "time": 17.250000000000302
+        }
+      ],
+      "control": "use"
+    },
+    {
+      "name": "mouse",
+      "wall": 24.312,
+      "game": 18.3,
+      "pos": [
+        -19.09,
+        0.81,
+        -8.57
+      ],
+      "party": [
+        "frog",
+        "mouse"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 110,
+      "near": null,
+      "fruit": 4,
+      "stones": [],
+      "fallen": [],
+      "won": false,
+      "meal": false,
+      "revision": 7,
+      "bridge": false,
+      "rift": false,
+      "chimes": [],
+      "vines": [],
+      "gates": 0,
+      "before": 18.05,
+      "nearBefore": "mouse",
+      "supper": {
+        "spouts": [
+          0,
+          3,
+          1
+        ],
+        "song": 0,
+        "heard": false,
+        "wind": false,
+        "memories": [],
+        "rest": [],
+        "best": 0,
+        "parcel": "none",
+        "lookout": false,
+        "invited": false,
+        "dinner": false,
+        "intro": true,
+        "mistakes": 0
+      },
+      "result": [
+        {
+          "kind": "join",
+          "value": 0,
+          "label": "阿鼠｜信没写收件人？我知道他有一双特别特别大的手。上山看看！",
+          "time": 18.26666666666691
+        }
+      ],
+      "control": "use",
+      "photo": "05-mouse.jpg"
+    },
+    {
+      "name": "spout0",
+      "wall": 68.781,
+      "game": 62.75,
+      "pos": [
+        -184.85,
+        3.31,
+        81.17
+      ],
+      "party": [
+        "frog",
+        "mouse"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 110,
+      "near": "spout0",
+      "fruit": 4,
+      "stones": [],
+      "fallen": [],
+      "won": false,
+      "meal": false,
+      "revision": 15,
+      "bridge": false,
+      "rift": false,
+      "chimes": [],
+      "vines": [],
+      "gates": 0,
+      "before": 62.583,
+      "nearBefore": "spout0",
+      "supper": {
+        "spouts": [
+          1,
+          3,
+          1
+        ],
+        "song": 0,
+        "heard": false,
+        "wind": false,
+        "memories": [],
+        "rest": [],
+        "best": 0,
+        "parcel": "none",
+        "lookout": false,
+        "invited": false,
+        "dinner": false,
+        "intro": true,
+        "mistakes": 0
+      },
+      "result": [
+        {
+          "kind": "listenTone",
+          "value": 0,
+          "label": "",
+          "time": 62.74999999999772
+        }
+      ],
+      "control": "use",
+      "photo": "06-spout0.jpg"
+    },
+    {
+      "name": "spout1",
+      "wall": 71.531,
+      "game": 65.52,
+      "pos": [
+        -178.26,
+        3.31,
+        84.02
+      ],
+      "party": [
+        "frog",
+        "mouse"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 110,
+      "near": "spout1",
+      "fruit": 4,
+      "stones": [],
+      "fallen": [],
+      "won": false,
+      "meal": false,
+      "revision": 16,
+      "bridge": false,
+      "rift": false,
+      "chimes": [],
+      "vines": [],
+      "gates": 0,
+      "before": 65.367,
+      "nearBefore": "spout1",
+      "supper": {
+        "spouts": [
+          1,
+          0,
+          1
+        ],
+        "song": 0,
+        "heard": false,
+        "wind": false,
+        "memories": [],
+        "rest": [],
+        "best": 0,
+        "parcel": "none",
+        "lookout": false,
+        "invited": false,
+        "dinner": false,
+        "intro": true,
+        "mistakes": 0
+      },
+      "result": [
+        {
+          "kind": "listenTone",
+          "value": 0,
+          "label": "",
+          "time": 65.51666666666424
+        }
+      ],
+      "control": "use",
+      "photo": "07-spout1.jpg"
+    },
+    {
+      "name": "spout2",
+      "wall": 74.109,
+      "game": 68.07,
+      "pos": [
+        -181.07,
+        3.31,
+        90.85
+      ],
+      "party": [
+        "frog",
+        "mouse"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 110,
+      "near": "spout2",
+      "fruit": 4,
+      "stones": [],
+      "fallen": [],
+      "won": false,
+      "meal": false,
+      "revision": 18,
+      "bridge": false,
+      "rift": false,
+      "chimes": [],
+      "vines": [],
+      "gates": 0,
+      "before": 67.917,
+      "nearBefore": "spout2",
+      "supper": {
+        "spouts": [
+          1,
+          0,
+          3
+        ],
+        "song": 0,
+        "heard": false,
+        "wind": false,
+        "memories": [],
+        "rest": [],
+        "best": 0,
+        "parcel": "none",
+        "lookout": false,
+        "invited": false,
+        "dinner": false,
+        "intro": true,
+        "mistakes": 0
+      },
+      "result": [
+        {
+          "kind": "routeWin",
+          "value": 0,
+          "label": "",
+          "time": 68.06666666666409
+        }
+      ],
+      "control": "use",
+      "photo": "08-spout2.jpg"
+    },
+    {
+      "name": "rift",
+      "wall": 76.219,
+      "game": 70.18,
+      "pos": [
+        -181.01,
+        3.31,
+        96.19
+      ],
+      "party": [
+        "frog",
+        "mouse"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 110,
+      "near": null,
+      "fruit": 4,
+      "stones": [],
+      "fallen": [],
+      "won": false,
+      "meal": false,
+      "revision": 19,
+      "bridge": false,
+      "rift": true,
+      "chimes": [],
+      "vines": [],
+      "gates": 0,
+      "before": 70.017,
+      "nearBefore": "rift",
+      "supper": {
+        "spouts": [
+          1,
+          0,
+          3
+        ],
+        "song": 0,
+        "heard": false,
+        "wind": false,
+        "memories": [],
+        "rest": [],
+        "best": 0,
+        "parcel": "none",
+        "lookout": false,
+        "invited": false,
+        "dinner": false,
+        "intro": true,
+        "mistakes": 0
+      },
+      "result": [
+        {
+          "kind": "break",
+          "value": 0,
+          "label": "",
+          "time": 70.1499999999973
+        }
+      ],
+      "control": "wave",
+      "photo": "09-rift.jpg"
+    },
+    {
+      "name": "combat-warden",
+      "wall": 77.437,
+      "game": 71.52,
+      "pos": [
+        -181.0,
+        3.31,
+        99.43
+      ],
+      "party": [
+        "frog",
+        "mouse"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 110,
+      "near": null,
+      "fruit": 4,
+      "stones": [],
+      "fallen": [],
+      "won": false,
+      "meal": false,
+      "revision": 21,
+      "bridge": false,
+      "rift": true,
+      "chimes": [],
+      "vines": [],
+      "gates": 0,
+      "enemy": {
+        "id": "warden",
+        "x": -184.39689884371765,
+        "z": 105.36792621735674,
+        "mode": "pursue",
+        "hp": 151.8,
+        "clock": -0.11666666666666665,
+        "phase": 1,
+        "attack": "",
+        "yaw": 2.622577442525648
+      }
+    },
+    {
+      "name": "reply",
+      "wall": 79.047,
+      "game": 73.18,
+      "pos": [
+        -182.89,
+        3.43,
+        102.72
+      ],
+      "party": [
+        "frog",
+        "mouse"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 110,
+      "near": null,
+      "fruit": 4,
+      "stones": [],
+      "fallen": [],
+      "won": false,
+      "meal": false,
+      "revision": 21,
+      "bridge": false,
+      "rift": true,
+      "chimes": [],
+      "vines": [],
+      "gates": 0,
+      "effect": {
+        "kind": "reply",
+        "value": 12,
+        "label": "回声招架",
+        "time": 73.13333333333047
+      }
+    },
+    {
+      "name": "reply",
+      "wall": 81.844,
+      "game": 75.93,
+      "pos": [
+        -184.06,
+        3.57,
+        104.77
+      ],
+      "party": [
+        "frog",
+        "mouse"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 110,
+      "near": null,
+      "fruit": 4,
+      "stones": [],
+      "fallen": [],
+      "won": false,
+      "meal": false,
+      "revision": 29,
+      "bridge": false,
+      "rift": true,
+      "chimes": [],
+      "vines": [],
+      "gates": 0,
+      "effect": {
+        "kind": "reply",
+        "value": 0,
+        "label": "回声招架",
+        "time": 75.88333333333031
+      }
+    },
+    {
+      "name": "burst",
+      "wall": 82.0,
+      "game": 76.1,
+      "pos": [
+        -184.21,
+        3.58,
+        105.04
+      ],
+      "party": [
+        "frog",
+        "mouse"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 110,
+      "near": null,
+      "fruit": 4,
+      "stones": [],
+      "fallen": [],
+      "won": false,
+      "meal": false,
+      "revision": 29,
+      "bridge": false,
+      "rift": true,
+      "chimes": [],
+      "vines": [],
+      "gates": 0,
+      "effect": {
+        "kind": "burst",
+        "value": 0,
+        "label": "雷霆狂笑",
+        "time": 76.09999999999697
+      }
+    },
+    {
+      "name": "reply",
+      "wall": 84.562,
+      "game": 78.68,
+      "pos": [
+        -184.51,
+        3.59,
+        105.57
+      ],
+      "party": [
+        "frog",
+        "mouse"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 110,
+      "near": null,
+      "fruit": 4,
+      "stones": [],
+      "fallen": [],
+      "won": false,
+      "meal": false,
+      "revision": 33,
+      "bridge": false,
+      "rift": true,
+      "chimes": [],
+      "vines": [],
+      "gates": 0,
+      "effect": {
+        "kind": "reply",
+        "value": 12,
+        "label": "回声招架",
+        "time": 78.61666666666349
+      }
+    },
+    {
+      "name": "combat-end",
+      "wall": 85.781,
+      "game": 79.8,
+      "pos": [
+        -184.96,
+        3.59,
+        106.36
+      ],
+      "party": [
+        "frog",
+        "mouse"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 110,
+      "near": null,
+      "fruit": 4,
+      "stones": [],
+      "fallen": [
+        "warden"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 36,
+      "bridge": false,
+      "rift": true,
+      "chimes": [],
+      "vines": [],
+      "gates": 0,
+      "recent": [
+        {
+          "kind": "hit",
+          "value": 12,
+          "label": "",
+          "time": 78.89999999999681
+        },
+        {
+          "kind": "swing",
+          "value": 2,
+          "label": "frog",
+          "time": 79.76666666666343
+        },
+        {
+          "kind": "hit",
+          "value": 7.800000000000011,
+          "label": "",
+          "time": 79.76666666666343
+        },
+        {
+          "kind": "vanish",
+          "value": 0,
+          "label": "",
+          "time": 79.76666666666343
+        },
+        {
+          "kind": "note",
+          "value": 0,
+          "label": "守护者已退去",
+          "time": 79.79999999999676
+        }
+      ]
+    },
+    {
+      "name": "crag",
+      "wall": 87.297,
+      "game": 81.27,
+      "pos": [
+        -182.6,
+        3.51,
+        105.7
+      ],
+      "party": [
+        "frog",
+        "mouse"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 110,
+      "near": null,
+      "fruit": 4,
+      "stones": [
+        "crag"
+      ],
+      "fallen": [
+        "warden"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 37,
+      "bridge": false,
+      "rift": true,
+      "chimes": [],
+      "vines": [],
+      "gates": 0,
+      "before": 81.117,
+      "nearBefore": "crag",
+      "supper": {
+        "spouts": [
+          1,
+          0,
+          3
+        ],
+        "song": 0,
+        "heard": false,
+        "wind": false,
+        "memories": [],
+        "rest": [],
+        "best": 0,
+        "parcel": "none",
+        "lookout": false,
+        "invited": false,
+        "dinner": false,
+        "intro": true,
+        "mistakes": 0
+      },
+      "result": [
+        {
+          "kind": "resonate",
+          "value": 1,
+          "label": "",
+          "time": 81.26666666666334
+        }
+      ],
+      "control": "use",
+      "photo": "16-crag.jpg"
+    },
+    {
+      "name": "egg",
+      "wall": 88.766,
+      "game": 82.72,
+      "pos": [
+        -179.17,
+        3.13,
+        106.4
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 110,
+      "near": null,
+      "fruit": 4,
+      "stones": [
+        "crag"
+      ],
+      "fallen": [
+        "warden"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 37,
+      "bridge": false,
+      "rift": true,
+      "chimes": [],
+      "vines": [],
+      "gates": 0,
+      "before": 82.567,
+      "nearBefore": "egg",
+      "supper": {
+        "spouts": [
+          1,
+          0,
+          3
+        ],
+        "song": 0,
+        "heard": false,
+        "wind": false,
+        "memories": [],
+        "rest": [],
+        "best": 0,
+        "parcel": "none",
+        "lookout": false,
+        "invited": false,
+        "dinner": false,
+        "intro": true,
+        "mistakes": 0
+      },
+      "result": [
+        {
+          "kind": "join",
+          "value": 0,
+          "label": "奶蛋｜咳，水车碰巧修好了。以前他替我们挡水，这回我替你们挡。",
+          "time": 82.71666666666326
+        }
+      ],
+      "control": "use",
+      "photo": "17-egg.jpg"
+    },
+    {
+      "name": "fruit2",
+      "wall": 91.078,
+      "game": 85.17,
+      "pos": [
+        -182.98,
+        3.38,
+        101.69
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 110,
+      "near": null,
+      "fruit": 5,
+      "stones": [
+        "crag"
+      ],
+      "fallen": [
+        "warden"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 41,
+      "bridge": false,
+      "rift": true,
+      "chimes": [],
+      "vines": [],
+      "gates": 0,
+      "before": 84.983,
+      "nearBefore": "fruit2",
+      "supper": {
+        "spouts": [
+          1,
+          0,
+          3
+        ],
+        "song": 0,
+        "heard": false,
+        "wind": false,
+        "memories": [],
+        "rest": [],
+        "best": 0,
+        "parcel": "none",
+        "lookout": false,
+        "invited": false,
+        "dinner": false,
+        "intro": true,
+        "mistakes": 0
+      },
+      "result": [
+        {
+          "kind": "collect",
+          "value": 1,
+          "label": "",
+          "time": 85.16666666666312
+        }
+      ],
+      "control": "use"
+    },
+    {
+      "name": "score",
+      "wall": 117.234,
+      "game": 111.2,
+      "pos": [
+        -190.34,
+        5,
+        222.45
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 110,
+      "near": "score",
+      "fruit": 5,
+      "stones": [
+        "crag"
+      ],
+      "fallen": [
+        "warden"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 46,
+      "bridge": false,
+      "rift": true,
+      "chimes": [],
+      "vines": [],
+      "gates": 0,
+      "before": 110.95,
+      "nearBefore": "score",
+      "supper": {
+        "spouts": [
+          1,
+          0,
+          3
+        ],
+        "song": 0,
+        "heard": true,
+        "wind": false,
+        "memories": [],
+        "rest": [],
+        "best": 0,
+        "parcel": "none",
+        "lookout": false,
+        "invited": false,
+        "dinner": false,
+        "intro": true,
+        "mistakes": 0
+      },
+      "result": [
+        {
+          "kind": "dialogue",
+          "value": 0,
+          "label": "阿斑｜水、风、叶，最后又是水。听！一首从家门口出发，又回到家的歌。",
+          "time": 111.09999999999498
+        }
+      ],
+      "control": "use",
+      "photo": "19-score.jpg"
+    },
+    {
+      "name": "voice0",
+      "wall": 123.656,
+      "game": 117.73,
+      "pos": [
+        -196.76,
+        5,
+        227.36
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 110,
+      "near": "voice0",
+      "fruit": 5,
+      "stones": [
+        "crag"
+      ],
+      "fallen": [
+        "warden"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 47,
+      "bridge": false,
+      "rift": true,
+      "chimes": [],
+      "vines": [],
+      "gates": 0,
+      "before": 117.6,
+      "nearBefore": "voice0",
+      "supper": {
+        "spouts": [
+          1,
+          0,
+          3
+        ],
+        "song": 1,
+        "heard": true,
+        "wind": false,
+        "memories": [],
+        "rest": [],
+        "best": 0,
+        "parcel": "none",
+        "lookout": false,
+        "invited": false,
+        "dinner": false,
+        "intro": true,
+        "mistakes": 0
+      },
+      "result": [
+        {
+          "kind": "note",
+          "value": 0,
+          "label": "接上了 · 1 / 4",
+          "time": 117.73333333332793
+        }
+      ],
+      "control": "bowl"
+    },
+    {
+      "name": "voice2",
+      "wall": 126.719,
+      "game": 120.8,
+      "pos": [
+        -185.69,
+        5,
+        227.42
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 110,
+      "near": "voice2",
+      "fruit": 5,
+      "stones": [
+        "crag"
+      ],
+      "fallen": [
+        "warden"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 49,
+      "bridge": false,
+      "rift": true,
+      "chimes": [],
+      "vines": [],
+      "gates": 0,
+      "before": 120.55,
+      "nearBefore": "voice2",
+      "supper": {
+        "spouts": [
+          1,
+          0,
+          3
+        ],
+        "song": 2,
+        "heard": true,
+        "wind": false,
+        "memories": [],
+        "rest": [],
+        "best": 0,
+        "parcel": "none",
+        "lookout": false,
+        "invited": false,
+        "dinner": false,
+        "intro": true,
+        "mistakes": 0
+      },
+      "result": [
+        {
+          "kind": "note",
+          "value": 0,
+          "label": "接上了 · 2 / 4",
+          "time": 120.78333333332776
+        }
+      ],
+      "control": "bowl"
+    },
+    {
+      "name": "combat-grove1",
+      "wall": 127.859,
+      "game": 121.92,
+      "pos": [
+        -189.01,
+        5,
+        230.52
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 110,
+      "near": null,
+      "fruit": 5,
+      "stones": [
+        "crag"
+      ],
+      "fallen": [
+        "warden"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 49,
+      "bridge": false,
+      "rift": true,
+      "chimes": [],
+      "vines": [],
+      "gates": 0,
+      "enemy": {
+        "id": "grove1",
+        "x": -186.10552012984894,
+        "z": 236.74347718955755,
+        "mode": "pursue",
+        "hp": 116,
+        "clock": -0.15,
+        "phase": 1,
+        "attack": "",
+        "yaw": -2.7046725798413203
+      }
+    },
+    {
+      "name": "burst",
+      "wall": 129.031,
+      "game": 123.08,
+      "pos": [
+        -188.8,
+        5,
+        231.33
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 110,
+      "near": "voice1",
+      "fruit": 5,
+      "stones": [
+        "crag"
+      ],
+      "fallen": [
+        "warden"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 52,
+      "bridge": false,
+      "rift": true,
+      "chimes": [],
+      "vines": [],
+      "gates": 0,
+      "effect": {
+        "kind": "burst",
+        "value": 0,
+        "label": "雷霆狂笑",
+        "time": 122.9999999999943
+      }
+    },
+    {
+      "name": "reply",
+      "wall": 131.656,
+      "game": 125.78,
+      "pos": [
+        -187.39,
+        4.96,
+        234.16
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 110,
+      "near": null,
+      "fruit": 5,
+      "stones": [
+        "crag"
+      ],
+      "fallen": [
+        "warden"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 55,
+      "bridge": false,
+      "rift": true,
+      "chimes": [],
+      "vines": [],
+      "gates": 0,
+      "effect": {
+        "kind": "reply",
+        "value": 12,
+        "label": "回声招架",
+        "time": 125.69999999999415
+      }
+    },
+    {
+      "name": "combat-end",
+      "wall": 133.375,
+      "game": 127.43,
+      "pos": [
+        -186.93,
+        4.9,
+        235.08
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 110,
+      "near": "fruit3",
+      "fruit": 5,
+      "stones": [
+        "crag"
+      ],
+      "fallen": [
+        "warden",
+        "grove1"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 59,
+      "bridge": false,
+      "rift": true,
+      "chimes": [],
+      "vines": [],
+      "gates": 0,
+      "recent": [
+        {
+          "kind": "tell",
+          "value": 0,
+          "label": "charge",
+          "time": 127.29999999999406
+        },
+        {
+          "kind": "swing",
+          "value": 2,
+          "label": "frog",
+          "time": 127.38333333332739
+        },
+        {
+          "kind": "hit",
+          "value": 14,
+          "label": "",
+          "time": 127.38333333332739
+        },
+        {
+          "kind": "vanish",
+          "value": 0,
+          "label": "",
+          "time": 127.38333333332739
+        },
+        {
+          "kind": "note",
+          "value": 0,
+          "label": "守护者已退去",
+          "time": 127.39999999999405
+        }
+      ]
+    },
+    {
+      "name": "voice1",
+      "wall": 135.062,
+      "game": 129.17,
+      "pos": [
+        -189.13,
+        4.98,
+        233.04
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 110,
+      "near": "voice1",
+      "fruit": 5,
+      "stones": [
+        "crag"
+      ],
+      "fallen": [
+        "warden",
+        "grove1"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 60,
+      "bridge": false,
+      "rift": true,
+      "chimes": [],
+      "vines": [],
+      "gates": 0,
+      "before": 129.033,
+      "nearBefore": "voice1",
+      "supper": {
+        "spouts": [
+          1,
+          0,
+          3
+        ],
+        "song": 3,
+        "heard": true,
+        "wind": false,
+        "memories": [],
+        "rest": [],
+        "best": 0,
+        "parcel": "none",
+        "lookout": false,
+        "invited": false,
+        "dinner": false,
+        "intro": true,
+        "mistakes": 0
+      },
+      "result": [
+        {
+          "kind": "note",
+          "value": 0,
+          "label": "接上了 · 3 / 4",
+          "time": 129.1666666666616
+        }
+      ],
+      "control": "bowl"
+    },
+    {
+      "name": "voice0",
+      "wall": 137.484,
+      "game": 131.57,
+      "pos": [
+        -196.49,
+        5,
+        228.78
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 110,
+      "near": "voice0",
+      "fruit": 5,
+      "stones": [
+        "crag"
+      ],
+      "fallen": [
+        "warden",
+        "grove1"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 61,
+      "bridge": false,
+      "rift": true,
+      "chimes": [],
+      "vines": [],
+      "gates": 0,
+      "before": 131.367,
+      "nearBefore": "voice0",
+      "supper": {
+        "spouts": [
+          1,
+          0,
+          3
+        ],
+        "song": 4,
+        "heard": true,
+        "wind": false,
+        "memories": [],
+        "rest": [],
+        "best": 0,
+        "parcel": "none",
+        "lookout": false,
+        "invited": false,
+        "dinner": false,
+        "intro": true,
+        "mistakes": 0
+      },
+      "result": [
+        {
+          "kind": "routeWin",
+          "value": 0,
+          "label": "",
+          "time": 131.54999999999683
+        }
+      ],
+      "control": "bowl"
+    },
+    {
+      "name": "chime-west",
+      "wall": 139.031,
+      "game": 133.12,
+      "pos": [
+        -196.11,
+        5.0,
+        234.46
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 110,
+      "near": null,
+      "fruit": 5,
+      "stones": [
+        "crag"
+      ],
+      "fallen": [
+        "warden",
+        "grove1"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 63,
+      "bridge": false,
+      "rift": true,
+      "chimes": [
+        "chime-west"
+      ],
+      "vines": [],
+      "gates": 0,
+      "before": 132.967,
+      "nearBefore": "chime-west",
+      "supper": {
+        "spouts": [
+          1,
+          0,
+          3
+        ],
+        "song": 4,
+        "heard": true,
+        "wind": false,
+        "memories": [],
+        "rest": [],
+        "best": 0,
+        "parcel": "none",
+        "lookout": false,
+        "invited": false,
+        "dinner": false,
+        "intro": true,
+        "mistakes": 0
+      },
+      "result": [
+        {
+          "kind": "chime",
+          "value": 0,
+          "label": "",
+          "time": 133.11666666666474
+        }
+      ],
+      "control": "wave"
+    },
+    {
+      "name": "combat-grove2",
+      "wall": 140.828,
+      "game": 134.92,
+      "pos": [
+        -191.66,
+        4.65,
+        238.28
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 110,
+      "near": null,
+      "fruit": 5,
+      "stones": [
+        "crag"
+      ],
+      "fallen": [
+        "warden",
+        "grove1"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 63,
+      "bridge": false,
+      "rift": true,
+      "chimes": [
+        "chime-west"
+      ],
+      "vines": [],
+      "gates": 0,
+      "enemy": {
+        "id": "grove2",
+        "x": -190.08659212881332,
+        "z": 244.66952996659558,
+        "mode": "pursue",
+        "hp": 82,
+        "clock": -0.16666666666666666,
+        "phase": 1,
+        "attack": "",
+        "yaw": -2.900389303511896
+      }
+    },
+    {
+      "name": "reply",
+      "wall": 141.781,
+      "game": 135.9,
+      "pos": [
+        -191.03,
+        4.6,
+        240.84
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 110,
+      "near": null,
+      "fruit": 5,
+      "stones": [
+        "crag"
+      ],
+      "fallen": [
+        "warden",
+        "grove1"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 64,
+      "bridge": false,
+      "rift": true,
+      "chimes": [
+        "chime-west"
+      ],
+      "vines": [],
+      "gates": 0,
+      "effect": {
+        "kind": "reply",
+        "value": 12,
+        "label": "回声招架",
+        "time": 135.86666666666693
+      }
+    },
+    {
+      "name": "burst",
+      "wall": 143.094,
+      "game": 137.22,
+      "pos": [
+        -190.46,
+        4.6,
+        243.14
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 110,
+      "near": null,
+      "fruit": 5,
+      "stones": [
+        "crag"
+      ],
+      "fallen": [
+        "warden",
+        "grove1"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 66,
+      "bridge": false,
+      "rift": true,
+      "chimes": [
+        "chime-west"
+      ],
+      "vines": [],
+      "gates": 0,
+      "effect": {
+        "kind": "burst",
+        "value": 0,
+        "label": "雷霆狂笑",
+        "time": 137.18333333333464
+      }
+    },
+    {
+      "name": "reply",
+      "wall": 145.687,
+      "game": 139.8,
+      "pos": [
+        -190.13,
+        4.6,
+        244.48
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 110,
+      "near": null,
+      "fruit": 5,
+      "stones": [
+        "crag"
+      ],
+      "fallen": [
+        "warden",
+        "grove1"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 70,
+      "bridge": false,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [],
+      "gates": 0,
+      "effect": {
+        "kind": "reply",
+        "value": 12,
+        "label": "回声招架",
+        "time": 139.8000000000034
+      }
+    },
+    {
+      "name": "combat-end",
+      "wall": 145.891,
+      "game": 140.0,
+      "pos": [
+        -190.07,
+        4.6,
+        244.74
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 110,
+      "near": null,
+      "fruit": 5,
+      "stones": [
+        "crag"
+      ],
+      "fallen": [
+        "warden",
+        "grove1"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 71,
+      "bridge": false,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [],
+      "gates": 0,
+      "recent": [
+        {
+          "kind": "hit",
+          "value": 12,
+          "label": "",
+          "time": 139.15000000000288
+        },
+        {
+          "kind": "reply",
+          "value": 12,
+          "label": "回声招架",
+          "time": 139.8000000000034
+        },
+        {
+          "kind": "swing",
+          "value": 2,
+          "label": "frog",
+          "time": 140.00000000000355
+        },
+        {
+          "kind": "hit",
+          "value": 8,
+          "label": "",
+          "time": 140.00000000000355
+        },
+        {
+          "kind": "vanish",
+          "value": 0,
+          "label": "",
+          "time": 140.00000000000355
+        }
+      ]
+    },
+    {
+      "name": "already-chime-east",
+      "wall": 147.203,
+      "game": 141.28,
+      "pos": [
+        -186.35,
+        4.6,
+        244.2
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 110,
+      "near": null,
+      "fruit": 5,
+      "stones": [
+        "crag"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 73,
+      "bridge": false,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [],
+      "gates": 0,
+      "recent": [
+        {
+          "kind": "reply",
+          "value": 12,
+          "label": "回声招架",
+          "time": 135.86666666666693
+        },
+        {
+          "kind": "swing",
+          "value": 1,
+          "label": "frog",
+          "time": 136.8166666666677
+        },
+        {
+          "kind": "hit",
+          "value": 10,
+          "label": "",
+          "time": 136.8166666666677
+        },
+        {
+          "kind": "burst",
+          "value": 0,
+          "label": "雷霆狂笑",
+          "time": 137.18333333333464
+        },
+        {
+          "kind": "hit",
+          "value": 52,
+          "label": "",
+          "time": 137.18333333333464
+        },
+        {
+          "kind": "quake",
+          "value": 0,
+          "label": "",
+          "time": 137.18333333333464
+        },
+        {
+          "kind": "note",
+          "value": 0,
+          "label": "两铃和鸣 · 去唤醒苔林石",
+          "time": 137.60000000000164
+        },
+        {
+          "kind": "chime",
+          "value": 0,
+          "label": "",
+          "time": 137.60000000000164
+        },
+        {
+          "kind": "tell",
+          "value": 0,
+          "label": "seed",
+          "time": 138.98333333333608
+        },
+        {
+          "kind": "swing",
+          "value": 1,
+          "label": "frog",
+          "time": 139.15000000000288
+        },
+        {
+          "kind": "hit",
+          "value": 12,
+          "label": "",
+          "time": 139.15000000000288
+        },
+        {
+          "kind": "reply",
+          "value": 12,
+          "label": "回声招架",
+          "time": 139.8000000000034
+        },
+        {
+          "kind": "swing",
+          "value": 2,
+          "label": "frog",
+          "time": 140.00000000000355
+        },
+        {
+          "kind": "hit",
+          "value": 8,
+          "label": "",
+          "time": 140.00000000000355
+        },
+        {
+          "kind": "vanish",
+          "value": 0,
+          "label": "",
+          "time": 140.00000000000355
+        },
+        {
+          "kind": "note",
+          "value": 0,
+          "label": "守护者已退去",
+          "time": 140.0333333333369
+        }
+      ]
+    },
+    {
+      "name": "grove",
+      "wall": 148.828,
+      "game": 142.78,
+      "pos": [
+        -190.43,
+        4.6,
+        242.73
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 110,
+      "near": null,
+      "fruit": 5,
+      "stones": [
+        "crag",
+        "grove"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 74,
+      "bridge": false,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [],
+      "gates": 0,
+      "before": 142.7,
+      "nearBefore": "grove",
+      "supper": {
+        "spouts": [
+          1,
+          0,
+          3
+        ],
+        "song": 4,
+        "heard": true,
+        "wind": false,
+        "memories": [],
+        "rest": [],
+        "best": 0,
+        "parcel": "none",
+        "lookout": false,
+        "invited": false,
+        "dinner": false,
+        "intro": true,
+        "mistakes": 0
+      },
+      "result": [
+        {
+          "kind": "resonate",
+          "value": 2,
+          "label": "",
+          "time": 142.7833333333391
+        }
+      ],
+      "control": "use",
+      "photo": "35-grove.jpg"
+    },
+    {
+      "name": "aban",
+      "wall": 149.891,
+      "game": 143.9,
+      "pos": [
+        -189.19,
+        4.6,
+        241.37
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 110,
+      "near": null,
+      "fruit": 5,
+      "stones": [
+        "crag",
+        "grove"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 77,
+      "bridge": false,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [],
+      "gates": 0,
+      "before": 143.75,
+      "nearBefore": "aban",
+      "supper": {
+        "spouts": [
+          1,
+          0,
+          3
+        ],
+        "song": 4,
+        "heard": true,
+        "wind": false,
+        "memories": [],
+        "rest": [],
+        "best": 0,
+        "parcel": "none",
+        "lookout": false,
+        "invited": false,
+        "dinner": false,
+        "intro": true,
+        "mistakes": 0
+      },
+      "result": [
+        {
+          "kind": "join",
+          "value": 0,
+          "label": "阿斑｜镜片里有第五个倒影。我把样本五号改成名字了。他叫石鼓。",
+          "time": 143.85000000000662
+        }
+      ],
+      "control": "use",
+      "photo": "36-aban.jpg"
+    },
+    {
+      "name": "combat-trail5",
+      "wall": 161.031,
+      "game": 155.17,
+      "pos": [
+        -132.06,
+        2.88,
+        240.65
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 110,
+      "near": null,
+      "fruit": 5,
+      "stones": [
+        "crag",
+        "grove"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 77,
+      "bridge": false,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [],
+      "gates": 0,
+      "enemy": {
+        "id": "trail5",
+        "x": -125.91516674798618,
+        "z": 239.08885350489243,
+        "mode": "pursue",
+        "hp": 82,
+        "clock": -0.18333333333333332,
+        "phase": 1,
+        "attack": "",
+        "yaw": -1.3225567189016858
+      }
+    },
+    {
+      "name": "reply",
+      "wall": 161.969,
+      "game": 156.1,
+      "pos": [
+        -131.38,
+        2.94,
+        240.47
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 110,
+      "near": null,
+      "fruit": 5,
+      "stones": [
+        "crag",
+        "grove"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 79,
+      "bridge": false,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [],
+      "gates": 0,
+      "effect": {
+        "kind": "reply",
+        "value": 8,
+        "label": "回声招架",
+        "time": 156.066666666683
+      }
+    },
+    {
+      "name": "burst",
+      "wall": 162.734,
+      "game": 156.87,
+      "pos": [
+        -130.13,
+        3.05,
+        240.16
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 110,
+      "near": null,
+      "fruit": 5,
+      "stones": [
+        "crag",
+        "grove"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 81,
+      "bridge": false,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [],
+      "gates": 0,
+      "effect": {
+        "kind": "burst",
+        "value": 0,
+        "label": "雷霆狂笑",
+        "time": 156.80000000001692
+      }
+    },
+    {
+      "name": "reply",
+      "wall": 165.391,
+      "game": 159.48,
+      "pos": [
+        -126.67,
+        3.37,
+        239.28
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 110,
+      "near": null,
+      "fruit": 5,
+      "stones": [
+        "crag",
+        "grove"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 83,
+      "bridge": false,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [],
+      "gates": 0,
+      "effect": {
+        "kind": "reply",
+        "value": 12,
+        "label": "回声招架",
+        "time": 159.4833333333524
+      }
+    },
+    {
+      "name": "combat-end",
+      "wall": 165.797,
+      "game": 159.87,
+      "pos": [
+        -126.16,
+        3.42,
+        239.15
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 110,
+      "near": null,
+      "fruit": 5,
+      "stones": [
+        "crag",
+        "grove"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 84,
+      "bridge": false,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [],
+      "gates": 0,
+      "recent": [
+        {
+          "kind": "tell",
+          "value": 0,
+          "label": "seed",
+          "time": 158.60000000001835
+        },
+        {
+          "kind": "reply",
+          "value": 12,
+          "label": "回声招架",
+          "time": 159.4833333333524
+        },
+        {
+          "kind": "swing",
+          "value": 1,
+          "label": "frog",
+          "time": 159.86666666668603
+        },
+        {
+          "kind": "hit",
+          "value": 2,
+          "label": "",
+          "time": 159.86666666668603
+        },
+        {
+          "kind": "vanish",
+          "value": 0,
+          "label": "",
+          "time": 159.86666666668603
+        }
+      ]
+    },
+    {
+      "name": "combat-trail4",
+      "wall": 183.891,
+      "game": 177.98,
+      "pos": [
+        -45.61,
+        6.13,
+        232.52
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 110,
+      "near": null,
+      "fruit": 5,
+      "stones": [
+        "crag",
+        "grove"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 88,
+      "bridge": false,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [],
+      "gates": 0,
+      "enemy": {
+        "id": "trail4",
+        "x": -39.25743410827402,
+        "z": 234.44040591032143,
+        "mode": "pursue",
+        "hp": 116,
+        "clock": -0.11666666666666665,
+        "phase": 1,
+        "attack": "",
+        "yaw": -1.8641649308906603
+      }
+    },
+    {
+      "name": "reply",
+      "wall": 185.953,
+      "game": 180.08,
+      "pos": [
+        -42.46,
+        5.95,
+        233.47
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 110,
+      "near": null,
+      "fruit": 5,
+      "stones": [
+        "crag",
+        "grove"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 92,
+      "bridge": false,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [],
+      "gates": 0,
+      "effect": {
+        "kind": "reply",
+        "value": 12,
+        "label": "回声招架",
+        "time": 179.9000000000353
+      }
+    },
+    {
+      "name": "burst",
+      "wall": 186.828,
+      "game": 180.93,
+      "pos": [
+        -42.3,
+        5.94,
+        233.52
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 110,
+      "near": null,
+      "fruit": 5,
+      "stones": [
+        "crag",
+        "grove"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 93,
+      "bridge": false,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [],
+      "gates": 0,
+      "effect": {
+        "kind": "burst",
+        "value": 0,
+        "label": "雷霆狂笑",
+        "time": 180.93333333336946
+      }
+    },
+    {
+      "name": "combat-end",
+      "wall": 189.094,
+      "game": 183.2,
+      "pos": [
+        -41.51,
+        5.89,
+        233.76
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 110,
+      "near": null,
+      "fruit": 5,
+      "stones": [
+        "crag",
+        "grove"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 96,
+      "bridge": false,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [],
+      "gates": 0,
+      "recent": [
+        {
+          "kind": "tell",
+          "value": 0,
+          "label": "charge",
+          "time": 182.7333333333709
+        },
+        {
+          "kind": "swing",
+          "value": 2,
+          "label": "frog",
+          "time": 183.16666666670457
+        },
+        {
+          "kind": "hit",
+          "value": 9,
+          "label": "",
+          "time": 183.16666666670457
+        },
+        {
+          "kind": "vanish",
+          "value": 0,
+          "label": "",
+          "time": 183.16666666670457
+        },
+        {
+          "kind": "note",
+          "value": 0,
+          "label": "守护者已退去",
+          "time": 183.20000000003793
+        }
+      ]
+    },
+    {
+      "name": "vine3",
+      "wall": 194.984,
+      "game": 189.1,
+      "pos": [
+        -14.4,
+        2.53,
+        229.28
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 110,
+      "near": null,
+      "fruit": 5,
+      "stones": [
+        "crag",
+        "grove"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 99,
+      "bridge": false,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3"
+      ],
+      "gates": 0,
+      "before": 188.933,
+      "nearBefore": "vine3",
+      "supper": {
+        "spouts": [
+          1,
+          0,
+          3
+        ],
+        "song": 4,
+        "heard": true,
+        "wind": false,
+        "memories": [],
+        "rest": [],
+        "best": 0,
+        "parcel": "none",
+        "lookout": false,
+        "invited": false,
+        "dinner": false,
+        "intro": true,
+        "mistakes": 0
+      },
+      "result": [
+        {
+          "kind": "collect",
+          "value": 2,
+          "label": "",
+          "time": 189.10000000004263
+        }
+      ],
+      "control": "use"
+    },
+    {
+      "name": "vine4",
+      "wall": 196.031,
+      "game": 190.08,
+      "pos": [
+        -16.26,
+        3.53,
+        231.93
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 110,
+      "near": null,
+      "fruit": 5,
+      "stones": [
+        "crag",
+        "grove"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 100,
+      "bridge": false,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4"
+      ],
+      "gates": 0,
+      "before": 189.917,
+      "nearBefore": "vine4",
+      "supper": {
+        "spouts": [
+          1,
+          0,
+          3
+        ],
+        "song": 4,
+        "heard": true,
+        "wind": false,
+        "memories": [],
+        "rest": [],
+        "best": 0,
+        "parcel": "none",
+        "lookout": false,
+        "invited": false,
+        "dinner": false,
+        "intro": true,
+        "mistakes": 0
+      },
+      "result": [
+        {
+          "kind": "collect",
+          "value": 2,
+          "label": "",
+          "time": 190.08333333337674
+        }
+      ],
+      "control": "use"
+    },
+    {
+      "name": "vine5",
+      "wall": 197.453,
+      "game": 191.55,
+      "pos": [
+        -13.89,
+        4.01,
+        236.62
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 110,
+      "near": null,
+      "fruit": 5,
+      "stones": [
+        "crag",
+        "grove"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 101,
+      "bridge": false,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 0,
+      "before": 191.4,
+      "nearBefore": "vine5",
+      "supper": {
+        "spouts": [
+          1,
+          0,
+          3
+        ],
+        "song": 4,
+        "heard": true,
+        "wind": false,
+        "memories": [],
+        "rest": [],
+        "best": 0,
+        "parcel": "none",
+        "lookout": false,
+        "invited": false,
+        "dinner": false,
+        "intro": true,
+        "mistakes": 0
+      },
+      "result": [
+        {
+          "kind": "collect",
+          "value": 2,
+          "label": "",
+          "time": 191.55000000004458
+        }
+      ],
+      "control": "use"
+    },
+    {
+      "name": "bridge-w",
+      "wall": 198.875,
+      "game": 192.85,
+      "pos": [
+        -10.75,
+        3.69,
+        233.97
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 110,
+      "near": null,
+      "fruit": 5,
+      "stones": [
+        "crag",
+        "grove"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 102,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 0,
+      "before": 192.617,
+      "nearBefore": "bridge-w",
+      "supper": {
+        "spouts": [
+          1,
+          0,
+          3
+        ],
+        "song": 4,
+        "heard": true,
+        "wind": false,
+        "memories": [],
+        "rest": [],
+        "best": 0,
+        "parcel": "none",
+        "lookout": false,
+        "invited": false,
+        "dinner": false,
+        "intro": true,
+        "mistakes": 0
+      },
+      "result": [
+        {
+          "kind": "collect",
+          "value": 2,
+          "label": "",
+          "time": 192.8500000000456
+        }
+      ],
+      "control": "use",
+      "photo": "49-bridge-w.jpg"
+    },
+    {
+      "name": "fruit4",
+      "wall": 206.219,
+      "game": 200.32,
+      "pos": [
+        9.87,
+        3.2,
+        239.34
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 110,
+      "near": null,
+      "fruit": 6,
+      "stones": [
+        "crag",
+        "grove"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 105,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 0,
+      "before": 200.183,
+      "nearBefore": "fruit4",
+      "supper": {
+        "spouts": [
+          1,
+          0,
+          3
+        ],
+        "song": 4,
+        "heard": true,
+        "wind": false,
+        "memories": [],
+        "rest": [],
+        "best": 0,
+        "parcel": "none",
+        "lookout": false,
+        "invited": false,
+        "dinner": false,
+        "intro": true,
+        "mistakes": 0
+      },
+      "result": [
+        {
+          "kind": "collect",
+          "value": 2,
+          "label": "",
+          "time": 200.31666666671822
+        }
+      ],
+      "control": "use"
+    },
+    {
+      "name": "combat-wind1",
+      "wall": 240.531,
+      "game": 234.65,
+      "pos": [
+        166.79,
+        8.36,
+        220.4
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 110,
+      "near": null,
+      "fruit": 6,
+      "stones": [
+        "crag",
+        "grove"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 109,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 0,
+      "enemy": {
+        "id": "wind1",
+        "x": 170.72345788240474,
+        "z": 225.6526816153752,
+        "mode": "pursue",
+        "hp": 82,
+        "clock": -0.21666666666666665,
+        "phase": 1,
+        "attack": "",
+        "yaw": -2.4989179573496747
+      }
+    },
+    {
+      "name": "hurt",
+      "wall": 242.422,
+      "game": 236.48,
+      "pos": [
+        168.07,
+        8.36,
+        222.11
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 101,
+      "near": null,
+      "fruit": 6,
+      "stones": [
+        "crag",
+        "grove"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 112,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 0,
+      "effect": {
+        "kind": "hurt",
+        "value": 9,
+        "label": "frog",
+        "time": 236.35000000008023
+      }
+    },
+    {
+      "name": "hurt",
+      "wall": 244.391,
+      "game": 238.48,
+      "pos": [
+        170.36,
+        8.25,
+        225.17
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 92,
+      "near": null,
+      "fruit": 6,
+      "stones": [
+        "crag",
+        "grove"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 114,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 0,
+      "effect": {
+        "kind": "hurt",
+        "value": 9,
+        "label": "frog",
+        "time": 238.41666666674854
+      }
+    },
+    {
+      "name": "combat-end",
+      "wall": 247.5,
+      "game": 241.52,
+      "pos": [
+        171.59,
+        8.28,
+        226.81
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 92,
+      "near": null,
+      "fruit": 6,
+      "stones": [
+        "crag",
+        "grove"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 119,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 0,
+      "recent": [
+        {
+          "kind": "swing",
+          "value": 1,
+          "label": "frog",
+          "time": 241.3500000000842
+        },
+        {
+          "kind": "hit",
+          "value": 9,
+          "label": "",
+          "time": 241.3500000000842
+        },
+        {
+          "kind": "vanish",
+          "value": 0,
+          "label": "",
+          "time": 241.3500000000842
+        },
+        {
+          "kind": "note",
+          "value": 0,
+          "label": "守护者已退去",
+          "time": 241.41666666675093
+        },
+        {
+          "kind": "dialogue",
+          "value": 0,
+          "label": "呼呼｜信要飞上去！先贴着岩壁跳一下，往上爬。",
+          "time": 241.516666666751
+        }
+      ]
+    },
+    {
+      "name": "fruit5",
+      "wall": 249.609,
+      "game": 243.57,
+      "pos": [
+        170.37,
+        8.35,
+        221.62
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 92,
+      "near": null,
+      "fruit": 7,
+      "stones": [
+        "crag",
+        "grove"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 122,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 0,
+      "before": 243.317,
+      "nearBefore": "fruit5",
+      "supper": {
+        "spouts": [
+          1,
+          0,
+          3
+        ],
+        "song": 4,
+        "heard": true,
+        "wind": false,
+        "memories": [],
+        "rest": [],
+        "best": 0,
+        "parcel": "none",
+        "lookout": false,
+        "invited": false,
+        "dinner": false,
+        "intro": true,
+        "mistakes": 0
+      },
+      "result": [
+        {
+          "kind": "collect",
+          "value": 2,
+          "label": "",
+          "time": 243.55000000008596
+        }
+      ],
+      "control": "use",
+      "photo": "55-fruit5.jpg"
+    },
+    {
+      "name": "climb",
+      "wall": 252.25,
+      "game": 246.33,
+      "pos": [
+        175.97,
+        7.75,
+        226.77
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "frog",
+      "mode": "climb",
+      "hp": 92,
+      "near": "launch",
+      "fruit": 7,
+      "stones": [
+        "crag",
+        "grove"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 122,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 0,
+      "photo": "56-climb.jpg"
+    },
+    {
+      "name": "open-wing",
+      "wall": 256.312,
+      "game": 250.4,
+      "pos": [
+        176.59,
+        19.19,
+        228.8
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "frog",
+      "mode": "air",
+      "hp": 92,
+      "near": null,
+      "fruit": 7,
+      "stones": [
+        "crag",
+        "grove"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 122,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 0,
+      "clearance": 1.302
+    },
+    {
+      "name": "ring-1",
+      "wall": 256.859,
+      "game": 250.97,
+      "pos": [
+        177.99,
+        18.71,
+        231.11
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "frog",
+      "mode": "glide",
+      "hp": 92,
+      "near": null,
+      "fruit": 7,
+      "stones": [
+        "crag",
+        "grove"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 122,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 1,
+      "photo": "58-ring-1.jpg"
+    },
+    {
+      "name": "ring-2",
+      "wall": 258.437,
+      "game": 252.57,
+      "pos": [
+        182.26,
+        21.28,
+        238.06
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "frog",
+      "mode": "glide",
+      "hp": 92,
+      "near": null,
+      "fruit": 7,
+      "stones": [
+        "crag",
+        "grove"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 123,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 2,
+      "photo": "59-ring-2.jpg"
+    },
+    {
+      "name": "wind",
+      "wall": 261.016,
+      "game": 255.02,
+      "pos": [
+        185.63,
+        12.38,
+        243.43
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 92,
+      "near": null,
+      "fruit": 7,
+      "stones": [
+        "crag",
+        "grove",
+        "wind"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 124,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 2,
+      "before": 254.85,
+      "nearBefore": "wind",
+      "supper": {
+        "spouts": [
+          1,
+          0,
+          3
+        ],
+        "song": 4,
+        "heard": true,
+        "wind": true,
+        "memories": [],
+        "rest": [],
+        "best": 0,
+        "parcel": "none",
+        "lookout": false,
+        "invited": false,
+        "dinner": false,
+        "intro": true,
+        "mistakes": 0
+      },
+      "result": [
+        {
+          "kind": "resonate",
+          "value": 3,
+          "label": "",
+          "time": 254.9666666667617
+        }
+      ],
+      "control": "use",
+      "photo": "60-wind.jpg"
+    },
+    {
+      "name": "fruit6",
+      "wall": 265.109,
+      "game": 259.18,
+      "pos": [
+        191.86,
+        3.39,
+        250.65
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 92,
+      "near": null,
+      "fruit": 8,
+      "stones": [
+        "crag",
+        "grove",
+        "wind"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 127,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 2,
+      "before": 258.95,
+      "nearBefore": "fruit6",
+      "supper": {
+        "spouts": [
+          1,
+          0,
+          3
+        ],
+        "song": 4,
+        "heard": true,
+        "wind": true,
+        "memories": [],
+        "rest": [],
+        "best": 0,
+        "parcel": "none",
+        "lookout": false,
+        "invited": false,
+        "dinner": false,
+        "intro": true,
+        "mistakes": 0
+      },
+      "result": [
+        {
+          "kind": "collect",
+          "value": 3,
+          "label": "",
+          "time": 259.11666666675967
+        }
+      ],
+      "control": "use"
+    },
+    {
+      "name": "chest4",
+      "wall": 269.281,
+      "game": 263.35,
+      "pos": [
+        197.71,
+        4.45,
+        235.01
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 92,
+      "near": null,
+      "fruit": 10,
+      "stones": [
+        "crag",
+        "grove",
+        "wind"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 128,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 2,
+      "before": 263.133,
+      "nearBefore": "chest4",
+      "supper": {
+        "spouts": [
+          1,
+          0,
+          3
+        ],
+        "song": 4,
+        "heard": true,
+        "wind": true,
+        "memories": [],
+        "rest": [],
+        "best": 0,
+        "parcel": "none",
+        "lookout": false,
+        "invited": false,
+        "dinner": false,
+        "intro": true,
+        "mistakes": 0
+      },
+      "result": [
+        {
+          "kind": "collect",
+          "value": 3,
+          "label": "",
+          "time": 263.35000000008915
+        }
+      ],
+      "control": "use"
+    },
+    {
+      "name": "fruit7",
+      "wall": 326.109,
+      "game": 320.15,
+      "pos": [
+        15.22,
+        37.2,
+        412.55
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 92,
+      "near": null,
+      "fruit": 11,
+      "stones": [
+        "crag",
+        "grove",
+        "wind"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 138,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 2,
+      "before": 319.967,
+      "nearBefore": "fruit7",
+      "supper": {
+        "spouts": [
+          1,
+          0,
+          3
+        ],
+        "song": 4,
+        "heard": true,
+        "wind": true,
+        "memories": [],
+        "rest": [],
+        "best": 0,
+        "parcel": "none",
+        "lookout": false,
+        "invited": false,
+        "dinner": false,
+        "intro": true,
+        "mistakes": 0
+      },
+      "result": [
+        {
+          "kind": "collect",
+          "value": 3,
+          "label": "",
+          "time": 320.1500000000375
+        }
+      ],
+      "control": "use"
+    },
+    {
+      "name": "camera",
+      "wall": 326.984,
+      "game": 320.98,
+      "pos": [
+        15.22,
+        37.2,
+        412.55
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 92,
+      "near": null,
+      "fruit": 11,
+      "stones": [
+        "crag",
+        "grove",
+        "wind"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 138,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 2,
+      "before": 0,
+      "after": -1.05
+    },
+    {
+      "name": "combat-boss",
+      "wall": 327.594,
+      "game": 321.62,
+      "pos": [
+        13.29,
+        37.2,
+        413.58
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 92,
+      "near": null,
+      "fruit": 11,
+      "stones": [
+        "crag",
+        "grove",
+        "wind"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 138,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 2,
+      "enemy": {
+        "id": "boss",
+        "x": 5.174980840193998,
+        "z": 417.9066307509074,
+        "mode": "pursue",
+        "hp": 1120,
+        "clock": -0.11666666666666665,
+        "phase": 1,
+        "attack": "",
+        "yaw": 2.060958886413724
+      },
+      "photo": "65-combat-boss.jpg"
+    },
+    {
+      "name": "burst",
+      "wall": 329.516,
+      "game": 323.57,
+      "pos": [
+        11.08,
+        37.2,
+        414.76
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 92,
+      "near": null,
+      "fruit": 11,
+      "stones": [
+        "crag",
+        "grove",
+        "wind"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 140,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 2,
+      "effect": {
+        "kind": "burst",
+        "value": 0,
+        "label": "雷霆狂笑",
+        "time": 323.53333333336775
+      }
+    },
+    {
+      "name": "swap",
+      "wall": 330.703,
+      "game": 324.75,
+      "pos": [
+        10.8,
+        37.2,
+        414.9
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "aban",
+      "mode": "ground",
+      "hp": 95,
+      "near": null,
+      "fruit": 11,
+      "stones": [
+        "crag",
+        "grove",
+        "wind"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 142,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 2,
+      "effect": {
+        "kind": "swap",
+        "value": 0,
+        "label": "阿斑",
+        "time": 324.4166666667003
+      }
+    },
+    {
+      "name": "hurt",
+      "wall": 331.25,
+      "game": 325.27,
+      "pos": [
+        10.8,
+        37.2,
+        414.9
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "aban",
+      "mode": "ground",
+      "hp": 78,
+      "near": null,
+      "fruit": 11,
+      "stones": [
+        "crag",
+        "grove",
+        "wind"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 143,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 2,
+      "effect": {
+        "kind": "hurt",
+        "value": 17,
+        "label": "aban",
+        "time": 324.8166666666999
+      }
+    },
+    {
+      "name": "combat-boss",
+      "wall": 332.781,
+      "game": 326.78,
+      "pos": [
+        10.15,
+        37.2,
+        415.25
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "aban",
+      "mode": "ground",
+      "hp": 78,
+      "near": null,
+      "fruit": 11,
+      "stones": [
+        "crag",
+        "grove",
+        "wind"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 149,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 2,
+      "enemy": {
+        "id": "boss",
+        "x": 8.524614055299127,
+        "z": 416.1192765325054,
+        "mode": "tell",
+        "hp": 944,
+        "clock": 0.4833333333333323,
+        "phase": 1,
+        "attack": "quake",
+        "yaw": 2.060958808475979
+      }
+    },
+    {
+      "name": "swap",
+      "wall": 333.141,
+      "game": 327.18,
+      "pos": [
+        9.97,
+        37.2,
+        415.35
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "mouse",
+      "mode": "ground",
+      "hp": 90,
+      "near": null,
+      "fruit": 11,
+      "stones": [
+        "crag",
+        "grove",
+        "wind"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 150,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 2,
+      "effect": {
+        "kind": "swap",
+        "value": 0,
+        "label": "奶鼠·阿鼠",
+        "time": 326.8166666666981
+      }
+    },
+    {
+      "name": "hurt",
+      "wall": 333.453,
+      "game": 327.48,
+      "pos": [
+        9.97,
+        37.2,
+        415.35
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "mouse",
+      "mode": "ground",
+      "hp": 73,
+      "near": null,
+      "fruit": 11,
+      "stones": [
+        "crag",
+        "grove",
+        "wind"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 151,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 2,
+      "effect": {
+        "kind": "hurt",
+        "value": 17,
+        "label": "mouse",
+        "time": 327.28333333336434
+      }
+    },
+    {
+      "name": "swap",
+      "wall": 335.094,
+      "game": 329.15,
+      "pos": [
+        6.04,
+        37.2,
+        417.45
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "egg",
+      "mode": "ground",
+      "hp": 140,
+      "near": null,
+      "fruit": 11,
+      "stones": [
+        "crag",
+        "grove",
+        "wind"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 153,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 2,
+      "effect": {
+        "kind": "swap",
+        "value": 0,
+        "label": "奶蛋",
+        "time": 329.1500000000293
+      }
+    },
+    {
+      "name": "swap",
+      "wall": 337.891,
+      "game": 331.92,
+      "pos": [
+        6.78,
+        37.2,
+        417.05
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 92,
+      "near": null,
+      "fruit": 11,
+      "stones": [
+        "crag",
+        "grove",
+        "wind"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 158,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 2,
+      "effect": {
+        "kind": "swap",
+        "value": 0,
+        "label": "奶蛙",
+        "time": 331.68333333336034
+      }
+    },
+    {
+      "name": "combat-boss",
+      "wall": 337.891,
+      "game": 331.92,
+      "pos": [
+        6.78,
+        37.2,
+        417.05
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 92,
+      "near": null,
+      "fruit": 11,
+      "stones": [
+        "crag",
+        "grove",
+        "wind"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 158,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 2,
+      "enemy": {
+        "id": "boss",
+        "x": 8.224646887189094,
+        "z": 416.27933807709366,
+        "mode": "tell",
+        "hp": 903,
+        "clock": 0.299999999999999,
+        "phase": 1,
+        "attack": "quake",
+        "yaw": -1.0806338387406673
+      }
+    },
+    {
+      "name": "swap",
+      "wall": 340.156,
+      "game": 334.17,
+      "pos": [
+        6.78,
+        37.2,
+        417.05
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "aban",
+      "mode": "ground",
+      "hp": 78,
+      "near": null,
+      "fruit": 11,
+      "stones": [
+        "crag",
+        "grove",
+        "wind"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 162,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 2,
+      "effect": {
+        "kind": "swap",
+        "value": 0,
+        "label": "阿斑",
+        "time": 333.88333333335834
+      }
+    },
+    {
+      "name": "reply",
+      "wall": 340.516,
+      "game": 334.53,
+      "pos": [
+        6.78,
+        37.2,
+        417.05
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "aban",
+      "mode": "ground",
+      "hp": 78,
+      "near": null,
+      "fruit": 11,
+      "stones": [
+        "crag",
+        "grove",
+        "wind"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 165,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 2,
+      "effect": {
+        "kind": "reply",
+        "value": 4,
+        "label": "回声招架",
+        "time": 334.4833333333578
+      }
+    },
+    {
+      "name": "burst",
+      "wall": 341.031,
+      "game": 335.05,
+      "pos": [
+        6.78,
+        37.2,
+        417.05
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "aban",
+      "mode": "ground",
+      "hp": 78,
+      "near": null,
+      "fruit": 11,
+      "stones": [
+        "crag",
+        "grove",
+        "wind"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 165,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 2,
+      "effect": {
+        "kind": "burst",
+        "value": 0,
+        "label": "万花筒折射",
+        "time": 335.05000000002394
+      }
+    },
+    {
+      "name": "swap",
+      "wall": 342.281,
+      "game": 336.33,
+      "pos": [
+        6.78,
+        37.2,
+        417.05
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "mouse",
+      "mode": "ground",
+      "hp": 73,
+      "near": null,
+      "fruit": 11,
+      "stones": [
+        "crag",
+        "grove",
+        "wind"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 166,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 2,
+      "effect": {
+        "kind": "swap",
+        "value": 0,
+        "label": "奶鼠·阿鼠",
+        "time": 336.3333333333561
+      }
+    },
+    {
+      "name": "combat-boss",
+      "wall": 342.516,
+      "game": 336.53,
+      "pos": [
+        7.12,
+        37.2,
+        416.87
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "mouse",
+      "mode": "ground",
+      "hp": 73,
+      "near": null,
+      "fruit": 11,
+      "stones": [
+        "crag",
+        "grove",
+        "wind"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 167,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 2,
+      "enemy": {
+        "id": "boss",
+        "x": 8.224646887189094,
+        "z": 416.27933807709366,
+        "mode": "exposed",
+        "hp": 750.4000000000001,
+        "clock": 0.26666666666667005,
+        "phase": 2,
+        "attack": "swipe",
+        "yaw": -1.0806338332923826
+      },
+      "photo": "79-combat-boss.jpg"
+    },
+    {
+      "name": "drum",
+      "wall": 342.812,
+      "game": 336.53,
+      "pos": [
+        7.12,
+        37.2,
+        416.87
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "mouse",
+      "mode": "ground",
+      "hp": 73,
+      "near": null,
+      "fruit": 11,
+      "stones": [
+        "crag",
+        "grove",
+        "wind"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 167,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 2,
+      "enemy": {
+        "id": "boss",
+        "x": 8.224646887189094,
+        "z": 416.27933807709366,
+        "mode": "exposed",
+        "hp": 750.4000000000001,
+        "clock": 0.26666666666667005,
+        "phase": 2,
+        "attack": "swipe",
+        "yaw": -1.0806338332923826
+      },
+      "pads": [
+        "drum0",
+        "drum1"
+      ],
+      "recent": [
+        {
+          "kind": "charge",
+          "value": 0,
+          "label": "mouse",
+          "time": 336.5333333333559
+        },
+        {
+          "kind": "listen",
+          "value": 0,
+          "label": "",
+          "time": 336.5333333333559
+        },
+        {
+          "kind": "dash",
+          "value": 0,
+          "label": "",
+          "time": 336.5333333333559
+        },
+        {
+          "kind": "bell",
+          "value": 0,
+          "label": "",
+          "time": 336.5333333333559
+        },
+        {
+          "kind": "note",
+          "value": 0,
+          "label": "鼓印亮了！进光圈敲印，或变金时敲碗",
+          "time": 336.5333333333559
+        },
+        {
+          "kind": "hit",
+          "value": 7.599999999999909,
+          "label": "",
+          "time": 336.5333333333559
+        }
+      ],
+      "photo": "80-drum.jpg"
+    },
+    {
+      "name": "drum",
+      "wall": 343.5,
+      "game": 337.5,
+      "pos": [
+        11.17,
+        37.2,
+        414.71
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "mouse",
+      "mode": "ground",
+      "hp": 73,
+      "near": null,
+      "fruit": 11,
+      "stones": [
+        "crag",
+        "grove",
+        "wind"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 169,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 2,
+      "enemy": {
+        "id": "boss",
+        "x": 8.224646887189094,
+        "z": 416.27933807709366,
+        "mode": "tell",
+        "hp": 750.4000000000001,
+        "clock": 0.7833333333333342,
+        "phase": 2,
+        "attack": "charge",
+        "yaw": 2.0609587942017638
+      },
+      "pads": [
+        "drum0"
+      ],
+      "recent": [
+        {
+          "kind": "guarded",
+          "value": 0,
+          "label": "鼓印护身",
+          "time": 336.816666666689
+        },
+        {
+          "kind": "tell",
+          "value": 0,
+          "label": "charge",
+          "time": 336.83333333335565
+        },
+        {
+          "kind": "dashEnd",
+          "value": 0,
+          "label": "",
+          "time": 336.93333333335556
+        },
+        {
+          "kind": "listenTone",
+          "value": 1,
+          "label": "叶纹鼓印",
+          "time": 337.5000000000217
+        },
+        {
+          "kind": "resonate",
+          "value": 1,
+          "label": "",
+          "time": 337.5000000000217
+        },
+        {
+          "kind": "note",
+          "value": 0,
+          "label": "敲响了叶纹鼓印 · 还剩 1 道",
+          "time": 337.5000000000217
+        }
+      ],
+      "photo": "81-drum.jpg"
+    },
+    {
+      "name": "reply",
+      "wall": 344.172,
+      "game": 338.2,
+      "pos": [
+        9.61,
+        37.2,
+        414.86
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "mouse",
+      "mode": "ground",
+      "hp": 73,
+      "near": null,
+      "fruit": 11,
+      "stones": [
+        "crag",
+        "grove",
+        "wind"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 170,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 2,
+      "effect": {
+        "kind": "reply",
+        "value": 5,
+        "label": "回声招架",
+        "time": 338.2000000000211
+      }
+    },
+    {
+      "name": "drum",
+      "wall": 344.172,
+      "game": 338.2,
+      "pos": [
+        9.61,
+        37.2,
+        414.86
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "mouse",
+      "mode": "ground",
+      "hp": 73,
+      "near": null,
+      "fruit": 11,
+      "stones": [
+        "crag",
+        "grove",
+        "wind"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 170,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 2,
+      "enemy": {
+        "id": "boss",
+        "x": 8.224646887189094,
+        "z": 416.27933807709366,
+        "mode": "exposed",
+        "hp": 750.4000000000001,
+        "clock": 3.6333333333333337,
+        "phase": 2,
+        "attack": "charge",
+        "yaw": 2.0609587942017638
+      },
+      "pads": [],
+      "recent": [
+        {
+          "kind": "guarded",
+          "value": 0,
+          "label": "鼓印护身",
+          "time": 337.7166666666882
+        },
+        {
+          "kind": "reply",
+          "value": 5,
+          "label": "回声招架",
+          "time": 338.2000000000211
+        },
+        {
+          "kind": "listenTone",
+          "value": 0,
+          "label": "水纹鼓印",
+          "time": 338.2000000000211
+        },
+        {
+          "kind": "resonate",
+          "value": 0,
+          "label": "",
+          "time": 338.2000000000211
+        },
+        {
+          "kind": "routeWin",
+          "value": 0,
+          "label": "",
+          "time": 338.2000000000211
+        },
+        {
+          "kind": "note",
+          "value": 0,
+          "label": "合拍了！鼓心亮起，趁现在反击",
+          "time": 338.2000000000211
+        }
+      ],
+      "photo": "83-drum.jpg"
+    },
+    {
+      "name": "burst",
+      "wall": 345.016,
+      "game": 339.03,
+      "pos": [
+        7.33,
+        37.2,
+        414.9
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "mouse",
+      "mode": "ground",
+      "hp": 73,
+      "near": null,
+      "fruit": 11,
+      "stones": [
+        "crag",
+        "grove",
+        "wind"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 172,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 2,
+      "effect": {
+        "kind": "burst",
+        "value": 0,
+        "label": "奶鼠快递风暴",
+        "time": 339.00000000002035
+      }
+    },
+    {
+      "name": "swap",
+      "wall": 345.297,
+      "game": 339.33,
+      "pos": [
+        7.33,
+        37.2,
+        414.9
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "egg",
+      "mode": "ground",
+      "hp": 140,
+      "near": null,
+      "fruit": 11,
+      "stones": [
+        "crag",
+        "grove",
+        "wind"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 172,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 2,
+      "effect": {
+        "kind": "swap",
+        "value": 0,
+        "label": "奶蛋",
+        "time": 339.3333333333534
+      }
+    },
+    {
+      "name": "swap",
+      "wall": 347.062,
+      "game": 341.12,
+      "pos": [
+        7.33,
+        37.2,
+        414.9
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 92,
+      "near": null,
+      "fruit": 11,
+      "stones": [
+        "crag",
+        "grove",
+        "wind"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 177,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 2,
+      "effect": {
+        "kind": "swap",
+        "value": 0,
+        "label": "奶蛙",
+        "time": 341.1166666666851
+      }
+    },
+    {
+      "name": "combat-boss",
+      "wall": 347.531,
+      "game": 341.57,
+      "pos": [
+        7.33,
+        37.2,
+        414.9
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 92,
+      "near": null,
+      "fruit": 11,
+      "stones": [
+        "crag",
+        "grove",
+        "wind"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 180,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 2,
+      "enemy": {
+        "id": "boss",
+        "x": 8.224646887189094,
+        "z": 416.27933807709366,
+        "mode": "exposed",
+        "hp": 609.4000000000001,
+        "clock": 0.26666666666667493,
+        "phase": 2,
+        "attack": "charge",
+        "yaw": 2.0609587942017638
+      }
+    },
+    {
+      "name": "reply",
+      "wall": 349.266,
+      "game": 343.32,
+      "pos": [
+        7.33,
+        37.2,
+        414.9
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 92,
+      "near": null,
+      "fruit": 11,
+      "stones": [
+        "crag",
+        "grove",
+        "wind"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 183,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 2,
+      "effect": {
+        "kind": "reply",
+        "value": 0,
+        "label": "回声招架",
+        "time": 343.23333333334983
+      }
+    },
+    {
+      "name": "swap",
+      "wall": 349.781,
+      "game": 343.83,
+      "pos": [
+        7.33,
+        37.2,
+        414.9
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "aban",
+      "mode": "ground",
+      "hp": 78,
+      "near": null,
+      "fruit": 11,
+      "stones": [
+        "crag",
+        "grove",
+        "wind"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 184,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 2,
+      "effect": {
+        "kind": "swap",
+        "value": 0,
+        "label": "阿斑",
+        "time": 343.53333333334956
+      }
+    },
+    {
+      "name": "swap",
+      "wall": 351.875,
+      "game": 345.92,
+      "pos": [
+        7.33,
+        37.2,
+        414.9
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "mouse",
+      "mode": "ground",
+      "hp": 73,
+      "near": null,
+      "fruit": 11,
+      "stones": [
+        "crag",
+        "grove",
+        "wind"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 188,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 2,
+      "effect": {
+        "kind": "swap",
+        "value": 0,
+        "label": "奶鼠·阿鼠",
+        "time": 345.9166666666807
+      }
+    },
+    {
+      "name": "combat-boss",
+      "wall": 352.562,
+      "game": 346.6,
+      "pos": [
+        10.04,
+        37.2,
+        419.09
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "mouse",
+      "mode": "ground",
+      "hp": 73,
+      "near": null,
+      "fruit": 11,
+      "stones": [
+        "crag",
+        "grove",
+        "wind"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 191,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 2,
+      "enemy": {
+        "id": "boss",
+        "x": 8.224646887189094,
+        "z": 416.27933807709366,
+        "mode": "exposed",
+        "hp": 468.4000000000001,
+        "clock": 2.1166666666666685,
+        "phase": 2,
+        "attack": "charge",
+        "yaw": -2.566651268027891
+      }
+    },
+    {
+      "name": "swap",
+      "wall": 354.469,
+      "game": 348.47,
+      "pos": [
+        9.21,
+        37.2,
+        417.81
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "egg",
+      "mode": "ground",
+      "hp": 140,
+      "near": null,
+      "fruit": 11,
+      "stones": [
+        "crag",
+        "grove",
+        "wind"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 194,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 2,
+      "effect": {
+        "kind": "swap",
+        "value": 0,
+        "label": "奶蛋",
+        "time": 348.2666666666786
+      }
+    },
+    {
+      "name": "reply",
+      "wall": 356.062,
+      "game": 350.1,
+      "pos": [
+        9.12,
+        37.2,
+        417.66
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "egg",
+      "mode": "ground",
+      "hp": 140,
+      "near": null,
+      "fruit": 11,
+      "stones": [
+        "crag",
+        "grove",
+        "wind"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 197,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 2,
+      "effect": {
+        "kind": "reply",
+        "value": 2,
+        "label": "回声招架",
+        "time": 350.03333333334365
+      }
+    },
+    {
+      "name": "swap",
+      "wall": 356.844,
+      "game": 350.9,
+      "pos": [
+        9.12,
+        37.2,
+        417.66
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 92,
+      "near": null,
+      "fruit": 11,
+      "stones": [
+        "crag",
+        "grove",
+        "wind"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 199,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 2,
+      "effect": {
+        "kind": "swap",
+        "value": 0,
+        "label": "奶蛙",
+        "time": 350.7000000000097
+      }
+    },
+    {
+      "name": "burst",
+      "wall": 357.016,
+      "game": 351.03,
+      "pos": [
+        9.12,
+        37.2,
+        417.66
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 92,
+      "near": "drum1",
+      "fruit": 11,
+      "stones": [
+        "crag",
+        "grove",
+        "wind"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 199,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 2,
+      "effect": {
+        "kind": "burst",
+        "value": 0,
+        "label": "雷霆狂笑",
+        "time": 351.03333333334274
+      }
+    },
+    {
+      "name": "combat-boss",
+      "wall": 357.016,
+      "game": 351.03,
+      "pos": [
+        9.12,
+        37.2,
+        417.66
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 92,
+      "near": "drum1",
+      "fruit": 11,
+      "stones": [
+        "crag",
+        "grove",
+        "wind"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 199,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 2,
+      "enemy": {
+        "id": "boss",
+        "x": 8.224646887189094,
+        "z": 416.27933807709366,
+        "mode": "exposed",
+        "hp": 380.8,
+        "clock": 3.166666666666667,
+        "phase": 3,
+        "attack": "charge",
+        "yaw": 0.574941544442313
+      },
+      "photo": "96-combat-boss.jpg"
+    },
+    {
+      "name": "drum",
+      "wall": 357.297,
+      "game": 351.03,
+      "pos": [
+        9.12,
+        37.2,
+        417.66
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 92,
+      "near": "drum1",
+      "fruit": 11,
+      "stones": [
+        "crag",
+        "grove",
+        "wind"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 199,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 2,
+      "enemy": {
+        "id": "boss",
+        "x": 8.224646887189094,
+        "z": 416.27933807709366,
+        "mode": "exposed",
+        "hp": 380.8,
+        "clock": 3.166666666666667,
+        "phase": 3,
+        "attack": "charge",
+        "yaw": 0.574941544442313
+      },
+      "pads": [
+        "drum0",
+        "drum1",
+        "drum2"
+      ],
+      "recent": [
+        {
+          "kind": "burst",
+          "value": 0,
+          "label": "雷霆狂笑",
+          "time": 351.03333333334274
+        },
+        {
+          "kind": "reaction",
+          "value": 0,
+          "label": "震荡共鸣",
+          "time": 351.03333333334274
+        },
+        {
+          "kind": "bell",
+          "value": 0,
+          "label": "",
+          "time": 351.03333333334274
+        },
+        {
+          "kind": "note",
+          "value": 0,
+          "label": "鼓印亮了！进光圈敲印，或变金时敲碗",
+          "time": 351.03333333334274
+        },
+        {
+          "kind": "hit",
+          "value": 56.60000000000008,
+          "label": "",
+          "time": 351.03333333334274
+        },
+        {
+          "kind": "quake",
+          "value": 0,
+          "label": "",
+          "time": 351.03333333334274
+        }
+      ],
+      "photo": "97-drum.jpg"
+    },
+    {
+      "name": "drum",
+      "wall": 357.703,
+      "game": 351.73,
+      "pos": [
+        9.12,
+        37.2,
+        417.66
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 92,
+      "near": null,
+      "fruit": 11,
+      "stones": [
+        "crag",
+        "grove",
+        "wind"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 200,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 2,
+      "enemy": {
+        "id": "boss",
+        "x": 8.224646887189094,
+        "z": 416.27933807709366,
+        "mode": "exposed",
+        "hp": 380.8,
+        "clock": 2.4666666666666694,
+        "phase": 3,
+        "attack": "charge",
+        "yaw": 0.574941544442313
+      },
+      "pads": [
+        "drum0",
+        "drum2"
+      ],
+      "recent": [
+        {
+          "kind": "note",
+          "value": 0,
+          "label": "鼓印亮了！进光圈敲印，或变金时敲碗",
+          "time": 351.03333333334274
+        },
+        {
+          "kind": "hit",
+          "value": 56.60000000000008,
+          "label": "",
+          "time": 351.03333333334274
+        },
+        {
+          "kind": "quake",
+          "value": 0,
+          "label": "",
+          "time": 351.03333333334274
+        },
+        {
+          "kind": "listenTone",
+          "value": 1,
+          "label": "叶纹鼓印",
+          "time": 351.7333333333421
+        },
+        {
+          "kind": "resonate",
+          "value": 1,
+          "label": "",
+          "time": 351.7333333333421
+        },
+        {
+          "kind": "note",
+          "value": 0,
+          "label": "敲响了叶纹鼓印 · 还剩 2 道",
+          "time": 351.7333333333421
+        }
+      ],
+      "photo": "98-drum.jpg"
+    },
+    {
+      "name": "drum",
+      "wall": 359.844,
+      "game": 353.9,
+      "pos": [
+        6.24,
+        37.2,
+        421.11
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 92,
+      "near": null,
+      "fruit": 11,
+      "stones": [
+        "crag",
+        "grove",
+        "wind"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 203,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 2,
+      "enemy": {
+        "id": "boss",
+        "x": 8.224646887189094,
+        "z": 416.27933807709366,
+        "mode": "exposed",
+        "hp": 380.8,
+        "clock": 0.3000000000000065,
+        "phase": 3,
+        "attack": "charge",
+        "yaw": 0.574941544442313
+      },
+      "pads": [
+        "drum0"
+      ],
+      "recent": [
+        {
+          "kind": "listenTone",
+          "value": 1,
+          "label": "叶纹鼓印",
+          "time": 351.7333333333421
+        },
+        {
+          "kind": "resonate",
+          "value": 1,
+          "label": "",
+          "time": 351.7333333333421
+        },
+        {
+          "kind": "note",
+          "value": 0,
+          "label": "敲响了叶纹鼓印 · 还剩 2 道",
+          "time": 351.7333333333421
+        },
+        {
+          "kind": "listenTone",
+          "value": 2,
+          "label": "风纹鼓印",
+          "time": 353.88333333334015
+        },
+        {
+          "kind": "resonate",
+          "value": 2,
+          "label": "",
+          "time": 353.88333333334015
+        },
+        {
+          "kind": "note",
+          "value": 0,
+          "label": "敲响了风纹鼓印 · 还剩 1 道",
+          "time": 353.88333333334015
+        }
+      ],
+      "photo": "99-drum.jpg"
+    },
+    {
+      "name": "drum",
+      "wall": 361.891,
+      "game": 355.95,
+      "pos": [
+        1.19,
+        37.2,
+        417.05
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 92,
+      "near": null,
+      "fruit": 11,
+      "stones": [
+        "crag",
+        "grove",
+        "wind"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 205,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 2,
+      "enemy": {
+        "id": "boss",
+        "x": 5.799945586640398,
+        "z": 417.2824676754182,
+        "mode": "exposed",
+        "hp": 380.8,
+        "clock": 3.6500000000000004,
+        "phase": 3,
+        "attack": "charge",
+        "yaw": -1.6206692856562404
+      },
+      "pads": [],
+      "recent": [
+        {
+          "kind": "resonate",
+          "value": 2,
+          "label": "",
+          "time": 353.88333333334015
+        },
+        {
+          "kind": "note",
+          "value": 0,
+          "label": "敲响了风纹鼓印 · 还剩 1 道",
+          "time": 353.88333333334015
+        },
+        {
+          "kind": "listenTone",
+          "value": 0,
+          "label": "水纹鼓印",
+          "time": 355.91666666667163
+        },
+        {
+          "kind": "resonate",
+          "value": 0,
+          "label": "",
+          "time": 355.91666666667163
+        },
+        {
+          "kind": "routeWin",
+          "value": 0,
+          "label": "",
+          "time": 355.91666666667163
+        },
+        {
+          "kind": "note",
+          "value": 0,
+          "label": "合拍了！鼓心亮起，趁现在反击",
+          "time": 355.91666666667163
+        }
+      ],
+      "photo": "100-drum.jpg"
+    },
+    {
+      "name": "combat-boss",
+      "wall": 362.328,
+      "game": 356.37,
+      "pos": [
+        1.3,
+        37.2,
+        417.06
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 92,
+      "near": null,
+      "fruit": 11,
+      "stones": [
+        "crag",
+        "grove",
+        "wind"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 205,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 2,
+      "enemy": {
+        "id": "boss",
+        "x": 5.799945586640398,
+        "z": 417.2824676754182,
+        "mode": "exposed",
+        "hp": 380.8,
+        "clock": 3.233333333333335,
+        "phase": 3,
+        "attack": "charge",
+        "yaw": -1.6206692856562404
+      }
+    },
+    {
+      "name": "swap",
+      "wall": 362.547,
+      "game": 356.58,
+      "pos": [
+        1.4,
+        37.2,
+        417.06
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "mouse",
+      "mode": "ground",
+      "hp": 73,
+      "near": null,
+      "fruit": 11,
+      "stones": [
+        "crag",
+        "grove",
+        "wind"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 206,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 2,
+      "effect": {
+        "kind": "swap",
+        "value": 0,
+        "label": "奶鼠·阿鼠",
+        "time": 356.4166666666712
+      }
+    },
+    {
+      "name": "swap",
+      "wall": 363.984,
+      "game": 358.02,
+      "pos": [
+        7.43,
+        37.2,
+        417.36
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "egg",
+      "mode": "ground",
+      "hp": 140,
+      "near": null,
+      "fruit": 11,
+      "stones": [
+        "crag",
+        "grove",
+        "wind"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 209,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 2,
+      "effect": {
+        "kind": "swap",
+        "value": 0,
+        "label": "奶蛋",
+        "time": 357.86666666666986
+      }
+    },
+    {
+      "name": "burst",
+      "wall": 364.234,
+      "game": 358.32,
+      "pos": [
+        6.2,
+        37.2,
+        416.16
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "egg",
+      "mode": "ground",
+      "hp": 140,
+      "near": null,
+      "fruit": 11,
+      "stones": [
+        "crag",
+        "grove",
+        "wind"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 210,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 2,
+      "effect": {
+        "kind": "burst",
+        "value": 0,
+        "label": "滚滚蛋冲",
+        "time": 358.15000000000293
+      }
+    },
+    {
+      "name": "swap",
+      "wall": 366.484,
+      "game": 360.48,
+      "pos": [
+        3.79,
+        37.2,
+        414.43
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 92,
+      "near": null,
+      "fruit": 11,
+      "stones": [
+        "crag",
+        "grove",
+        "wind"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 213,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 2,
+      "effect": {
+        "kind": "swap",
+        "value": 0,
+        "label": "奶蛙",
+        "time": 360.300000000001
+      }
+    },
+    {
+      "name": "reply",
+      "wall": 366.859,
+      "game": 360.87,
+      "pos": [
+        3.85,
+        37.2,
+        414.52
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 92,
+      "near": null,
+      "fruit": 11,
+      "stones": [
+        "crag",
+        "grove",
+        "wind"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 215,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 2,
+      "effect": {
+        "kind": "reply",
+        "value": 10,
+        "label": "回声招架",
+        "time": 360.86666666666713
+      }
+    },
+    {
+      "name": "combat-boss",
+      "wall": 367.422,
+      "game": 361.43,
+      "pos": [
+        4.06,
+        37.2,
+        414.82
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 92,
+      "near": null,
+      "fruit": 11,
+      "stones": [
+        "crag",
+        "grove",
+        "wind"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 216,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 2,
+      "enemy": {
+        "id": "boss",
+        "x": 5.432925061547269,
+        "z": 416.772537022266,
+        "mode": "exposed",
+        "hp": 274.92,
+        "clock": 1.7500000000000022,
+        "phase": 3,
+        "attack": "flurry",
+        "yaw": -2.5277363547341842
+      }
+    },
+    {
+      "name": "swap",
+      "wall": 369.172,
+      "game": 363.22,
+      "pos": [
+        4.49,
+        37.2,
+        415.43
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "aban",
+      "mode": "ground",
+      "hp": 78,
+      "near": null,
+      "fruit": 11,
+      "stones": [
+        "crag",
+        "grove",
+        "wind"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 219,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 2,
+      "effect": {
+        "kind": "swap",
+        "value": 0,
+        "label": "阿斑",
+        "time": 362.84999999999866
+      }
+    },
+    {
+      "name": "reply",
+      "wall": 370.094,
+      "game": 364.15,
+      "pos": [
+        4.49,
+        37.2,
+        415.43
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "aban",
+      "mode": "ground",
+      "hp": 78,
+      "near": null,
+      "fruit": 11,
+      "stones": [
+        "crag",
+        "grove",
+        "wind"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 222,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 2,
+      "effect": {
+        "kind": "reply",
+        "value": 4,
+        "label": "回声招架",
+        "time": 364.0999999999975
+      }
+    },
+    {
+      "name": "burst",
+      "wall": 370.234,
+      "game": 364.3,
+      "pos": [
+        4.49,
+        37.2,
+        415.43
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "aban",
+      "mode": "ground",
+      "hp": 78,
+      "near": null,
+      "fruit": 11,
+      "stones": [
+        "crag",
+        "grove",
+        "wind"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 223,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 2,
+      "effect": {
+        "kind": "burst",
+        "value": 0,
+        "label": "万花筒折射",
+        "time": 364.26666666666404
+      }
+    },
+    {
+      "name": "swap",
+      "wall": 371.172,
+      "game": 365.25,
+      "pos": [
+        4.49,
+        37.2,
+        415.43
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "mouse",
+      "mode": "ground",
+      "hp": 73,
+      "near": null,
+      "fruit": 11,
+      "stones": [
+        "crag",
+        "grove",
+        "wind"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 224,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 2,
+      "effect": {
+        "kind": "swap",
+        "value": 0,
+        "label": "奶鼠·阿鼠",
+        "time": 364.9999999999967
+      }
+    },
+    {
+      "name": "burst",
+      "wall": 371.656,
+      "game": 365.65,
+      "pos": [
+        4.49,
+        37.2,
+        415.43
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "mouse",
+      "mode": "ground",
+      "hp": 73,
+      "near": null,
+      "fruit": 11,
+      "stones": [
+        "crag",
+        "grove",
+        "wind"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 225,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 2,
+      "effect": {
+        "kind": "burst",
+        "value": 0,
+        "label": "奶鼠快递风暴",
+        "time": 365.46666666666295
+      }
+    },
+    {
+      "name": "combat-boss",
+      "wall": 372.547,
+      "game": 366.57,
+      "pos": [
+        5.04,
+        37.2,
+        416.22
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "mouse",
+      "mode": "ground",
+      "hp": 73,
+      "near": null,
+      "fruit": 11,
+      "stones": [
+        "crag",
+        "grove",
+        "wind"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 227,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 2,
+      "enemy": {
+        "id": "boss",
+        "x": 5.432925061547269,
+        "z": 416.772537022266,
+        "mode": "tell",
+        "hp": 113.80000000000001,
+        "clock": 0.8366666666666662,
+        "phase": 3,
+        "attack": "flurry",
+        "yaw": -2.527736488102161
+      }
+    },
+    {
+      "name": "reply",
+      "wall": 373.297,
+      "game": 367.28,
+      "pos": [
+        7.36,
+        37.2,
+        419.51
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "mouse",
+      "mode": "ground",
+      "hp": 73,
+      "near": null,
+      "fruit": 11,
+      "stones": [
+        "crag",
+        "grove",
+        "wind"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 227,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 2,
+      "effect": {
+        "kind": "reply",
+        "value": 12,
+        "label": "回声招架",
+        "time": 367.28333333332796
+      }
+    },
+    {
+      "name": "swap",
+      "wall": 373.953,
+      "game": 367.95,
+      "pos": [
+        7.27,
+        37.2,
+        419.38
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "egg",
+      "mode": "ground",
+      "hp": 140,
+      "near": null,
+      "fruit": 11,
+      "stones": [
+        "crag",
+        "grove",
+        "wind"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 231,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 2,
+      "effect": {
+        "kind": "swap",
+        "value": 0,
+        "label": "奶蛋",
+        "time": 367.63333333332764
+      }
+    },
+    {
+      "name": "swap",
+      "wall": 376.25,
+      "game": 370.28,
+      "pos": [
+        6.54,
+        37.2,
+        418.35
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 92,
+      "near": null,
+      "fruit": 11,
+      "stones": [
+        "crag",
+        "grove",
+        "wind"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1"
+      ],
+      "won": false,
+      "meal": false,
+      "revision": 234,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 2,
+      "effect": {
+        "kind": "swap",
+        "value": 0,
+        "label": "奶蛙",
+        "time": 369.96666666665885
+      }
+    },
+    {
+      "name": "burst",
+      "wall": 376.516,
+      "game": 370.53,
+      "pos": [
+        6.39,
+        37.2,
+        418.13
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 92,
+      "near": null,
+      "fruit": 14,
+      "stones": [
+        "crag",
+        "grove",
+        "wind"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1",
+        "boss"
+      ],
+      "won": true,
+      "meal": false,
+      "revision": 238,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 2,
+      "effect": {
+        "kind": "burst",
+        "value": 0,
+        "label": "雷霆狂笑",
+        "time": 370.4999999999917
+      }
+    },
+    {
+      "name": "combat-end",
+      "wall": 376.641,
+      "game": 370.53,
+      "pos": [
+        6.39,
+        37.2,
+        418.13
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 92,
+      "near": null,
+      "fruit": 14,
+      "stones": [
+        "crag",
+        "grove",
+        "wind"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1",
+        "boss"
+      ],
+      "won": true,
+      "meal": false,
+      "revision": 238,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 2,
+      "recent": [
+        {
+          "kind": "hit",
+          "value": 8.960000000000013,
+          "label": "",
+          "time": 370.4999999999917
+        },
+        {
+          "kind": "vanish",
+          "value": 0,
+          "label": "",
+          "time": 370.4999999999917
+        },
+        {
+          "kind": "quake",
+          "value": 0,
+          "label": "",
+          "time": 370.4999999999917
+        },
+        {
+          "kind": "note",
+          "value": 0,
+          "label": "鼓手停了下来，走近大钟请他回家",
+          "time": 370.533333333325
+        },
+        {
+          "kind": "victory",
+          "value": 0,
+          "label": "",
+          "time": 370.533333333325
+        }
+      ]
+    },
+    {
+      "name": "victory",
+      "wall": 376.766,
+      "game": 370.53,
+      "pos": [
+        6.39,
+        37.2,
+        418.13
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 92,
+      "near": null,
+      "fruit": 14,
+      "stones": [
+        "crag",
+        "grove",
+        "wind"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1",
+        "boss"
+      ],
+      "won": true,
+      "meal": false,
+      "revision": 238,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 2,
+      "panel": "钟声停下的那一刻\n“还有一只空碗吗？”\n\n他在涨水那晚接住了四个孩子。后来，大家拿走了摔破的大碗。他一直以为，自己连同碗口的缺角，也被落在山上了。\n\n走到古钟下，敲一声饭铃，请他一起回家。\n\n行旅 6 分 10 秒\n\n去敲饭铃",
+      "photo": "119-victory.jpg"
+    },
+    {
+      "name": "camera",
+      "wall": 377.656,
+      "game": 370.93,
+      "pos": [
+        6.39,
+        37.2,
+        418.13
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 92,
+      "near": null,
+      "fruit": 14,
+      "stones": [
+        "crag",
+        "grove",
+        "wind"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1",
+        "boss"
+      ],
+      "won": true,
+      "meal": false,
+      "revision": 238,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 2,
+      "before": -1.05,
+      "after": 1.1102230246251565e-16
+    },
+    {
+      "name": "chest5",
+      "wall": 380.297,
+      "game": 373.57,
+      "pos": [
+        9.44,
+        37.2,
+        423.94
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 92,
+      "near": "bell",
+      "fruit": 16,
+      "stones": [
+        "crag",
+        "grove",
+        "wind"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1",
+        "boss"
+      ],
+      "won": true,
+      "meal": false,
+      "revision": 239,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 2,
+      "before": 373.35,
+      "nearBefore": "chest5",
+      "supper": {
+        "spouts": [
+          1,
+          0,
+          3
+        ],
+        "song": 4,
+        "heard": true,
+        "wind": true,
+        "memories": [],
+        "rest": [],
+        "best": 0,
+        "parcel": "none",
+        "lookout": false,
+        "invited": false,
+        "dinner": false,
+        "intro": true,
+        "mistakes": 0
+      },
+      "result": [
+        {
+          "kind": "collect",
+          "value": 3,
+          "label": "",
+          "time": 373.5666666666556
+        }
+      ],
+      "control": "use"
+    },
+    {
+      "name": "bell",
+      "wall": 380.656,
+      "game": 373.8,
+      "pos": [
+        3,
+        1.03,
+        -42
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 92,
+      "near": "moomoo",
+      "fruit": 16,
+      "stones": [
+        "crag",
+        "grove",
+        "wind"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1",
+        "boss"
+      ],
+      "won": true,
+      "meal": false,
+      "revision": 242,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 2,
+      "before": 373.567,
+      "nearBefore": "bell",
+      "supper": {
+        "spouts": [
+          1,
+          0,
+          3
+        ],
+        "song": 4,
+        "heard": true,
+        "wind": true,
+        "memories": [],
+        "rest": [],
+        "best": 0,
+        "parcel": "none",
+        "lookout": false,
+        "invited": true,
+        "dinner": false,
+        "intro": true,
+        "mistakes": 0
+      },
+      "result": [
+        {
+          "kind": "dialogue",
+          "value": 0,
+          "label": "石鼓｜我走慢一点，你们跟得上吧？……啊，原来碗还在。",
+          "time": 373.74999999998875
+        }
+      ],
+      "control": "use",
+      "photo": "122-bell.jpg"
+    },
+    {
+      "name": "table",
+      "wall": 382.422,
+      "game": 375.52,
+      "pos": [
+        4.35,
+        1.03,
+        -40.37
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 110,
+      "near": null,
+      "fruit": 16,
+      "stones": [
+        "crag",
+        "grove",
+        "wind"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1",
+        "boss"
+      ],
+      "won": true,
+      "meal": true,
+      "revision": 243,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 2,
+      "before": 375.333,
+      "nearBefore": "table",
+      "supper": {
+        "spouts": [
+          1,
+          0,
+          3
+        ],
+        "song": 4,
+        "heard": true,
+        "wind": true,
+        "memories": [],
+        "rest": [],
+        "best": 0,
+        "parcel": "none",
+        "lookout": false,
+        "invited": true,
+        "dinner": true,
+        "intro": true,
+        "mistakes": 0
+      },
+      "result": [
+        {
+          "kind": "dialogue",
+          "value": 0,
+          "label": "阿鼠｜这封信的收件人，身高三米半，怕踩到蚂蚁，走路像打雷。请签收！",
+          "time": 375.4833333333205
+        }
+      ],
+      "control": "use",
+      "photo": "123-table.jpg"
+    },
+    {
+      "name": "dinner-1",
+      "wall": 386.75,
+      "game": 380.02,
+      "pos": [
+        4.35,
+        1.03,
+        -40.37
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 110,
+      "near": null,
+      "fruit": 16,
+      "stones": [
+        "crag",
+        "grove",
+        "wind"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1",
+        "boss"
+      ],
+      "won": true,
+      "meal": true,
+      "revision": 244,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 2,
+      "line": "石鼓\n……我以为，碗补好以后，就不许再回来了。",
+      "photo": "124-dinner-1.jpg"
+    },
+    {
+      "name": "dinner-2",
+      "wall": 390.594,
+      "game": 383.87,
+      "pos": [
+        4.35,
+        1.03,
+        -40.37
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 110,
+      "near": null,
+      "fruit": 16,
+      "stones": [
+        "crag",
+        "grove",
+        "wind"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1",
+        "boss"
+      ],
+      "won": true,
+      "meal": true,
+      "revision": 244,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 2,
+      "line": "奶蛋\n明天再坐一次你的碗行吗？我这回不在上头蹦了。",
+      "photo": "125-dinner-2.jpg"
+    },
+    {
+      "name": "dinner-3",
+      "wall": 394.344,
+      "game": 387.6,
+      "pos": [
+        4.35,
+        1.03,
+        -40.37
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 110,
+      "near": null,
+      "fruit": 16,
+      "stones": [
+        "crag",
+        "grove",
+        "wind"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1",
+        "boss"
+      ],
+      "won": true,
+      "meal": true,
+      "revision": 244,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 2,
+      "line": "奶蛙\n可以蹦，等把汤喝光再蹦。",
+      "photo": "126-dinner-3.jpg"
+    },
+    {
+      "name": "dinner-4",
+      "wall": 398.219,
+      "game": 391.43,
+      "pos": [
+        4.35,
+        1.03,
+        -40.37
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 110,
+      "near": null,
+      "fruit": 16,
+      "stones": [
+        "crag",
+        "grove",
+        "wind"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1",
+        "boss"
+      ],
+      "won": true,
+      "meal": true,
+      "revision": 244,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 2,
+      "line": "哞哞\n还不伸手！最后一勺，给最晚到家的人。",
+      "photo": "127-dinner-4.jpg"
+    },
+    {
+      "name": "credits",
+      "wall": 401.937,
+      "game": 395.1,
+      "pos": [
+        4.35,
+        1.03,
+        -40.37
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 110,
+      "near": "table",
+      "fruit": 16,
+      "stones": [
+        "crag",
+        "grove",
+        "wind"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1",
+        "boss"
+      ],
+      "won": true,
+      "meal": false,
+      "revision": 244,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 2,
+      "panel": "第五只碗\n五只碗，都洗好啦。\n\n奶蛙挪开凳子，给石鼓腾了一大块地方。第二天一早，山谷里响了五声清脆的碗响。\n\n木匣 3 / 6　留声石环 0 / 8　汤摊 0 / 8\n\n行旅 6 分 35 秒　路上的故事 0 / 11\n\n继续逛逛山谷",
+      "supper": {
+        "spouts": [
+          1,
+          0,
+          3
+        ],
+        "song": 4,
+        "heard": true,
+        "wind": true,
+        "memories": [],
+        "rest": [],
+        "best": 0,
+        "parcel": "none",
+        "lookout": false,
+        "invited": true,
+        "dinner": true,
+        "intro": true,
+        "mistakes": 0
+      },
+      "photo": "128-credits.jpg"
+    },
+    {
+      "name": "reload",
+      "wall": 408.234,
+      "game": 0.7,
+      "pos": [
+        4.35,
+        1.03,
+        -40.37
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 110,
+      "near": "table",
+      "fruit": 16,
+      "stones": [
+        "crag",
+        "grove",
+        "wind"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1",
+        "boss"
+      ],
+      "won": true,
+      "meal": false,
+      "revision": 246,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 0,
+      "hashes": {
+        "valley.js": "75ad871a2e9500d2f2c852001814ef24b247d744e80fcd55ea266c40d6ec1ef1",
+        "valley.json": "fa08403a8bbecbbcb8e61302fa5bdf1ebe3a0e8daccee65220c234bd8cb6d886",
+        "valley.css": "238a7f8c7728d5827d61b438de1dbcf0fd5437f7f03213debfcaed352f7e9881"
+      },
+      "photo": "129-reload.jpg"
+    },
+    {
+      "name": "verified",
+      "wall": 408.5,
+      "game": 0.7,
+      "pos": [
+        4.35,
+        1.03,
+        -40.37
+      ],
+      "party": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 110,
+      "near": "table",
+      "fruit": 16,
+      "stones": [
+        "crag",
+        "grove",
+        "wind"
+      ],
+      "fallen": [
+        "warden",
+        "grove1",
+        "grove2",
+        "trail5",
+        "trail4",
+        "wind1",
+        "boss"
+      ],
+      "won": true,
+      "meal": false,
+      "revision": 246,
+      "bridge": true,
+      "rift": true,
+      "chimes": [
+        "chime-west",
+        "chime-east"
+      ],
+      "vines": [
+        "vine3",
+        "vine4",
+        "vine5"
+      ],
+      "gates": 0,
+      "supper": {
+        "spouts": [
+          1,
+          0,
+          3
+        ],
+        "song": 4,
+        "heard": true,
+        "wind": true,
+        "memories": [],
+        "rest": [],
+        "best": 0,
+        "parcel": "none",
+        "lookout": false,
+        "invited": true,
+        "dinner": true,
+        "intro": true,
+        "mistakes": 0
+      },
+      "order": [
+        "frog",
+        "mouse",
+        "egg",
+        "aban"
+      ]
+    }
+  ],
+  "errors": [],
+  "passed": true,
+  "driverSha256": {
+    "touch_campaign.py": "356110597b8944e9d0da9e7ed24d60144d9359edd86cb054d0ca306a197829b7",
+    "adventure_browser.py": "14d2c17446c61f4f7c29b1b88d6ed82a6d89e60bec635f353bd816989c253fdd",
+    "browser_route.ts": "7c2973979cad2c8327c7fb7710f087769657ab15171f64a2e58209a0166e95e0"
+  },
+  "method": "Chrome CDP Input.dispatchTouchEvent，空白试验档，读取 #playState，地图寻路 findTrail",
+  "elapsed": 408.5,
+  "viewport": {
+    "width": 866,
+    "height": 308,
+    "dpr": 2.625,
+    "touch": 5,
+    "coarse": true,
+    "userAgent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Mobile Safari/537.36"
+  },
+  "initialPanel": {
+    "victory": {
+      "top": 216.96429443359375,
+      "bottom": 254.96429443359375,
+      "scrollTop": 0,
+      "visible": true,
+      "hit": true
+    },
+    "credits": {
+      "top": 207.5416717529297,
+      "bottom": 245.5416717529297,
+      "scrollTop": 0,
+      "visible": true,
+      "hit": true
+    }
+  },
+  "sameBuild": true
+}

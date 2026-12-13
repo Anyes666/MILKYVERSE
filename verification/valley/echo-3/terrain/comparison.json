@@ -1,0 +1,73 @@
+{
+  "captured": "2026-12-13T17:55:21.328905+08:00",
+  "mapSha256": "dd520ea75fbc20cc2b5b82dd817071163dad3efb441d67fd2393e7f85118dd3c",
+  "quality": "low",
+  "viewport": [
+    920,
+    540
+  ],
+  "camera": {
+    "yaw": 0,
+    "pitch": 0.18,
+    "zoom": 4
+  },
+  "hero": {
+    "x": -181,
+    "z": 279,
+    "yaw": 1
+  },
+  "method": "当前工作区源码内存打包，Chrome 独立临时上下文，只隐藏 HUD。两张图使用同一地图和角色位置，旧策略将全部块切至远景索引，新策略恢复正常 focus。视觉高度由当前活动索引三角形和顶点位置做重心插值。",
+  "frames": [
+    {
+      "x": -181,
+      "z": 279,
+      "physicsY": 2.15,
+      "renderedGroundY": 2.34,
+      "error": 0.18999999999999995,
+      "triangles": 88302,
+      "submeshes": 30,
+      "indicesBytes": 1206612,
+      "triangleIds": [
+        40383,
+        40858,
+        41094
+      ],
+      "renderSize": [
+        681,
+        400
+      ],
+      "filename": "before-low.jpg",
+      "sha256": "80959cc93eed8a6c1cc9c626c02ea178acade3b1f0fd46517b7c5fa4e17714d0"
+    },
+    {
+      "x": -181,
+      "z": 279,
+      "physicsY": 2.15,
+      "renderedGroundY": 2.1500000000000004,
+      "error": 4.440892098500626e-16,
+      "triangles": 89166,
+      "submeshes": 30,
+      "indicesBytes": 1206612,
+      "triangleIds": [
+        40620,
+        40621,
+        40856
+      ],
+      "renderSize": [
+        681,
+        400
+      ],
+      "filename": "after-low.jpg",
+      "sha256": "008a2ee8067fb2acede12e7d734b9540b76a11c00378fb0ba59757bb206524a2"
+    }
+  ],
+  "browser": "161.0.8212.0",
+  "errors": [],
+  "tests": {
+    "command": "node --test --experimental-strip-types tests/*.test.ts",
+    "passed": 57,
+    "failed": 0,
+    "scope": "阶段结果，含敌人专项 10 项、近景地形专项 3 项及原地形分块 1 项。",
+    "typescript": "node node_modules/typescript/bin/tsc --noEmit 无诊断"
+  }
+}

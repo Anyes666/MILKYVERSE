@@ -1,0 +1,593 @@
+{
+  "browser": "161.0.8212.0",
+  "quality": "low",
+  "touch": true,
+  "dusk": false,
+  "bundle": "7a233020bb75035d8dd7ed0a6fa91892aba5a54a5e8df0bad61ccda1f91c1172",
+  "views": {
+    "post-approach": {
+      "x": -21.44,
+      "y": 0.455,
+      "z": 9.5,
+      "near": null,
+      "mode": "ground",
+      "cameraYaw": 0,
+      "light": 0,
+      "model": "frog",
+      "stamina": 100,
+      "office": {
+        "stage": -1,
+        "phase": "play",
+        "board": {
+          "actor": 20,
+          "boxes": [
+            14
+          ]
+        },
+        "steps": 0,
+        "covered": 0,
+        "drift": -1,
+        "gusts": 0,
+        "hint": -1,
+        "selection": 0,
+        "motion": 0,
+        "ready": true,
+        "notice": ""
+      },
+      "supper": {
+        "spouts": [
+          0,
+          3,
+          1
+        ],
+        "song": 0,
+        "heard": false,
+        "wind": false,
+        "memories": [],
+        "rest": [],
+        "best": 0,
+        "parcel": "none",
+        "lookout": false,
+        "invited": false,
+        "dinner": false,
+        "intro": false,
+        "mistakes": 0
+      }
+    },
+    "post-under": {
+      "x": -21.44,
+      "y": 0.7201499999999992,
+      "z": 16.85,
+      "near": null,
+      "mode": "ground",
+      "cameraYaw": 0,
+      "light": 0,
+      "model": "frog",
+      "stamina": 100,
+      "office": {
+        "stage": -1,
+        "phase": "play",
+        "board": {
+          "actor": 20,
+          "boxes": [
+            14
+          ]
+        },
+        "steps": 0,
+        "covered": 0,
+        "drift": -1,
+        "gusts": 0,
+        "hint": -1,
+        "selection": 0,
+        "motion": 0,
+        "ready": true,
+        "notice": ""
+      },
+      "supper": {
+        "spouts": [
+          0,
+          3,
+          1
+        ],
+        "song": 0,
+        "heard": false,
+        "wind": false,
+        "memories": [],
+        "rest": [],
+        "best": 0,
+        "parcel": "none",
+        "lookout": false,
+        "invited": false,
+        "dinner": false,
+        "intro": false,
+        "mistakes": 0
+      }
+    },
+    "post-overview": {
+      "x": -53,
+      "y": 2.35,
+      "z": -34,
+      "near": null,
+      "mode": "ground",
+      "cameraYaw": 0.40000012207031255,
+      "light": 0,
+      "model": "frog",
+      "stamina": 100,
+      "office": {
+        "stage": -1,
+        "phase": "play",
+        "board": {
+          "actor": 20,
+          "boxes": [
+            14
+          ]
+        },
+        "steps": 0,
+        "covered": 0,
+        "drift": -1,
+        "gusts": 0,
+        "hint": -1,
+        "selection": 0,
+        "motion": 0,
+        "ready": true,
+        "notice": ""
+      },
+      "supper": {
+        "spouts": [
+          0,
+          3,
+          1
+        ],
+        "song": 0,
+        "heard": false,
+        "wind": false,
+        "memories": [],
+        "rest": [],
+        "best": 0,
+        "parcel": "none",
+        "lookout": false,
+        "invited": false,
+        "dinner": false,
+        "intro": false,
+        "mistakes": 0
+      }
+    },
+    "wind": {
+      "x": 176,
+      "y": 7.7435,
+      "z": 226.18,
+      "near": null,
+      "mode": "ground",
+      "cameraYaw": 0,
+      "light": 0,
+      "model": "frog",
+      "stamina": 100,
+      "office": {
+        "stage": -1,
+        "phase": "play",
+        "board": {
+          "actor": 20,
+          "boxes": [
+            14
+          ]
+        },
+        "steps": 0,
+        "covered": 0,
+        "drift": -1,
+        "gusts": 0,
+        "hint": -1,
+        "selection": 0,
+        "motion": 0,
+        "ready": true,
+        "notice": ""
+      },
+      "supper": {
+        "spouts": [
+          0,
+          3,
+          1
+        ],
+        "song": 0,
+        "heard": false,
+        "wind": false,
+        "memories": [],
+        "rest": [],
+        "best": 0,
+        "parcel": "none",
+        "lookout": false,
+        "invited": false,
+        "dinner": false,
+        "intro": false,
+        "mistakes": 0
+      }
+    },
+    "benchmark": {
+      "frames": 600,
+      "elapsedMs": 10007,
+      "fps": 59.96,
+      "medianMs": 16.7,
+      "p95Ms": 19.9,
+      "over33ms": 0,
+      "over50ms": 0,
+      "minOneSecond": 59,
+      "worstMs": 30.8,
+      "over20ms": 6,
+      "sampleNs": null,
+      "targetFps": 60,
+      "display": {
+        "modes": [],
+        "current": null
+      },
+      "swings": 0,
+      "casts": 0,
+      "hitsTaken": 0,
+      "hitsDealt": 0,
+      "character": "frog",
+      "area": "camp",
+      "quality": "low",
+      "weights": 4,
+      "importedInfluences": 4,
+      "joints": 39,
+      "bodyVertices": 5572,
+      "terrainTriangles": 93246,
+      "render": [
+        625,
+        288
+      ],
+      "viewport": [
+        844,
+        390
+      ],
+      "gpu": {
+        "vendor": "Google Inc. (NVIDIA)",
+        "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D19) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+      },
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/161.0.0.0 Safari/537.36"
+    },
+    "post-walk-through": {
+      "x": -21.43999912063816,
+      "y": 0.7322247432263199,
+      "z": 16.95499841714848,
+      "near": null,
+      "mode": "ground",
+      "cameraYaw": 0,
+      "light": 0,
+      "model": "frog",
+      "stamina": 100,
+      "office": {
+        "stage": -1,
+        "phase": "play",
+        "board": {
+          "actor": 20,
+          "boxes": [
+            14
+          ]
+        },
+        "steps": 0,
+        "covered": 0,
+        "drift": -1,
+        "gusts": 0,
+        "hint": -1,
+        "selection": 0,
+        "motion": 0,
+        "ready": true,
+        "notice": ""
+      },
+      "supper": {
+        "spouts": [
+          0,
+          3,
+          1
+        ],
+        "song": 0,
+        "heard": false,
+        "wind": false,
+        "memories": [],
+        "rest": [],
+        "best": 0,
+        "parcel": "none",
+        "lookout": false,
+        "invited": false,
+        "dinner": false,
+        "intro": false,
+        "mistakes": 0
+      }
+    },
+    "post-arrival": {
+      "x": -21.43999797499069,
+      "y": 0.94,
+      "z": 26.667496354982482,
+      "near": "office",
+      "mode": "ground",
+      "cameraYaw": 0,
+      "light": 0,
+      "model": "frog",
+      "stamina": 100,
+      "office": {
+        "stage": -1,
+        "phase": "play",
+        "board": {
+          "actor": 20,
+          "boxes": [
+            14
+          ]
+        },
+        "steps": 0,
+        "covered": 0,
+        "drift": -1,
+        "gusts": 0,
+        "hint": -1,
+        "selection": 0,
+        "motion": 0,
+        "ready": true,
+        "notice": ""
+      },
+      "supper": {
+        "spouts": [
+          0,
+          3,
+          1
+        ],
+        "song": 0,
+        "heard": false,
+        "wind": false,
+        "memories": [],
+        "rest": [],
+        "best": 0,
+        "parcel": "none",
+        "lookout": false,
+        "invited": false,
+        "dinner": false,
+        "intro": false,
+        "mistakes": 0
+      }
+    },
+    "post-interaction": {
+      "x": -30.92,
+      "y": 0.989,
+      "z": 31.08,
+      "near": null,
+      "mode": "ground",
+      "cameraYaw": 0,
+      "light": 0,
+      "model": "frog",
+      "stamina": 100,
+      "office": {
+        "stage": 0,
+        "phase": "play",
+        "board": {
+          "actor": 20,
+          "boxes": [
+            14
+          ]
+        },
+        "steps": 0,
+        "covered": 0,
+        "drift": -1,
+        "gusts": 0,
+        "hint": -1,
+        "selection": 0,
+        "motion": 0,
+        "ready": true,
+        "notice": ""
+      },
+      "supper": {
+        "spouts": [
+          0,
+          3,
+          1
+        ],
+        "song": 0,
+        "heard": false,
+        "wind": false,
+        "memories": [],
+        "rest": [],
+        "best": 0,
+        "parcel": "none",
+        "lookout": false,
+        "invited": false,
+        "dinner": false,
+        "intro": false,
+        "mistakes": 0
+      }
+    },
+    "wind-climbing": {
+      "x": 176,
+      "y": 7.7435,
+      "z": 226.18,
+      "near": null,
+      "mode": "climb",
+      "cameraYaw": 0,
+      "light": 0,
+      "model": "frog",
+      "stamina": 100,
+      "office": {
+        "stage": -1,
+        "phase": "play",
+        "board": {
+          "actor": 20,
+          "boxes": [
+            14
+          ]
+        },
+        "steps": 0,
+        "covered": 0,
+        "drift": -1,
+        "gusts": 0,
+        "hint": -1,
+        "selection": 0,
+        "motion": 0,
+        "ready": true,
+        "notice": ""
+      },
+      "supper": {
+        "spouts": [
+          0,
+          3,
+          1
+        ],
+        "song": 0,
+        "heard": false,
+        "wind": false,
+        "memories": [],
+        "rest": [],
+        "best": 0,
+        "parcel": "none",
+        "lookout": false,
+        "invited": false,
+        "dinner": false,
+        "intro": false,
+        "mistakes": 0
+      }
+    },
+    "wind-top": {
+      "x": 175.99999910950314,
+      "y": 17.89,
+      "z": 227.5049999777064,
+      "near": null,
+      "mode": "ground",
+      "cameraYaw": 0,
+      "light": 0,
+      "model": "frog",
+      "stamina": 67.55833848565099,
+      "office": {
+        "stage": -1,
+        "phase": "play",
+        "board": {
+          "actor": 20,
+          "boxes": [
+            14
+          ]
+        },
+        "steps": 0,
+        "covered": 0,
+        "drift": -1,
+        "gusts": 0,
+        "hint": -1,
+        "selection": 0,
+        "motion": 0,
+        "ready": true,
+        "notice": ""
+      },
+      "supper": {
+        "spouts": [
+          0,
+          3,
+          1
+        ],
+        "song": 0,
+        "heard": false,
+        "wind": false,
+        "memories": [],
+        "rest": [],
+        "best": 0,
+        "parcel": "none",
+        "lookout": false,
+        "invited": false,
+        "dinner": false,
+        "intro": false,
+        "mistakes": 0
+      }
+    },
+    "lookout-climbing": {
+      "x": -125.90603841379776,
+      "y": 3.031186646142324,
+      "z": 56.45148148703591,
+      "near": null,
+      "mode": "climb",
+      "cameraYaw": 0,
+      "light": 0,
+      "model": "frog",
+      "stamina": 99.6000000495415,
+      "office": {
+        "stage": -1,
+        "phase": "play",
+        "board": {
+          "actor": 20,
+          "boxes": [
+            14
+          ]
+        },
+        "steps": 0,
+        "covered": 0,
+        "drift": -1,
+        "gusts": 0,
+        "hint": -1,
+        "selection": 0,
+        "motion": 0,
+        "ready": true,
+        "notice": ""
+      },
+      "supper": {
+        "spouts": [
+          0,
+          3,
+          1
+        ],
+        "song": 0,
+        "heard": false,
+        "wind": false,
+        "memories": [],
+        "rest": [],
+        "best": 0,
+        "parcel": "none",
+        "lookout": false,
+        "invited": false,
+        "dinner": false,
+        "intro": false,
+        "mistakes": 0
+      }
+    },
+    "lookout-top": {
+      "x": -125.90607173938888,
+      "y": 7.647280092592593,
+      "z": 57.501481396977205,
+      "near": null,
+      "mode": "ground",
+      "cameraYaw": 0,
+      "light": 0,
+      "model": "frog",
+      "stamina": 87.00833568655533,
+      "office": {
+        "stage": -1,
+        "phase": "play",
+        "board": {
+          "actor": 20,
+          "boxes": [
+            14
+          ]
+        },
+        "steps": 0,
+        "covered": 0,
+        "drift": -1,
+        "gusts": 0,
+        "hint": -1,
+        "selection": 0,
+        "motion": 0,
+        "ready": true,
+        "notice": ""
+      },
+      "supper": {
+        "spouts": [
+          0,
+          3,
+          1
+        ],
+        "song": 0,
+        "heard": false,
+        "wind": false,
+        "memories": [],
+        "rest": [],
+        "best": 0,
+        "parcel": "none",
+        "lookout": false,
+        "invited": false,
+        "dinner": false,
+        "intro": false,
+        "mistakes": 0
+      }
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,112 @@
+{
+  "viewport": [
+    1280,
+    720
+  ],
+  "touch": false,
+  "slot": "album-desktop-1797165210429636000",
+  "browser": "161.0.8212.0",
+  "savedPhotos": {
+    "turned-away": {
+      "file": "desktop-turned-away-photo.jpg",
+      "pixels": [
+        960,
+        528
+      ],
+      "bytes": 41886,
+      "sha256": "f4d4d1821f1895ab35a43ff68d783f8db386f4833d0067c7dad90f32189585cf"
+    },
+    "bowl": {
+      "file": "desktop-bowl-photo.jpg",
+      "pixels": [
+        960,
+        528
+      ],
+      "bytes": 81520,
+      "sha256": "7b90001eac29f91f5e3f6a4678dd7f3d4ee39b512dac3e77dd7efdd120cf368b"
+    },
+    "bowl-reloaded": {
+      "file": "desktop-bowl-reloaded-photo.jpg",
+      "pixels": [
+        960,
+        528
+      ],
+      "bytes": 81520,
+      "sha256": "7b90001eac29f91f5e3f6a4678dd7f3d4ee39b512dac3e77dd7efdd120cf368b"
+    },
+    "bowl-retaken": {
+      "file": "desktop-bowl-retaken-photo.jpg",
+      "pixels": [
+        960,
+        528
+      ],
+      "bytes": 79533,
+      "sha256": "d9b3494cc55bf4ac1607b4041b1606592b648260391dd8e20bfb1a58d55ee739"
+    },
+    "stones": {
+      "file": "desktop-stones-photo.jpg",
+      "pixels": [
+        960,
+        528
+      ],
+      "bytes": 84619,
+      "sha256": "096b02ea882d10c97322bf7c4f2bc236458b02ad942849e3da80fe67fdee1e81"
+    },
+    "watermail": {
+      "file": "desktop-watermail-photo.jpg",
+      "pixels": [
+        960,
+        528
+      ],
+      "bytes": 61796,
+      "sha256": "c2ed99d23d5d5ec1d96399f20207252e84af9d42330f31260720b54d6903ac58"
+    },
+    "mill": {
+      "file": "desktop-mill-photo.jpg",
+      "pixels": [
+        960,
+        528
+      ],
+      "bytes": 77011,
+      "sha256": "ff88cb63ea25d6c1cd5fbfdd5945de58d5300de0270371dba87a45d26f9b9778"
+    },
+    "bridge": {
+      "file": "desktop-bridge-photo.jpg",
+      "pixels": [
+        960,
+        528
+      ],
+      "bytes": 69785,
+      "sha256": "a16eef0d11821447acc4b674d6c2849b668fa4d1ca221ad666da67ec0966550e"
+    },
+    "home": {
+      "file": "desktop-home-photo.jpg",
+      "pixels": [
+        960,
+        528
+      ],
+      "bytes": 81802,
+      "sha256": "9da0a45645caded3a6b8864574abf5a24a0f6b7e1e41a4c5da5f429ed34f097c"
+    },
+    "cart": {
+      "file": "desktop-cart-photo.jpg",
+      "pixels": [
+        960,
+        528
+      ],
+      "bytes": 83025,
+      "sha256": "8bec50c6ce74c24d4674104e2971b78a3131f0b17de1f458684966bbc6859c95"
+    }
+  },
+  "screenshots": [
+    "desktop-finder.jpg",
+    "desktop-album.jpg",
+    "desktop-full.jpg"
+  ],
+  "errors": [],
+  "simulationPaused": true,
+  "cameraRestored": true,
+  "retakeReplaced": true,
+  "trialSlotsIsolated": true,
+  "commissionCards": 7
+}

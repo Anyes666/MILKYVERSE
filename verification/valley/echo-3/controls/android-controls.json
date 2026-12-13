@@ -1,0 +1,207 @@
+{
+  "newGameLocked": true,
+  "viewport": [
+    866,
+    308
+  ],
+  "layout": {
+    "avatars": [
+      {
+        "x": 814.2857055664062,
+        "y": 107.19047546386719,
+        "w": 46,
+        "h": 46
+      },
+      {
+        "x": 814.2857055664062,
+        "y": 156.1904754638672,
+        "w": 46,
+        "h": 46
+      },
+      {
+        "x": 814.2857055664062,
+        "y": 205.1904754638672,
+        "w": 46,
+        "h": 46
+      },
+      {
+        "x": 814.2857055664062,
+        "y": 254.1904754638672,
+        "w": 46,
+        "h": 46
+      }
+    ],
+    "actions": [
+      {
+        "x": 508.0007019042969,
+        "y": 168.20761108398438,
+        "w": 48,
+        "h": 48
+      },
+      {
+        "x": 607.8237915039062,
+        "y": 182.47691345214844,
+        "w": 44,
+        "h": 44
+      },
+      {
+        "x": 708.711181640625,
+        "y": 171.52191162109375,
+        "w": 44,
+        "h": 44
+      },
+      {
+        "x": 612.5128173828125,
+        "y": 228.97763061523438,
+        "w": 52,
+        "h": 52
+      },
+      {
+        "x": 506.9423828125,
+        "y": 222.31976318359375,
+        "w": 44,
+        "h": 44
+      },
+      {
+        "x": 708.1909790039062,
+        "y": 207.30833435058594,
+        "w": 64,
+        "h": 64
+      }
+    ]
+  },
+  "partyPanelColumnsClear": true,
+  "platform": "android",
+  "browser": "133.0.6943.137",
+  "input": "Android 系统触摸",
+  "partyAfterReload": {
+    "revision": 166,
+    "unlocked": [
+      "frog",
+      "mouse",
+      "egg",
+      "aban"
+    ],
+    "order": [
+      "frog",
+      "aban",
+      "mouse",
+      "egg"
+    ],
+    "active": "aban",
+    "members": {
+      "frog": {
+        "hp": 110,
+        "energy": 0,
+        "skillCd": 2.6500000000000155,
+        "burstCd": 8.849999999999843,
+        "mastery": 6
+      },
+      "mouse": {
+        "hp": 85,
+        "energy": 0,
+        "skillCd": 0,
+        "burstCd": 0,
+        "mastery": 5
+      },
+      "egg": {
+        "hp": 130,
+        "energy": 0,
+        "skillCd": 0,
+        "burstCd": 1.3166666666664923,
+        "mastery": 3
+      },
+      "aban": {
+        "hp": 80,
+        "energy": 0,
+        "skillCd": 0,
+        "burstCd": 5.883333333333093,
+        "mastery": 2
+      }
+    }
+  },
+  "members": {
+    "mouse": {
+      "hp": 85,
+      "joints": 32,
+      "attack": "QuickPawLeft",
+      "skillCooldown": 5.0333333333333385,
+      "burstCooldown": 10.983333333333333,
+      "visibleActors": [
+        "mouse"
+      ],
+      "cameraAtSwitch": [
+        3,
+        2.08,
+        44
+      ],
+      "sceneStdRGB": [
+        47.0,
+        34.9,
+        30.6
+      ]
+    },
+    "egg": {
+      "hp": 130,
+      "joints": 6,
+      "attack": "BumpLeft",
+      "skillCooldown": 6.13333333333334,
+      "burstCooldown": 11.899999999999995,
+      "visibleActors": [
+        "egg"
+      ],
+      "cameraAtSwitch": [
+        4.848420339241359,
+        2.401109994403714,
+        48.6278454339562
+      ],
+      "sceneStdRGB": [
+        51.4,
+        38.7,
+        25.4
+      ]
+    },
+    "aban": {
+      "hp": 80,
+      "joints": 23,
+      "attack": "LensAim",
+      "skillCooldown": 5.01666666666667,
+      "burstCooldown": 12.983333333333333,
+      "visibleActors": [
+        "aban"
+      ],
+      "cameraAtSwitch": [
+        7.506675963048904,
+        2.7169315019871454,
+        55.283255943004995
+      ],
+      "sceneStdRGB": [
+        44.9,
+        34.2,
+        44.2
+      ]
+    },
+    "frog": {
+      "hp": 110,
+      "joints": 39,
+      "attack": "BellyLeft",
+      "skillCooldown": 5.783333333333338,
+      "burstCooldown": 11.983333333333333,
+      "visibleActors": [
+        "frog"
+      ],
+      "cameraAtSwitch": [
+        7.506683703367738,
+        2.71693168661846,
+        55.28327532225462
+      ],
+      "sceneStdRGB": [
+        47.4,
+        33.5,
+        28.6
+      ]
+    }
+  },
+  "modelRequestsDuringSwitch": 0,
+  "errors": []
+}

@@ -1,0 +1,2663 @@
+{
+  "notes": "Ordered test steps, controls in CSS pixels and ms. go holds all specified keys. joystick starts at (120,287). ss and pos sample #playState, not per-frame telemetry. Slots are isolated. r01 reopened original desktop after the build. m01 loaded while assets were being rebuilt. n01 onwards use fresh mobile context.",
+  "audio": {
+    "context": "running",
+    "sampleRate": 48000,
+    "observedNodeTypes": [
+      "Gain",
+      "Oscillator",
+      "AudioBufferSource"
+    ]
+  },
+  "steps": [
+    {
+      "slot": "review-ac1537753d07",
+      "build": {
+        "valley.css": "64badd95c70d8b4b39f11f1453d97a8d82723d3bf2cc53924a79ea359a36d925",
+        "valley.js": "93eece85e1d8350a1c30f19e94c22c899ec80c0c41690af0a90ae3bbb90a779d",
+        "valley.json": "d3755af2dde2f739c1856628c45cb10d244b68cc4de00e4acd92c6688c18cbda"
+      },
+      "actions": "load and wait 1800ms",
+      "frames": [
+        "01"
+      ],
+      "samples": []
+    },
+    {
+      "slot": "review-ac1537753d07",
+      "build": {
+        "valley.css": "64badd95c70d8b4b39f11f1453d97a8d82723d3bf2cc53924a79ea359a36d925",
+        "valley.js": "93eece85e1d8350a1c30f19e94c22c899ec80c0c41690af0a90ae3bbb90a779d",
+        "valley.json": "d3755af2dde2f739c1856628c45cb10d244b68cc4de00e4acd92c6688c18cbda"
+      },
+      "actions": "m.click(1162,34);m.wheel(0,240);go('wd',820);shot('02',200)",
+      "frames": [
+        "02"
+      ],
+      "samples": []
+    },
+    {
+      "slot": "review-ac1537753d07",
+      "build": {
+        "valley.css": "64badd95c70d8b4b39f11f1453d97a8d82723d3bf2cc53924a79ea359a36d925",
+        "valley.js": "93eece85e1d8350a1c30f19e94c22c899ec80c0c41690af0a90ae3bbb90a779d",
+        "valley.json": "d3755af2dde2f739c1856628c45cb10d244b68cc4de00e4acd92c6688c18cbda"
+      },
+      "actions": "tap('f');shot('03',200)",
+      "frames": [
+        "03"
+      ],
+      "samples": []
+    },
+    {
+      "slot": "review-ac1537753d07",
+      "build": {
+        "valley.css": "64badd95c70d8b4b39f11f1453d97a8d82723d3bf2cc53924a79ea359a36d925",
+        "valley.js": "93eece85e1d8350a1c30f19e94c22c899ec80c0c41690af0a90ae3bbb90a779d",
+        "valley.json": "d3755af2dde2f739c1856628c45cb10d244b68cc4de00e4acd92c6688c18cbda"
+      },
+      "actions": "go('wat',1820);shot('04',200)",
+      "frames": [
+        "04"
+      ],
+      "samples": []
+    },
+    {
+      "slot": "review-ac1537753d07",
+      "build": {
+        "valley.css": "64badd95c70d8b4b39f11f1453d97a8d82723d3bf2cc53924a79ea359a36d925",
+        "valley.js": "93eece85e1d8350a1c30f19e94c22c899ec80c0c41690af0a90ae3bbb90a779d",
+        "valley.json": "d3755af2dde2f739c1856628c45cb10d244b68cc4de00e4acd92c6688c18cbda"
+      },
+      "actions": "tap('f');drag(620,360,315,90);go('a',1050);shot('05',200)",
+      "frames": [
+        "05"
+      ],
+      "samples": []
+    },
+    {
+      "slot": "review-ac1537753d07",
+      "build": {
+        "valley.css": "64badd95c70d8b4b39f11f1453d97a8d82723d3bf2cc53924a79ea359a36d925",
+        "valley.js": "93eece85e1d8350a1c30f19e94c22c899ec80c0c41690af0a90ae3bbb90a779d",
+        "valley.json": "d3755af2dde2f739c1856628c45cb10d244b68cc4de00e4acd92c6688c18cbda"
+      },
+      "actions": "drag(1000,370,-665,40);go('wt',1300);shot('06',200)",
+      "frames": [
+        "06"
+      ],
+      "samples": []
+    },
+    {
+      "slot": "review-ac1537753d07",
+      "build": {
+        "valley.css": "64badd95c70d8b4b39f11f1453d97a8d82723d3bf2cc53924a79ea359a36d925",
+        "valley.js": "93eece85e1d8350a1c30f19e94c22c899ec80c0c41690af0a90ae3bbb90a779d",
+        "valley.json": "d3755af2dde2f739c1856628c45cb10d244b68cc4de00e4acd92c6688c18cbda"
+      },
+      "actions": "drag(700,420,-85,-65);go('a',1470);tap('m');shot('07',200)",
+      "frames": [
+        "07"
+      ],
+      "samples": []
+    },
+    {
+      "slot": "review-ac1537753d07",
+      "build": {
+        "valley.css": "64badd95c70d8b4b39f11f1453d97a8d82723d3bf2cc53924a79ea359a36d925",
+        "valley.js": "93eece85e1d8350a1c30f19e94c22c899ec80c0c41690af0a90ae3bbb90a779d",
+        "valley.json": "d3755af2dde2f739c1856628c45cb10d244b68cc4de00e4acd92c6688c18cbda"
+      },
+      "actions": "tap('m');tap('g');shot('08',200)",
+      "frames": [
+        "08"
+      ],
+      "samples": []
+    },
+    {
+      "slot": "review-ac1537753d07",
+      "build": {
+        "valley.css": "64badd95c70d8b4b39f11f1453d97a8d82723d3bf2cc53924a79ea359a36d925",
+        "valley.js": "93eece85e1d8350a1c30f19e94c22c899ec80c0c41690af0a90ae3bbb90a779d",
+        "valley.json": "d3755af2dde2f739c1856628c45cb10d244b68cc4de00e4acd92c6688c18cbda"
+      },
+      "actions": "drag(645,390,140,50);go('dt',920);print(list(state().keys()));shot('09',200)",
+      "frames": [
+        "09"
+      ],
+      "samples": []
+    },
+    {
+      "slot": "review-ac1537753d07",
+      "build": {
+        "valley.css": "64badd95c70d8b4b39f11f1453d97a8d82723d3bf2cc53924a79ea359a36d925",
+        "valley.js": "93eece85e1d8350a1c30f19e94c22c899ec80c0c41690af0a90ae3bbb90a779d",
+        "valley.json": "d3755af2dde2f739c1856628c45cb10d244b68cc4de00e4acd92c6688c18cbda"
+      },
+      "actions": "pos=lambda:print({a:v for a,v in state().items() if a in ['x','y','z','cameraYaw','target','quest','near','mode','trail']});pos();go('w',930);pos();shot('10',200)",
+      "frames": [
+        "10"
+      ],
+      "samples": [
+        {
+          "x": -2.183730268024411,
+          "z": -33.69952035328538,
+          "cameraYaw": -1.7700000000000005,
+          "mode": "ground",
+          "near": "homePost",
+          "quest": "ford"
+        },
+        {
+          "x": -4.970552907775769,
+          "z": -34.49426936572802,
+          "cameraYaw": -1.7700000000000005,
+          "mode": "ground",
+          "near": null,
+          "quest": "ford"
+        }
+      ]
+    },
+    {
+      "slot": "review-ac1537753d07",
+      "build": {
+        "valley.css": "64badd95c70d8b4b39f11f1453d97a8d82723d3bf2cc53924a79ea359a36d925",
+        "valley.js": "93eece85e1d8350a1c30f19e94c22c899ec80c0c41690af0a90ae3bbb90a779d",
+        "valley.json": "d3755af2dde2f739c1856628c45cb10d244b68cc4de00e4acd92c6688c18cbda"
+      },
+      "actions": "drag(640,350,33,0);go('d',550);pos();shot('11',200)",
+      "frames": [
+        "11"
+      ],
+      "samples": [
+        {
+          "x": -4.9726382711000525,
+          "z": -32.76177062077618,
+          "cameraYaw": -1.5720000000000014,
+          "mode": "ground",
+          "near": null,
+          "quest": "crossing"
+        }
+      ]
+    },
+    {
+      "slot": "review-ac1537753d07",
+      "build": {
+        "valley.css": "64badd95c70d8b4b39f11f1453d97a8d82723d3bf2cc53924a79ea359a36d925",
+        "valley.js": "93eece85e1d8350a1c30f19e94c22c899ec80c0c41690af0a90ae3bbb90a779d",
+        "valley.json": "d3755af2dde2f739c1856628c45cb10d244b68cc4de00e4acd92c6688c18cbda"
+      },
+      "actions": "print(state()['camera']);tap('g');go('w',750);pos();shot('12',200)",
+      "frames": [
+        "12"
+      ],
+      "samples": [
+        {
+          "x": -4.972638271100051,
+          "z": 1.9451543404428486,
+          "cameraYaw": 32.7617706207762
+        },
+        {
+          "x": -7.335136559670784,
+          "z": -32.76461429803657,
+          "cameraYaw": -1.5720000000000014,
+          "mode": "ground",
+          "near": null,
+          "quest": "crossing"
+        }
+      ]
+    },
+    {
+      "slot": "review-ac1537753d07",
+      "build": {
+        "valley.css": "64badd95c70d8b4b39f11f1453d97a8d82723d3bf2cc53924a79ea359a36d925",
+        "valley.js": "93eece85e1d8350a1c30f19e94c22c899ec80c0c41690af0a90ae3bbb90a779d",
+        "valley.json": "d3755af2dde2f739c1856628c45cb10d244b68cc4de00e4acd92c6688c18cbda"
+      },
+      "actions": "go('d',220);go('w',1180);pos();shot('13',200)",
+      "frames": [
+        "13"
+      ],
+      "samples": [
+        {
+          "x": -10.958581827899417,
+          "z": -31.9814751736456,
+          "cameraYaw": -1.5720000000000014,
+          "mode": "ground",
+          "near": null,
+          "quest": "crossing"
+        }
+      ]
+    },
+    {
+      "slot": "review-ac1537753d07",
+      "build": {
+        "valley.css": "64badd95c70d8b4b39f11f1453d97a8d82723d3bf2cc53924a79ea359a36d925",
+        "valley.js": "93eece85e1d8350a1c30f19e94c22c899ec80c0c41690af0a90ae3bbb90a779d",
+        "valley.json": "d3755af2dde2f739c1856628c45cb10d244b68cc4de00e4acd92c6688c18cbda"
+      },
+      "actions": "pos();go('wt',1620);drag(630,395,262,-65);tap('g');pos();shot('14',200)",
+      "frames": [
+        "14"
+      ],
+      "samples": [
+        {
+          "x": -11.116081713804135,
+          "z": -31.981664752129625,
+          "cameraYaw": -1.5720000000000014,
+          "mode": "ground",
+          "near": null,
+          "quest": "chest0"
+        },
+        {
+          "x": -19.743575463918077,
+          "z": -31.992049440199153,
+          "cameraYaw": -1.5720000000000014,
+          "mode": "ground",
+          "near": null,
+          "quest": "chest0"
+        }
+      ]
+    },
+    {
+      "slot": "review-ac1537753d07",
+      "build": {
+        "valley.css": "64badd95c70d8b4b39f11f1453d97a8d82723d3bf2cc53924a79ea359a36d925",
+        "valley.js": "93eece85e1d8350a1c30f19e94c22c899ec80c0c41690af0a90ae3bbb90a779d",
+        "valley.json": "d3755af2dde2f739c1856628c45cb10d244b68cc4de00e4acd92c6688c18cbda"
+      },
+      "actions": "drag(640,370,20,0);go('wt',3950);p.wait_for_timeout(220);pos();tap('f');shot('15',200)",
+      "frames": [
+        "15"
+      ],
+      "samples": [
+        {
+          "x": -17.498845165129687,
+          "z": -11.288382835326656,
+          "cameraYaw": 0.10799999999999871,
+          "mode": "ground",
+          "near": "chest0",
+          "quest": "chest0"
+        }
+      ]
+    },
+    {
+      "slot": "review-ac1537753d07",
+      "build": {
+        "valley.css": "64badd95c70d8b4b39f11f1453d97a8d82723d3bf2cc53924a79ea359a36d925",
+        "valley.js": "93eece85e1d8350a1c30f19e94c22c899ec80c0c41690af0a90ae3bbb90a779d",
+        "valley.json": "d3755af2dde2f739c1856628c45cb10d244b68cc4de00e4acd92c6688c18cbda"
+      },
+      "actions": "go('wa',970);tap('f');p.wait_for_timeout(300);pos();shot('16',200)",
+      "frames": [
+        "16"
+      ],
+      "samples": [
+        {
+          "x": -19.44025836621163,
+          "z": -8.87479193530555,
+          "cameraYaw": 0.10799999999999871,
+          "mode": "ground",
+          "near": null,
+          "quest": "spout0"
+        }
+      ]
+    },
+    {
+      "slot": "review-ac1537753d07",
+      "build": {
+        "valley.css": "64badd95c70d8b4b39f11f1453d97a8d82723d3bf2cc53924a79ea359a36d925",
+        "valley.js": "93eece85e1d8350a1c30f19e94c22c899ec80c0c41690af0a90ae3bbb90a779d",
+        "valley.json": "d3755af2dde2f739c1856628c45cb10d244b68cc4de00e4acd92c6688c18cbda"
+      },
+      "actions": "tap('2');drag(650,420,-199,-24);tap('g');p.wait_for_timeout(450);pos();shot('17',200)",
+      "frames": [
+        "17"
+      ],
+      "samples": [
+        {
+          "x": -19.44025836621163,
+          "z": -8.87479193530555,
+          "cameraYaw": -1.0860000000000014,
+          "mode": "ground",
+          "near": null,
+          "quest": "spout0"
+        }
+      ]
+    },
+    {
+      "slot": "review-ac1537753d07",
+      "build": {
+        "valley.css": "64badd95c70d8b4b39f11f1453d97a8d82723d3bf2cc53924a79ea359a36d925",
+        "valley.js": "93eece85e1d8350a1c30f19e94c22c899ec80c0c41690af0a90ae3bbb90a779d",
+        "valley.json": "d3755af2dde2f739c1856628c45cb10d244b68cc4de00e4acd92c6688c18cbda"
+      },
+      "actions": "go('wt',8400);pos();shot('18',200)",
+      "frames": [
+        "18"
+      ],
+      "samples": [
+        {
+          "x": -58.53237720697647,
+          "z": 11.500584499673439,
+          "cameraYaw": -1.0860000000000014,
+          "mode": "ground",
+          "near": null,
+          "quest": "spout0"
+        }
+      ]
+    },
+    {
+      "slot": "review-ac1537753d07",
+      "build": {
+        "valley.css": "64badd95c70d8b4b39f11f1453d97a8d82723d3bf2cc53924a79ea359a36d925",
+        "valley.js": "93eece85e1d8350a1c30f19e94c22c899ec80c0c41690af0a90ae3bbb90a779d",
+        "valley.json": "d3755af2dde2f739c1856628c45cb10d244b68cc4de00e4acd92c6688c18cbda"
+      },
+      "actions": "tap('g');drag(580,340,3,-30);k.down('w');k.down('t');shot('19',6100);p.wait_for_timeout(6400);k.up('w');k.up('t');pos();shot('20',200)",
+      "frames": [
+        "19",
+        "20"
+      ],
+      "samples": [
+        {
+          "x": -116.34221238014906,
+          "z": 43.29246368683495,
+          "cameraYaw": -1.0680000000000007,
+          "mode": "ground",
+          "near": null,
+          "quest": "spout0"
+        }
+      ]
+    },
+    {
+      "slot": "review-ac1537753d07",
+      "build": {
+        "valley.css": "64badd95c70d8b4b39f11f1453d97a8d82723d3bf2cc53924a79ea359a36d925",
+        "valley.js": "93eece85e1d8350a1c30f19e94c22c899ec80c0c41690af0a90ae3bbb90a779d",
+        "valley.json": "d3755af2dde2f739c1856628c45cb10d244b68cc4de00e4acd92c6688c18cbda"
+      },
+      "actions": "drag(650,370,20,16);go('wt',10500);pos();shot('21',200)",
+      "frames": [
+        "21"
+      ],
+      "samples": [
+        {
+          "x": -161.5001475827365,
+          "z": 74.90775291907791,
+          "cameraYaw": -0.9600000000000006,
+          "mode": "ground",
+          "near": null,
+          "quest": "spout0"
+        }
+      ]
+    },
+    {
+      "slot": "review-ac1537753d07",
+      "build": {
+        "valley.css": "64badd95c70d8b4b39f11f1453d97a8d82723d3bf2cc53924a79ea359a36d925",
+        "valley.js": "93eece85e1d8350a1c30f19e94c22c899ec80c0c41690af0a90ae3bbb90a779d",
+        "valley.json": "d3755af2dde2f739c1856628c45cb10d244b68cc4de00e4acd92c6688c18cbda"
+      },
+      "actions": "drag(635,360,-57,60);go('wt',4850);p.wait_for_timeout(160);pos();shot('22',200)",
+      "frames": [
+        "22"
+      ],
+      "samples": [
+        {
+          "x": -186.13267916337279,
+          "z": 81.69309653080116,
+          "cameraYaw": -1.3020000000000005,
+          "mode": "ground",
+          "near": "spout0",
+          "quest": "spout0"
+        }
+      ]
+    },
+    {
+      "slot": "review-ac1537753d07",
+      "build": {
+        "valley.css": "64badd95c70d8b4b39f11f1453d97a8d82723d3bf2cc53924a79ea359a36d925",
+        "valley.js": "93eece85e1d8350a1c30f19e94c22c899ec80c0c41690af0a90ae3bbb90a779d",
+        "valley.json": "d3755af2dde2f739c1856628c45cb10d244b68cc4de00e4acd92c6688c18cbda"
+      },
+      "actions": "tap('f');drag(565,370,469,70);p.wait_for_timeout(360);pos();shot('23',200)",
+      "frames": [
+        "23"
+      ],
+      "samples": [
+        {
+          "x": -186.13267916337279,
+          "z": 81.69309653080116,
+          "cameraYaw": 1.5119999999999991,
+          "mode": "ground",
+          "near": "spout0",
+          "quest": "spout1"
+        }
+      ]
+    },
+    {
+      "slot": "review-ac1537753d07",
+      "build": {
+        "valley.css": "64badd95c70d8b4b39f11f1453d97a8d82723d3bf2cc53924a79ea359a36d925",
+        "valley.js": "93eece85e1d8350a1c30f19e94c22c899ec80c0c41690af0a90ae3bbb90a779d",
+        "valley.json": "d3755af2dde2f739c1856628c45cb10d244b68cc4de00e4acd92c6688c18cbda"
+      },
+      "actions": "go('wt',1080);tap('f');p.wait_for_timeout(260);pos();shot('24',200)",
+      "frames": [
+        "24"
+      ],
+      "samples": [
+        {
+          "x": -180.36765839874718,
+          "z": 82.03244971470708,
+          "cameraYaw": 1.5119999999999991,
+          "mode": "ground",
+          "near": "spout1",
+          "quest": "spout2"
+        }
+      ]
+    },
+    {
+      "slot": "review-ac1537753d07",
+      "build": {
+        "valley.css": "64badd95c70d8b4b39f11f1453d97a8d82723d3bf2cc53924a79ea359a36d925",
+        "valley.js": "93eece85e1d8350a1c30f19e94c22c899ec80c0c41690af0a90ae3bbb90a779d",
+        "valley.json": "d3755af2dde2f739c1856628c45cb10d244b68cc4de00e4acd92c6688c18cbda"
+      },
+      "actions": "drag(680,380,-224,-35);go('wt',1240);tap('f');p.wait_for_timeout(150);pos();shot('25',200)",
+      "frames": [
+        "25"
+      ],
+      "samples": [
+        {
+          "x": -179.25570629623692,
+          "z": 88.58882543012488,
+          "cameraYaw": 0.16799999999999915,
+          "mode": "ground",
+          "near": "spout2",
+          "quest": "spout2"
+        }
+      ]
+    },
+    {
+      "slot": "review-ac1537753d07",
+      "build": {
+        "valley.css": "64badd95c70d8b4b39f11f1453d97a8d82723d3bf2cc53924a79ea359a36d925",
+        "valley.js": "93eece85e1d8350a1c30f19e94c22c899ec80c0c41690af0a90ae3bbb90a779d",
+        "valley.json": "d3755af2dde2f739c1856628c45cb10d244b68cc4de00e4acd92c6688c18cbda"
+      },
+      "actions": "tap('f');p.wait_for_timeout(200);pos();shot('26',200)",
+      "frames": [
+        "26"
+      ],
+      "samples": [
+        {
+          "x": -179.25570629623692,
+          "z": 88.58882543012488,
+          "cameraYaw": 0.16799999999999915,
+          "mode": "ground",
+          "near": "spout2",
+          "quest": "rift"
+        }
+      ]
+    },
+    {
+      "slot": "review-ac1537753d07",
+      "build": {
+        "valley.css": "64badd95c70d8b4b39f11f1453d97a8d82723d3bf2cc53924a79ea359a36d925",
+        "valley.js": "93eece85e1d8350a1c30f19e94c22c899ec80c0c41690af0a90ae3bbb90a779d",
+        "valley.json": "d3755af2dde2f739c1856628c45cb10d244b68cc4de00e4acd92c6688c18cbda"
+      },
+      "actions": "drag(650,370,-59,-55);go('wt',1410);tap('e');p.wait_for_timeout(260);pos();print(state()['battle']);shot('27',200)",
+      "frames": [
+        "27"
+      ],
+      "samples": [
+        {
+          "x": -181.36725294317213,
+          "z": 98.25570507580171,
+          "cameraYaw": -0.1860000000000009,
+          "mode": "ground",
+          "near": null,
+          "quest": "warden"
+        }
+      ]
+    },
+    {
+      "slot": "review-ac1537753d07",
+      "build": {
+        "valley.css": "64badd95c70d8b4b39f11f1453d97a8d82723d3bf2cc53924a79ea359a36d925",
+        "valley.js": "93eece85e1d8350a1c30f19e94c22c899ec80c0c41690af0a90ae3bbb90a779d",
+        "valley.json": "d3755af2dde2f739c1856628c45cb10d244b68cc4de00e4acd92c6688c18cbda"
+      },
+      "actions": "tap('g');tap('1');tap('e');go('j',850);print(state()['hp'],state()['target']);shot('28',200)",
+      "frames": [
+        "28"
+      ],
+      "samples": []
+    },
+    {
+      "slot": "review-ac1537753d07",
+      "build": {
+        "valley.css": "64badd95c70d8b4b39f11f1453d97a8d82723d3bf2cc53924a79ea359a36d925",
+        "valley.js": "93eece85e1d8350a1c30f19e94c22c899ec80c0c41690af0a90ae3bbb90a779d",
+        "valley.json": "d3755af2dde2f739c1856628c45cb10d244b68cc4de00e4acd92c6688c18cbda"
+      },
+      "actions": "drag(620,380,0,150);tap('g');tap('2');p.wait_for_timeout(200);tap('e');[go('j',230) for _ in range(7)];tap('q');print(state()['hp'],state()['quest']);shot('29',200)",
+      "frames": [
+        "29"
+      ],
+      "samples": []
+    },
+    {
+      "slot": "review-ac1537753d07",
+      "build": {
+        "valley.css": "64badd95c70d8b4b39f11f1453d97a8d82723d3bf2cc53924a79ea359a36d925",
+        "valley.js": "93eece85e1d8350a1c30f19e94c22c899ec80c0c41690af0a90ae3bbb90a779d",
+        "valley.json": "d3755af2dde2f739c1856628c45cb10d244b68cc4de00e4acd92c6688c18cbda"
+      },
+      "actions": "tap('f');shot('30',120);tap('g');tap('1');p.wait_for_timeout(220);tap('e');[go('j',235) for _ in range(8)];tap('q');pos();shot('31',200)",
+      "frames": [
+        "30",
+        "31"
+      ],
+      "samples": [
+        {
+          "x": -182.81571229193315,
+          "z": 105.95310864875995,
+          "cameraYaw": -0.1860000000000009,
+          "mode": "ground",
+          "near": "crag",
+          "quest": "warden"
+        }
+      ]
+    },
+    {
+      "slot": "review-ac1537753d07",
+      "build": {
+        "valley.css": "64badd95c70d8b4b39f11f1453d97a8d82723d3bf2cc53924a79ea359a36d925",
+        "valley.js": "93eece85e1d8350a1c30f19e94c22c899ec80c0c41690af0a90ae3bbb90a779d",
+        "valley.json": "d3755af2dde2f739c1856628c45cb10d244b68cc4de00e4acd92c6688c18cbda"
+      },
+      "actions": "tap('v');drag(390,480,460,-84);go('w',240);tap('g');tap('e');[go('j',240) for _ in range(8)];tap('q');pos();shot('32',200)",
+      "frames": [
+        "32"
+      ],
+      "samples": [
+        {
+          "x": -182.22842463779088,
+          "z": 105.10445562764247,
+          "cameraYaw": 2.573999999999999,
+          "mode": "ground",
+          "near": "crag",
+          "quest": "warden"
+        }
+      ]
+    },
+    {
+      "slot": "review-ac1537753d07",
+      "build": {
+        "valley.css": "64badd95c70d8b4b39f11f1453d97a8d82723d3bf2cc53924a79ea359a36d925",
+        "valley.js": "93eece85e1d8350a1c30f19e94c22c899ec80c0c41690af0a90ae3bbb90a779d",
+        "valley.json": "d3755af2dde2f739c1856628c45cb10d244b68cc4de00e4acd92c6688c18cbda"
+      },
+      "actions": "tap('q');p.wait_for_timeout(820);tap('2');p.wait_for_timeout(200);tap('e');[go('j',250) for _ in range(5)];pos();shot('33',200)",
+      "frames": [
+        "33"
+      ],
+      "samples": [
+        {
+          "x": -180.08459520976643,
+          "z": 100.46223922151569,
+          "cameraYaw": 2.573999999999999,
+          "mode": "ground",
+          "near": null,
+          "quest": "crag"
+        }
+      ]
+    },
+    {
+      "slot": "review-ac1537753d07",
+      "build": {
+        "valley.css": "64badd95c70d8b4b39f11f1453d97a8d82723d3bf2cc53924a79ea359a36d925",
+        "valley.js": "93eece85e1d8350a1c30f19e94c22c899ec80c0c41690af0a90ae3bbb90a779d",
+        "valley.json": "d3755af2dde2f739c1856628c45cb10d244b68cc4de00e4acd92c6688c18cbda"
+      },
+      "actions": "drag(810,350,-460,0);go('w',1080);tap('f');p.wait_for_timeout(480);pos();shot('34',200)",
+      "frames": [
+        "34"
+      ],
+      "samples": [
+        {
+          "x": -180.71566671096903,
+          "z": 103.81587978221575,
+          "cameraYaw": -0.18600000000000083,
+          "mode": "ground",
+          "near": null,
+          "quest": "egg"
+        }
+      ]
+    },
+    {
+      "slot": "review-ac1537753d07",
+      "build": {
+        "valley.css": "64badd95c70d8b4b39f11f1453d97a8d82723d3bf2cc53924a79ea359a36d925",
+        "valley.js": "93eece85e1d8350a1c30f19e94c22c899ec80c0c41690af0a90ae3bbb90a779d",
+        "valley.json": "d3755af2dde2f739c1856628c45cb10d244b68cc4de00e4acd92c6688c18cbda"
+      },
+      "actions": "go('wd',830);tap('f');p.wait_for_timeout(340);pos();print(state()['party']);shot('35',200)",
+      "frames": [
+        "35"
+      ],
+      "samples": [
+        {
+          "x": -179.2051667224279,
+          "z": 106.02662536563696,
+          "cameraYaw": -0.18600000000000083,
+          "mode": "ground",
+          "near": null,
+          "quest": "score"
+        }
+      ]
+    },
+    {
+      "slot": "review-ac1537753d07",
+      "build": {
+        "valley.css": "64badd95c70d8b4b39f11f1453d97a8d82723d3bf2cc53924a79ea359a36d925",
+        "valley.js": "93eece85e1d8350a1c30f19e94c22c899ec80c0c41690af0a90ae3bbb90a779d",
+        "valley.json": "d3755af2dde2f739c1856628c45cb10d244b68cc4de00e4acd92c6688c18cbda"
+      },
+      "actions": "tap('3');tap('g');drag(650,390,14,-68);k.down('w');k.down('t');shot('36',6500);p.wait_for_timeout(11500);k.up('w');k.up('t');pos();shot('37',200)",
+      "frames": [
+        "36",
+        "37"
+      ],
+      "samples": [
+        {
+          "x": -187.4911984057102,
+          "z": 194.25035996113374,
+          "cameraYaw": -0.10200000000000083,
+          "mode": "ground",
+          "near": null,
+          "quest": "score"
+        }
+      ]
+    },
+    {
+      "slot": "review-ac1537753d07",
+      "build": {
+        "valley.css": "64badd95c70d8b4b39f11f1453d97a8d82723d3bf2cc53924a79ea359a36d925",
+        "valley.js": "93eece85e1d8350a1c30f19e94c22c899ec80c0c41690af0a90ae3bbb90a779d",
+        "valley.json": "d3755af2dde2f739c1856628c45cb10d244b68cc4de00e4acd92c6688c18cbda"
+      },
+      "actions": "c=p.context.new_cdp_session(p);audio=[];c.on('WebAudio.contextCreated',lambda x:audio.append(x));c.send('WebAudio.enable');tap('g');go('wt',5300);p.wait_for_timeout(160);pos();print(audio);shot('38',200)",
+      "frames": [
+        "38"
+      ],
+      "samples": [
+        {
+          "x": -190.53461766821553,
+          "z": 221.96845821071543,
+          "cameraYaw": -0.10200000000000083,
+          "mode": "ground",
+          "near": "score",
+          "quest": "score"
+        }
+      ]
+    },
+    {
+      "slot": "review-ac1537753d07",
+      "build": {
+        "valley.css": "64badd95c70d8b4b39f11f1453d97a8d82723d3bf2cc53924a79ea359a36d925",
+        "valley.js": "93eece85e1d8350a1c30f19e94c22c899ec80c0c41690af0a90ae3bbb90a779d",
+        "valley.json": "d3755af2dde2f739c1856628c45cb10d244b68cc4de00e4acd92c6688c18cbda"
+      },
+      "actions": "nodes=[];c.on('WebAudio.audioNodeCreated',lambda x:nodes.append(x['node']['nodeType']));tap('f');shot('39',420);p.wait_for_timeout(1900);pos();print(nodes);shot('40',200)",
+      "frames": [
+        "39",
+        "40"
+      ],
+      "samples": [
+        {
+          "x": -190.53461766821553,
+          "z": 221.96845821071543,
+          "cameraYaw": -0.10200000000000083,
+          "mode": "ground",
+          "near": "score",
+          "quest": "voice0"
+        }
+      ]
+    },
+    {
+      "slot": "review-ac1537753d07",
+      "build": {
+        "valley.css": "64badd95c70d8b4b39f11f1453d97a8d82723d3bf2cc53924a79ea359a36d925",
+        "valley.js": "93eece85e1d8350a1c30f19e94c22c899ec80c0c41690af0a90ae3bbb90a779d",
+        "valley.json": "d3755af2dde2f739c1856628c45cb10d244b68cc4de00e4acd92c6688c18cbda"
+      },
+      "actions": "drag(620,335,-132,90);go('wt',1610);tap('f');p.wait_for_timeout(180);pos();shot('41',200)",
+      "frames": [
+        "41"
+      ],
+      "samples": [
+        {
+          "x": -197.15132984356782,
+          "z": 227.28416853376305,
+          "cameraYaw": -0.8940000000000007,
+          "mode": "ground",
+          "near": "voice0",
+          "quest": "voice2"
+        }
+      ]
+    },
+    {
+      "slot": "review-ac1537753d07",
+      "build": {
+        "valley.css": "64badd95c70d8b4b39f11f1453d97a8d82723d3bf2cc53924a79ea359a36d925",
+        "valley.js": "93eece85e1d8350a1c30f19e94c22c899ec80c0c41690af0a90ae3bbb90a779d",
+        "valley.json": "d3755af2dde2f739c1856628c45cb10d244b68cc4de00e4acd92c6688c18cbda"
+      },
+      "actions": "drag(461,420,403,-40);go('wt',2210);shot('42');tap('f');p.wait_for_timeout(150);pos();shot('43',200)",
+      "frames": [
+        "42",
+        "43"
+      ],
+      "samples": [
+        {
+          "x": -185.43916576734668,
+          "z": 227.83265522612268,
+          "cameraYaw": 1.5239999999999994,
+          "mode": "ground",
+          "near": "voice2",
+          "quest": "voice1"
+        }
+      ]
+    },
+    {
+      "slot": "review-ac1537753d07",
+      "build": {
+        "valley.css": "64badd95c70d8b4b39f11f1453d97a8d82723d3bf2cc53924a79ea359a36d925",
+        "valley.js": "93eece85e1d8350a1c30f19e94c22c899ec80c0c41690af0a90ae3bbb90a779d",
+        "valley.json": "d3755af2dde2f739c1856628c45cb10d244b68cc4de00e4acd92c6688c18cbda"
+      },
+      "actions": "drag(800,420,-392,14);go('wt',1180);tap('f');p.wait_for_timeout(190);pos();shot('44',200)",
+      "frames": [
+        "44"
+      ],
+      "samples": [
+        {
+          "x": -190.07962067849948,
+          "z": 232.0936619402165,
+          "cameraYaw": -0.8280000000000006,
+          "mode": "ground",
+          "near": "voice1",
+          "quest": "voice0"
+        }
+      ]
+    },
+    {
+      "slot": "review-ac1537753d07",
+      "build": {
+        "valley.css": "64badd95c70d8b4b39f11f1453d97a8d82723d3bf2cc53924a79ea359a36d925",
+        "valley.js": "93eece85e1d8350a1c30f19e94c22c899ec80c0c41690af0a90ae3bbb90a779d",
+        "valley.json": "d3755af2dde2f739c1856628c45cb10d244b68cc4de00e4acd92c6688c18cbda"
+      },
+      "actions": "tap('g');drag(630,370,-203,0);go('wt',1370);tap('f');p.wait_for_timeout(160);pos();shot('45',200)",
+      "frames": [
+        "45"
+      ],
+      "samples": [
+        {
+          "x": -196.53743245098016,
+          "z": 228.77092611544768,
+          "cameraYaw": -2.0460000000000007,
+          "mode": "ground",
+          "near": "voice0",
+          "quest": "voice2"
+        }
+      ]
+    },
+    {
+      "slot": "review-ac1537753d07",
+      "build": {
+        "valley.css": "64badd95c70d8b4b39f11f1453d97a8d82723d3bf2cc53924a79ea359a36d925",
+        "valley.js": "93eece85e1d8350a1c30f19e94c22c899ec80c0c41690af0a90ae3bbb90a779d",
+        "valley.json": "d3755af2dde2f739c1856628c45cb10d244b68cc4de00e4acd92c6688c18cbda"
+      },
+      "actions": "print(state()['chimes']);print(state()['supper']);tap('f');p.wait_for_timeout(150);print(state()['chimes']);shot('46',200)",
+      "frames": [
+        "46"
+      ],
+      "samples": []
+    },
+    {
+      "slot": "review-ac1537753d07",
+      "build": {
+        "valley.css": "64badd95c70d8b4b39f11f1453d97a8d82723d3bf2cc53924a79ea359a36d925",
+        "valley.js": "93eece85e1d8350a1c30f19e94c22c899ec80c0c41690af0a90ae3bbb90a779d",
+        "valley.json": "d3755af2dde2f739c1856628c45cb10d244b68cc4de00e4acd92c6688c18cbda"
+      },
+      "actions": "ss=lambda:print([round(state()[a],2) for a in ['x','z','cameraYaw','hp']], state()['supper']['song'],state()['supper']['mistakes'],state().get('near'));ss();tap('g');p.wait_for_timeout(240);ss();shot('47',200)",
+      "frames": [
+        "47"
+      ],
+      "samples": [
+        {
+          "x": -196.54,
+          "z": 228.77,
+          "cameraYaw": -2.05,
+          "hp": 105,
+          "song": 1,
+          "mistakes": 2,
+          "near": "voice0"
+        },
+        {
+          "x": -196.54,
+          "z": 228.77,
+          "cameraYaw": -2.05,
+          "hp": 105,
+          "song": 1,
+          "mistakes": 3,
+          "near": "voice0"
+        }
+      ]
+    },
+    {
+      "slot": "review-ac1537753d07",
+      "build": {
+        "valley.css": "64badd95c70d8b4b39f11f1453d97a8d82723d3bf2cc53924a79ea359a36d925",
+        "valley.js": "93eece85e1d8350a1c30f19e94c22c899ec80c0c41690af0a90ae3bbb90a779d",
+        "valley.json": "d3755af2dde2f739c1856628c45cb10d244b68cc4de00e4acd92c6688c18cbda"
+      },
+      "actions": "drag(905,410,-434,0);go('wt',2150);tap('f');p.wait_for_timeout(300);ss();shot('48');tap('g');p.wait_for_timeout(250);ss();shot('49',200)",
+      "frames": [
+        "48",
+        "49"
+      ],
+      "samples": [
+        {
+          "x": -185.18,
+          "z": 228.06,
+          "cameraYaw": -4.65,
+          "hp": 91,
+          "song": 2,
+          "mistakes": 3,
+          "near": "voice2"
+        },
+        {
+          "x": -185.18,
+          "z": 228.06,
+          "cameraYaw": -4.65,
+          "hp": 91,
+          "song": 0,
+          "mistakes": 4,
+          "near": "voice2"
+        }
+      ]
+    },
+    {
+      "slot": "review-ac1537753d07",
+      "build": {
+        "valley.css": "64badd95c70d8b4b39f11f1453d97a8d82723d3bf2cc53924a79ea359a36d925",
+        "valley.js": "93eece85e1d8350a1c30f19e94c22c899ec80c0c41690af0a90ae3bbb90a779d",
+        "valley.json": "d3755af2dde2f739c1856628c45cb10d244b68cc4de00e4acd92c6688c18cbda"
+      },
+      "actions": "tap('v');drag(640,370,-10,0);go('st',2140);tap('f');p.wait_for_timeout(170);ss();go('wt',2150);tap('f');p.wait_for_timeout(190);ss();go('atw',100);ss();shot('50',200)",
+      "frames": [
+        "50"
+      ],
+      "samples": [
+        {
+          "x": -196.56,
+          "z": 228.29,
+          "cameraYaw": -4.69,
+          "hp": 88,
+          "song": 1,
+          "mistakes": 4,
+          "near": "voice0"
+        },
+        {
+          "x": -185.18,
+          "z": 228.06,
+          "cameraYaw": -4.69,
+          "hp": 88,
+          "song": 2,
+          "mistakes": 4,
+          "near": "voice2"
+        },
+        {
+          "x": -184.8,
+          "z": 228.51,
+          "cameraYaw": -4.69,
+          "hp": 88,
+          "song": 2,
+          "mistakes": 4,
+          "near": "voice2"
+        }
+      ]
+    },
+    {
+      "slot": "review-ac1537753d07",
+      "build": {
+        "valley.css": "64badd95c70d8b4b39f11f1453d97a8d82723d3bf2cc53924a79ea359a36d925",
+        "valley.js": "93eece85e1d8350a1c30f19e94c22c899ec80c0c41690af0a90ae3bbb90a779d",
+        "valley.json": "d3755af2dde2f739c1856628c45cb10d244b68cc4de00e4acd92c6688c18cbda"
+      },
+      "actions": "go('ast',1260);tap('f');p.wait_for_timeout(200);ss();go('sdt',1300);tap('f');p.wait_for_timeout(190);ss();pos();shot('51',200)",
+      "frames": [
+        "51"
+      ],
+      "samples": [
+        {
+          "x": -189.42,
+          "z": 233.37,
+          "cameraYaw": -4.69,
+          "hp": 81,
+          "song": 3,
+          "mistakes": 4,
+          "near": "voice1"
+        },
+        {
+          "x": -194.44,
+          "z": 228.55,
+          "cameraYaw": -4.69,
+          "hp": 81,
+          "song": 3,
+          "mistakes": 4,
+          "near": null
+        },
+        {
+          "x": -194.44196429591324,
+          "z": 228.54841308105725,
+          "cameraYaw": -4.692000000000002,
+          "mode": "ground",
+          "near": null,
+          "quest": "voice0"
+        }
+      ]
+    },
+    {
+      "slot": "review-ac1537753d07",
+      "build": {
+        "valley.css": "64badd95c70d8b4b39f11f1453d97a8d82723d3bf2cc53924a79ea359a36d925",
+        "valley.js": "93eece85e1d8350a1c30f19e94c22c899ec80c0c41690af0a90ae3bbb90a779d",
+        "valley.json": "d3755af2dde2f739c1856628c45cb10d244b68cc4de00e4acd92c6688c18cbda"
+      },
+      "actions": "go('s',610);tap('f');p.wait_for_timeout(350);ss();pos();shot('52',200)",
+      "frames": [
+        "52"
+      ],
+      "samples": [
+        {
+          "x": -196.38,
+          "z": 228.59,
+          "cameraYaw": -4.69,
+          "hp": 67,
+          "song": 4,
+          "mistakes": 4,
+          "near": "voice0"
+        },
+        {
+          "x": -196.38406055105676,
+          "z": 228.58801593143437,
+          "cameraYaw": -4.692000000000002,
+          "mode": "ground",
+          "near": "voice0",
+          "quest": "chime-west"
+        }
+      ]
+    },
+    {
+      "slot": "review-b7b48aee8f6d",
+      "build": {
+        "valley.css": "64badd95c70d8b4b39f11f1453d97a8d82723d3bf2cc53924a79ea359a36d925",
+        "valley.js": "93eece85e1d8350a1c30f19e94c22c899ec80c0c41690af0a90ae3bbb90a779d",
+        "valley.json": "59469441bbd43a16d754c2169fc0170adcf87c64d2b1d69b56b214c2b2a0a08f"
+      },
+      "actions": "tap('m');desktop=p;start(True,844,390);shot('m01',2600)",
+      "frames": [
+        "m01"
+      ],
+      "samples": []
+    },
+    {
+      "slot": "review-ac1537753d07",
+      "build": {
+        "valley.js": "13a3cda0be81c252ca2ec0e9a9659c50e9efb3928963e6ea3373e884b9bd2c91",
+        "valley.json": "59469441bbd43a16d754c2169fc0170adcf87c64d2b1d69b56b214c2b2a0a08f"
+      },
+      "actions": "p.close();p=desktop;m=p.mouse;k=p.keyboard;p.bring_to_front();p.reload();p.wait_for_timeout(2400);ss();pos();shot('r01',200)",
+      "frames": [
+        "r01"
+      ],
+      "samples": [
+        {
+          "x": -185.44,
+          "z": 227.83,
+          "cameraYaw": 0,
+          "hp": 53,
+          "song": 4,
+          "mistakes": 4,
+          "near": "voice2"
+        },
+        {
+          "x": -185.43916576734668,
+          "z": 227.83265522612268,
+          "cameraYaw": 0,
+          "mode": "ground",
+          "near": "voice2",
+          "quest": "chime-west"
+        }
+      ]
+    },
+    {
+      "slot": "review-ec3ab0c6bde0",
+      "build": {
+        "valley.css": "64badd95c70d8b4b39f11f1453d97a8d82723d3bf2cc53924a79ea359a36d925",
+        "valley.js": "13a3cda0be81c252ca2ec0e9a9659c50e9efb3928963e6ea3373e884b9bd2c91",
+        "valley.json": "59469441bbd43a16d754c2169fc0170adcf87c64d2b1d69b56b214c2b2a0a08f"
+      },
+      "actions": "load and wait 2300ms",
+      "frames": [
+        "m02"
+      ],
+      "samples": []
+    },
+    {
+      "slot": "review-ec3ab0c6bde0",
+      "build": {
+        "valley.css": "64badd95c70d8b4b39f11f1453d97a8d82723d3bf2cc53924a79ea359a36d925",
+        "valley.js": "13a3cda0be81c252ca2ec0e9a9659c50e9efb3928963e6ea3373e884b9bd2c91",
+        "valley.json": "59469441bbd43a16d754c2169fc0170adcf87c64d2b1d69b56b214c2b2a0a08f"
+      },
+      "actions": "touch=p.context.new_cdp_session(p);point=lambda event,x=0,y=0:touch.send('Input.dispatchTouchEvent',{'type':'touch'+event,'touchPoints':[] if event=='End' else [{'x':x,'y':y}]});swipe=lambda x,y,dx,dy,t:(point('Start',x,y),point('Move',x+dx,y+dy),p.wait_for_timeout(t),point('End'));joystick=lambda dx,dy,t:swipe(120,287,dx,dy,t);joystick(34,-44,1120);ss();shot('m03',200)",
+      "frames": [
+        "m03"
+      ],
+      "samples": [
+        {
+          "x": 5.11,
+          "z": -41.18,
+          "cameraYaw": 0,
+          "hp": 110,
+          "song": 0,
+          "mistakes": 0,
+          "near": "table",
+          "quest": "table",
+          "battle": false
+        }
+      ]
+    },
+    {
+      "slot": "review-ec3ab0c6bde0",
+      "build": {
+        "valley.css": "64badd95c70d8b4b39f11f1453d97a8d82723d3bf2cc53924a79ea359a36d925",
+        "valley.js": "13a3cda0be81c252ca2ec0e9a9659c50e9efb3928963e6ea3373e884b9bd2c91",
+        "valley.json": "59469441bbd43a16d754c2169fc0170adcf87c64d2b1d69b56b214c2b2a0a08f"
+      },
+      "actions": "finger=p.touchscreen.tap;finger(349,327);p.wait_for_timeout(200);ss();shot('m04');finger(741,43);shot('m05',200)",
+      "frames": [
+        "m04",
+        "m05"
+      ],
+      "samples": [
+        {
+          "x": 5.17,
+          "z": -41.1,
+          "cameraYaw": 0,
+          "hp": 110,
+          "song": 0,
+          "mistakes": 0,
+          "near": "table",
+          "quest": "ford",
+          "battle": false
+        }
+      ]
+    },
+    {
+      "slot": "review-ec3ab0c6bde0",
+      "build": {
+        "valley.css": "64badd95c70d8b4b39f11f1453d97a8d82723d3bf2cc53924a79ea359a36d925",
+        "valley.js": "13a3cda0be81c252ca2ec0e9a9659c50e9efb3928963e6ea3373e884b9bd2c91",
+        "valley.json": "59469441bbd43a16d754c2169fc0170adcf87c64d2b1d69b56b214c2b2a0a08f"
+      },
+      "actions": "swipe(564,334,0,-146,240);shot('m06');finger(765,40);finger(235,313);joystick(-45,-34,2100);p.wait_for_timeout(260);ss();shot('m07',200)",
+      "frames": [
+        "m06",
+        "m07"
+      ],
+      "samples": [
+        {
+          "x": -3.78,
+          "z": -34.51,
+          "cameraYaw": 0,
+          "hp": 110,
+          "song": 0,
+          "mistakes": 0,
+          "near": null,
+          "quest": "ford",
+          "battle": false
+        }
+      ]
+    },
+    {
+      "slot": "review-ec3ab0c6bde0",
+      "build": {
+        "valley.css": "64badd95c70d8b4b39f11f1453d97a8d82723d3bf2cc53924a79ea359a36d925",
+        "valley.js": "13a3cda0be81c252ca2ec0e9a9659c50e9efb3928963e6ea3373e884b9bd2c91",
+        "valley.json": "59469441bbd43a16d754c2169fc0170adcf87c64d2b1d69b56b214c2b2a0a08f"
+      },
+      "actions": "joystick(-31,-43,414);swipe(550,174,-262,74,75);p.wait_for_timeout(400);ss();shot('m08',200)",
+      "frames": [
+        "m08"
+      ],
+      "samples": [
+        {
+          "x": -5.15,
+          "z": -32.69,
+          "cameraYaw": -1.57,
+          "hp": 110,
+          "song": 0,
+          "mistakes": 0,
+          "near": null,
+          "quest": "crossing",
+          "battle": false
+        }
+      ]
+    },
+    {
+      "slot": "review-ec3ab0c6bde0",
+      "build": {
+        "valley.css": "64badd95c70d8b4b39f11f1453d97a8d82723d3bf2cc53924a79ea359a36d925",
+        "valley.js": "13a3cda0be81c252ca2ec0e9a9659c50e9efb3928963e6ea3373e884b9bd2c91",
+        "valley.json": "59469441bbd43a16d754c2169fc0170adcf87c64d2b1d69b56b214c2b2a0a08f"
+      },
+      "actions": "joystick(3,-51,1180);p.wait_for_timeout(200);ss();shot('m09');joystick(3,-51,1190);p.wait_for_timeout(240);ss();shot('m10',200)",
+      "frames": [
+        "m09",
+        "m10"
+      ],
+      "samples": [
+        {
+          "x": -11.44,
+          "z": -32.47,
+          "cameraYaw": -1.57,
+          "hp": 110,
+          "song": 0,
+          "mistakes": 0,
+          "near": null,
+          "quest": "crossing",
+          "battle": false
+        },
+        {
+          "x": -17.83,
+          "z": -32.25,
+          "cameraYaw": -1.57,
+          "hp": 110,
+          "song": 0,
+          "mistakes": 0,
+          "near": null,
+          "quest": "chest0",
+          "battle": false
+        }
+      ]
+    },
+    {
+      "slot": "review-ec3ab0c6bde0",
+      "build": {
+        "valley.css": "64badd95c70d8b4b39f11f1453d97a8d82723d3bf2cc53924a79ea359a36d925",
+        "valley.js": "13a3cda0be81c252ca2ec0e9a9659c50e9efb3928963e6ea3373e884b9bd2c91",
+        "valley.json": "59469441bbd43a16d754c2169fc0170adcf87c64d2b1d69b56b214c2b2a0a08f"
+      },
+      "actions": "swipe(312,174,263,-43,120);joystick(0,-54,4010);p.wait_for_timeout(160);ss();shot('m11',200)",
+      "frames": [
+        "m11"
+      ],
+      "samples": [
+        {
+          "x": -18.15,
+          "z": -11.08,
+          "cameraYaw": 0.01,
+          "hp": 110,
+          "song": 0,
+          "mistakes": 0,
+          "near": "chest0",
+          "quest": "chest0",
+          "battle": false
+        }
+      ]
+    },
+    {
+      "slot": "review-ec3ab0c6bde0",
+      "build": {
+        "valley.css": "64badd95c70d8b4b39f11f1453d97a8d82723d3bf2cc53924a79ea359a36d925",
+        "valley.js": "13a3cda0be81c252ca2ec0e9a9659c50e9efb3928963e6ea3373e884b9bd2c91",
+        "valley.json": "59469441bbd43a16d754c2169fc0170adcf87c64d2b1d69b56b214c2b2a0a08f"
+      },
+      "actions": "finger(360,362);p.wait_for_timeout(140);joystick(-38,-42,480);p.wait_for_timeout(150);ss();finger(355,364);p.wait_for_timeout(260);ss();shot('m12',200)",
+      "frames": [
+        "m12"
+      ],
+      "samples": [
+        {
+          "x": -19.99,
+          "z": -9.08,
+          "cameraYaw": 0.01,
+          "hp": 110,
+          "song": 0,
+          "mistakes": 0,
+          "near": "mouse",
+          "quest": "chest0",
+          "battle": false
+        },
+        {
+          "x": -19.99,
+          "z": -9.08,
+          "cameraYaw": 0.01,
+          "hp": 110,
+          "song": 0,
+          "mistakes": 0,
+          "near": "mouse",
+          "quest": "chest0",
+          "battle": false
+        }
+      ]
+    },
+    {
+      "slot": "review-ec3ab0c6bde0",
+      "build": {
+        "valley.css": "64badd95c70d8b4b39f11f1453d97a8d82723d3bf2cc53924a79ea359a36d925",
+        "valley.js": "13a3cda0be81c252ca2ec0e9a9659c50e9efb3928963e6ea3373e884b9bd2c91",
+        "valley.json": "59469441bbd43a16d754c2169fc0170adcf87c64d2b1d69b56b214c2b2a0a08f"
+      },
+      "actions": "joystick(51,0,280);p.wait_for_timeout(240);ss();shot('m13',200)",
+      "frames": [
+        "m13"
+      ],
+      "samples": [
+        {
+          "x": -18.41,
+          "z": -9.09,
+          "cameraYaw": 0.01,
+          "hp": 110,
+          "song": 0,
+          "mistakes": 0,
+          "near": "chest0",
+          "quest": "chest0",
+          "battle": false
+        }
+      ]
+    },
+    {
+      "slot": "review-ec3ab0c6bde0",
+      "build": {
+        "valley.css": "64badd95c70d8b4b39f11f1453d97a8d82723d3bf2cc53924a79ea359a36d925",
+        "valley.js": "13a3cda0be81c252ca2ec0e9a9659c50e9efb3928963e6ea3373e884b9bd2c91",
+        "valley.json": "59469441bbd43a16d754c2169fc0170adcf87c64d2b1d69b56b214c2b2a0a08f"
+      },
+      "actions": "finger(353,326);p.wait_for_timeout(200);ss();joystick(-39,-36,490);p.wait_for_timeout(170);ss();shot('m14',200)",
+      "frames": [
+        "m14"
+      ],
+      "samples": [
+        {
+          "x": -18.41,
+          "z": -9.09,
+          "cameraYaw": 0.01,
+          "hp": 110,
+          "song": 0,
+          "mistakes": 0,
+          "near": "mouse",
+          "quest": "mouse",
+          "battle": false
+        },
+        {
+          "x": -19.35,
+          "z": -7.42,
+          "cameraYaw": 0.01,
+          "hp": 110,
+          "song": 0,
+          "mistakes": 0,
+          "near": "mouse",
+          "quest": "mouse",
+          "battle": false
+        }
+      ]
+    },
+    {
+      "slot": "review-ec3ab0c6bde0",
+      "build": {
+        "valley.css": "64badd95c70d8b4b39f11f1453d97a8d82723d3bf2cc53924a79ea359a36d925",
+        "valley.js": "13a3cda0be81c252ca2ec0e9a9659c50e9efb3928963e6ea3373e884b9bd2c91",
+        "valley.json": "59469441bbd43a16d754c2169fc0170adcf87c64d2b1d69b56b214c2b2a0a08f"
+      },
+      "actions": "finger(356,328);p.wait_for_timeout(400);ss();finger(809,262);swipe(474,160,-180,-20,80);finger(517,239);shot('m15',500);joystick(0,-55,18300);ss();shot('m16',200)",
+      "frames": [
+        "m15",
+        "m16"
+      ],
+      "samples": [
+        {
+          "x": -19.35,
+          "z": -7.42,
+          "cameraYaw": 0.01,
+          "hp": 110,
+          "song": 0,
+          "mistakes": 0,
+          "near": null,
+          "quest": "spout0",
+          "battle": false
+        },
+        {
+          "x": -95.7,
+          "z": 32.59,
+          "cameraYaw": -1.07,
+          "hp": 90,
+          "song": 0,
+          "mistakes": 0,
+          "near": null,
+          "quest": "spout0",
+          "battle": false
+        }
+      ]
+    },
+    {
+      "slot": "review-ec3ab0c6bde0",
+      "build": {
+        "valley.css": "64badd95c70d8b4b39f11f1453d97a8d82723d3bf2cc53924a79ea359a36d925",
+        "valley.js": "13a3cda0be81c252ca2ec0e9a9659c50e9efb3928963e6ea3373e884b9bd2c91",
+        "valley.json": "59469441bbd43a16d754c2169fc0170adcf87c64d2b1d69b56b214c2b2a0a08f"
+      },
+      "actions": "swipe(315,150,65,0,100);joystick(0,-54,18100);p.wait_for_timeout(160);ss();shot('m17',200)",
+      "frames": [
+        "m17"
+      ],
+      "samples": [
+        {
+          "x": -147.05,
+          "z": 93.47,
+          "cameraYaw": -0.68,
+          "hp": 90,
+          "song": 0,
+          "mistakes": 0,
+          "near": null,
+          "quest": "spout0",
+          "battle": true
+        }
+      ]
+    },
+    {
+      "slot": "review-ec3ab0c6bde0",
+      "build": {
+        "valley.css": "64badd95c70d8b4b39f11f1453d97a8d82723d3bf2cc53924a79ea359a36d925",
+        "valley.js": "13a3cda0be81c252ca2ec0e9a9659c50e9efb3928963e6ea3373e884b9bd2c91",
+        "valley.json": "59469441bbd43a16d754c2169fc0170adcf87c64d2b1d69b56b214c2b2a0a08f"
+      },
+      "actions": "finger(515,240);finger(616,331);swipe(395,154,60,25,80);joystick(0,-52,17300);ss();shot('m18',200)",
+      "frames": [
+        "m18"
+      ],
+      "samples": [
+        {
+          "x": -176.92,
+          "z": 171.13,
+          "cameraYaw": -0.32,
+          "hp": 72,
+          "song": 0,
+          "mistakes": 0,
+          "near": null,
+          "quest": "spout0",
+          "battle": false
+        }
+      ]
+    },
+    {
+      "slot": "review-ec3ab0c6bde0",
+      "build": {
+        "valley.css": "64badd95c70d8b4b39f11f1453d97a8d82723d3bf2cc53924a79ea359a36d925",
+        "valley.js": "13a3cda0be81c252ca2ec0e9a9659c50e9efb3928963e6ea3373e884b9bd2c91",
+        "valley.json": "59469441bbd43a16d754c2169fc0170adcf87c64d2b1d69b56b214c2b2a0a08f"
+      },
+      "actions": "finger(166,142);swipe(350,163,10,0,100);joystick(0,-56,10100);p.wait_for_timeout(120);ss();shot('m19',200)",
+      "frames": [
+        "m19"
+      ],
+      "samples": [
+        {
+          "x": -191.87,
+          "z": 222.21,
+          "cameraYaw": -0.26,
+          "hp": 90,
+          "song": 0,
+          "mistakes": 0,
+          "near": "score",
+          "quest": "score",
+          "battle": false
+        }
+      ]
+    },
+    {
+      "slot": "review-ec3ab0c6bde0",
+      "build": {
+        "valley.css": "64badd95c70d8b4b39f11f1453d97a8d82723d3bf2cc53924a79ea359a36d925",
+        "valley.js": "13a3cda0be81c252ca2ec0e9a9659c50e9efb3928963e6ea3373e884b9bd2c91",
+        "valley.json": "59469441bbd43a16d754c2169fc0170adcf87c64d2b1d69b56b214c2b2a0a08f"
+      },
+      "actions": "ss();print(p.get_by_text('...',exact=False).last.bounding_box());finger(373,327);p.wait_for_timeout(260);ss();shot('m20',200)",
+      "frames": [
+        "m20"
+      ],
+      "samples": [
+        {
+          "x": -191.87,
+          "z": 222.21,
+          "cameraYaw": -0.26,
+          "hp": 90,
+          "song": 0,
+          "mistakes": 0,
+          "near": "score",
+          "quest": "score",
+          "battle": false
+        },
+        {
+          "x": -191.87,
+          "z": 222.21,
+          "cameraYaw": -0.26,
+          "hp": 90,
+          "song": 0,
+          "mistakes": 0,
+          "near": "score",
+          "quest": "voice0",
+          "battle": false
+        }
+      ]
+    },
+    {
+      "slot": "review-ec3ab0c6bde0",
+      "build": {
+        "valley.css": "64badd95c70d8b4b39f11f1453d97a8d82723d3bf2cc53924a79ea359a36d925",
+        "valley.js": "13a3cda0be81c252ca2ec0e9a9659c50e9efb3928963e6ea3373e884b9bd2c91",
+        "valley.json": "59469441bbd43a16d754c2169fc0170adcf87c64d2b1d69b56b214c2b2a0a08f"
+      },
+      "actions": "swipe(336,162,44,46,50);joystick(-38,-36,1310);p.wait_for_timeout(160);ss();finger(369,326);p.wait_for_timeout(200);ss();shot('m21',200)",
+      "frames": [
+        "m21"
+      ],
+      "samples": [
+        {
+          "x": -196.96,
+          "z": 226.88,
+          "cameraYaw": -0.0,
+          "hp": 90,
+          "song": 0,
+          "mistakes": 0,
+          "near": "voice0",
+          "quest": "voice0",
+          "battle": false
+        },
+        {
+          "x": -196.96,
+          "z": 226.88,
+          "cameraYaw": -0.0,
+          "hp": 90,
+          "song": 1,
+          "mistakes": 0,
+          "near": "voice0",
+          "quest": "voice2",
+          "battle": false
+        }
+      ]
+    },
+    {
+      "slot": "review-ec3ab0c6bde0",
+      "build": {
+        "valley.css": "64badd95c70d8b4b39f11f1453d97a8d82723d3bf2cc53924a79ea359a36d925",
+        "valley.js": "13a3cda0be81c252ca2ec0e9a9659c50e9efb3928963e6ea3373e884b9bd2c91",
+        "valley.json": "59469441bbd43a16d754c2169fc0170adcf87c64d2b1d69b56b214c2b2a0a08f"
+      },
+      "actions": "joystick(55,-5,2190);p.wait_for_timeout(200);finger(367,326);p.wait_for_timeout(260);ss();shot('m22');joystick(-40,-35,1160);p.wait_for_timeout(180);finger(370,326);p.wait_for_timeout(200);ss();shot('m23');finger(519,241);p.wait_for_timeout(210);ss();shot('m24',200)",
+      "frames": [
+        "m22",
+        "m23",
+        "m24"
+      ],
+      "samples": [
+        {
+          "x": -185.37,
+          "z": 227.94,
+          "cameraYaw": -0.0,
+          "hp": 90,
+          "song": 2,
+          "mistakes": 0,
+          "near": "voice2",
+          "quest": "voice1",
+          "battle": false
+        },
+        {
+          "x": -190.1,
+          "z": 231.97,
+          "cameraYaw": -0.0,
+          "hp": 90,
+          "song": 3,
+          "mistakes": 0,
+          "near": "voice1",
+          "quest": "voice0",
+          "battle": true
+        },
+        {
+          "x": -190.1,
+          "z": 231.97,
+          "cameraYaw": -0.0,
+          "hp": 90,
+          "song": 3,
+          "mistakes": 0,
+          "near": "voice1",
+          "quest": "voice0",
+          "battle": true
+        }
+      ]
+    },
+    {
+      "slot": "review-ec3ab0c6bde0",
+      "build": {
+        "valley.css": "64badd95c70d8b4b39f11f1453d97a8d82723d3bf2cc53924a79ea359a36d925",
+        "valley.js": "13a3cda0be81c252ca2ec0e9a9659c50e9efb3928963e6ea3373e884b9bd2c91",
+        "valley.json": "59469441bbd43a16d754c2169fc0170adcf87c64d2b1d69b56b214c2b2a0a08f"
+      },
+      "actions": "ss();tap('g');p.wait_for_timeout(290);ss();shot('m25');joystick(-49,25,1300);p.wait_for_timeout(130);finger(362,325);p.wait_for_timeout(220);ss();shot('m26',200)",
+      "frames": [
+        "m25",
+        "m26"
+      ],
+      "samples": [
+        {
+          "x": -190.1,
+          "z": 231.97,
+          "cameraYaw": -0.0,
+          "hp": 63,
+          "song": 3,
+          "mistakes": 0,
+          "near": "voice1",
+          "quest": "voice0",
+          "battle": true
+        },
+        {
+          "x": -190.1,
+          "z": 231.97,
+          "cameraYaw": -0.0,
+          "hp": 63,
+          "song": 3,
+          "mistakes": 0,
+          "near": "voice1",
+          "quest": "voice0",
+          "battle": true
+        },
+        {
+          "x": -190.1,
+          "z": 231.97,
+          "cameraYaw": -0.29,
+          "hp": 54,
+          "song": 0,
+          "mistakes": 1,
+          "near": "voice1",
+          "quest": "voice0",
+          "battle": true
+        }
+      ]
+    },
+    {
+      "slot": "review-ec3ab0c6bde0",
+      "build": {
+        "valley.css": "64badd95c70d8b4b39f11f1453d97a8d82723d3bf2cc53924a79ea359a36d925",
+        "valley.js": "13a3cda0be81c252ca2ec0e9a9659c50e9efb3928963e6ea3373e884b9bd2c91",
+        "valley.json": "59469441bbd43a16d754c2169fc0170adcf87c64d2b1d69b56b214c2b2a0a08f"
+      },
+      "actions": "finger(169,142);swipe(350,172,49,0,80);joystick(-49,25,1440);p.wait_for_timeout(200);ss();shot('m27',200)",
+      "frames": [
+        "m27"
+      ],
+      "samples": [
+        {
+          "x": -196.99,
+          "z": 228.52,
+          "cameraYaw": -0.0,
+          "hp": 61,
+          "song": 0,
+          "mistakes": 1,
+          "near": "voice0",
+          "quest": "voice0",
+          "battle": true
+        }
+      ]
+    },
+    {
+      "slot": "review-ec3ab0c6bde0",
+      "build": {
+        "valley.css": "64badd95c70d8b4b39f11f1453d97a8d82723d3bf2cc53924a79ea359a36d925",
+        "valley.js": "13a3cda0be81c252ca2ec0e9a9659c50e9efb3928963e6ea3373e884b9bd2c91",
+        "valley.json": "59469441bbd43a16d754c2169fc0170adcf87c64d2b1d69b56b214c2b2a0a08f"
+      },
+      "actions": "finger(364,328);p.wait_for_timeout(170);ss();finger(517,239);p.wait_for_timeout(230);ss();shot('m28');joystick(55,-1,2210);p.wait_for_timeout(290);finger(368,326);p.wait_for_timeout(230);ss();shot('m29');finger(515,240);p.wait_for_timeout(280);ss();shot('m30',200)",
+      "frames": [
+        "m28",
+        "m29",
+        "m30"
+      ],
+      "samples": [
+        {
+          "x": -196.99,
+          "z": 228.52,
+          "cameraYaw": -0.0,
+          "hp": 43,
+          "song": 1,
+          "mistakes": 1,
+          "near": "voice0",
+          "quest": "voice2",
+          "battle": true
+        },
+        {
+          "x": -196.99,
+          "z": 228.52,
+          "cameraYaw": -0.0,
+          "hp": 43,
+          "song": 1,
+          "mistakes": 1,
+          "near": "voice0",
+          "quest": "voice2",
+          "battle": true
+        },
+        {
+          "x": -185.27,
+          "z": 228.73,
+          "cameraYaw": -0.0,
+          "hp": 43,
+          "song": 2,
+          "mistakes": 1,
+          "near": "voice2",
+          "quest": "voice1",
+          "battle": true
+        },
+        {
+          "x": -185.27,
+          "z": 228.73,
+          "cameraYaw": -0.0,
+          "hp": 43,
+          "song": 2,
+          "mistakes": 1,
+          "near": "voice2",
+          "quest": "voice1",
+          "battle": true
+        }
+      ]
+    },
+    {
+      "slot": "review-ec3ab0c6bde0",
+      "build": {
+        "valley.css": "64badd95c70d8b4b39f11f1453d97a8d82723d3bf2cc53924a79ea359a36d925",
+        "valley.js": "13a3cda0be81c252ca2ec0e9a9659c50e9efb3928963e6ea3373e884b9bd2c91",
+        "valley.json": "59469441bbd43a16d754c2169fc0170adcf87c64d2b1d69b56b214c2b2a0a08f"
+      },
+      "actions": "finger(816,211);joystick(-42,-35,1170);p.wait_for_timeout(230);finger(364,327);p.wait_for_timeout(220);ss();finger(517,238);p.wait_for_timeout(220);ss();shot('m31');joystick(-49,25,1480);p.wait_for_timeout(300);ss();finger(364,327);p.wait_for_timeout(190);ss();shot('m32',200)",
+      "frames": [
+        "m31",
+        "m32"
+      ],
+      "samples": [
+        {
+          "x": -190.17,
+          "z": 232.69,
+          "cameraYaw": -0.0,
+          "hp": 110,
+          "song": 3,
+          "mistakes": 1,
+          "near": "voice1",
+          "quest": "voice0",
+          "battle": true
+        },
+        {
+          "x": -190.17,
+          "z": 232.69,
+          "cameraYaw": -0.0,
+          "hp": 110,
+          "song": 3,
+          "mistakes": 1,
+          "near": "voice1",
+          "quest": "voice0",
+          "battle": true
+        },
+        {
+          "x": -197.09,
+          "z": 229.06,
+          "cameraYaw": -0.0,
+          "hp": 110,
+          "song": 3,
+          "mistakes": 1,
+          "near": "voice0",
+          "quest": "voice0",
+          "battle": true
+        },
+        {
+          "x": -197.09,
+          "z": 229.06,
+          "cameraYaw": -0.0,
+          "hp": 110,
+          "song": 4,
+          "mistakes": 1,
+          "near": "voice0",
+          "quest": "chime-west",
+          "battle": true
+        }
+      ]
+    },
+    {
+      "slot": "review-59ec8449b9dc",
+      "build": {
+        "valley.css": "de81b3b114e4b65a188a6abbe236c0871f9932ffa81bf4142b30883e86d0f17d",
+        "valley.js": "cbe60d9a9ae30e51ffc27d5acc44606b7e95cf1e0be73c1fac27a1f5322925cc",
+        "valley.json": "2fbad791fb9a6b78e343d6fe7f926a9b6e965a9c020095ad155003f5ec952c10"
+      },
+      "actions": "finger(739,42);mobile=p;start();p.wait_for_timeout(1840);m.click(1162,34);m.wheel(0,240);go('wd',820);tap('f');p.wait_for_timeout(320);ss();shot('r02',200)",
+      "frames": [
+        "r02"
+      ],
+      "samples": [
+        {
+          "x": 4.86,
+          "z": -42.14,
+          "cameraYaw": 0,
+          "hp": 110,
+          "song": 0,
+          "mistakes": 0,
+          "near": "moomoo",
+          "quest": "ford",
+          "battle": false
+        }
+      ]
+    },
+    {
+      "slot": "review-59ec8449b9dc",
+      "build": {
+        "valley.css": "de81b3b114e4b65a188a6abbe236c0871f9932ffa81bf4142b30883e86d0f17d",
+        "valley.js": "cbe60d9a9ae30e51ffc27d5acc44606b7e95cf1e0be73c1fac27a1f5322925cc",
+        "valley.json": "2fbad791fb9a6b78e343d6fe7f926a9b6e965a9c020095ad155003f5ec952c10"
+      },
+      "actions": "go('wat',2490);drag(743,335,-262,115);p.wait_for_timeout(360);ss();print(state()['camera']);shot('r03',200)",
+      "frames": [
+        "r03"
+      ],
+      "samples": [
+        {
+          "x": -4.42,
+          "z": -32.81,
+          "cameraYaw": -1.57,
+          "hp": 110,
+          "song": 0,
+          "mistakes": 0,
+          "near": null,
+          "quest": "crossing",
+          "battle": false
+        },
+        {
+          "x": -4.424533081519552,
+          "z": 2.0708311932388965,
+          "cameraYaw": 32.810656317251365
+        }
+      ]
+    },
+    {
+      "slot": "review-59ec8449b9dc",
+      "build": {
+        "valley.css": "de81b3b114e4b65a188a6abbe236c0871f9932ffa81bf4142b30883e86d0f17d",
+        "valley.js": "cbe60d9a9ae30e51ffc27d5acc44606b7e95cf1e0be73c1fac27a1f5322925cc",
+        "valley.json": "2fbad791fb9a6b78e343d6fe7f926a9b6e965a9c020095ad155003f5ec952c10"
+      },
+      "actions": "go('w',160);p.wait_for_timeout(270);ss();shot('r04');tap('m');",
+      "frames": [
+        "r04"
+      ],
+      "samples": [
+        {
+          "x": -4.95,
+          "z": -32.81,
+          "cameraYaw": -1.57,
+          "hp": 110,
+          "song": 0,
+          "mistakes": 0,
+          "near": null,
+          "quest": "crossing",
+          "battle": false
+        }
+      ]
+    },
+    {
+      "slot": "review-7a5fe995ee30",
+      "build": {
+        "valley.css": "de81b3b114e4b65a188a6abbe236c0871f9932ffa81bf4142b30883e86d0f17d",
+        "valley.js": "cbe60d9a9ae30e51ffc27d5acc44606b7e95cf1e0be73c1fac27a1f5322925cc",
+        "valley.json": "2fbad791fb9a6b78e343d6fe7f926a9b6e965a9c020095ad155003f5ec952c10"
+      },
+      "frames": [
+        "n01"
+      ],
+      "actions": "start(True,844,390);touch=p.context.new_cdp_session(p);finger=p.touchscreen.tap;p.wait_for_timeout(1930);joystick(34,-44,1120);p.wait_for_timeout(250);finger(362,327);ss();shot('n01',200)",
+      "samples": [
+        {
+          "x": 5.17,
+          "z": -41.1,
+          "cameraYaw": 0,
+          "hp": 110,
+          "song": 0,
+          "mistakes": 0,
+          "near": "table",
+          "quest": "ford",
+          "battle": false
+        }
+      ]
+    },
+    {
+      "slot": "review-7a5fe995ee30",
+      "build": {
+        "valley.css": "de81b3b114e4b65a188a6abbe236c0871f9932ffa81bf4142b30883e86d0f17d",
+        "valley.js": "cbe60d9a9ae30e51ffc27d5acc44606b7e95cf1e0be73c1fac27a1f5322925cc",
+        "valley.json": "2fbad791fb9a6b78e343d6fe7f926a9b6e965a9c020095ad155003f5ec952c10"
+      },
+      "actions": "shot('n02');finger(738,45);shot('n03',200)",
+      "frames": [
+        "n02",
+        "n03"
+      ],
+      "samples": []
+    },
+    {
+      "slot": "review-7a5fe995ee30",
+      "build": {
+        "valley.css": "de81b3b114e4b65a188a6abbe236c0871f9932ffa81bf4142b30883e86d0f17d",
+        "valley.js": "cbe60d9a9ae30e51ffc27d5acc44606b7e95cf1e0be73c1fac27a1f5322925cc",
+        "valley.json": "2fbad791fb9a6b78e343d6fe7f926a9b6e965a9c020095ad155003f5ec952c10"
+      },
+      "actions": "finger(586,74);shot('n04');swipe(526,310,0,-140,195);shot('n05',200)",
+      "frames": [
+        "n04",
+        "n05"
+      ],
+      "samples": []
+    },
+    {
+      "slot": "review-7a5fe995ee30",
+      "build": {
+        "valley.css": "de81b3b114e4b65a188a6abbe236c0871f9932ffa81bf4142b30883e86d0f17d",
+        "valley.js": "cbe60d9a9ae30e51ffc27d5acc44606b7e95cf1e0be73c1fac27a1f5322925cc",
+        "valley.json": "2fbad791fb9a6b78e343d6fe7f926a9b6e965a9c020095ad155003f5ec952c10"
+      },
+      "actions": "swipe(647,310,0,-216,110);shot('n06');finger(498,76);p.wait_for_timeout(120);finger(689,268);p.wait_for_timeout(200);print(state()['quest']);ss();shot('n07',200)",
+      "frames": [
+        "n06",
+        "n07"
+      ],
+      "samples": [
+        {
+          "x": 5.17,
+          "z": -41.1,
+          "cameraYaw": 0,
+          "hp": 110,
+          "song": 0,
+          "mistakes": 0,
+          "near": "table",
+          "quest": "launch",
+          "battle": false
+        }
+      ]
+    },
+    {
+      "slot": "review-7a5fe995ee30",
+      "build": {
+        "valley.css": "de81b3b114e4b65a188a6abbe236c0871f9932ffa81bf4142b30883e86d0f17d",
+        "valley.js": "cbe60d9a9ae30e51ffc27d5acc44606b7e95cf1e0be73c1fac27a1f5322925cc",
+        "valley.json": "2fbad791fb9a6b78e343d6fe7f926a9b6e965a9c020095ad155003f5ec952c10"
+      },
+      "actions": "swipe(310,157,95,10,135);finger(237,312);joystick(0,-56,18800);p.wait_for_timeout(170);ss();shot('n08',200)",
+      "frames": [
+        "n08"
+      ],
+      "samples": [
+        {
+          "x": 45.56,
+          "z": 19.63,
+          "cameraYaw": 0.57,
+          "hp": 110,
+          "song": 0,
+          "mistakes": 0,
+          "near": null,
+          "quest": "launch",
+          "battle": false
+        }
+      ]
+    },
+    {
+      "slot": "review-7a5fe995ee30",
+      "build": {
+        "valley.css": "de81b3b114e4b65a188a6abbe236c0871f9932ffa81bf4142b30883e86d0f17d",
+        "valley.js": "cbe60d9a9ae30e51ffc27d5acc44606b7e95cf1e0be73c1fac27a1f5322925cc",
+        "valley.json": "2fbad791fb9a6b78e343d6fe7f926a9b6e965a9c020095ad155003f5ec952c10"
+      },
+      "actions": "finger(520,239);joystick(0,-56,21200);p.wait_for_timeout(180);ss();shot('n09',200)",
+      "frames": [
+        "n09"
+      ],
+      "samples": [
+        {
+          "x": 94.31,
+          "z": 99.14,
+          "cameraYaw": 0.57,
+          "hp": 110,
+          "song": 0,
+          "mistakes": 0,
+          "near": null,
+          "quest": "launch",
+          "battle": false
+        }
+      ]
+    },
+    {
+      "slot": "review-7a5fe995ee30",
+      "build": {
+        "valley.css": "de81b3b114e4b65a188a6abbe236c0871f9932ffa81bf4142b30883e86d0f17d",
+        "valley.js": "cbe60d9a9ae30e51ffc27d5acc44606b7e95cf1e0be73c1fac27a1f5322925cc",
+        "valley.json": "2fbad791fb9a6b78e343d6fe7f926a9b6e965a9c020095ad155003f5ec952c10"
+      },
+      "actions": "joystick(0,-56,22600);p.wait_for_timeout(200);ss();shot('n10',200)",
+      "frames": [
+        "n10"
+      ],
+      "samples": [
+        {
+          "x": 143.67,
+          "z": 180.22,
+          "cameraYaw": 0.57,
+          "hp": 110,
+          "song": 0,
+          "mistakes": 0,
+          "near": null,
+          "quest": "launch",
+          "battle": false
+        }
+      ]
+    },
+    {
+      "slot": "review-7a5fe995ee30",
+      "build": {
+        "valley.css": "de81b3b114e4b65a188a6abbe236c0871f9932ffa81bf4142b30883e86d0f17d",
+        "valley.js": "cbe60d9a9ae30e51ffc27d5acc44606b7e95cf1e0be73c1fac27a1f5322925cc",
+        "valley.json": "2fbad791fb9a6b78e343d6fe7f926a9b6e965a9c020095ad155003f5ec952c10"
+      },
+      "actions": "finger(519,238);swipe(336,151,8,-13,80);joystick(0,-56,9840);p.wait_for_timeout(140);ss();print(state()['mode'],state()['stamina']);shot('n11',200)",
+      "frames": [
+        "n11"
+      ],
+      "samples": [
+        {
+          "x": 172.42,
+          "z": 222.74,
+          "cameraYaw": 0.62,
+          "hp": 110,
+          "song": 0,
+          "mistakes": 0,
+          "near": null,
+          "quest": "launch",
+          "battle": true
+        }
+      ]
+    },
+    {
+      "slot": "review-7a5fe995ee30",
+      "build": {
+        "valley.css": "de81b3b114e4b65a188a6abbe236c0871f9932ffa81bf4142b30883e86d0f17d",
+        "valley.js": "cbe60d9a9ae30e51ffc27d5acc44606b7e95cf1e0be73c1fac27a1f5322925cc",
+        "valley.json": "2fbad791fb9a6b78e343d6fe7f926a9b6e965a9c020095ad155003f5ec952c10"
+      },
+      "actions": "joystick(11,-52,887);p.wait_for_timeout(180);ss();print(state()['mode'],state()['y']);shot('n12',200)",
+      "frames": [
+        "n12"
+      ],
+      "samples": [
+        {
+          "x": 175.89,
+          "z": 226.08,
+          "cameraYaw": 0.62,
+          "hp": 101,
+          "song": 0,
+          "mistakes": 0,
+          "near": null,
+          "quest": "launch",
+          "battle": true
+        }
+      ]
+    },
+    {
+      "slot": "review-7a5fe995ee30",
+      "build": {
+        "valley.css": "de81b3b114e4b65a188a6abbe236c0871f9932ffa81bf4142b30883e86d0f17d",
+        "valley.js": "cbe60d9a9ae30e51ffc27d5acc44606b7e95cf1e0be73c1fac27a1f5322925cc",
+        "valley.json": "2fbad791fb9a6b78e343d6fe7f926a9b6e965a9c020095ad155003f5ec952c10"
+      },
+      "actions": "swipe(411,170,-103,16,40);finger(708,239);joystick(0,-56,2580);p.wait_for_timeout(130);ss();print(state()['mode'],state()['y'],state()['stamina']);shot('n13',200)",
+      "frames": [
+        "n13"
+      ],
+      "samples": [
+        {
+          "x": 174.32,
+          "z": 226.89,
+          "cameraYaw": 0.0,
+          "hp": 74,
+          "song": 0,
+          "mistakes": 0,
+          "near": null,
+          "quest": "launch",
+          "battle": true
+        }
+      ]
+    },
+    {
+      "slot": "review-7a5fe995ee30",
+      "build": {
+        "valley.css": "de81b3b114e4b65a188a6abbe236c0871f9932ffa81bf4142b30883e86d0f17d",
+        "valley.js": "cbe60d9a9ae30e51ffc27d5acc44606b7e95cf1e0be73c1fac27a1f5322925cc",
+        "valley.json": "2fbad791fb9a6b78e343d6fe7f926a9b6e965a9c020095ad155003f5ec952c10"
+      },
+      "actions": "finger(168,145);joystick(50,13,294);finger(706,239);p.wait_for_timeout(260);ss();print(state()['mode']);shot('n14');joystick(0,-55,3400);ss();print(state()['mode'],state()['y']);shot('n15',200)",
+      "frames": [
+        "n14",
+        "n15"
+      ],
+      "samples": [
+        {
+          "x": 175.93,
+          "z": 226.77,
+          "cameraYaw": 0.0,
+          "hp": 81,
+          "song": 0,
+          "mistakes": 0,
+          "near": null,
+          "quest": "sky0",
+          "battle": true
+        },
+        {
+          "x": 172.73,
+          "z": 227.72,
+          "cameraYaw": 0.0,
+          "hp": 72,
+          "song": 0,
+          "mistakes": 0,
+          "near": null,
+          "quest": "launch",
+          "battle": true
+        }
+      ]
+    },
+    {
+      "slot": "review-7a5fe995ee30",
+      "build": {
+        "valley.css": "de81b3b114e4b65a188a6abbe236c0871f9932ffa81bf4142b30883e86d0f17d",
+        "valley.js": "cbe60d9a9ae30e51ffc27d5acc44606b7e95cf1e0be73c1fac27a1f5322925cc",
+        "valley.json": "2fbad791fb9a6b78e343d6fe7f926a9b6e965a9c020095ad155003f5ec952c10"
+      },
+      "actions": "ss();finger(511,240);joystick(-42,43,480);finger(620,329);[finger(718,313) or p.wait_for_timeout(245) for _ in range(8)];ss();print(state()['target']);shot('n16',200)",
+      "frames": [
+        "n16"
+      ],
+      "samples": [
+        {
+          "x": 172.6,
+          "z": 227.83,
+          "cameraYaw": 0.0,
+          "hp": 54,
+          "song": 0,
+          "mistakes": 0,
+          "near": null,
+          "quest": "launch",
+          "battle": true
+        },
+        {
+          "x": 170.99,
+          "z": 225.48,
+          "cameraYaw": 0.0,
+          "hp": 45,
+          "song": 0,
+          "mistakes": 0,
+          "near": null,
+          "quest": "launch",
+          "battle": true
+        }
+      ]
+    },
+    {
+      "slot": "review-7a5fe995ee30",
+      "build": {
+        "valley.css": "de81b3b114e4b65a188a6abbe236c0871f9932ffa81bf4142b30883e86d0f17d",
+        "valley.js": "cbe60d9a9ae30e51ffc27d5acc44606b7e95cf1e0be73c1fac27a1f5322925cc",
+        "valley.json": "2fbad791fb9a6b78e343d6fe7f926a9b6e965a9c020095ad155003f5ec952c10"
+      },
+      "actions": "finger(518,238);finger(620,329);[finger(718,313) or p.wait_for_timeout(220) for _ in range(7)];finger(512,313);ss();shot('n17',200)",
+      "frames": [
+        "n17"
+      ],
+      "samples": [
+        {
+          "x": 171.1,
+          "z": 225.43,
+          "cameraYaw": 0.0,
+          "hp": 27,
+          "song": 0,
+          "mistakes": 0,
+          "near": null,
+          "quest": "launch",
+          "battle": false
+        }
+      ]
+    },
+    {
+      "slot": "review-7a5fe995ee30",
+      "build": {
+        "valley.css": "de81b3b114e4b65a188a6abbe236c0871f9932ffa81bf4142b30883e86d0f17d",
+        "valley.js": "cbe60d9a9ae30e51ffc27d5acc44606b7e95cf1e0be73c1fac27a1f5322925cc",
+        "valley.json": "2fbad791fb9a6b78e343d6fe7f926a9b6e965a9c020095ad155003f5ec952c10"
+      },
+      "actions": "joystick(53,-8,886);finger(709,242);p.wait_for_timeout(240);ss();print(state()['mode']);joystick(0,-55,4680);p.wait_for_timeout(200);ss();print(state()['mode'],state()['y']);shot('n18',200)",
+      "frames": [
+        "n18"
+      ],
+      "samples": [
+        {
+          "x": 176.17,
+          "z": 226.77,
+          "cameraYaw": 0.0,
+          "hp": 27,
+          "song": 0,
+          "mistakes": 0,
+          "near": "launch",
+          "quest": "sky0",
+          "battle": false
+        },
+        {
+          "x": 176.18,
+          "z": 233.8,
+          "cameraYaw": 0.0,
+          "hp": 27,
+          "song": 0,
+          "mistakes": 0,
+          "near": null,
+          "quest": "sky0",
+          "battle": false
+        }
+      ]
+    },
+    {
+      "slot": "review-7a5fe995ee30",
+      "build": {
+        "valley.css": "de81b3b114e4b65a188a6abbe236c0871f9932ffa81bf4142b30883e86d0f17d",
+        "valley.js": "cbe60d9a9ae30e51ffc27d5acc44606b7e95cf1e0be73c1fac27a1f5322925cc",
+        "valley.json": "2fbad791fb9a6b78e343d6fe7f926a9b6e965a9c020095ad155003f5ec952c10"
+      },
+      "actions": "print(state()['quest']);swipe(335,161,247,6,45);finger(515,240);p.wait_for_timeout(160);print(state()['trail']);shot('n19',200)",
+      "frames": [
+        "n19"
+      ],
+      "samples": []
+    },
+    {
+      "slot": "review-7a5fe995ee30",
+      "build": {
+        "valley.css": "de81b3b114e4b65a188a6abbe236c0871f9932ffa81bf4142b30883e86d0f17d",
+        "valley.js": "cbe60d9a9ae30e51ffc27d5acc44606b7e95cf1e0be73c1fac27a1f5322925cc",
+        "valley.json": "2fbad791fb9a6b78e343d6fe7f926a9b6e965a9c020095ad155003f5ec952c10"
+      },
+      "actions": "dt=lambda typ,*xy:touch.send('Input.dispatchTouchEvent',{'type':'touch'+typ,'touchPoints':[{'x':x,'y':y,'id':i} for i,(x,y) in enumerate(xy)]});runup=(120,232);jbtn=(710,239);multijump=lambda:(dt('Start',runup,jbtn),dt('End',runup));dt('Start',(120,287));dt('Move',runup);p.wait_for_timeout(230);multijump();p.wait_for_timeout(390);multijump();p.wait_for_timeout(420);ss();print(state()['mode'],state()['y']);shot('n20');p.wait_for_timeout(1200);dt('End');ss();print(state()['mode'],state()['y'],state()['quest']);shot('n21',200)",
+      "frames": [
+        "n20",
+        "n21"
+      ],
+      "samples": [
+        {
+          "x": 177.57,
+          "z": 233.95,
+          "cameraYaw": 1.48,
+          "hp": 27,
+          "song": 0,
+          "mistakes": 0,
+          "near": null,
+          "quest": "sky0",
+          "battle": false
+        },
+        {
+          "x": 177.57,
+          "z": 233.95,
+          "cameraYaw": 1.48,
+          "hp": 27,
+          "song": 0,
+          "mistakes": 0,
+          "near": null,
+          "quest": "sky0",
+          "battle": false
+        }
+      ]
+    },
+    {
+      "slot": "review-7a5fe995ee30",
+      "build": {
+        "valley.css": "de81b3b114e4b65a188a6abbe236c0871f9932ffa81bf4142b30883e86d0f17d",
+        "valley.js": "cbe60d9a9ae30e51ffc27d5acc44606b7e95cf1e0be73c1fac27a1f5322925cc",
+        "valley.json": "2fbad791fb9a6b78e343d6fe7f926a9b6e965a9c020095ad155003f5ec952c10"
+      },
+      "actions": "finger(710,240);p.wait_for_timeout(230);print(state()['mode'],state()['y']);finger(710,240);p.wait_for_timeout(130);print(state()['mode'],state()['y']);joystick(-16,-54,1460);ss();print(state()['mode'],state()['y'],state()['quest']);shot('n22',200)",
+      "frames": [
+        "n22"
+      ],
+      "samples": [
+        {
+          "x": 184.88,
+          "z": 236.88,
+          "cameraYaw": 1.48,
+          "hp": 27,
+          "song": 0,
+          "mistakes": 0,
+          "near": null,
+          "quest": "sky1",
+          "battle": false
+        }
+      ]
+    },
+    {
+      "slot": "review-7a5fe995ee30",
+      "build": {
+        "valley.css": "de81b3b114e4b65a188a6abbe236c0871f9932ffa81bf4142b30883e86d0f17d",
+        "valley.js": "cbe60d9a9ae30e51ffc27d5acc44606b7e95cf1e0be73c1fac27a1f5322925cc",
+        "valley.json": "2fbad791fb9a6b78e343d6fe7f926a9b6e965a9c020095ad155003f5ec952c10"
+      },
+      "actions": "ss();print(state()['mode'],state()['y'],state()['quest']);shot('n23',200)",
+      "frames": [
+        "n23"
+      ],
+      "samples": [
+        {
+          "x": 198.41,
+          "z": 242.54,
+          "cameraYaw": 1.48,
+          "hp": 27,
+          "song": 0,
+          "mistakes": 0,
+          "near": null,
+          "quest": "launch",
+          "battle": false
+        }
+      ]
+    },
+    {
+      "slot": "review-7a5fe995ee30",
+      "build": {
+        "valley.css": "de81b3b114e4b65a188a6abbe236c0871f9932ffa81bf4142b30883e86d0f17d",
+        "valley.js": "cbe60d9a9ae30e51ffc27d5acc44606b7e95cf1e0be73c1fac27a1f5322925cc",
+        "valley.json": "2fbad791fb9a6b78e343d6fe7f926a9b6e965a9c020095ad155003f5ec952c10"
+      },
+      "actions": "ss();print(state()['mode'],state()['y']);swipe(261,172,380,42,70);p.wait_for_timeout(160);ss();shot('n24',200)",
+      "frames": [
+        "n24"
+      ],
+      "samples": [
+        {
+          "x": 212.02,
+          "z": 248.24,
+          "cameraYaw": 1.48,
+          "hp": 27,
+          "song": 0,
+          "mistakes": 0,
+          "near": null,
+          "quest": "launch",
+          "battle": false
+        },
+        {
+          "x": 212.02,
+          "z": 248.24,
+          "cameraYaw": 3.76,
+          "hp": 27,
+          "song": 0,
+          "mistakes": 0,
+          "near": null,
+          "quest": "launch",
+          "battle": false
+        }
+      ]
+    },
+    {
+      "slot": "review-7a5fe995ee30",
+      "build": {
+        "valley.css": "de81b3b114e4b65a188a6abbe236c0871f9932ffa81bf4142b30883e86d0f17d",
+        "valley.js": "cbe60d9a9ae30e51ffc27d5acc44606b7e95cf1e0be73c1fac27a1f5322925cc",
+        "valley.json": "2fbad791fb9a6b78e343d6fe7f926a9b6e965a9c020095ad155003f5ec952c10"
+      },
+      "actions": "swipe(390,173,67,-30,50);joystick(0,-54,7880);p.wait_for_timeout(220);ss();print(state()['y']);shot('n25',200)",
+      "frames": [
+        "n25"
+      ],
+      "samples": [
+        {
+          "x": 177.1,
+          "z": 225.87,
+          "cameraYaw": 4.16,
+          "hp": 27,
+          "song": 0,
+          "mistakes": 0,
+          "near": "launch",
+          "quest": "launch",
+          "battle": false
+        }
+      ]
+    },
+    {
+      "slot": "review-7a5fe995ee30",
+      "build": {
+        "valley.css": "de81b3b114e4b65a188a6abbe236c0871f9932ffa81bf4142b30883e86d0f17d",
+        "valley.js": "cbe60d9a9ae30e51ffc27d5acc44606b7e95cf1e0be73c1fac27a1f5322925cc",
+        "valley.json": "2fbad791fb9a6b78e343d6fe7f926a9b6e965a9c020095ad155003f5ec952c10"
+      },
+      "actions": "swipe(280,178,353,24,70);finger(361,327);p.wait_for_timeout(190);ss();print(state()['mode']);joystick(0,-56,4500);p.wait_for_timeout(180);ss();print(state()['mode'],state()['y']);shot('n26',200)",
+      "frames": [
+        "n26"
+      ],
+      "samples": [
+        {
+          "x": 176.92,
+          "z": 226.85,
+          "cameraYaw": 6.28,
+          "hp": 27,
+          "song": 0,
+          "mistakes": 0,
+          "near": "launch",
+          "quest": "sky0",
+          "battle": false
+        },
+        {
+          "x": 181.16,
+          "z": 242.18,
+          "cameraYaw": 6.28,
+          "hp": 27,
+          "song": 0,
+          "mistakes": 0,
+          "near": null,
+          "quest": "launch",
+          "battle": false
+        }
+      ]
+    },
+    {
+      "slot": "review-7a5fe995ee30",
+      "build": {
+        "valley.css": "de81b3b114e4b65a188a6abbe236c0871f9932ffa81bf4142b30883e86d0f17d",
+        "valley.js": "cbe60d9a9ae30e51ffc27d5acc44606b7e95cf1e0be73c1fac27a1f5322925cc",
+        "valley.json": "2fbad791fb9a6b78e343d6fe7f926a9b6e965a9c020095ad155003f5ec952c10"
+      },
+      "actions": "joystick(0,52,3130);p.wait_for_timeout(170);ss();print(state()['stamina'],state()['y']);shot('n27',200)",
+      "frames": [
+        "n27"
+      ],
+      "samples": [
+        {
+          "x": 180.77,
+          "z": 226.21,
+          "cameraYaw": 6.28,
+          "hp": 27,
+          "song": 0,
+          "mistakes": 0,
+          "near": null,
+          "quest": "launch",
+          "battle": false
+        }
+      ]
+    },
+    {
+      "slot": "review-7a5fe995ee30",
+      "build": {
+        "valley.css": "de81b3b114e4b65a188a6abbe236c0871f9932ffa81bf4142b30883e86d0f17d",
+        "valley.js": "cbe60d9a9ae30e51ffc27d5acc44606b7e95cf1e0be73c1fac27a1f5322925cc",
+        "valley.json": "2fbad791fb9a6b78e343d6fe7f926a9b6e965a9c020095ad155003f5ec952c10"
+      },
+      "actions": "joystick(-54,0,901);p.wait_for_timeout(150);ss();finger(709,240);p.wait_for_timeout(150);joystick(0,-52,3820);p.wait_for_timeout(160);ss();print(state()['mode'],state()['y']);shot('n28',200)",
+      "frames": [
+        "n28"
+      ],
+      "samples": [
+        {
+          "x": 175.96,
+          "z": 226.2,
+          "cameraYaw": 6.28,
+          "hp": 27,
+          "song": 0,
+          "mistakes": 0,
+          "near": "launch",
+          "quest": "launch",
+          "battle": false
+        },
+        {
+          "x": 176.09,
+          "z": 229.5,
+          "cameraYaw": 6.28,
+          "hp": 27,
+          "song": 0,
+          "mistakes": 0,
+          "near": null,
+          "quest": "sky0",
+          "battle": false
+        }
+      ]
+    },
+    {
+      "slot": "review-7a5fe995ee30",
+      "build": {
+        "valley.css": "de81b3b114e4b65a188a6abbe236c0871f9932ffa81bf4142b30883e86d0f17d",
+        "valley.js": "cbe60d9a9ae30e51ffc27d5acc44606b7e95cf1e0be73c1fac27a1f5322925cc",
+        "valley.json": "2fbad791fb9a6b78e343d6fe7f926a9b6e965a9c020095ad155003f5ec952c10"
+      },
+      "actions": "swipe(325,161,104,14,45);finger(709,241);p.wait_for_timeout(266);finger(709,241);joystick(0,-55,2500);ss();print(state()['mode'],state()['quest']);shot('n29');finger(710,240);p.wait_for_timeout(1550);ss();print(state()['mode'],state()['y']);shot('n30',200)",
+      "frames": [
+        "n29",
+        "n30"
+      ],
+      "samples": [
+        {
+          "x": 183.26,
+          "z": 239.99,
+          "cameraYaw": 6.91,
+          "hp": 27,
+          "song": 0,
+          "mistakes": 0,
+          "near": null,
+          "quest": "wind",
+          "battle": false
+        },
+        {
+          "x": 183.97,
+          "z": 241.02,
+          "cameraYaw": 6.91,
+          "hp": 27,
+          "song": 0,
+          "mistakes": 0,
+          "near": null,
+          "quest": "wind",
+          "battle": false
+        }
+      ]
+    },
+    {
+      "slot": "review-7a5fe995ee30",
+      "build": {
+        "valley.css": "de81b3b114e4b65a188a6abbe236c0871f9932ffa81bf4142b30883e86d0f17d",
+        "valley.js": "cbe60d9a9ae30e51ffc27d5acc44606b7e95cf1e0be73c1fac27a1f5322925cc",
+        "valley.json": "2fbad791fb9a6b78e343d6fe7f926a9b6e965a9c020095ad155003f5ec952c10"
+      },
+      "actions": "ss();shot('n31');joystick(0,-54,461);p.wait_for_timeout(200);ss();shot('n32');finger(365,323);p.wait_for_timeout(280);ss();print(state()['stones']);shot('n33',200)",
+      "frames": [
+        "n31",
+        "n32",
+        "n33"
+      ],
+      "samples": [
+        {
+          "x": 183.97,
+          "z": 241.02,
+          "cameraYaw": 6.91,
+          "hp": 27,
+          "song": 0,
+          "mistakes": 0,
+          "near": null,
+          "quest": "wind",
+          "battle": false
+        },
+        {
+          "x": 185.4,
+          "z": 243.11,
+          "cameraYaw": 6.91,
+          "hp": 27,
+          "song": 0,
+          "mistakes": 0,
+          "near": "wind",
+          "quest": "wind",
+          "battle": false
+        },
+        {
+          "x": 185.4,
+          "z": 243.11,
+          "cameraYaw": 6.91,
+          "hp": 27,
+          "song": 0,
+          "mistakes": 0,
+          "near": null,
+          "quest": "vine1",
+          "battle": false
+        }
+      ]
+    }
+  ],
+  "sha256": {
+    "01": "61237160e075dc1d13345e3c69c7472f1aa29802d3577022594fa8a3e0a00a80",
+    "02": "f73d5e8ee7af54566704ea62fd13dc071d9cf67866fb99a3540cd6b1d9021b51",
+    "03": "cedcafdb9d15a24bb3b01541105d54c890b5cdb67ff78ec67d91e0bdc0154d97",
+    "04": "8b78b18d7fc2942fe37b79af28c0d9b081775c2e07dead15fd08594b1a88859e",
+    "05": "e9d3c435c6f989124a3a1a0e16cce839f832c986fae45776aef886250a78b8b5",
+    "06": "3d3939803a9abf5c8ed0d6d2e72c7ce5ffbedb1980d317321f267e84cde25990",
+    "07": "2afa2b914dff7aca1b2d0ec3fb56ecdb931f022a89bedccb685d0920f476c8f6",
+    "08": "49c22b2517f2259d9da980ccae9f966eeb9382d22306c7adb4ddb4e610148be0",
+    "09": "aaf8bd01eb176b1d5d2858e99d884b5ff2a0b83bfcb94f4a2855950f67fe48d0",
+    "10": "8c7e729ca0b9ae8d2008fb6c16f7d113668ec0ae9d0f92406cc546a005d1b7da",
+    "11": "18cbd3cbd4b9e779fd18ae65444012a0614c711e1785340b2a60d2567371166d",
+    "12": "8084f39f07ecd3afb8968e90dd67688748f842c8e4a9abc947f0c2480609a3fd",
+    "13": "bd15a1c08675f3506cd92993e2ddeb8abaddbc2bb734ca98bf51386d2d0c750f",
+    "14": "77675258f608a00cd48849966db343b8283fc8f9df39039695aed6426ed5f2e6",
+    "15": "a4378b292f1bc4a08642e4d9b7396d817acfb487f1137b5e73ad4731e6862053",
+    "16": "b0c7639dd8d671b64807033618d707714e72f8b21062280f7b0641a4be9ed573",
+    "17": "10a2bcb475973f15ec3bed765d0c54d31f1d5c6b35ccba5590407c063731d239",
+    "18": "6045583765cc606bd6ab20f3700addc6e5e0d711ff5ed56d5eca980061426402",
+    "19": "16ad3dcbffc3b85dc8b0d76ac797288e10c5ad53ccf730ccf97d68957d15dfaa",
+    "20": "495593029b15d4caef7c462f0d4ab2fb4ae7ab3d522e92ac819bcfc3705ee927",
+    "21": "dcc382183cfa76294ef542594030102c7b4a51b508069016e4a4f34fe8392540",
+    "22": "6dd57e678195fc72e3c664fa8012ed5246ffc1f20794785b7360c1cb563e6754",
+    "23": "cfe0c8b15bc208abe2dfedb8c1bb218dc76f3f5dd9b14dcb291104b6dc831908",
+    "24": "b2d5ce63bb492972a16d40f3dfc06d4121e9a158ba085b2821250d7195c2bc3a",
+    "25": "0b6bef888f01f3c631fc181627b5c0f750cdfedbdc63141a0ad02ced36827709",
+    "26": "64e3921c736511358a44da4ad6cdc75ba647bf032d49ccf4b1cfac901f2cdf3d",
+    "27": "0a6280c965da6b78b6411afc9c644ced498b677d45fc626cecda2782c96b1390",
+    "28": "03d7534cb04b67cf378a5d69c6fd7a9d07d3d92dd63fcea1568f2d699fbb0d1a",
+    "29": "6ff73bb026a37a06b5438c56fed7c3a9d78e005669d6e1d1c9befcdce6790488",
+    "30": "5e54370776449a3d12d5a68053551ab926a34609ae83c5316421577ef11fc3ab",
+    "31": "74e86d57e153237bad005f328eca68bc86dacb76b1fa25dc2b63386b632b721c",
+    "32": "051a7af8b8d6548b4c7e622bb1905a71aa350c3df6a0edadb2c16f88b6143776",
+    "33": "d929a338df4db75b6ecde5fe0d6ac8b908b1eb8de0589eab1c5af2ae8a777999",
+    "34": "8468b3a3dcff6d1ed2bff5e7266d4aba29f749d00ac75765971a4547a9e8a6e1",
+    "35": "df2a79160454beb0ff132f400f6009ddeac20ed6613a35b81576d33bd39b4c5f",
+    "36": "49fdf97eda17f2999c9c12844c1f86143eaafd6c8caf0314473ae1a9ab3eef67",
+    "37": "24632b661e29b50436fce9aeae9c60b65f5b1a1b0c7be6c48240dda28edd0240",
+    "38": "fe216111ccf149f983ec510af0d1f43a6c3437b19c5f52f63d761a25e8635fad",
+    "39": "7d987caec51949135f8874e132ea90e40c5a532e6b387245af95ab89096d02f1",
+    "40": "7a2f79dfb55b4d77c3deba5e6964234e17930bf51e0143ffc916d7a457fec189",
+    "41": "86c486aea72c413c7e7c0813b7d0f41048374100dcac6cf733d75183e1e0a7c7",
+    "42": "3d0566c09289dbc507f957c9b6095473f79bdde7f0cd422d6bb2a925b07ca754",
+    "43": "1d21940ea790c084846942ecd8e325198bbe9da4d829f2e1d50bb31edc1a5940",
+    "44": "6272ca0cf658ec74f01674ef39667b8cac503a616e0f7c5158ff4659db253e60",
+    "45": "ea03859f657ce2ca8eaa7a3c8f84a6d3a247dad27d86486c1fcc211b91f62bed",
+    "46": "0bc2721078076195618d57e672963edac169cd9fa2dfa59e2c34ed64de943469",
+    "47": "27d9fabe2e0b4bbf77b1b15aea3b809b5d11e3fa7634c6199d700bf1752ccae8",
+    "48": "8bc99a08c7e2e69bf9df3d215b7216f67b24487668465940c738a9ba3183a316",
+    "49": "f7c678051453447479ee2d6b64c5e3ab6044b849a33c950defc1e6936f6a0451",
+    "50": "9f17ba3afa6839a2264f92127a3bbe5a750f26fb476912ccd4cd8a62d5571566",
+    "51": "e84d10540254d3b8a1df34095adc1bed3aeb3c3fc2c3871c1988acb1cb9f1922",
+    "52": "493fa610c6b125e2a0dea43ffa12634f793f51d6ecaeadb64caf34d3b5a2f412",
+    "m01": "cc803a50afcf95b079accc845b2d6c94f2e5b189f4fe5d55832f0a258db04b76",
+    "m02": "ee9f34623b6c0a20119f2001783e248de89e03ce2674ee051a6a406947f52995",
+    "m03": "86463408f55a26d59e46aa390aa5816a67a50076003cfd713991591f1b2285ef",
+    "m04": "6fa74c569b2e9a5d2c327986b8543edb5b846250ec60c7377390d3c43094a460",
+    "m05": "d661f6888a41bf8518ffbf20967d38cefb8d9ff5fc6dcfe41f6301b346481121",
+    "m06": "c3f2ab482d5d7705b96445b3bbffcc69bcc47acdfaf1c11afdd5e4b418fab737",
+    "m07": "cd8bbbc67f408eb22dcc45dee50c3fcd1db54b0b7a77f00ae4de5fb68deee325",
+    "m08": "67da5dbe17e700b893e5897f0f019eacb94cececd415b345c83889a92dc51a7e",
+    "m09": "392b4ef4498bffda4a4d1b8de57d85fc6cc474921e2dabfdcf2c7093226f870f",
+    "m10": "1b69b85a51d69f007421817b2dd761685d450f473bb1b4d0d8db998f8ad231e5",
+    "m11": "96298189e66062bc73b647e20dcfc013fed65471c6859f25ea55a0544235f603",
+    "m12": "f92b60f145a6fd68f54afda556c5e8ecc4a9cfbd2eb01cc66abf632f7a673722",
+    "m13": "5d2f4b5503f5e6290c06a81b1ad49f08b0d82feb6790f02f91cf6886080f68ae",
+    "m14": "62cb913137829e58e0059c3e5b70fae455a998d3cb9e562e4721dbdedbd5365e",
+    "m15": "f57d9cfad849da80fbc2da8cf8c79b2dd09ac72d76bff4acef43a5a0041e80ba",
+    "m16": "1de5d5b42601b56d99cc5e6f27d107eae32f29f206e937791e0919d8c7a065c9",
+    "m17": "b615143d88bc67aaf847b362098d4f75b9e4b27d8b2db1f0f4af6d84915ebc0a",
+    "m18": "613d1dda3f5e6ce42f346759073365158cad99c04a3e88da20ffc23001cb6f66",
+    "m19": "e4f824fccc97d7b59dc22ec2217a542ec12ee95d42978c11eecdfc4b393d0809",
+    "m20": "8df637584cfe1ac74f99067c056e0a9165072b5f66c4aa6a0c61c88080d039a3",
+    "m21": "5e4f4696339590e09710870c838129ad54e849125a2c8d239a12207f9496c2c2",
+    "m22": "6d39918c4bf17d1cb1c4fa0fc8f81321227c9fbb9a644adac9704c4229dea737",
+    "m23": "7ef76eb4d034b95a9d60166a0a82d9d4122a765157137185479a40dcb8646ad5",
+    "m24": "f2cbb788f23bc19d47eb0fa7edacb4c32b93b5c7cfb370a2f72b1d291a057245",
+    "m25": "c23ca4824e3004e05257acbdfc6be235cde42fc1dc2a6b570a1b48c1c0056fea",
+    "m26": "88b331c2cbaa1ff569e5217dbab9ee265e839db475fe53acb69cfd5a6d7ccc0e",
+    "m27": "9eb504c4e22f9672d7dc4cef99692cd28846a0e92fd31c285fee83e12d8d4fc0",
+    "m28": "591b2e5d66e415aa3a49c980561a53ebb255293f33dadb1b190505f4ace2f6f0",
+    "m29": "b05d00fac427a455c1bb0b271cad538152c7ce136f0013e74d19c7e2973c876e",
+    "m30": "da22258c4afb37e0c5e33c3c4294383355750859af470d45209534c5e80a3bd9",
+    "m31": "77f50a9ed730109de59528ed65348b16d1d6e9cdfc2c2733cf6ee49fcda6a478",
+    "m32": "64d3db3abe00a4f732487f63452b2cf7204bd8658d8e67ddc1e561b7b1bf3658",
+    "n01": "3321887bf0e692d7fe69b4961aef25979fea4f25acfd97ec5591e1ab1ad14efa",
+    "n02": "43d53778ee98916ebd7a8148b65834f1559cb145674e659a233bd3c8491c1f37",
+    "n03": "3d751dbfbad88ed388ba501e7120c18bf40b5fa145e69ffe21ab9a7c03a52092",
+    "n04": "2fc676b88ea13a2b7c741cdde1ae5494e8e6ece8cfa2cb86ea6d4e6ae107006b",
+    "n05": "07bd14f17ae213c793dadd91c973ecd2f44be8987b118338ce2f4a4af89ad12c",
+    "n06": "4953323aa19958d9faf8f6e77664ffd7b3fbd340d6d27d7aa5f12b1781628b0c",
+    "n07": "d28d5e91f05810bcabde132cd870efea3c2563871dd591ab00b961ed7264615d",
+    "n08": "68f7198cdadb514161ddc783622daa4290f437f36b634edd1b3d71ec28d32398",
+    "n09": "d81d5ab6ec874cab29fd0edafcd0ecb582bcff6dc635bb4838084c3c83b9667d",
+    "n10": "4d3818aeb3cbabca13f42b94bd2818523d1db03744046001542892f1012695e7",
+    "n11": "d2ac8b78d5ed63b5185e41e37cd5292c957b74be0cea75591cd3b6a3d2be1cac",
+    "n12": "9f3dd39294e723871cce192861551792a8fa4999d0a94b1e4fdc01ea87fe5fb0",
+    "n13": "d1706a3c1ea83b89dc7631e7afb8cf1b7b1ad1fd95bf16ec112068ae6a87b249",
+    "n14": "c0747fdda322b7455d8f6d66d95b0bec9328bbb00d7cac12c0e9a4727751ae55",
+    "n15": "41d954b81c470aaa5c61b4a02d6b283be24f0dc64513919adf1dbf222b2d3573",
+    "n16": "88380bd2fa7ca9ae9b0b5fa694da4f725b22216c01cec6731eceeade12f677c8",
+    "n17": "90dbbee4458f5db421db9ebcf4d02c76cea424d45b8ab3316971e16578c3b926",
+    "n18": "332d4d581639d90b0cc048725a7af86908d960965043c7518f8132fcd5d42fcb",
+    "n19": "e5b6e8b9a8dcfc4bbeec9fea5fcd1f1ca312dd89a28a67916a7e3330e22dfcbf",
+    "n20": "9d812b2575a81b5e7071f5459f61a3833ee35a449ea4ea31e8c973ac73cf363a",
+    "n21": "e050a8665e47905f5dee084a44cb55041a71841861160ed5753033541499aa08",
+    "n22": "638b2bb47997ed22aecef5323114030846d00c2781a26a1fc95e5ff671066144",
+    "n23": "1d7446b165a5c8a85c25a76011701c2f5dc8a0d18dbdcc29c17bee654c14a19e",
+    "n24": "06ef81ccbe1372976d183552bc5abae53b5f967dda0e86eea19f6375d6904e5d",
+    "n25": "1a9afc7577c06b9df1daa797c82c89c7b22b1f5665912334d3e5ffa6d7300631",
+    "n26": "3e6f0528198421d6d603845ac1cb44f0c12a2f576be76d5bf94553d0156a649f",
+    "n27": "c67da59b483fee9fb98af48ff342ed050fdacd23d947179c3bb10afecaafa3c1",
+    "n28": "1de345c3cadf5f7ea7b6acfd90087ced0453e5391615454f541195906899e388",
+    "n29": "121ad2fab105fd0de426968f90f7888dd6c9c22e0365ce5faae776fae434bfcb",
+    "n30": "2d8d32d5e82492997d2717b288bed036bb544f4d37181f82d029c947320498f6",
+    "n31": "e86a014d6a37c45081919aa03c4e2b9c08042b8896c99c7edeb9dcf2f13a3c86",
+    "n32": "96e08239bdf2506372597e65ae7dadbb0bed5b0361170eb71f93616ced117d0a",
+    "n33": "5646df6e1a95c998b86b29831752f0532f339298e2133bc586d6ec917c4a01b0",
+    "r01": "5abcf8eecd36ef0c30752a34eeff8ad2df742121d8f6fff0cd27d7acef4ee830",
+    "r02": "1630e95caef89f31be9fa9b958d118dbcccdf3a721e4db2674bdc15c697e6b13",
+    "r03": "c68757e4aaa99d37ca82ae9340b7cbaca37ff94fe8d5ec3115f230c457c4534e",
+    "r04": "aa5eb2cc0ff93b9f5f2e3d8671b52d8b26830bd78309fd59b166c6d84328e5a3"
+  }
+}

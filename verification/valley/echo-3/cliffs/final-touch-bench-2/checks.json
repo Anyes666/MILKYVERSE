@@ -1,0 +1,54 @@
+{
+  "browser": "161.0.8212.0",
+  "quality": "low",
+  "touch": true,
+  "dusk": false,
+  "bundle": "7a233020bb75035d8dd7ed0a6fa91892aba5a54a5e8df0bad61ccda1f91c1172",
+  "views": {
+    "benchmark": {
+      "frames": 601,
+      "elapsedMs": 10016,
+      "fps": 60,
+      "medianMs": 16.7,
+      "p95Ms": 16.8,
+      "over33ms": 0,
+      "over50ms": 0,
+      "minOneSecond": 59,
+      "worstMs": 19.9,
+      "over20ms": 0,
+      "sampleNs": null,
+      "targetFps": 60,
+      "display": {
+        "modes": [],
+        "current": null
+      },
+      "swings": 0,
+      "casts": 0,
+      "hitsTaken": 0,
+      "hitsDealt": 0,
+      "character": "frog",
+      "area": "camp",
+      "quality": "low",
+      "weights": 4,
+      "importedInfluences": 4,
+      "joints": 39,
+      "bodyVertices": 5572,
+      "terrainTriangles": 93246,
+      "render": [
+        625,
+        288
+      ],
+      "viewport": [
+        844,
+        390
+      ],
+      "gpu": {
+        "vendor": "Google Inc. (NVIDIA)",
+        "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D19) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+      },
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/161.0.0.0 Safari/537.36"
+    }
+  },
+  "errors": []
+}

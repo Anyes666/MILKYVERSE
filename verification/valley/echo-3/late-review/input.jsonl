@@ -1,0 +1,1266 @@
+{"when": "2026-12-13T20:28:40.775", "elapsed": 1.391, "virtual_ms": 0, "action": "open", "url": "http://127.0.0.1:8766/game/", "chrome": "161.0.8212.0"}
+{"when": "2026-12-13T20:28:41.579", "elapsed": 2.188, "virtual_ms": 1000, "action": "image", "file": "001.jpg"}
+{"when": "2026-12-13T20:28:56.933", "elapsed": 17.547, "virtual_ms": 1000, "action": "command", "keys": "@881,357 256"}
+{"when": "2026-12-13T20:28:56.957", "elapsed": 17.563, "virtual_ms": 1000, "action": "step", "key": "@881,357"}
+{"when": "2026-12-13T20:28:56.998", "elapsed": 17.61, "virtual_ms": 1256, "action": "step", "key": "256"}
+{"when": "2026-12-13T20:28:57.239", "elapsed": 17.844, "virtual_ms": 1352, "action": "image", "file": "002.jpg"}
+{"when": "2026-12-13T20:29:00.399", "elapsed": 21.0, "virtual_ms": 1352, "action": "command", "keys": "1000"}
+{"when": "2026-12-13T20:29:00.478", "elapsed": 21.094, "virtual_ms": 2352, "action": "step", "key": "1000"}
+{"when": "2026-12-13T20:29:00.827", "elapsed": 21.438, "virtual_ms": 2448, "action": "image", "file": "003.jpg"}
+{"when": "2026-12-13T20:29:04.819", "elapsed": 25.422, "virtual_ms": 2448, "action": "command", "keys": "1000"}
+{"when": "2026-12-13T20:29:04.835", "elapsed": 25.438, "virtual_ms": 3448, "action": "step", "key": "1000"}
+{"when": "2026-12-13T20:29:05.402", "elapsed": 26.016, "virtual_ms": 3544, "action": "image", "file": "004.jpg"}
+{"when": "2026-12-13T20:29:08.387", "elapsed": 29.0, "virtual_ms": 3544, "action": "command", "keys": "750"}
+{"when": "2026-12-13T20:29:09.106", "elapsed": 29.719, "virtual_ms": 4294, "action": "step", "key": "750"}
+{"when": "2026-12-13T20:29:09.155", "elapsed": 29.766, "virtual_ms": 4390, "action": "image", "file": "005.jpg"}
+{"when": "2026-12-13T20:29:12.151", "elapsed": 32.766, "virtual_ms": 4390, "action": "command", "keys": "w+d:1000"}
+{"when": "2026-12-13T20:29:13.106", "elapsed": 33.719, "virtual_ms": 5390, "action": "step", "key": "w+d:1000"}
+{"when": "2026-12-13T20:29:13.153", "elapsed": 33.766, "virtual_ms": 5486, "action": "image", "file": "006.jpg"}
+{"when": "2026-12-13T20:29:20.999", "elapsed": 41.61, "virtual_ms": 5486, "action": "command", "keys": "w:660 f"}
+{"when": "2026-12-13T20:29:21.458", "elapsed": 42.063, "virtual_ms": 6146, "action": "step", "key": "w:660"}
+{"when": "2026-12-13T20:29:21.591", "elapsed": 42.204, "virtual_ms": 6242, "action": "step", "key": "f"}
+{"when": "2026-12-13T20:29:21.761", "elapsed": 42.375, "virtual_ms": 6338, "action": "image", "file": "007.jpg"}
+{"when": "2026-12-13T20:29:25.959", "elapsed": 46.563, "virtual_ms": 6338, "action": "command", "keys": "w+a+t:1800"}
+{"when": "2026-12-13T20:29:27.161", "elapsed": 47.766, "virtual_ms": 8138, "action": "step", "key": "w+a+t:1800"}
+{"when": "2026-12-13T20:29:27.322", "elapsed": 47.938, "virtual_ms": 8234, "action": "image", "file": "008.jpg"}
+{"when": "2026-12-13T20:29:31.334", "elapsed": 51.938, "virtual_ms": 8234, "action": "command", "keys": "f a+s:980"}
+{"when": "2026-12-13T20:29:31.411", "elapsed": 52.016, "virtual_ms": 8330, "action": "step", "key": "f"}
+{"when": "2026-12-13T20:29:32.094", "elapsed": 52.704, "virtual_ms": 9310, "action": "step", "key": "a+s:980"}
+{"when": "2026-12-13T20:29:32.173", "elapsed": 52.782, "virtual_ms": 9406, "action": "image", "file": "009.jpg"}
+{"when": "2026-12-13T20:29:35.548", "elapsed": 56.157, "virtual_ms": 9406, "action": "command", "keys": "f"}
+{"when": "2026-12-13T20:29:35.609", "elapsed": 56.219, "virtual_ms": 9502, "action": "step", "key": "f"}
+{"when": "2026-12-13T20:29:35.713", "elapsed": 56.329, "virtual_ms": 9598, "action": "image", "file": "010.jpg"}
+{"when": "2026-12-13T20:29:41.549", "elapsed": 62.157, "virtual_ms": 9598, "action": "command", "keys": "1800"}
+{"when": "2026-12-13T20:29:42.818", "elapsed": 63.422, "virtual_ms": 11398, "action": "step", "key": "1800"}
+{"when": "2026-12-13T20:29:42.888", "elapsed": 63.5, "virtual_ms": 11494, "action": "image", "file": "011.jpg"}
+{"when": "2026-12-13T20:29:46.616", "elapsed": 67.219, "virtual_ms": 11494, "action": "command", "keys": "850"}
+{"when": "2026-12-13T20:29:47.131", "elapsed": 67.735, "virtual_ms": 12344, "action": "step", "key": "850"}
+{"when": "2026-12-13T20:29:47.197", "elapsed": 67.813, "virtual_ms": 12440, "action": "image", "file": "012.jpg"}
+{"when": "2026-12-13T20:29:51.097", "elapsed": 71.704, "virtual_ms": 12440, "action": "command", "keys": "f j:600"}
+{"when": "2026-12-13T20:29:51.140", "elapsed": 71.75, "virtual_ms": 12536, "action": "step", "key": "f"}
+{"when": "2026-12-13T20:29:51.590", "elapsed": 72.204, "virtual_ms": 13136, "action": "step", "key": "j:600"}
+{"when": "2026-12-13T20:29:51.655", "elapsed": 72.266, "virtual_ms": 13232, "action": "image", "file": "013.jpg"}
+{"when": "2026-12-13T20:29:56.933", "elapsed": 77.547, "virtual_ms": 13232, "action": "command", "keys": "j:1000 250 j:900"}
+{"when": "2026-12-13T20:29:57.532", "elapsed": 78.141, "virtual_ms": 14232, "action": "step", "key": "j:1000"}
+{"when": "2026-12-13T20:29:57.663", "elapsed": 78.266, "virtual_ms": 14482, "action": "step", "key": "250"}
+{"when": "2026-12-13T20:29:58.199", "elapsed": 78.813, "virtual_ms": 15382, "action": "step", "key": "j:900"}
+{"when": "2026-12-13T20:29:58.249", "elapsed": 78.86, "virtual_ms": 15478, "action": "image", "file": "014.jpg"}
+{"when": "2026-12-13T20:30:09.018", "elapsed": 89.625, "virtual_ms": 15478, "action": "command", "keys": "Space w+a:840 a:750"}
+{"when": "2026-12-13T20:30:09.050", "elapsed": 89.657, "virtual_ms": 15574, "action": "step", "key": "Space"}
+{"when": "2026-12-13T20:30:09.584", "elapsed": 90.188, "virtual_ms": 16414, "action": "step", "key": "w+a:840"}
+{"when": "2026-12-13T20:30:10.042", "elapsed": 90.657, "virtual_ms": 17164, "action": "step", "key": "a:750"}
+{"when": "2026-12-13T20:30:10.104", "elapsed": 90.719, "virtual_ms": 17260, "action": "image", "file": "015.jpg"}
+{"when": "2026-12-13T20:30:14.369", "elapsed": 94.985, "virtual_ms": 17260, "action": "command", "keys": "w+t:1200 a+t:1900"}
+{"when": "2026-12-13T20:30:15.083", "elapsed": 95.688, "virtual_ms": 18460, "action": "step", "key": "w+t:1200"}
+{"when": "2026-12-13T20:30:16.054", "elapsed": 96.657, "virtual_ms": 20360, "action": "step", "key": "a+t:1900"}
+{"when": "2026-12-13T20:30:16.111", "elapsed": 96.719, "virtual_ms": 20456, "action": "image", "file": "016.jpg"}
+{"when": "2026-12-13T20:30:20.354", "elapsed": 100.969, "virtual_ms": 20456, "action": "command", "keys": "s:730 a+t:2210"}
+{"when": "2026-12-13T20:30:20.740", "elapsed": 101.344, "virtual_ms": 21186, "action": "step", "key": "s:730"}
+{"when": "2026-12-13T20:30:21.881", "elapsed": 102.485, "virtual_ms": 23396, "action": "step", "key": "a+t:2210"}
+{"when": "2026-12-13T20:30:21.957", "elapsed": 102.563, "virtual_ms": 23492, "action": "image", "file": "017.jpg"}
+{"when": "2026-12-13T20:30:26.354", "elapsed": 106.969, "virtual_ms": 23492, "action": "command", "keys": "w+d+t:1280 w+t:2140"}
+{"when": "2026-12-13T20:30:26.904", "elapsed": 107.516, "virtual_ms": 24772, "action": "step", "key": "w+d+t:1280"}
+{"when": "2026-12-13T20:30:27.830", "elapsed": 108.438, "virtual_ms": 26912, "action": "step", "key": "w+t:2140"}
+{"when": "2026-12-13T20:30:27.871", "elapsed": 108.485, "virtual_ms": 27008, "action": "image", "file": "018.jpg"}
+{"when": "2026-12-13T20:30:32.810", "elapsed": 113.422, "virtual_ms": 27008, "action": "command", "keys": "w+a:400 w:970 f"}
+{"when": "2026-12-13T20:30:32.965", "elapsed": 113.579, "virtual_ms": 27408, "action": "step", "key": "w+a:400"}
+{"when": "2026-12-13T20:30:33.354", "elapsed": 113.969, "virtual_ms": 28378, "action": "step", "key": "w:970"}
+{"when": "2026-12-13T20:30:33.382", "elapsed": 113.985, "virtual_ms": 28474, "action": "step", "key": "f"}
+{"when": "2026-12-13T20:30:33.424", "elapsed": 114.032, "virtual_ms": 28570, "action": "image", "file": "019.jpg"}
+{"when": "2026-12-13T20:30:37.478", "elapsed": 118.094, "virtual_ms": 28570, "action": "command", "keys": "w+a:1120 f 200"}
+{"when": "2026-12-13T20:30:37.971", "elapsed": 118.579, "virtual_ms": 29690, "action": "step", "key": "w+a:1120"}
+{"when": "2026-12-13T20:30:38.001", "elapsed": 118.61, "virtual_ms": 29786, "action": "step", "key": "f"}
+{"when": "2026-12-13T20:30:38.063", "elapsed": 118.672, "virtual_ms": 29986, "action": "step", "key": "200"}
+{"when": "2026-12-13T20:30:38.111", "elapsed": 118.719, "virtual_ms": 30082, "action": "image", "file": "020.jpg"}
+{"when": "2026-12-13T20:30:41.466", "elapsed": 122.079, "virtual_ms": 30082, "action": "command", "keys": "2 g c"}
+{"when": "2026-12-13T20:30:41.470", "elapsed": 122.079, "virtual_ms": 30084, "action": "step", "key": "2"}
+{"when": "2026-12-13T20:30:41.513", "elapsed": 122.125, "virtual_ms": 30180, "action": "step", "key": "g"}
+{"when": "2026-12-13T20:30:41.560", "elapsed": 122.172, "virtual_ms": 30276, "action": "step", "key": "c"}
+{"when": "2026-12-13T20:30:41.654", "elapsed": 122.266, "virtual_ms": 30372, "action": "image", "file": "021.jpg"}
+{"when": "2026-12-13T20:30:44.477", "elapsed": 125.079, "virtual_ms": 30372, "action": "command", "keys": "@340,312 . Escape m"}
+{"when": "2026-12-13T20:30:44.486", "elapsed": 125.094, "virtual_ms": 30372, "action": "step", "key": "@340,312"}
+{"when": "2026-12-13T20:30:44.513", "elapsed": 125.125, "virtual_ms": 30372, "action": "image", "file": "022.jpg"}
+{"when": "2026-12-13T20:30:44.542", "elapsed": 125.157, "virtual_ms": 30468, "action": "step", "key": "Escape"}
+{"when": "2026-12-13T20:30:44.587", "elapsed": 125.188, "virtual_ms": 30564, "action": "step", "key": "m"}
+{"when": "2026-12-13T20:30:44.649", "elapsed": 125.25, "virtual_ms": 30660, "action": "image", "file": "023.jpg"}
+{"when": "2026-12-13T20:30:48.013", "elapsed": 128.625, "virtual_ms": 30660, "action": "command", "keys": "Escape 2 g a+t:5300"}
+{"when": "2026-12-13T20:30:48.044", "elapsed": 128.657, "virtual_ms": 30756, "action": "step", "key": "Escape"}
+{"when": "2026-12-13T20:30:48.048", "elapsed": 128.657, "virtual_ms": 30758, "action": "step", "key": "2"}
+{"when": "2026-12-13T20:30:48.072", "elapsed": 128.688, "virtual_ms": 30854, "action": "step", "key": "g"}
+{"when": "2026-12-13T20:30:50.530", "elapsed": 131.141, "virtual_ms": 36154, "action": "step", "key": "a+t:5300"}
+{"when": "2026-12-13T20:30:50.583", "elapsed": 131.188, "virtual_ms": 36250, "action": "image", "file": "024.jpg"}
+{"when": "2026-12-13T20:30:56.044", "elapsed": 136.657, "virtual_ms": 36250, "action": "command", "keys": "2 450 w+a+e:1200 a+t:3100"}
+{"when": "2026-12-13T20:30:56.047", "elapsed": 136.657, "virtual_ms": 36252, "action": "step", "key": "2"}
+{"when": "2026-12-13T20:30:56.226", "elapsed": 136.829, "virtual_ms": 36702, "action": "step", "key": "450"}
+{"when": "2026-12-13T20:30:56.774", "elapsed": 137.375, "virtual_ms": 37902, "action": "step", "key": "w+a+e:1200"}
+{"when": "2026-12-13T20:30:58.164", "elapsed": 138.766, "virtual_ms": 41002, "action": "step", "key": "a+t:3100"}
+{"when": "2026-12-13T20:30:58.207", "elapsed": 138.813, "virtual_ms": 41098, "action": "image", "file": "025.jpg"}
+{"when": "2026-12-13T20:31:03.064", "elapsed": 143.672, "virtual_ms": 41098, "action": "command", "keys": "2 480 . @1107,293 540"}
+{"when": "2026-12-13T20:31:03.072", "elapsed": 143.688, "virtual_ms": 41100, "action": "step", "key": "2"}
+{"when": "2026-12-13T20:31:03.303", "elapsed": 143.907, "virtual_ms": 41580, "action": "step", "key": "480"}
+{"when": "2026-12-13T20:31:03.330", "elapsed": 143.938, "virtual_ms": 41580, "action": "image", "file": "026.jpg"}
+{"when": "2026-12-13T20:31:03.336", "elapsed": 143.938, "virtual_ms": 41580, "action": "step", "key": "@1107,293"}
+{"when": "2026-12-13T20:31:03.553", "elapsed": 144.157, "virtual_ms": 42120, "action": "step", "key": "540"}
+{"when": "2026-12-13T20:31:03.600", "elapsed": 144.204, "virtual_ms": 42216, "action": "image", "file": "027.jpg"}
+{"when": "2026-12-13T20:31:09.859", "elapsed": 150.469, "virtual_ms": 42216, "action": "command", "keys": "1:200 600 . 2:200 600 . g a+t:6700"}
+{"when": "2026-12-13T20:31:10.013", "elapsed": 150.625, "virtual_ms": 42416, "action": "step", "key": "1:200"}
+{"when": "2026-12-13T20:31:10.323", "elapsed": 150.938, "virtual_ms": 43016, "action": "step", "key": "600"}
+{"when": "2026-12-13T20:31:10.400", "elapsed": 151.016, "virtual_ms": 43016, "action": "image", "file": "028.jpg"}
+{"when": "2026-12-13T20:31:10.550", "elapsed": 151.157, "virtual_ms": 43216, "action": "step", "key": "2:200"}
+{"when": "2026-12-13T20:31:10.835", "elapsed": 151.438, "virtual_ms": 43816, "action": "step", "key": "600"}
+{"when": "2026-12-13T20:31:10.897", "elapsed": 151.5, "virtual_ms": 43816, "action": "image", "file": "029.jpg"}
+{"when": "2026-12-13T20:31:10.990", "elapsed": 151.594, "virtual_ms": 43912, "action": "step", "key": "g"}
+{"when": "2026-12-13T20:31:14.489", "elapsed": 155.094, "virtual_ms": 50612, "action": "step", "key": "a+t:6700"}
+{"when": "2026-12-13T20:31:14.594", "elapsed": 155.204, "virtual_ms": 50708, "action": "image", "file": "030.jpg"}
+{"when": "2026-12-13T20:31:20.923", "elapsed": 161.532, "virtual_ms": 50708, "action": "command", "keys": "w+a+e:600 w+a+t:6500 a+t:7500"}
+{"when": "2026-12-13T20:31:21.298", "elapsed": 161.907, "virtual_ms": 51308, "action": "step", "key": "w+a+e:600"}
+{"when": "2026-12-13T20:31:24.670", "elapsed": 165.282, "virtual_ms": 57808, "action": "step", "key": "w+a+t:6500"}
+{"when": "2026-12-13T20:31:28.823", "elapsed": 169.438, "virtual_ms": 65308, "action": "step", "key": "a+t:7500"}
+{"when": "2026-12-13T20:31:28.921", "elapsed": 169.532, "virtual_ms": 65404, "action": "image", "file": "031.jpg"}
+{"when": "2026-12-13T20:31:37.754", "elapsed": 178.36, "virtual_ms": 65404, "action": "command", "keys": "w+t:2100 w+a+t:7600"}
+{"when": "2026-12-13T20:31:39.142", "elapsed": 179.75, "virtual_ms": 67504, "action": "step", "key": "w+t:2100"}
+{"when": "2026-12-13T20:31:44.305", "elapsed": 184.907, "virtual_ms": 75104, "action": "step", "key": "w+a+t:7600"}
+{"when": "2026-12-13T20:31:44.388", "elapsed": 185.0, "virtual_ms": 75200, "action": "image", "file": "032.jpg"}
+{"when": "2026-12-13T20:31:49.185", "elapsed": 189.797, "virtual_ms": 75200, "action": "command", "keys": "w+a+t:4600 w+t:2800"}
+{"when": "2026-12-13T20:31:52.328", "elapsed": 192.938, "virtual_ms": 79800, "action": "step", "key": "w+a+t:4600"}
+{"when": "2026-12-13T20:31:54.191", "elapsed": 194.797, "virtual_ms": 82600, "action": "step", "key": "w+t:2800"}
+{"when": "2026-12-13T20:31:54.258", "elapsed": 194.86, "virtual_ms": 82696, "action": "image", "file": "033.jpg"}
+{"when": "2026-12-13T20:31:57.103", "elapsed": 197.719, "virtual_ms": 82696, "action": "command", "keys": "720"}
+{"when": "2026-12-13T20:31:57.521", "elapsed": 198.125, "virtual_ms": 83416, "action": "step", "key": "720"}
+{"when": "2026-12-13T20:31:57.590", "elapsed": 198.204, "virtual_ms": 83512, "action": "image", "file": "034.jpg"}
+{"when": "2026-12-13T20:32:01.721", "elapsed": 202.329, "virtual_ms": 83512, "action": "command", "keys": "650"}
+{"when": "2026-12-13T20:32:02.248", "elapsed": 202.86, "virtual_ms": 84162, "action": "step", "key": "650"}
+{"when": "2026-12-13T20:32:02.344", "elapsed": 202.954, "virtual_ms": 84258, "action": "image", "file": "035.jpg"}
+{"when": "2026-12-13T20:32:05.409", "elapsed": 206.016, "virtual_ms": 84258, "action": "command", "keys": "345"}
+{"when": "2026-12-13T20:32:05.575", "elapsed": 206.188, "virtual_ms": 84603, "action": "step", "key": "345"}
+{"when": "2026-12-13T20:32:05.638", "elapsed": 206.25, "virtual_ms": 84699, "action": "image", "file": "036.jpg"}
+{"when": "2026-12-13T20:32:09.284", "elapsed": 209.891, "virtual_ms": 84699, "action": "command", "keys": "g 320"}
+{"when": "2026-12-13T20:32:09.318", "elapsed": 209.922, "virtual_ms": 84795, "action": "step", "key": "g"}
+{"when": "2026-12-13T20:32:09.444", "elapsed": 210.047, "virtual_ms": 85115, "action": "step", "key": "320"}
+{"when": "2026-12-13T20:32:09.502", "elapsed": 210.11, "virtual_ms": 85211, "action": "image", "file": "037.jpg"}
+{"when": "2026-12-13T20:32:12.681", "elapsed": 213.297, "virtual_ms": 85211, "action": "command", "keys": "f 650 . w+a+t:2120 w+t:2100"}
+{"when": "2026-12-13T20:32:12.731", "elapsed": 213.344, "virtual_ms": 85307, "action": "step", "key": "f"}
+{"when": "2026-12-13T20:32:13.042", "elapsed": 213.657, "virtual_ms": 85957, "action": "step", "key": "650"}
+{"when": "2026-12-13T20:32:13.072", "elapsed": 213.688, "virtual_ms": 85957, "action": "image", "file": "038.jpg"}
+{"when": "2026-12-13T20:32:14.202", "elapsed": 214.813, "virtual_ms": 88077, "action": "step", "key": "w+a+t:2120"}
+{"when": "2026-12-13T20:32:15.252", "elapsed": 215.86, "virtual_ms": 90177, "action": "step", "key": "w+t:2100"}
+{"when": "2026-12-13T20:32:15.309", "elapsed": 215.922, "virtual_ms": 90273, "action": "image", "file": "039.jpg"}
+{"when": "2026-12-13T20:32:20.701", "elapsed": 221.313, "virtual_ms": 90273, "action": "command", "keys": "1:96 w+d:655 w:683"}
+{"when": "2026-12-13T20:32:20.739", "elapsed": 221.344, "virtual_ms": 90369, "action": "step", "key": "1:96"}
+{"when": "2026-12-13T20:32:21.040", "elapsed": 221.641, "virtual_ms": 91024, "action": "step", "key": "w+d:655"}
+{"when": "2026-12-13T20:32:21.394", "elapsed": 222.0, "virtual_ms": 91707, "action": "step", "key": "w:683"}
+{"when": "2026-12-13T20:32:21.455", "elapsed": 222.063, "virtual_ms": 91803, "action": "image", "file": "040.jpg"}
+{"when": "2026-12-13T20:32:25.180", "elapsed": 225.782, "virtual_ms": 91803, "action": "command", "keys": "f 312 . e 680"}
+{"when": "2026-12-13T20:32:25.222", "elapsed": 225.829, "virtual_ms": 91899, "action": "step", "key": "f"}
+{"when": "2026-12-13T20:32:25.361", "elapsed": 225.969, "virtual_ms": 92211, "action": "step", "key": "312"}
+{"when": "2026-12-13T20:32:25.399", "elapsed": 226.0, "virtual_ms": 92211, "action": "image", "file": "041.jpg"}
+{"when": "2026-12-13T20:32:25.451", "elapsed": 226.063, "virtual_ms": 92307, "action": "step", "key": "e"}
+{"when": "2026-12-13T20:32:25.813", "elapsed": 226.422, "virtual_ms": 92987, "action": "step", "key": "680"}
+{"when": "2026-12-13T20:32:25.869", "elapsed": 226.485, "virtual_ms": 93083, "action": "image", "file": "042.jpg"}
+{"when": "2026-12-13T20:32:29.844", "elapsed": 230.454, "virtual_ms": 93083, "action": "command", "keys": "d:1460 w:670 f 320"}
+{"when": "2026-12-13T20:32:30.596", "elapsed": 231.204, "virtual_ms": 94543, "action": "step", "key": "d:1460"}
+{"when": "2026-12-13T20:32:30.932", "elapsed": 231.547, "virtual_ms": 95213, "action": "step", "key": "w:670"}
+{"when": "2026-12-13T20:32:30.968", "elapsed": 231.579, "virtual_ms": 95309, "action": "step", "key": "f"}
+{"when": "2026-12-13T20:32:31.110", "elapsed": 231.719, "virtual_ms": 95629, "action": "step", "key": "320"}
+{"when": "2026-12-13T20:32:31.171", "elapsed": 231.782, "virtual_ms": 95725, "action": "image", "file": "043.jpg"}
+{"when": "2026-12-13T20:32:35.371", "elapsed": 235.985, "virtual_ms": 95725, "action": "command", "keys": "w+d:440 d:300 f 256"}
+{"when": "2026-12-13T20:32:35.600", "elapsed": 236.204, "virtual_ms": 96165, "action": "step", "key": "w+d:440"}
+{"when": "2026-12-13T20:32:35.736", "elapsed": 236.344, "virtual_ms": 96465, "action": "step", "key": "d:300"}
+{"when": "2026-12-13T20:32:35.764", "elapsed": 236.375, "virtual_ms": 96561, "action": "step", "key": "f"}
+{"when": "2026-12-13T20:32:35.873", "elapsed": 236.485, "virtual_ms": 96817, "action": "step", "key": "256"}
+{"when": "2026-12-13T20:32:35.921", "elapsed": 236.532, "virtual_ms": 96913, "action": "image", "file": "044.jpg"}
+{"when": "2026-12-13T20:32:39.915", "elapsed": 240.516, "virtual_ms": 96913, "action": "command", "keys": "w+a:695 w:940 f 384"}
+{"when": "2026-12-13T20:32:40.265", "elapsed": 240.875, "virtual_ms": 97608, "action": "step", "key": "w+a:695"}
+{"when": "2026-12-13T20:32:40.728", "elapsed": 241.344, "virtual_ms": 98548, "action": "step", "key": "w:940"}
+{"when": "2026-12-13T20:32:40.755", "elapsed": 241.36, "virtual_ms": 98644, "action": "step", "key": "f"}
+{"when": "2026-12-13T20:32:40.917", "elapsed": 241.532, "virtual_ms": 99028, "action": "step", "key": "384"}
+{"when": "2026-12-13T20:32:40.969", "elapsed": 241.579, "virtual_ms": 99124, "action": "image", "file": "045.jpg"}
+{"when": "2026-12-13T20:32:44.225", "elapsed": 244.829, "virtual_ms": 99124, "action": "command", "keys": "w:424 f 600"}
+{"when": "2026-12-13T20:32:44.440", "elapsed": 245.047, "virtual_ms": 99548, "action": "step", "key": "w:424"}
+{"when": "2026-12-13T20:32:44.478", "elapsed": 245.094, "virtual_ms": 99644, "action": "step", "key": "f"}
+{"when": "2026-12-13T20:32:44.754", "elapsed": 245.36, "virtual_ms": 100244, "action": "step", "key": "600"}
+{"when": "2026-12-13T20:32:44.817", "elapsed": 245.422, "virtual_ms": 100340, "action": "image", "file": "046.jpg"}
+{"when": "2026-12-13T20:32:56.011", "elapsed": 256.625, "virtual_ms": 100340, "action": "command", "keys": "w+t:1190 e 800"}
+{"when": "2026-12-13T20:32:56.610", "elapsed": 257.219, "virtual_ms": 101530, "action": "step", "key": "w+t:1190"}
+{"when": "2026-12-13T20:32:56.645", "elapsed": 257.25, "virtual_ms": 101626, "action": "step", "key": "e"}
+{"when": "2026-12-13T20:32:57.016", "elapsed": 257.625, "virtual_ms": 102426, "action": "step", "key": "800"}
+{"when": "2026-12-13T20:32:57.067", "elapsed": 257.672, "virtual_ms": 102522, "action": "image", "file": "047.jpg"}
+{"when": "2026-12-13T20:33:01.927", "elapsed": 262.532, "virtual_ms": 102522, "action": "command", "keys": "w+a:1240 2:96 e 720"}
+{"when": "2026-12-13T20:33:02.502", "elapsed": 263.11, "virtual_ms": 103762, "action": "step", "key": "w+a:1240"}
+{"when": "2026-12-13T20:33:02.527", "elapsed": 263.141, "virtual_ms": 103858, "action": "step", "key": "2:96"}
+{"when": "2026-12-13T20:33:02.552", "elapsed": 263.157, "virtual_ms": 103954, "action": "step", "key": "e"}
+{"when": "2026-12-13T20:33:02.865", "elapsed": 263.469, "virtual_ms": 104674, "action": "step", "key": "720"}
+{"when": "2026-12-13T20:33:02.906", "elapsed": 263.516, "virtual_ms": 104770, "action": "image", "file": "048.jpg"}
+{"when": "2026-12-13T20:33:06.354", "elapsed": 266.969, "virtual_ms": 104770, "action": "command", "keys": "a+Shift:260 w+j:1050"}
+{"when": "2026-12-13T20:33:06.456", "elapsed": 267.063, "virtual_ms": 105030, "action": "step", "key": "a+Shift:260"}
+{"when": "2026-12-13T20:33:06.962", "elapsed": 267.563, "virtual_ms": 106080, "action": "step", "key": "w+j:1050"}
+{"when": "2026-12-13T20:33:07.002", "elapsed": 267.61, "virtual_ms": 106176, "action": "image", "file": "049.jpg"}
+{"when": "2026-12-13T20:33:10.266", "elapsed": 270.875, "virtual_ms": 106176, "action": "command", "keys": "s+j:300 j:2400"}
+{"when": "2026-12-13T20:33:10.385", "elapsed": 271.0, "virtual_ms": 106476, "action": "step", "key": "s+j:300"}
+{"when": "2026-12-13T20:33:11.519", "elapsed": 272.125, "virtual_ms": 108876, "action": "step", "key": "j:2400"}
+{"when": "2026-12-13T20:33:11.560", "elapsed": 272.172, "virtual_ms": 108972, "action": "image", "file": "050.jpg"}
+{"when": "2026-12-13T20:33:15.177", "elapsed": 275.782, "virtual_ms": 108972, "action": "command", "keys": "1:96 w+e:350 j:1800"}
+{"when": "2026-12-13T20:33:15.211", "elapsed": 275.813, "virtual_ms": 109068, "action": "step", "key": "1:96"}
+{"when": "2026-12-13T20:33:15.369", "elapsed": 275.985, "virtual_ms": 109418, "action": "step", "key": "w+e:350"}
+{"when": "2026-12-13T20:33:16.240", "elapsed": 276.844, "virtual_ms": 111218, "action": "step", "key": "j:1800"}
+{"when": "2026-12-13T20:33:16.295", "elapsed": 276.907, "virtual_ms": 111314, "action": "image", "file": "051.jpg"}
+{"when": "2026-12-13T20:33:20.340", "elapsed": 280.954, "virtual_ms": 111314, "action": "command", "keys": "j 165 j 178 j 160 j 180 j 160 j"}
+{"when": "2026-12-13T20:33:20.368", "elapsed": 280.969, "virtual_ms": 111410, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:33:20.426", "elapsed": 281.032, "virtual_ms": 111575, "action": "step", "key": "165"}
+{"when": "2026-12-13T20:33:20.455", "elapsed": 281.063, "virtual_ms": 111671, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:33:20.517", "elapsed": 281.125, "virtual_ms": 111849, "action": "step", "key": "178"}
+{"when": "2026-12-13T20:33:20.546", "elapsed": 281.157, "virtual_ms": 111945, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:33:20.602", "elapsed": 281.204, "virtual_ms": 112105, "action": "step", "key": "160"}
+{"when": "2026-12-13T20:33:20.630", "elapsed": 281.235, "virtual_ms": 112201, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:33:20.707", "elapsed": 281.313, "virtual_ms": 112381, "action": "step", "key": "180"}
+{"when": "2026-12-13T20:33:20.744", "elapsed": 281.36, "virtual_ms": 112477, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:33:20.804", "elapsed": 281.407, "virtual_ms": 112637, "action": "step", "key": "160"}
+{"when": "2026-12-13T20:33:20.834", "elapsed": 281.438, "virtual_ms": 112733, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:33:20.890", "elapsed": 281.5, "virtual_ms": 112829, "action": "image", "file": "052.jpg"}
+{"when": "2026-12-13T20:33:25.184", "elapsed": 285.797, "virtual_ms": 112829, "action": "command", "keys": "j 192 j 215 j 184 q 854"}
+{"when": "2026-12-13T20:33:25.208", "elapsed": 285.813, "virtual_ms": 112925, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:33:25.271", "elapsed": 285.875, "virtual_ms": 113117, "action": "step", "key": "192"}
+{"when": "2026-12-13T20:33:25.294", "elapsed": 285.907, "virtual_ms": 113213, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:33:25.366", "elapsed": 285.969, "virtual_ms": 113428, "action": "step", "key": "215"}
+{"when": "2026-12-13T20:33:25.389", "elapsed": 286.0, "virtual_ms": 113524, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:33:25.458", "elapsed": 286.063, "virtual_ms": 113708, "action": "step", "key": "184"}
+{"when": "2026-12-13T20:33:25.487", "elapsed": 286.094, "virtual_ms": 113804, "action": "step", "key": "q"}
+{"when": "2026-12-13T20:33:25.887", "elapsed": 286.5, "virtual_ms": 114658, "action": "step", "key": "854"}
+{"when": "2026-12-13T20:33:25.953", "elapsed": 286.563, "virtual_ms": 114754, "action": "image", "file": "053.jpg"}
+{"when": "2026-12-13T20:33:29.633", "elapsed": 290.235, "virtual_ms": 114754, "action": "command", "keys": "q 760"}
+{"when": "2026-12-13T20:33:29.661", "elapsed": 290.266, "virtual_ms": 114850, "action": "step", "key": "q"}
+{"when": "2026-12-13T20:33:29.985", "elapsed": 290.594, "virtual_ms": 115610, "action": "step", "key": "760"}
+{"when": "2026-12-13T20:33:30.028", "elapsed": 290.641, "virtual_ms": 115706, "action": "image", "file": "054.jpg"}
+{"when": "2026-12-13T20:33:33.285", "elapsed": 293.891, "virtual_ms": 115706, "action": "command", "keys": "s+q:230 900"}
+{"when": "2026-12-13T20:33:33.370", "elapsed": 293.985, "virtual_ms": 115936, "action": "step", "key": "s+q:230"}
+{"when": "2026-12-13T20:33:33.775", "elapsed": 294.391, "virtual_ms": 116836, "action": "step", "key": "900"}
+{"when": "2026-12-13T20:33:33.834", "elapsed": 294.438, "virtual_ms": 116932, "action": "image", "file": "055.jpg"}
+{"when": "2026-12-13T20:33:38.418", "elapsed": 299.032, "virtual_ms": 116932, "action": "command", "keys": "e 710 2:96 250 e 512"}
+{"when": "2026-12-13T20:33:38.444", "elapsed": 299.047, "virtual_ms": 117028, "action": "step", "key": "e"}
+{"when": "2026-12-13T20:33:38.755", "elapsed": 299.36, "virtual_ms": 117738, "action": "step", "key": "710"}
+{"when": "2026-12-13T20:33:38.786", "elapsed": 299.391, "virtual_ms": 117834, "action": "step", "key": "2:96"}
+{"when": "2026-12-13T20:33:38.875", "elapsed": 299.485, "virtual_ms": 118084, "action": "step", "key": "250"}
+{"when": "2026-12-13T20:33:38.900", "elapsed": 299.516, "virtual_ms": 118180, "action": "step", "key": "e"}
+{"when": "2026-12-13T20:33:39.112", "elapsed": 299.719, "virtual_ms": 118692, "action": "step", "key": "512"}
+{"when": "2026-12-13T20:33:39.159", "elapsed": 299.766, "virtual_ms": 118788, "action": "image", "file": "056.jpg"}
+{"when": "2026-12-13T20:33:43.773", "elapsed": 304.375, "virtual_ms": 118788, "action": "command", "keys": "s:1010 j 170 j 170 j 156 j 185 j 182 j 164 j 190 j"}
+{"when": "2026-12-13T20:33:44.242", "elapsed": 304.844, "virtual_ms": 119798, "action": "step", "key": "s:1010"}
+{"when": "2026-12-13T20:33:44.266", "elapsed": 304.875, "virtual_ms": 119894, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:33:44.326", "elapsed": 304.938, "virtual_ms": 120064, "action": "step", "key": "170"}
+{"when": "2026-12-13T20:33:44.349", "elapsed": 304.954, "virtual_ms": 120160, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:33:44.409", "elapsed": 305.016, "virtual_ms": 120330, "action": "step", "key": "170"}
+{"when": "2026-12-13T20:33:44.441", "elapsed": 305.047, "virtual_ms": 120426, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:33:44.486", "elapsed": 305.094, "virtual_ms": 120582, "action": "step", "key": "156"}
+{"when": "2026-12-13T20:33:44.514", "elapsed": 305.125, "virtual_ms": 120678, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:33:44.585", "elapsed": 305.188, "virtual_ms": 120863, "action": "step", "key": "185"}
+{"when": "2026-12-13T20:33:44.611", "elapsed": 305.219, "virtual_ms": 120959, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:33:44.673", "elapsed": 305.282, "virtual_ms": 121141, "action": "step", "key": "182"}
+{"when": "2026-12-13T20:33:44.705", "elapsed": 305.313, "virtual_ms": 121237, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:33:44.758", "elapsed": 305.36, "virtual_ms": 121401, "action": "step", "key": "164"}
+{"when": "2026-12-13T20:33:44.790", "elapsed": 305.391, "virtual_ms": 121497, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:33:44.865", "elapsed": 305.469, "virtual_ms": 121687, "action": "step", "key": "190"}
+{"when": "2026-12-13T20:33:44.889", "elapsed": 305.5, "virtual_ms": 121783, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:33:44.942", "elapsed": 305.547, "virtual_ms": 121879, "action": "image", "file": "057.jpg"}
+{"when": "2026-12-13T20:33:49.019", "elapsed": 309.625, "virtual_ms": 121879, "action": "command", "keys": "j 170 j 170 j 156 j 185 j 182 j 164 j 190 j 340"}
+{"when": "2026-12-13T20:33:49.043", "elapsed": 309.657, "virtual_ms": 121975, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:33:49.105", "elapsed": 309.719, "virtual_ms": 122145, "action": "step", "key": "170"}
+{"when": "2026-12-13T20:33:49.131", "elapsed": 309.735, "virtual_ms": 122241, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:33:49.194", "elapsed": 309.797, "virtual_ms": 122411, "action": "step", "key": "170"}
+{"when": "2026-12-13T20:33:49.225", "elapsed": 309.829, "virtual_ms": 122507, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:33:49.267", "elapsed": 309.875, "virtual_ms": 122663, "action": "step", "key": "156"}
+{"when": "2026-12-13T20:33:49.297", "elapsed": 309.907, "virtual_ms": 122759, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:33:49.369", "elapsed": 309.985, "virtual_ms": 122944, "action": "step", "key": "185"}
+{"when": "2026-12-13T20:33:49.395", "elapsed": 310.0, "virtual_ms": 123040, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:33:49.452", "elapsed": 310.063, "virtual_ms": 123222, "action": "step", "key": "182"}
+{"when": "2026-12-13T20:33:49.480", "elapsed": 310.094, "virtual_ms": 123318, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:33:49.537", "elapsed": 310.141, "virtual_ms": 123482, "action": "step", "key": "164"}
+{"when": "2026-12-13T20:33:49.565", "elapsed": 310.172, "virtual_ms": 123578, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:33:49.619", "elapsed": 310.235, "virtual_ms": 123768, "action": "step", "key": "190"}
+{"when": "2026-12-13T20:33:49.643", "elapsed": 310.25, "virtual_ms": 123864, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:33:49.784", "elapsed": 310.391, "virtual_ms": 124204, "action": "step", "key": "340"}
+{"when": "2026-12-13T20:33:49.841", "elapsed": 310.454, "virtual_ms": 124300, "action": "image", "file": "058.jpg"}
+{"when": "2026-12-13T20:33:54.204", "elapsed": 314.813, "virtual_ms": 124300, "action": "command", "keys": "j 190 j 185 j 220 j 190 j 300"}
+{"when": "2026-12-13T20:33:54.239", "elapsed": 314.844, "virtual_ms": 124396, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:33:54.316", "elapsed": 314.922, "virtual_ms": 124586, "action": "step", "key": "190"}
+{"when": "2026-12-13T20:33:54.347", "elapsed": 314.954, "virtual_ms": 124682, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:33:54.409", "elapsed": 315.016, "virtual_ms": 124867, "action": "step", "key": "185"}
+{"when": "2026-12-13T20:33:54.439", "elapsed": 315.047, "virtual_ms": 124963, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:33:54.524", "elapsed": 315.125, "virtual_ms": 125183, "action": "step", "key": "220"}
+{"when": "2026-12-13T20:33:54.550", "elapsed": 315.157, "virtual_ms": 125279, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:33:54.612", "elapsed": 315.219, "virtual_ms": 125469, "action": "step", "key": "190"}
+{"when": "2026-12-13T20:33:54.638", "elapsed": 315.25, "virtual_ms": 125565, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:33:54.750", "elapsed": 315.36, "virtual_ms": 125865, "action": "step", "key": "300"}
+{"when": "2026-12-13T20:33:54.798", "elapsed": 315.407, "virtual_ms": 125961, "action": "image", "file": "059.jpg"}
+{"when": "2026-12-13T20:33:58.906", "elapsed": 319.516, "virtual_ms": 125961, "action": "command", "keys": "d:914 f 650"}
+{"when": "2026-12-13T20:33:59.333", "elapsed": 319.938, "virtual_ms": 126875, "action": "step", "key": "d:914"}
+{"when": "2026-12-13T20:33:59.360", "elapsed": 319.969, "virtual_ms": 126971, "action": "step", "key": "f"}
+{"when": "2026-12-13T20:33:59.637", "elapsed": 320.25, "virtual_ms": 127621, "action": "step", "key": "650"}
+{"when": "2026-12-13T20:33:59.696", "elapsed": 320.297, "virtual_ms": 127717, "action": "image", "file": "060.jpg"}
+{"when": "2026-12-13T20:34:03.948", "elapsed": 324.563, "virtual_ms": 127717, "action": "command", "keys": "d:1120 f 700 . 3:96 520 c @329,367 220"}
+{"when": "2026-12-13T20:34:04.434", "elapsed": 325.047, "virtual_ms": 128837, "action": "step", "key": "d:1120"}
+{"when": "2026-12-13T20:34:04.461", "elapsed": 325.063, "virtual_ms": 128933, "action": "step", "key": "f"}
+{"when": "2026-12-13T20:34:04.736", "elapsed": 325.344, "virtual_ms": 129633, "action": "step", "key": "700"}
+{"when": "2026-12-13T20:34:04.775", "elapsed": 325.391, "virtual_ms": 129633, "action": "image", "file": "061.jpg"}
+{"when": "2026-12-13T20:34:04.803", "elapsed": 325.407, "virtual_ms": 129729, "action": "step", "key": "3:96"}
+{"when": "2026-12-13T20:34:04.996", "elapsed": 325.61, "virtual_ms": 130249, "action": "step", "key": "520"}
+{"when": "2026-12-13T20:34:05.029", "elapsed": 325.641, "virtual_ms": 130345, "action": "step", "key": "c"}
+{"when": "2026-12-13T20:34:05.035", "elapsed": 325.641, "virtual_ms": 130345, "action": "step", "key": "@329,367"}
+{"when": "2026-12-13T20:34:05.111", "elapsed": 325.719, "virtual_ms": 130565, "action": "step", "key": "220"}
+{"when": "2026-12-13T20:34:05.148", "elapsed": 325.75, "virtual_ms": 130661, "action": "image", "file": "062.jpg"}
+{"when": "2026-12-13T20:34:08.996", "elapsed": 329.61, "virtual_ms": 130661, "action": "command", "keys": "Escape x w:3580"}
+{"when": "2026-12-13T20:34:09.025", "elapsed": 329.641, "virtual_ms": 130757, "action": "step", "key": "Escape"}
+{"when": "2026-12-13T20:34:09.056", "elapsed": 329.672, "virtual_ms": 130853, "action": "step", "key": "x"}
+{"when": "2026-12-13T20:34:10.792", "elapsed": 331.407, "virtual_ms": 134433, "action": "step", "key": "w:3580"}
+{"when": "2026-12-13T20:34:10.832", "elapsed": 331.438, "virtual_ms": 134529, "action": "image", "file": "063.jpg"}
+{"when": "2026-12-13T20:34:15.153", "elapsed": 335.766, "virtual_ms": 134529, "action": "command", "keys": "w+g:6100"}
+{"when": "2026-12-13T20:34:18.082", "elapsed": 338.688, "virtual_ms": 140629, "action": "step", "key": "w+g:6100"}
+{"when": "2026-12-13T20:34:18.137", "elapsed": 338.75, "virtual_ms": 140725, "action": "image", "file": "064.jpg"}
+{"when": "2026-12-13T20:34:24.018", "elapsed": 344.625, "virtual_ms": 140725, "action": "command", "keys": "w+a:1650 w:1920"}
+{"when": "2026-12-13T20:34:24.798", "elapsed": 345.407, "virtual_ms": 142375, "action": "step", "key": "w+a:1650"}
+{"when": "2026-12-13T20:34:25.718", "elapsed": 346.329, "virtual_ms": 144295, "action": "step", "key": "w:1920"}
+{"when": "2026-12-13T20:34:25.772", "elapsed": 346.375, "virtual_ms": 144391, "action": "image", "file": "065.jpg"}
+{"when": "2026-12-13T20:34:30.161", "elapsed": 350.766, "virtual_ms": 144391, "action": "command", "keys": "w+a:600 w:530 f 380"}
+{"when": "2026-12-13T20:34:30.423", "elapsed": 351.032, "virtual_ms": 144991, "action": "step", "key": "w+a:600"}
+{"when": "2026-12-13T20:34:30.649", "elapsed": 351.25, "virtual_ms": 145521, "action": "step", "key": "w:530"}
+{"when": "2026-12-13T20:34:30.680", "elapsed": 351.282, "virtual_ms": 145617, "action": "step", "key": "f"}
+{"when": "2026-12-13T20:34:30.826", "elapsed": 351.438, "virtual_ms": 145997, "action": "step", "key": "380"}
+{"when": "2026-12-13T20:34:30.873", "elapsed": 351.485, "virtual_ms": 146093, "action": "image", "file": "066.jpg"}
+{"when": "2026-12-13T20:34:34.983", "elapsed": 355.594, "virtual_ms": 146093, "action": "command", "keys": "w:615 f 730"}
+{"when": "2026-12-13T20:34:35.244", "elapsed": 355.86, "virtual_ms": 146708, "action": "step", "key": "w:615"}
+{"when": "2026-12-13T20:34:35.271", "elapsed": 355.875, "virtual_ms": 146804, "action": "step", "key": "f"}
+{"when": "2026-12-13T20:34:35.595", "elapsed": 356.204, "virtual_ms": 147534, "action": "step", "key": "730"}
+{"when": "2026-12-13T20:34:35.649", "elapsed": 356.25, "virtual_ms": 147630, "action": "image", "file": "067.jpg"}
+{"when": "2026-12-13T20:34:42.991", "elapsed": 363.594, "virtual_ms": 147630, "action": "command", "keys": "w+d+t:1350 d:790 f 160"}
+{"when": "2026-12-13T20:34:43.624", "elapsed": 364.235, "virtual_ms": 148980, "action": "step", "key": "w+d+t:1350"}
+{"when": "2026-12-13T20:34:43.986", "elapsed": 364.594, "virtual_ms": 149770, "action": "step", "key": "d:790"}
+{"when": "2026-12-13T20:34:44.018", "elapsed": 364.625, "virtual_ms": 149866, "action": "step", "key": "f"}
+{"when": "2026-12-13T20:34:44.074", "elapsed": 364.688, "virtual_ms": 150026, "action": "step", "key": "160"}
+{"when": "2026-12-13T20:34:44.137", "elapsed": 364.75, "virtual_ms": 150122, "action": "image", "file": "068.jpg"}
+{"when": "2026-12-13T20:34:48.188", "elapsed": 368.797, "virtual_ms": 150122, "action": "command", "keys": "a+t:2280 g 230"}
+{"when": "2026-12-13T20:34:49.233", "elapsed": 369.844, "virtual_ms": 152402, "action": "step", "key": "a+t:2280"}
+{"when": "2026-12-13T20:34:49.263", "elapsed": 369.875, "virtual_ms": 152498, "action": "step", "key": "g"}
+{"when": "2026-12-13T20:34:49.346", "elapsed": 369.954, "virtual_ms": 152728, "action": "step", "key": "230"}
+{"when": "2026-12-13T20:34:49.400", "elapsed": 370.016, "virtual_ms": 152824, "action": "image", "file": "069.jpg"}
+{"when": "2026-12-13T20:34:53.959", "elapsed": 374.563, "virtual_ms": 152824, "action": "command", "keys": "d+t:2070 f 220 . w+a+t:1450 f 270"}
+{"when": "2026-12-13T20:34:54.900", "elapsed": 375.516, "virtual_ms": 154894, "action": "step", "key": "d+t:2070"}
+{"when": "2026-12-13T20:34:54.927", "elapsed": 375.532, "virtual_ms": 154990, "action": "step", "key": "f"}
+{"when": "2026-12-13T20:34:55.007", "elapsed": 375.61, "virtual_ms": 155210, "action": "step", "key": "220"}
+{"when": "2026-12-13T20:34:55.036", "elapsed": 375.641, "virtual_ms": 155210, "action": "image", "file": "070.jpg"}
+{"when": "2026-12-13T20:34:55.721", "elapsed": 376.329, "virtual_ms": 156660, "action": "step", "key": "w+a+t:1450"}
+{"when": "2026-12-13T20:34:55.756", "elapsed": 376.36, "virtual_ms": 156756, "action": "step", "key": "f"}
+{"when": "2026-12-13T20:34:55.867", "elapsed": 376.469, "virtual_ms": 157026, "action": "step", "key": "270"}
+{"when": "2026-12-13T20:34:55.918", "elapsed": 376.532, "virtual_ms": 157122, "action": "image", "file": "071.jpg"}
+{"when": "2026-12-13T20:35:02.494", "elapsed": 383.11, "virtual_ms": 157122, "action": "command", "keys": "620"}
+{"when": "2026-12-13T20:35:02.760", "elapsed": 383.375, "virtual_ms": 157742, "action": "step", "key": "620"}
+{"when": "2026-12-13T20:35:02.809", "elapsed": 383.422, "virtual_ms": 157838, "action": "image", "file": "072.jpg"}
+{"when": "2026-12-13T20:35:06.048", "elapsed": 386.657, "virtual_ms": 157838, "action": "command", "keys": "570"}
+{"when": "2026-12-13T20:35:06.273", "elapsed": 386.875, "virtual_ms": 158408, "action": "step", "key": "570"}
+{"when": "2026-12-13T20:35:06.321", "elapsed": 386.938, "virtual_ms": 158504, "action": "image", "file": "073.jpg"}
+{"when": "2026-12-13T20:35:09.834", "elapsed": 390.438, "virtual_ms": 158504, "action": "command", "keys": "320 . g 330"}
+{"when": "2026-12-13T20:35:09.964", "elapsed": 390.579, "virtual_ms": 158824, "action": "step", "key": "320"}
+{"when": "2026-12-13T20:35:09.997", "elapsed": 390.61, "virtual_ms": 158824, "action": "image", "file": "074.jpg"}
+{"when": "2026-12-13T20:35:10.025", "elapsed": 390.641, "virtual_ms": 158920, "action": "step", "key": "g"}
+{"when": "2026-12-13T20:35:10.155", "elapsed": 390.766, "virtual_ms": 159250, "action": "step", "key": "330"}
+{"when": "2026-12-13T20:35:10.202", "elapsed": 390.813, "virtual_ms": 159346, "action": "image", "file": "075.jpg"}
+{"when": "2026-12-13T20:35:14.739", "elapsed": 395.344, "virtual_ms": 159346, "action": "command", "keys": "f 450 . s+a+t:1570 f 320"}
+{"when": "2026-12-13T20:35:14.772", "elapsed": 395.375, "virtual_ms": 159442, "action": "step", "key": "f"}
+{"when": "2026-12-13T20:35:14.968", "elapsed": 395.579, "virtual_ms": 159892, "action": "step", "key": "450"}
+{"when": "2026-12-13T20:35:14.993", "elapsed": 395.61, "virtual_ms": 159892, "action": "image", "file": "076.jpg"}
+{"when": "2026-12-13T20:35:15.750", "elapsed": 396.36, "virtual_ms": 161462, "action": "step", "key": "s+a+t:1570"}
+{"when": "2026-12-13T20:35:15.783", "elapsed": 396.391, "virtual_ms": 161558, "action": "step", "key": "f"}
+{"when": "2026-12-13T20:35:15.920", "elapsed": 396.532, "virtual_ms": 161878, "action": "step", "key": "320"}
+{"when": "2026-12-13T20:35:15.981", "elapsed": 396.594, "virtual_ms": 161974, "action": "image", "file": "077.jpg"}
+{"when": "2026-12-13T20:35:20.857", "elapsed": 401.469, "virtual_ms": 161974, "action": "command", "keys": "w+t:1465 e 690"}
+{"when": "2026-12-13T20:35:21.575", "elapsed": 402.188, "virtual_ms": 163439, "action": "step", "key": "w+t:1465"}
+{"when": "2026-12-13T20:35:21.608", "elapsed": 402.219, "virtual_ms": 163535, "action": "step", "key": "e"}
+{"when": "2026-12-13T20:35:21.898", "elapsed": 402.5, "virtual_ms": 164225, "action": "step", "key": "690"}
+{"when": "2026-12-13T20:35:21.954", "elapsed": 402.563, "virtual_ms": 164321, "action": "image", "file": "078.jpg"}
+{"when": "2026-12-13T20:35:26.533", "elapsed": 407.141, "virtual_ms": 164321, "action": "command", "keys": "2:96 w+d+t:1950 d+t:1000"}
+{"when": "2026-12-13T20:35:26.572", "elapsed": 407.188, "virtual_ms": 164417, "action": "step", "key": "2:96"}
+{"when": "2026-12-13T20:35:27.521", "elapsed": 408.125, "virtual_ms": 166367, "action": "step", "key": "w+d+t:1950"}
+{"when": "2026-12-13T20:35:27.989", "elapsed": 408.594, "virtual_ms": 167367, "action": "step", "key": "d+t:1000"}
+{"when": "2026-12-13T20:35:28.055", "elapsed": 408.657, "virtual_ms": 167463, "action": "image", "file": "079.jpg"}
+{"when": "2026-12-13T20:35:33.665", "elapsed": 414.266, "virtual_ms": 167463, "action": "command", "keys": "f 570"}
+{"when": "2026-12-13T20:35:33.695", "elapsed": 414.297, "virtual_ms": 167559, "action": "step", "key": "f"}
+{"when": "2026-12-13T20:35:33.945", "elapsed": 414.547, "virtual_ms": 168129, "action": "step", "key": "570"}
+{"when": "2026-12-13T20:35:33.995", "elapsed": 414.61, "virtual_ms": 168225, "action": "image", "file": "080.jpg"}
+{"when": "2026-12-13T20:35:38.185", "elapsed": 418.797, "virtual_ms": 168225, "action": "command", "keys": "w+a:165 e 480"}
+{"when": "2026-12-13T20:35:38.254", "elapsed": 418.86, "virtual_ms": 168390, "action": "step", "key": "w+a:165"}
+{"when": "2026-12-13T20:35:38.290", "elapsed": 418.907, "virtual_ms": 168486, "action": "step", "key": "e"}
+{"when": "2026-12-13T20:35:38.500", "elapsed": 419.11, "virtual_ms": 168966, "action": "step", "key": "480"}
+{"when": "2026-12-13T20:35:38.549", "elapsed": 419.157, "virtual_ms": 169062, "action": "image", "file": "081.jpg"}
+{"when": "2026-12-13T20:35:49.437", "elapsed": 430.047, "virtual_ms": 169062, "action": "command", "keys": "s+a+t:1220 f 450"}
+{"when": "2026-12-13T20:35:49.990", "elapsed": 430.594, "virtual_ms": 170282, "action": "step", "key": "s+a+t:1220"}
+{"when": "2026-12-13T20:35:50.020", "elapsed": 430.625, "virtual_ms": 170378, "action": "step", "key": "f"}
+{"when": "2026-12-13T20:35:50.210", "elapsed": 430.813, "virtual_ms": 170828, "action": "step", "key": "450"}
+{"when": "2026-12-13T20:35:50.268", "elapsed": 430.875, "virtual_ms": 170924, "action": "image", "file": "082.jpg"}
+{"when": "2026-12-13T20:35:56.623", "elapsed": 437.235, "virtual_ms": 170924, "action": "command", "keys": "s+a:450 f 180 . 3:96 e 390 1:96 e 690"}
+{"when": "2026-12-13T20:35:56.842", "elapsed": 437.454, "virtual_ms": 171374, "action": "step", "key": "s+a:450"}
+{"when": "2026-12-13T20:35:56.879", "elapsed": 437.485, "virtual_ms": 171470, "action": "step", "key": "f"}
+{"when": "2026-12-13T20:35:56.948", "elapsed": 437.563, "virtual_ms": 171650, "action": "step", "key": "180"}
+{"when": "2026-12-13T20:35:56.973", "elapsed": 437.579, "virtual_ms": 171650, "action": "image", "file": "083.jpg"}
+{"when": "2026-12-13T20:35:57.009", "elapsed": 437.625, "virtual_ms": 171746, "action": "step", "key": "3:96"}
+{"when": "2026-12-13T20:35:57.037", "elapsed": 437.641, "virtual_ms": 171842, "action": "step", "key": "e"}
+{"when": "2026-12-13T20:35:57.211", "elapsed": 437.813, "virtual_ms": 172232, "action": "step", "key": "390"}
+{"when": "2026-12-13T20:35:57.239", "elapsed": 437.844, "virtual_ms": 172328, "action": "step", "key": "1:96"}
+{"when": "2026-12-13T20:35:57.269", "elapsed": 437.875, "virtual_ms": 172424, "action": "step", "key": "e"}
+{"when": "2026-12-13T20:35:57.583", "elapsed": 438.188, "virtual_ms": 173114, "action": "step", "key": "690"}
+{"when": "2026-12-13T20:35:57.632", "elapsed": 438.235, "virtual_ms": 173210, "action": "image", "file": "084.jpg"}
+{"when": "2026-12-13T20:36:03.695", "elapsed": 444.297, "virtual_ms": 173210, "action": "command", "keys": "f 1:96 220 w:270 e 590"}
+{"when": "2026-12-13T20:36:03.720", "elapsed": 444.329, "virtual_ms": 173306, "action": "step", "key": "f"}
+{"when": "2026-12-13T20:36:03.749", "elapsed": 444.36, "virtual_ms": 173402, "action": "step", "key": "1:96"}
+{"when": "2026-12-13T20:36:03.827", "elapsed": 444.438, "virtual_ms": 173622, "action": "step", "key": "220"}
+{"when": "2026-12-13T20:36:03.939", "elapsed": 444.547, "virtual_ms": 173892, "action": "step", "key": "w:270"}
+{"when": "2026-12-13T20:36:03.966", "elapsed": 444.579, "virtual_ms": 173988, "action": "step", "key": "e"}
+{"when": "2026-12-13T20:36:04.225", "elapsed": 444.829, "virtual_ms": 174578, "action": "step", "key": "590"}
+{"when": "2026-12-13T20:36:04.275", "elapsed": 444.891, "virtual_ms": 174674, "action": "image", "file": "085.jpg"}
+{"when": "2026-12-13T20:36:10.625", "elapsed": 451.235, "virtual_ms": 174674, "action": "command", "keys": "2:96 280 w+e:290"}
+{"when": "2026-12-13T20:36:10.658", "elapsed": 451.266, "virtual_ms": 174770, "action": "step", "key": "2:96"}
+{"when": "2026-12-13T20:36:10.771", "elapsed": 451.375, "virtual_ms": 175050, "action": "step", "key": "280"}
+{"when": "2026-12-13T20:36:10.892", "elapsed": 451.5, "virtual_ms": 175340, "action": "step", "key": "w+e:290"}
+{"when": "2026-12-13T20:36:10.929", "elapsed": 451.532, "virtual_ms": 175436, "action": "image", "file": "086.jpg"}
+{"when": "2026-12-13T20:36:17.005", "elapsed": 457.61, "virtual_ms": 175436, "action": "command", "keys": "s:1120 f 600"}
+{"when": "2026-12-13T20:36:17.522", "elapsed": 458.125, "virtual_ms": 176556, "action": "step", "key": "s:1120"}
+{"when": "2026-12-13T20:36:17.547", "elapsed": 458.157, "virtual_ms": 176652, "action": "step", "key": "f"}
+{"when": "2026-12-13T20:36:17.791", "elapsed": 458.407, "virtual_ms": 177252, "action": "step", "key": "600"}
+{"when": "2026-12-13T20:36:17.825", "elapsed": 458.438, "virtual_ms": 177348, "action": "image", "file": "087.jpg"}
+{"when": "2026-12-13T20:36:24.210", "elapsed": 464.813, "virtual_ms": 177348, "action": "command", "keys": "q 800 1:96 650"}
+{"when": "2026-12-13T20:36:24.235", "elapsed": 464.844, "virtual_ms": 177444, "action": "step", "key": "q"}
+{"when": "2026-12-13T20:36:24.559", "elapsed": 465.172, "virtual_ms": 178244, "action": "step", "key": "800"}
+{"when": "2026-12-13T20:36:24.588", "elapsed": 465.204, "virtual_ms": 178340, "action": "step", "key": "1:96"}
+{"when": "2026-12-13T20:36:24.853", "elapsed": 465.469, "virtual_ms": 178990, "action": "step", "key": "650"}
+{"when": "2026-12-13T20:36:24.891", "elapsed": 465.5, "virtual_ms": 179086, "action": "image", "file": "088.jpg"}
+{"when": "2026-12-13T20:36:36.980", "elapsed": 477.594, "virtual_ms": 179086, "action": "command", "keys": "s:1100 f 400"}
+{"when": "2026-12-13T20:36:37.460", "elapsed": 478.063, "virtual_ms": 180186, "action": "step", "key": "s:1100"}
+{"when": "2026-12-13T20:36:37.484", "elapsed": 478.094, "virtual_ms": 180282, "action": "step", "key": "f"}
+{"when": "2026-12-13T20:36:37.641", "elapsed": 478.25, "virtual_ms": 180682, "action": "step", "key": "400"}
+{"when": "2026-12-13T20:36:37.687", "elapsed": 478.297, "virtual_ms": 180778, "action": "image", "file": "089.jpg"}
+{"when": "2026-12-13T20:36:42.675", "elapsed": 483.282, "virtual_ms": 180778, "action": "command", "keys": "s+d:836 f 550 . 4:96 630 c @334,428 380"}
+{"when": "2026-12-13T20:36:43.046", "elapsed": 483.657, "virtual_ms": 181614, "action": "step", "key": "s+d:836"}
+{"when": "2026-12-13T20:36:43.077", "elapsed": 483.688, "virtual_ms": 181710, "action": "step", "key": "f"}
+{"when": "2026-12-13T20:36:43.289", "elapsed": 483.891, "virtual_ms": 182260, "action": "step", "key": "550"}
+{"when": "2026-12-13T20:36:43.312", "elapsed": 483.922, "virtual_ms": 182260, "action": "image", "file": "090.jpg"}
+{"when": "2026-12-13T20:36:43.341", "elapsed": 483.954, "virtual_ms": 182356, "action": "step", "key": "4:96"}
+{"when": "2026-12-13T20:36:43.591", "elapsed": 484.204, "virtual_ms": 182986, "action": "step", "key": "630"}
+{"when": "2026-12-13T20:36:43.623", "elapsed": 484.235, "virtual_ms": 183082, "action": "step", "key": "c"}
+{"when": "2026-12-13T20:36:43.628", "elapsed": 484.235, "virtual_ms": 183082, "action": "step", "key": "@334,428"}
+{"when": "2026-12-13T20:36:43.769", "elapsed": 484.375, "virtual_ms": 183462, "action": "step", "key": "380"}
+{"when": "2026-12-13T20:36:43.809", "elapsed": 484.422, "virtual_ms": 183558, "action": "image", "file": "091.jpg"}
+{"when": "2026-12-13T20:36:48.960", "elapsed": 489.563, "virtual_ms": 183558, "action": "command", "keys": "Escape m 250"}
+{"when": "2026-12-13T20:36:48.986", "elapsed": 489.594, "virtual_ms": 183654, "action": "step", "key": "Escape"}
+{"when": "2026-12-13T20:36:49.013", "elapsed": 489.625, "virtual_ms": 183750, "action": "step", "key": "m"}
+{"when": "2026-12-13T20:36:49.100", "elapsed": 489.704, "virtual_ms": 184000, "action": "step", "key": "250"}
+{"when": "2026-12-13T20:36:49.149", "elapsed": 489.766, "virtual_ms": 184096, "action": "image", "file": "092.jpg"}
+{"when": "2026-12-13T20:36:55.114", "elapsed": 495.719, "virtual_ms": 184096, "action": "command", "keys": "Escape x d+g:7200 d:3780 d+g:4900"}
+{"when": "2026-12-13T20:36:55.137", "elapsed": 495.75, "virtual_ms": 184192, "action": "step", "key": "Escape"}
+{"when": "2026-12-13T20:36:55.160", "elapsed": 495.766, "virtual_ms": 184288, "action": "step", "key": "x"}
+{"when": "2026-12-13T20:36:58.413", "elapsed": 499.016, "virtual_ms": 191488, "action": "step", "key": "d+g:7200"}
+{"when": "2026-12-13T20:37:00.190", "elapsed": 500.797, "virtual_ms": 195268, "action": "step", "key": "d:3780"}
+{"when": "2026-12-13T20:37:02.524", "elapsed": 503.125, "virtual_ms": 200168, "action": "step", "key": "d+g:4900"}
+{"when": "2026-12-13T20:37:02.586", "elapsed": 503.188, "virtual_ms": 200264, "action": "image", "file": "093.jpg"}
+{"when": "2026-12-13T20:37:09.487", "elapsed": 510.094, "virtual_ms": 200264, "action": "command", "keys": "f d+Space:880 d+t:2350"}
+{"when": "2026-12-13T20:37:09.514", "elapsed": 510.125, "virtual_ms": 200360, "action": "step", "key": "f"}
+{"when": "2026-12-13T20:37:09.884", "elapsed": 510.485, "virtual_ms": 201240, "action": "step", "key": "d+Space:880"}
+{"when": "2026-12-13T20:37:10.910", "elapsed": 511.516, "virtual_ms": 203590, "action": "step", "key": "d+t:2350"}
+{"when": "2026-12-13T20:37:10.967", "elapsed": 511.579, "virtual_ms": 203686, "action": "image", "file": "094.jpg"}
+{"when": "2026-12-13T20:37:17.619", "elapsed": 518.235, "virtual_ms": 203686, "action": "command", "keys": "x d+g:6200 d:2100 d+g:6500"}
+{"when": "2026-12-13T20:37:17.646", "elapsed": 518.25, "virtual_ms": 203782, "action": "step", "key": "x"}
+{"when": "2026-12-13T20:37:20.404", "elapsed": 521.016, "virtual_ms": 209982, "action": "step", "key": "d+g:6200"}
+{"when": "2026-12-13T20:37:21.270", "elapsed": 521.875, "virtual_ms": 212082, "action": "step", "key": "d:2100"}
+{"when": "2026-12-13T20:37:24.006", "elapsed": 524.61, "virtual_ms": 218582, "action": "step", "key": "d+g:6500"}
+{"when": "2026-12-13T20:37:24.040", "elapsed": 524.657, "virtual_ms": 218678, "action": "image", "file": "095.jpg"}
+{"when": "2026-12-13T20:37:35.118", "elapsed": 535.735, "virtual_ms": 218678, "action": "command", "keys": "s:620 d+g:7110 d:2820"}
+{"when": "2026-12-13T20:37:35.366", "elapsed": 535.969, "virtual_ms": 219298, "action": "step", "key": "s:620"}
+{"when": "2026-12-13T20:37:38.380", "elapsed": 538.985, "virtual_ms": 226408, "action": "step", "key": "d+g:7110"}
+{"when": "2026-12-13T20:37:39.571", "elapsed": 540.172, "virtual_ms": 229228, "action": "step", "key": "d:2820"}
+{"when": "2026-12-13T20:37:39.624", "elapsed": 540.235, "virtual_ms": 229324, "action": "image", "file": "096.jpg"}
+{"when": "2026-12-13T20:37:46.817", "elapsed": 547.422, "virtual_ms": 229324, "action": "command", "keys": "x w:1060 d+g:7350"}
+{"when": "2026-12-13T20:37:46.843", "elapsed": 547.454, "virtual_ms": 229420, "action": "step", "key": "x"}
+{"when": "2026-12-13T20:37:47.274", "elapsed": 547.875, "virtual_ms": 230480, "action": "step", "key": "w:1060"}
+{"when": "2026-12-13T20:37:50.470", "elapsed": 551.079, "virtual_ms": 237830, "action": "step", "key": "d+g:7350"}
+{"when": "2026-12-13T20:37:50.517", "elapsed": 551.125, "virtual_ms": 237926, "action": "image", "file": "097.jpg"}
+{"when": "2026-12-13T20:37:58.777", "elapsed": 559.391, "virtual_ms": 237926, "action": "command", "keys": "w:690 d+g:5250"}
+{"when": "2026-12-13T20:37:59.066", "elapsed": 559.672, "virtual_ms": 238616, "action": "step", "key": "w:690"}
+{"when": "2026-12-13T20:38:01.465", "elapsed": 562.079, "virtual_ms": 243866, "action": "step", "key": "d+g:5250"}
+{"when": "2026-12-13T20:38:01.544", "elapsed": 562.157, "virtual_ms": 243962, "action": "image", "file": "098.jpg"}
+{"when": "2026-12-13T20:38:08.898", "elapsed": 569.5, "virtual_ms": 243962, "action": "command", "keys": "s+d:3280 d:785"}
+{"when": "2026-12-13T20:38:10.337", "elapsed": 570.938, "virtual_ms": 247242, "action": "step", "key": "s+d:3280"}
+{"when": "2026-12-13T20:38:10.662", "elapsed": 571.266, "virtual_ms": 248027, "action": "step", "key": "d:785"}
+{"when": "2026-12-13T20:38:10.701", "elapsed": 571.313, "virtual_ms": 248123, "action": "image", "file": "099.jpg"}
+{"when": "2026-12-13T20:38:15.853", "elapsed": 576.469, "virtual_ms": 248123, "action": "command", "keys": "f d:440 f 275"}
+{"when": "2026-12-13T20:38:15.888", "elapsed": 576.5, "virtual_ms": 248219, "action": "step", "key": "f"}
+{"when": "2026-12-13T20:38:16.140", "elapsed": 576.75, "virtual_ms": 248659, "action": "step", "key": "d:440"}
+{"when": "2026-12-13T20:38:16.176", "elapsed": 576.782, "virtual_ms": 248755, "action": "step", "key": "f"}
+{"when": "2026-12-13T20:38:16.314", "elapsed": 576.922, "virtual_ms": 249030, "action": "step", "key": "275"}
+{"when": "2026-12-13T20:38:16.363", "elapsed": 576.969, "virtual_ms": 249126, "action": "image", "file": "100.jpg"}
+{"when": "2026-12-13T20:38:23.259", "elapsed": 583.86, "virtual_ms": 249126, "action": "command", "keys": "d . d . Escape d:1330 f 430"}
+{"when": "2026-12-13T20:38:23.285", "elapsed": 583.891, "virtual_ms": 249222, "action": "step", "key": "d"}
+{"when": "2026-12-13T20:38:23.317", "elapsed": 583.922, "virtual_ms": 249222, "action": "image", "file": "101.jpg"}
+{"when": "2026-12-13T20:38:23.342", "elapsed": 583.954, "virtual_ms": 249318, "action": "step", "key": "d"}
+{"when": "2026-12-13T20:38:23.364", "elapsed": 583.969, "virtual_ms": 249318, "action": "image", "file": "102.jpg"}
+{"when": "2026-12-13T20:38:23.390", "elapsed": 584.0, "virtual_ms": 249414, "action": "step", "key": "Escape"}
+{"when": "2026-12-13T20:38:24.182", "elapsed": 584.797, "virtual_ms": 250744, "action": "step", "key": "d:1330"}
+{"when": "2026-12-13T20:38:24.218", "elapsed": 584.829, "virtual_ms": 250840, "action": "step", "key": "f"}
+{"when": "2026-12-13T20:38:24.440", "elapsed": 585.047, "virtual_ms": 251270, "action": "step", "key": "430"}
+{"when": "2026-12-13T20:38:24.498", "elapsed": 585.11, "virtual_ms": 251366, "action": "image", "file": "103.jpg"}
+{"when": "2026-12-13T20:38:31.353", "elapsed": 591.969, "virtual_ms": 251366, "action": "command", "keys": "w+d:910 d:545 f 370"}
+{"when": "2026-12-13T20:38:31.896", "elapsed": 592.5, "virtual_ms": 252276, "action": "step", "key": "w+d:910"}
+{"when": "2026-12-13T20:38:32.188", "elapsed": 592.797, "virtual_ms": 252821, "action": "step", "key": "d:545"}
+{"when": "2026-12-13T20:38:32.216", "elapsed": 592.829, "virtual_ms": 252917, "action": "step", "key": "f"}
+{"when": "2026-12-13T20:38:32.393", "elapsed": 593.0, "virtual_ms": 253287, "action": "step", "key": "370"}
+{"when": "2026-12-13T20:38:32.462", "elapsed": 593.063, "virtual_ms": 253383, "action": "image", "file": "104.jpg"}
+{"when": "2026-12-13T20:38:36.691", "elapsed": 597.297, "virtual_ms": 253383, "action": "command", "keys": "w+a:642 w:359 f 335"}
+{"when": "2026-12-13T20:38:37.073", "elapsed": 597.688, "virtual_ms": 254025, "action": "step", "key": "w+a:642"}
+{"when": "2026-12-13T20:38:37.278", "elapsed": 597.891, "virtual_ms": 254384, "action": "step", "key": "w:359"}
+{"when": "2026-12-13T20:38:37.305", "elapsed": 597.907, "virtual_ms": 254480, "action": "step", "key": "f"}
+{"when": "2026-12-13T20:38:37.474", "elapsed": 598.079, "virtual_ms": 254815, "action": "step", "key": "335"}
+{"when": "2026-12-13T20:38:37.528", "elapsed": 598.141, "virtual_ms": 254911, "action": "image", "file": "105.jpg"}
+{"when": "2026-12-13T20:38:41.497", "elapsed": 602.11, "virtual_ms": 254911, "action": "command", "keys": "w:580 f 430"}
+{"when": "2026-12-13T20:38:41.843", "elapsed": 602.454, "virtual_ms": 255491, "action": "step", "key": "w:580"}
+{"when": "2026-12-13T20:38:41.876", "elapsed": 602.485, "virtual_ms": 255587, "action": "step", "key": "f"}
+{"when": "2026-12-13T20:38:42.120", "elapsed": 602.735, "virtual_ms": 256017, "action": "step", "key": "430"}
+{"when": "2026-12-13T20:38:42.173", "elapsed": 602.782, "virtual_ms": 256113, "action": "image", "file": "106.jpg"}
+{"when": "2026-12-13T20:38:46.731", "elapsed": 607.344, "virtual_ms": 256113, "action": "command", "keys": "e 500 j 220 j 228 j 229 j 300"}
+{"when": "2026-12-13T20:38:46.825", "elapsed": 607.438, "virtual_ms": 256209, "action": "step", "key": "e"}
+{"when": "2026-12-13T20:38:47.120", "elapsed": 607.735, "virtual_ms": 256709, "action": "step", "key": "500"}
+{"when": "2026-12-13T20:38:47.155", "elapsed": 607.766, "virtual_ms": 256805, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:38:47.257", "elapsed": 607.86, "virtual_ms": 257025, "action": "step", "key": "220"}
+{"when": "2026-12-13T20:38:47.291", "elapsed": 607.907, "virtual_ms": 257121, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:38:47.396", "elapsed": 608.0, "virtual_ms": 257349, "action": "step", "key": "228"}
+{"when": "2026-12-13T20:38:47.424", "elapsed": 608.032, "virtual_ms": 257445, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:38:47.534", "elapsed": 608.141, "virtual_ms": 257674, "action": "step", "key": "229"}
+{"when": "2026-12-13T20:38:47.567", "elapsed": 608.172, "virtual_ms": 257770, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:38:47.699", "elapsed": 608.313, "virtual_ms": 258070, "action": "step", "key": "300"}
+{"when": "2026-12-13T20:38:47.754", "elapsed": 608.36, "virtual_ms": 258166, "action": "image", "file": "107.jpg"}
+{"when": "2026-12-13T20:38:53.013", "elapsed": 613.625, "virtual_ms": 258166, "action": "command", "keys": "j 230 j 224 j 225 j 228 j 220 j 224 j 221 j 226 j 225 j 450"}
+{"when": "2026-12-13T20:38:53.048", "elapsed": 613.657, "virtual_ms": 258262, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:38:53.173", "elapsed": 613.782, "virtual_ms": 258492, "action": "step", "key": "230"}
+{"when": "2026-12-13T20:38:53.205", "elapsed": 613.813, "virtual_ms": 258588, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:38:53.303", "elapsed": 613.907, "virtual_ms": 258812, "action": "step", "key": "224"}
+{"when": "2026-12-13T20:38:53.339", "elapsed": 613.954, "virtual_ms": 258908, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:38:53.439", "elapsed": 614.047, "virtual_ms": 259133, "action": "step", "key": "225"}
+{"when": "2026-12-13T20:38:53.473", "elapsed": 614.079, "virtual_ms": 259229, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:38:53.566", "elapsed": 614.172, "virtual_ms": 259457, "action": "step", "key": "228"}
+{"when": "2026-12-13T20:38:53.600", "elapsed": 614.204, "virtual_ms": 259553, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:38:53.699", "elapsed": 614.313, "virtual_ms": 259773, "action": "step", "key": "220"}
+{"when": "2026-12-13T20:38:53.731", "elapsed": 614.344, "virtual_ms": 259869, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:38:53.836", "elapsed": 614.438, "virtual_ms": 260093, "action": "step", "key": "224"}
+{"when": "2026-12-13T20:38:53.869", "elapsed": 614.485, "virtual_ms": 260189, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:38:53.973", "elapsed": 614.579, "virtual_ms": 260410, "action": "step", "key": "221"}
+{"when": "2026-12-13T20:38:54.021", "elapsed": 614.625, "virtual_ms": 260506, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:38:54.123", "elapsed": 614.735, "virtual_ms": 260732, "action": "step", "key": "226"}
+{"when": "2026-12-13T20:38:54.164", "elapsed": 614.766, "virtual_ms": 260828, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:38:54.266", "elapsed": 614.875, "virtual_ms": 261053, "action": "step", "key": "225"}
+{"when": "2026-12-13T20:38:54.303", "elapsed": 614.907, "virtual_ms": 261149, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:38:54.573", "elapsed": 615.188, "virtual_ms": 261599, "action": "step", "key": "450"}
+{"when": "2026-12-13T20:38:54.630", "elapsed": 615.235, "virtual_ms": 261695, "action": "image", "file": "108.jpg"}
+{"when": "2026-12-13T20:38:59.475", "elapsed": 620.079, "virtual_ms": 261695, "action": "command", "keys": "s+d:945 s+t:1920 f 426"}
+{"when": "2026-12-13T20:38:59.909", "elapsed": 620.516, "virtual_ms": 262640, "action": "step", "key": "s+d:945"}
+{"when": "2026-12-13T20:39:00.946", "elapsed": 621.547, "virtual_ms": 264560, "action": "step", "key": "s+t:1920"}
+{"when": "2026-12-13T20:39:00.988", "elapsed": 621.594, "virtual_ms": 264656, "action": "step", "key": "f"}
+{"when": "2026-12-13T20:39:01.227", "elapsed": 621.829, "virtual_ms": 265082, "action": "step", "key": "426"}
+{"when": "2026-12-13T20:39:01.291", "elapsed": 621.907, "virtual_ms": 265178, "action": "image", "file": "109.jpg"}
+{"when": "2026-12-13T20:39:06.748", "elapsed": 627.36, "virtual_ms": 265178, "action": "command", "keys": "w+d:1330 f 540"}
+{"when": "2026-12-13T20:39:07.551", "elapsed": 628.157, "virtual_ms": 266508, "action": "step", "key": "w+d:1330"}
+{"when": "2026-12-13T20:39:07.580", "elapsed": 628.188, "virtual_ms": 266604, "action": "step", "key": "f"}
+{"when": "2026-12-13T20:39:07.883", "elapsed": 628.485, "virtual_ms": 267144, "action": "step", "key": "540"}
+{"when": "2026-12-13T20:39:07.935", "elapsed": 628.547, "virtual_ms": 267240, "action": "image", "file": "110.jpg"}
+{"when": "2026-12-13T20:39:12.317", "elapsed": 632.922, "virtual_ms": 267240, "action": "command", "keys": "x d:2890"}
+{"when": "2026-12-13T20:39:12.357", "elapsed": 632.969, "virtual_ms": 267336, "action": "step", "key": "x"}
+{"when": "2026-12-13T20:39:14.165", "elapsed": 634.782, "virtual_ms": 270226, "action": "step", "key": "d:2890"}
+{"when": "2026-12-13T20:39:14.218", "elapsed": 634.829, "virtual_ms": 270322, "action": "image", "file": "111.jpg"}
+{"when": "2026-12-13T20:39:17.979", "elapsed": 638.594, "virtual_ms": 270322, "action": "command", "keys": "s:260 d:3160"}
+{"when": "2026-12-13T20:39:18.118", "elapsed": 638.735, "virtual_ms": 270582, "action": "step", "key": "s:260"}
+{"when": "2026-12-13T20:39:20.067", "elapsed": 640.672, "virtual_ms": 273742, "action": "step", "key": "d:3160"}
+{"when": "2026-12-13T20:39:20.117", "elapsed": 640.719, "virtual_ms": 273838, "action": "image", "file": "112.jpg"}
+{"when": "2026-12-13T20:39:24.536", "elapsed": 645.141, "virtual_ms": 273838, "action": "command", "keys": "f s:225 d:2160"}
+{"when": "2026-12-13T20:39:24.572", "elapsed": 645.188, "virtual_ms": 273934, "action": "step", "key": "f"}
+{"when": "2026-12-13T20:39:24.694", "elapsed": 645.297, "virtual_ms": 274159, "action": "step", "key": "s:225"}
+{"when": "2026-12-13T20:39:26.011", "elapsed": 646.625, "virtual_ms": 276319, "action": "step", "key": "d:2160"}
+{"when": "2026-12-13T20:39:26.063", "elapsed": 646.672, "virtual_ms": 276415, "action": "image", "file": "113.jpg"}
+{"when": "2026-12-13T20:39:31.778", "elapsed": 652.391, "virtual_ms": 276415, "action": "command", "keys": "x d:2800"}
+{"when": "2026-12-13T20:39:31.814", "elapsed": 652.422, "virtual_ms": 276511, "action": "step", "key": "x"}
+{"when": "2026-12-13T20:39:33.517", "elapsed": 654.125, "virtual_ms": 279311, "action": "step", "key": "d:2800"}
+{"when": "2026-12-13T20:39:33.567", "elapsed": 654.172, "virtual_ms": 279407, "action": "image", "file": "114.jpg"}
+{"when": "2026-12-13T20:39:48.967", "elapsed": 669.579, "virtual_ms": 279407, "action": "command", "keys": "s:880 d+g:6880"}
+{"when": "2026-12-13T20:39:49.500", "elapsed": 670.11, "virtual_ms": 280287, "action": "step", "key": "s:880"}
+{"when": "2026-12-13T20:39:53.772", "elapsed": 674.375, "virtual_ms": 287167, "action": "step", "key": "d+g:6880"}
+{"when": "2026-12-13T20:39:53.823", "elapsed": 674.438, "virtual_ms": 287263, "action": "image", "file": "115.jpg"}
+{"when": "2026-12-13T20:39:58.854", "elapsed": 679.469, "virtual_ms": 287263, "action": "command", "keys": "f g d+Space+t:760 d+t:3400"}
+{"when": "2026-12-13T20:39:58.881", "elapsed": 679.485, "virtual_ms": 287359, "action": "step", "key": "f"}
+{"when": "2026-12-13T20:39:58.921", "elapsed": 679.532, "virtual_ms": 287455, "action": "step", "key": "g"}
+{"when": "2026-12-13T20:39:59.353", "elapsed": 679.969, "virtual_ms": 288215, "action": "step", "key": "d+Space+t:760"}
+{"when": "2026-12-13T20:40:01.267", "elapsed": 681.875, "virtual_ms": 291615, "action": "step", "key": "d+t:3400"}
+{"when": "2026-12-13T20:40:01.321", "elapsed": 681.922, "virtual_ms": 291711, "action": "image", "file": "116.jpg"}
+{"when": "2026-12-13T20:40:06.146", "elapsed": 686.75, "virtual_ms": 291711, "action": "command", "keys": "w+d+t:935 d+t:1820"}
+{"when": "2026-12-13T20:40:06.637", "elapsed": 687.25, "virtual_ms": 292646, "action": "step", "key": "w+d+t:935"}
+{"when": "2026-12-13T20:40:07.582", "elapsed": 688.188, "virtual_ms": 294466, "action": "step", "key": "d+t:1820"}
+{"when": "2026-12-13T20:40:07.629", "elapsed": 688.235, "virtual_ms": 294562, "action": "image", "file": "117.jpg"}
+{"when": "2026-12-13T20:40:12.368", "elapsed": 692.969, "virtual_ms": 294562, "action": "command", "keys": "x d+g:7900 d:1180 d+g:4800"}
+{"when": "2026-12-13T20:40:12.399", "elapsed": 693.0, "virtual_ms": 294658, "action": "step", "key": "x"}
+{"when": "2026-12-13T20:40:16.448", "elapsed": 697.063, "virtual_ms": 302558, "action": "step", "key": "d+g:7900"}
+{"when": "2026-12-13T20:40:17.182", "elapsed": 697.797, "virtual_ms": 303738, "action": "step", "key": "d:1180"}
+{"when": "2026-12-13T20:40:20.064", "elapsed": 700.672, "virtual_ms": 308538, "action": "step", "key": "d+g:4800"}
+{"when": "2026-12-13T20:40:20.109", "elapsed": 700.719, "virtual_ms": 308634, "action": "image", "file": "118.jpg"}
+{"when": "2026-12-13T20:40:26.038", "elapsed": 706.641, "virtual_ms": 308634, "action": "command", "keys": "f s+d+t:1350 d+t:900"}
+{"when": "2026-12-13T20:40:26.064", "elapsed": 706.672, "virtual_ms": 308730, "action": "step", "key": "f"}
+{"when": "2026-12-13T20:40:26.728", "elapsed": 707.344, "virtual_ms": 310080, "action": "step", "key": "s+d+t:1350"}
+{"when": "2026-12-13T20:40:27.166", "elapsed": 707.782, "virtual_ms": 310980, "action": "step", "key": "d+t:900"}
+{"when": "2026-12-13T20:40:27.225", "elapsed": 707.829, "virtual_ms": 311076, "action": "image", "file": "119.jpg"}
+{"when": "2026-12-13T20:40:31.943", "elapsed": 712.547, "virtual_ms": 311076, "action": "command", "keys": "1:96 190 e 530 4:96 260 e 470 q 840"}
+{"when": "2026-12-13T20:40:31.982", "elapsed": 712.594, "virtual_ms": 311172, "action": "step", "key": "1:96"}
+{"when": "2026-12-13T20:40:32.057", "elapsed": 712.672, "virtual_ms": 311362, "action": "step", "key": "190"}
+{"when": "2026-12-13T20:40:32.087", "elapsed": 712.704, "virtual_ms": 311458, "action": "step", "key": "e"}
+{"when": "2026-12-13T20:40:32.314", "elapsed": 712.922, "virtual_ms": 311988, "action": "step", "key": "530"}
+{"when": "2026-12-13T20:40:32.349", "elapsed": 712.954, "virtual_ms": 312084, "action": "step", "key": "4:96"}
+{"when": "2026-12-13T20:40:32.456", "elapsed": 713.063, "virtual_ms": 312344, "action": "step", "key": "260"}
+{"when": "2026-12-13T20:40:32.483", "elapsed": 713.094, "virtual_ms": 312440, "action": "step", "key": "e"}
+{"when": "2026-12-13T20:40:32.740", "elapsed": 713.344, "virtual_ms": 312910, "action": "step", "key": "470"}
+{"when": "2026-12-13T20:40:32.762", "elapsed": 713.375, "virtual_ms": 313006, "action": "step", "key": "q"}
+{"when": "2026-12-13T20:40:33.153", "elapsed": 713.766, "virtual_ms": 313846, "action": "step", "key": "840"}
+{"when": "2026-12-13T20:40:33.195", "elapsed": 713.797, "virtual_ms": 313942, "action": "image", "file": "120.jpg"}
+{"when": "2026-12-13T20:40:39.229", "elapsed": 719.844, "virtual_ms": 313942, "action": "command", "keys": "a+q:230 325"}
+{"when": "2026-12-13T20:40:39.334", "elapsed": 719.938, "virtual_ms": 314172, "action": "step", "key": "a+q:230"}
+{"when": "2026-12-13T20:40:39.463", "elapsed": 720.079, "virtual_ms": 314497, "action": "step", "key": "325"}
+{"when": "2026-12-13T20:40:39.505", "elapsed": 720.11, "virtual_ms": 314593, "action": "image", "file": "121.jpg"}
+{"when": "2026-12-13T20:40:44.046", "elapsed": 724.657, "virtual_ms": 314593, "action": "command", "keys": "j 260 j 265 j 270 j 260 j 260 j 280 j 254 j 275 j 250 j"}
+{"when": "2026-12-13T20:40:44.073", "elapsed": 724.688, "virtual_ms": 314689, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:40:44.194", "elapsed": 724.797, "virtual_ms": 314949, "action": "step", "key": "260"}
+{"when": "2026-12-13T20:40:44.217", "elapsed": 724.829, "virtual_ms": 315045, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:40:44.349", "elapsed": 724.954, "virtual_ms": 315310, "action": "step", "key": "265"}
+{"when": "2026-12-13T20:40:44.375", "elapsed": 724.985, "virtual_ms": 315406, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:40:44.500", "elapsed": 725.11, "virtual_ms": 315676, "action": "step", "key": "270"}
+{"when": "2026-12-13T20:40:44.524", "elapsed": 725.125, "virtual_ms": 315772, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:40:44.627", "elapsed": 725.235, "virtual_ms": 316032, "action": "step", "key": "260"}
+{"when": "2026-12-13T20:40:44.655", "elapsed": 725.266, "virtual_ms": 316128, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:40:44.743", "elapsed": 725.344, "virtual_ms": 316388, "action": "step", "key": "260"}
+{"when": "2026-12-13T20:40:44.771", "elapsed": 725.375, "virtual_ms": 316484, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:40:44.873", "elapsed": 725.485, "virtual_ms": 316764, "action": "step", "key": "280"}
+{"when": "2026-12-13T20:40:44.897", "elapsed": 725.5, "virtual_ms": 316860, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:40:44.983", "elapsed": 725.594, "virtual_ms": 317114, "action": "step", "key": "254"}
+{"when": "2026-12-13T20:40:45.014", "elapsed": 725.625, "virtual_ms": 317210, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:40:45.126", "elapsed": 725.735, "virtual_ms": 317485, "action": "step", "key": "275"}
+{"when": "2026-12-13T20:40:45.158", "elapsed": 725.766, "virtual_ms": 317581, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:40:45.260", "elapsed": 725.875, "virtual_ms": 317831, "action": "step", "key": "250"}
+{"when": "2026-12-13T20:40:45.284", "elapsed": 725.891, "virtual_ms": 317927, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:40:45.327", "elapsed": 725.938, "virtual_ms": 318023, "action": "image", "file": "122.jpg"}
+{"when": "2026-12-13T20:40:54.309", "elapsed": 734.922, "virtual_ms": 318023, "action": "command", "keys": "d:1050 w+Space:2050"}
+{"when": "2026-12-13T20:40:54.925", "elapsed": 735.532, "virtual_ms": 319073, "action": "step", "key": "d:1050"}
+{"when": "2026-12-13T20:40:56.130", "elapsed": 736.735, "virtual_ms": 321123, "action": "step", "key": "w+Space:2050"}
+{"when": "2026-12-13T20:40:56.176", "elapsed": 736.782, "virtual_ms": 321219, "action": "image", "file": "123.jpg"}
+{"when": "2026-12-13T20:41:00.918", "elapsed": 741.532, "virtual_ms": 321219, "action": "command", "keys": "f w:2150"}
+{"when": "2026-12-13T20:41:00.953", "elapsed": 741.563, "virtual_ms": 321315, "action": "step", "key": "f"}
+{"when": "2026-12-13T20:41:01.935", "elapsed": 742.547, "virtual_ms": 323465, "action": "step", "key": "w:2150"}
+{"when": "2026-12-13T20:41:01.991", "elapsed": 742.594, "virtual_ms": 323561, "action": "image", "file": "124.jpg"}
+{"when": "2026-12-13T20:41:09.155", "elapsed": 749.766, "virtual_ms": 323561, "action": "command", "keys": "w:1870"}
+{"when": "2026-12-13T20:41:10.015", "elapsed": 750.625, "virtual_ms": 325431, "action": "step", "key": "w:1870"}
+{"when": "2026-12-13T20:41:10.067", "elapsed": 750.672, "virtual_ms": 325527, "action": "image", "file": "125.jpg"}
+{"when": "2026-12-13T20:41:15.786", "elapsed": 756.391, "virtual_ms": 325527, "action": "command", "keys": "w+d:1040 w+d+Space:216 w+d:109 w+d+Space:600"}
+{"when": "2026-12-13T20:41:16.269", "elapsed": 756.875, "virtual_ms": 326567, "action": "step", "key": "w+d:1040"}
+{"when": "2026-12-13T20:41:16.368", "elapsed": 756.969, "virtual_ms": 326783, "action": "step", "key": "w+d+Space:216"}
+{"when": "2026-12-13T20:41:16.406", "elapsed": 757.016, "virtual_ms": 326892, "action": "step", "key": "w+d:109"}
+{"when": "2026-12-13T20:41:16.674", "elapsed": 757.282, "virtual_ms": 327492, "action": "step", "key": "w+d+Space:600"}
+{"when": "2026-12-13T20:41:16.729", "elapsed": 757.344, "virtual_ms": 327588, "action": "image", "file": "126.jpg"}
+{"when": "2026-12-13T20:41:22.492", "elapsed": 763.094, "virtual_ms": 327588, "action": "command", "keys": "w+d:1175"}
+{"when": "2026-12-13T20:41:23.030", "elapsed": 763.641, "virtual_ms": 328763, "action": "step", "key": "w+d:1175"}
+{"when": "2026-12-13T20:41:23.074", "elapsed": 763.688, "virtual_ms": 328859, "action": "image", "file": "127.jpg"}
+{"when": "2026-12-13T20:41:30.156", "elapsed": 770.766, "virtual_ms": 328859, "action": "command", "keys": "w+d:350"}
+{"when": "2026-12-13T20:41:30.293", "elapsed": 770.907, "virtual_ms": 329209, "action": "step", "key": "w+d:350"}
+{"when": "2026-12-13T20:41:30.346", "elapsed": 770.954, "virtual_ms": 329305, "action": "image", "file": "128.jpg"}
+{"when": "2026-12-13T20:41:35.091", "elapsed": 775.704, "virtual_ms": 329305, "action": "command", "keys": "w:294 Space 1320"}
+{"when": "2026-12-13T20:41:35.212", "elapsed": 775.813, "virtual_ms": 329599, "action": "step", "key": "w:294"}
+{"when": "2026-12-13T20:41:35.244", "elapsed": 775.86, "virtual_ms": 329695, "action": "step", "key": "Space"}
+{"when": "2026-12-13T20:41:35.948", "elapsed": 776.563, "virtual_ms": 331015, "action": "step", "key": "1320"}
+{"when": "2026-12-13T20:41:36.009", "elapsed": 776.625, "virtual_ms": 331111, "action": "image", "file": "129.jpg"}
+{"when": "2026-12-13T20:41:49.318", "elapsed": 789.922, "virtual_ms": 331111, "action": "command", "keys": "f 700 . m 330"}
+{"when": "2026-12-13T20:41:49.354", "elapsed": 789.969, "virtual_ms": 331207, "action": "step", "key": "f"}
+{"when": "2026-12-13T20:41:49.728", "elapsed": 790.344, "virtual_ms": 331907, "action": "step", "key": "700"}
+{"when": "2026-12-13T20:41:49.753", "elapsed": 790.36, "virtual_ms": 331907, "action": "image", "file": "130.jpg"}
+{"when": "2026-12-13T20:41:49.786", "elapsed": 790.391, "virtual_ms": 332003, "action": "step", "key": "m"}
+{"when": "2026-12-13T20:41:49.945", "elapsed": 790.547, "virtual_ms": 332333, "action": "step", "key": "330"}
+{"when": "2026-12-13T20:41:49.997", "elapsed": 790.61, "virtual_ms": 332429, "action": "image", "file": "131.jpg"}
+{"when": "2026-12-13T20:41:55.587", "elapsed": 796.204, "virtual_ms": 332429, "action": "command", "keys": "Escape w+a+Space:310 w+a:100 w+a+Space:4070 w+a:3920"}
+{"when": "2026-12-13T20:41:55.617", "elapsed": 796.219, "virtual_ms": 332525, "action": "step", "key": "Escape"}
+{"when": "2026-12-13T20:41:55.780", "elapsed": 796.391, "virtual_ms": 332835, "action": "step", "key": "w+a+Space:310"}
+{"when": "2026-12-13T20:41:55.808", "elapsed": 796.422, "virtual_ms": 332935, "action": "step", "key": "w+a:100"}
+{"when": "2026-12-13T20:41:57.783", "elapsed": 798.391, "virtual_ms": 337005, "action": "step", "key": "w+a+Space:4070"}
+{"when": "2026-12-13T20:41:59.652", "elapsed": 800.266, "virtual_ms": 340925, "action": "step", "key": "w+a:3920"}
+{"when": "2026-12-13T20:41:59.697", "elapsed": 800.313, "virtual_ms": 341021, "action": "image", "file": "132.jpg"}
+{"when": "2026-12-13T20:42:06.794", "elapsed": 807.407, "virtual_ms": 341021, "action": "command", "keys": "a:1180 x w+a+g:7350 w+a:2750 w+a+g:4160"}
+{"when": "2026-12-13T20:42:07.328", "elapsed": 807.938, "virtual_ms": 342201, "action": "step", "key": "a:1180"}
+{"when": "2026-12-13T20:42:07.363", "elapsed": 807.969, "virtual_ms": 342297, "action": "step", "key": "x"}
+{"when": "2026-12-13T20:42:11.323", "elapsed": 811.938, "virtual_ms": 349647, "action": "step", "key": "w+a+g:7350"}
+{"when": "2026-12-13T20:42:12.939", "elapsed": 813.547, "virtual_ms": 352397, "action": "step", "key": "w+a:2750"}
+{"when": "2026-12-13T20:42:15.459", "elapsed": 816.063, "virtual_ms": 356557, "action": "step", "key": "w+a+g:4160"}
+{"when": "2026-12-13T20:42:15.512", "elapsed": 816.125, "virtual_ms": 356653, "action": "image", "file": "133.jpg"}
+{"when": "2026-12-13T20:42:22.342", "elapsed": 822.954, "virtual_ms": 356653, "action": "command", "keys": "w:1020 w+a+g:5250 a:1500"}
+{"when": "2026-12-13T20:42:22.923", "elapsed": 823.532, "virtual_ms": 357673, "action": "step", "key": "w:1020"}
+{"when": "2026-12-13T20:42:26.097", "elapsed": 826.704, "virtual_ms": 362923, "action": "step", "key": "w+a+g:5250"}
+{"when": "2026-12-13T20:42:26.982", "elapsed": 827.594, "virtual_ms": 364423, "action": "step", "key": "a:1500"}
+{"when": "2026-12-13T20:42:27.030", "elapsed": 827.641, "virtual_ms": 364519, "action": "image", "file": "134.jpg"}
+{"when": "2026-12-13T20:42:35.035", "elapsed": 835.641, "virtual_ms": 364519, "action": "command", "keys": "f w+t:1620 w+a+t:3830 g"}
+{"when": "2026-12-13T20:42:35.061", "elapsed": 835.672, "virtual_ms": 364615, "action": "step", "key": "f"}
+{"when": "2026-12-13T20:42:35.848", "elapsed": 836.454, "virtual_ms": 366235, "action": "step", "key": "w+t:1620"}
+{"when": "2026-12-13T20:42:37.694", "elapsed": 838.297, "virtual_ms": 370065, "action": "step", "key": "w+a+t:3830"}
+{"when": "2026-12-13T20:42:37.725", "elapsed": 838.329, "virtual_ms": 370161, "action": "step", "key": "g"}
+{"when": "2026-12-13T20:42:37.778", "elapsed": 838.391, "virtual_ms": 370257, "action": "image", "file": "135.jpg"}
+{"when": "2026-12-13T20:42:44.410", "elapsed": 845.016, "virtual_ms": 370257, "action": "command", "keys": "x a+g:2240 w+a:4810"}
+{"when": "2026-12-13T20:42:44.439", "elapsed": 845.047, "virtual_ms": 370353, "action": "step", "key": "x"}
+{"when": "2026-12-13T20:42:45.605", "elapsed": 846.219, "virtual_ms": 372593, "action": "step", "key": "a+g:2240"}
+{"when": "2026-12-13T20:42:48.342", "elapsed": 848.954, "virtual_ms": 377403, "action": "step", "key": "w+a:4810"}
+{"when": "2026-12-13T20:42:48.397", "elapsed": 849.0, "virtual_ms": 377499, "action": "image", "file": "136.jpg"}
+{"when": "2026-12-13T20:42:55.087", "elapsed": 855.704, "virtual_ms": 377499, "action": "command", "keys": "w:1160 w+a+g:7000 a:1300"}
+{"when": "2026-12-13T20:42:55.775", "elapsed": 856.391, "virtual_ms": 378659, "action": "step", "key": "w:1160"}
+{"when": "2026-12-13T20:43:00.038", "elapsed": 860.641, "virtual_ms": 385659, "action": "step", "key": "w+a+g:7000"}
+{"when": "2026-12-13T20:43:00.814", "elapsed": 861.422, "virtual_ms": 386959, "action": "step", "key": "a:1300"}
+{"when": "2026-12-13T20:43:00.865", "elapsed": 861.469, "virtual_ms": 387055, "action": "image", "file": "137.jpg"}
+{"when": "2026-12-13T20:43:07.352", "elapsed": 867.954, "virtual_ms": 387055, "action": "command", "keys": "f w+a+t:4520 a+t:1900"}
+{"when": "2026-12-13T20:43:07.385", "elapsed": 868.0, "virtual_ms": 387151, "action": "step", "key": "f"}
+{"when": "2026-12-13T20:43:09.680", "elapsed": 870.282, "virtual_ms": 391671, "action": "step", "key": "w+a+t:4520"}
+{"when": "2026-12-13T20:43:10.662", "elapsed": 871.266, "virtual_ms": 393571, "action": "step", "key": "a+t:1900"}
+{"when": "2026-12-13T20:43:10.718", "elapsed": 871.329, "virtual_ms": 393667, "action": "image", "file": "138.jpg"}
+{"when": "2026-12-13T20:43:16.796", "elapsed": 877.407, "virtual_ms": 393667, "action": "command", "keys": "x w+a+g:5200"}
+{"when": "2026-12-13T20:43:16.821", "elapsed": 877.422, "virtual_ms": 393763, "action": "step", "key": "x"}
+{"when": "2026-12-13T20:43:19.463", "elapsed": 880.079, "virtual_ms": 398963, "action": "step", "key": "w+a+g:5200"}
+{"when": "2026-12-13T20:43:19.520", "elapsed": 880.125, "virtual_ms": 399059, "action": "image", "file": "139.jpg"}
+{"when": "2026-12-13T20:43:24.694", "elapsed": 885.297, "virtual_ms": 399059, "action": "command", "keys": "f g w+a+t:4960"}
+{"when": "2026-12-13T20:43:24.724", "elapsed": 885.329, "virtual_ms": 399155, "action": "step", "key": "f"}
+{"when": "2026-12-13T20:43:24.754", "elapsed": 885.36, "virtual_ms": 399251, "action": "step", "key": "g"}
+{"when": "2026-12-13T20:43:27.240", "elapsed": 887.844, "virtual_ms": 404211, "action": "step", "key": "w+a+t:4960"}
+{"when": "2026-12-13T20:43:27.287", "elapsed": 887.891, "virtual_ms": 404307, "action": "image", "file": "140.jpg"}
+{"when": "2026-12-13T20:43:35.927", "elapsed": 896.532, "virtual_ms": 404307, "action": "command", "keys": "3:96 w+a:1270 w:975 e 345"}
+{"when": "2026-12-13T20:43:35.966", "elapsed": 896.579, "virtual_ms": 404403, "action": "step", "key": "3:96"}
+{"when": "2026-12-13T20:43:36.591", "elapsed": 897.204, "virtual_ms": 405673, "action": "step", "key": "w+a:1270"}
+{"when": "2026-12-13T20:43:37.051", "elapsed": 897.657, "virtual_ms": 406648, "action": "step", "key": "w:975"}
+{"when": "2026-12-13T20:43:37.082", "elapsed": 897.688, "virtual_ms": 406744, "action": "step", "key": "e"}
+{"when": "2026-12-13T20:43:37.259", "elapsed": 897.875, "virtual_ms": 407089, "action": "step", "key": "345"}
+{"when": "2026-12-13T20:43:37.304", "elapsed": 897.907, "virtual_ms": 407185, "action": "image", "file": "141.jpg"}
+{"when": "2026-12-13T20:43:43.169", "elapsed": 903.782, "virtual_ms": 407185, "action": "command", "keys": "w:1000"}
+{"when": "2026-12-13T20:43:43.771", "elapsed": 904.375, "virtual_ms": 408185, "action": "step", "key": "w:1000"}
+{"when": "2026-12-13T20:43:43.818", "elapsed": 904.422, "virtual_ms": 408281, "action": "image", "file": "142.jpg"}
+{"when": "2026-12-13T20:43:48.487", "elapsed": 909.094, "virtual_ms": 408281, "action": "command", "keys": "w+a:570 w:408"}
+{"when": "2026-12-13T20:43:48.823", "elapsed": 909.438, "virtual_ms": 408851, "action": "step", "key": "w+a:570"}
+{"when": "2026-12-13T20:43:49.053", "elapsed": 909.657, "virtual_ms": 409259, "action": "step", "key": "w:408"}
+{"when": "2026-12-13T20:43:49.112", "elapsed": 909.719, "virtual_ms": 409355, "action": "image", "file": "143.jpg"}
+{"when": "2026-12-13T20:43:53.594", "elapsed": 914.204, "virtual_ms": 409355, "action": "command", "keys": "350"}
+{"when": "2026-12-13T20:43:53.775", "elapsed": 914.391, "virtual_ms": 409705, "action": "step", "key": "350"}
+{"when": "2026-12-13T20:43:53.822", "elapsed": 914.438, "virtual_ms": 409801, "action": "image", "file": "144.jpg"}
+{"when": "2026-12-13T20:43:58.114", "elapsed": 918.719, "virtual_ms": 409801, "action": "command", "keys": "1350"}
+{"when": "2026-12-13T20:43:58.861", "elapsed": 919.469, "virtual_ms": 411151, "action": "step", "key": "1350"}
+{"when": "2026-12-13T20:43:58.911", "elapsed": 919.516, "virtual_ms": 411247, "action": "image", "file": "145.jpg"}
+{"when": "2026-12-13T20:44:02.914", "elapsed": 923.516, "virtual_ms": 411247, "action": "command", "keys": "200 ."}
+{"when": "2026-12-13T20:44:02.984", "elapsed": 923.594, "virtual_ms": 411447, "action": "step", "key": "200"}
+{"when": "2026-12-13T20:44:03.012", "elapsed": 923.625, "virtual_ms": 411447, "action": "image", "file": "146.jpg"}
+{"when": "2026-12-13T20:44:08.026", "elapsed": 928.641, "virtual_ms": 411447, "action": "command", "keys": "402 ."}
+{"when": "2026-12-13T20:44:08.185", "elapsed": 928.797, "virtual_ms": 411849, "action": "step", "key": "402"}
+{"when": "2026-12-13T20:44:08.205", "elapsed": 928.813, "virtual_ms": 411849, "action": "image", "file": "147.jpg"}
+{"when": "2026-12-13T20:44:12.473", "elapsed": 933.079, "virtual_ms": 411849, "action": "command", "keys": "160 . g 340"}
+{"when": "2026-12-13T20:44:12.531", "elapsed": 933.141, "virtual_ms": 412009, "action": "step", "key": "160"}
+{"when": "2026-12-13T20:44:12.555", "elapsed": 933.157, "virtual_ms": 412009, "action": "image", "file": "148.jpg"}
+{"when": "2026-12-13T20:44:12.581", "elapsed": 933.188, "virtual_ms": 412105, "action": "step", "key": "g"}
+{"when": "2026-12-13T20:44:12.705", "elapsed": 933.313, "virtual_ms": 412445, "action": "step", "key": "340"}
+{"when": "2026-12-13T20:44:12.764", "elapsed": 933.375, "virtual_ms": 412541, "action": "image", "file": "149.jpg"}
+{"when": "2026-12-13T20:44:17.603", "elapsed": 938.204, "virtual_ms": 412541, "action": "command", "keys": "f 335"}
+{"when": "2026-12-13T20:44:17.623", "elapsed": 938.235, "virtual_ms": 412637, "action": "step", "key": "f"}
+{"when": "2026-12-13T20:44:17.735", "elapsed": 938.344, "virtual_ms": 412972, "action": "step", "key": "335"}
+{"when": "2026-12-13T20:44:17.781", "elapsed": 938.391, "virtual_ms": 413068, "action": "image", "file": "150.jpg"}
+{"when": "2026-12-13T20:44:22.848", "elapsed": 943.454, "virtual_ms": 413068, "action": "command", "keys": "j 245 j 249 j 235 j 226 j 165"}
+{"when": "2026-12-13T20:44:22.877", "elapsed": 943.485, "virtual_ms": 413164, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:44:22.956", "elapsed": 943.563, "virtual_ms": 413409, "action": "step", "key": "245"}
+{"when": "2026-12-13T20:44:22.988", "elapsed": 943.594, "virtual_ms": 413505, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:44:23.081", "elapsed": 943.688, "virtual_ms": 413754, "action": "step", "key": "249"}
+{"when": "2026-12-13T20:44:23.108", "elapsed": 943.719, "virtual_ms": 413850, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:44:23.185", "elapsed": 943.797, "virtual_ms": 414085, "action": "step", "key": "235"}
+{"when": "2026-12-13T20:44:23.210", "elapsed": 943.813, "virtual_ms": 414181, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:44:23.288", "elapsed": 943.891, "virtual_ms": 414407, "action": "step", "key": "226"}
+{"when": "2026-12-13T20:44:23.321", "elapsed": 943.922, "virtual_ms": 414503, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:44:23.379", "elapsed": 943.985, "virtual_ms": 414668, "action": "step", "key": "165"}
+{"when": "2026-12-13T20:44:23.429", "elapsed": 944.032, "virtual_ms": 414764, "action": "image", "file": "151.jpg"}
+{"when": "2026-12-13T20:44:29.138", "elapsed": 949.75, "virtual_ms": 414764, "action": "command", "keys": "190 . g 280 q 1230"}
+{"when": "2026-12-13T20:44:29.200", "elapsed": 949.813, "virtual_ms": 414954, "action": "step", "key": "190"}
+{"when": "2026-12-13T20:44:29.228", "elapsed": 949.844, "virtual_ms": 414954, "action": "image", "file": "152.jpg"}
+{"when": "2026-12-13T20:44:29.263", "elapsed": 949.875, "virtual_ms": 415050, "action": "step", "key": "g"}
+{"when": "2026-12-13T20:44:29.358", "elapsed": 949.969, "virtual_ms": 415330, "action": "step", "key": "280"}
+{"when": "2026-12-13T20:44:29.386", "elapsed": 950.0, "virtual_ms": 415426, "action": "step", "key": "q"}
+{"when": "2026-12-13T20:44:29.876", "elapsed": 950.485, "virtual_ms": 416656, "action": "step", "key": "1230"}
+{"when": "2026-12-13T20:44:29.913", "elapsed": 950.516, "virtual_ms": 416752, "action": "image", "file": "153.jpg"}
+{"when": "2026-12-13T20:44:37.309", "elapsed": 957.922, "virtual_ms": 416752, "action": "command", "keys": "e 650 1:96 s:760 e 750 4:96 s:248 e 645 j 248 j 250 j 250 j 250 j 250 j 250 j 250 j"}
+{"when": "2026-12-13T20:44:37.340", "elapsed": 957.954, "virtual_ms": 416848, "action": "step", "key": "e"}
+{"when": "2026-12-13T20:44:37.626", "elapsed": 958.235, "virtual_ms": 417498, "action": "step", "key": "650"}
+{"when": "2026-12-13T20:44:37.656", "elapsed": 958.266, "virtual_ms": 417594, "action": "step", "key": "1:96"}
+{"when": "2026-12-13T20:44:37.979", "elapsed": 958.594, "virtual_ms": 418354, "action": "step", "key": "s:760"}
+{"when": "2026-12-13T20:44:38.011", "elapsed": 958.625, "virtual_ms": 418450, "action": "step", "key": "e"}
+{"when": "2026-12-13T20:44:38.340", "elapsed": 958.954, "virtual_ms": 419200, "action": "step", "key": "750"}
+{"when": "2026-12-13T20:44:38.375", "elapsed": 958.985, "virtual_ms": 419296, "action": "step", "key": "4:96"}
+{"when": "2026-12-13T20:44:38.466", "elapsed": 959.079, "virtual_ms": 419544, "action": "step", "key": "s:248"}
+{"when": "2026-12-13T20:44:38.496", "elapsed": 959.11, "virtual_ms": 419640, "action": "step", "key": "e"}
+{"when": "2026-12-13T20:44:38.754", "elapsed": 959.36, "virtual_ms": 420285, "action": "step", "key": "645"}
+{"when": "2026-12-13T20:44:38.781", "elapsed": 959.391, "virtual_ms": 420381, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:44:38.868", "elapsed": 959.469, "virtual_ms": 420629, "action": "step", "key": "248"}
+{"when": "2026-12-13T20:44:38.920", "elapsed": 959.532, "virtual_ms": 420725, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:44:39.037", "elapsed": 959.641, "virtual_ms": 420975, "action": "step", "key": "250"}
+{"when": "2026-12-13T20:44:39.077", "elapsed": 959.688, "virtual_ms": 421071, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:44:39.161", "elapsed": 959.766, "virtual_ms": 421321, "action": "step", "key": "250"}
+{"when": "2026-12-13T20:44:39.185", "elapsed": 959.797, "virtual_ms": 421417, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:44:39.280", "elapsed": 959.891, "virtual_ms": 421667, "action": "step", "key": "250"}
+{"when": "2026-12-13T20:44:39.312", "elapsed": 959.922, "virtual_ms": 421763, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:44:39.401", "elapsed": 960.016, "virtual_ms": 422013, "action": "step", "key": "250"}
+{"when": "2026-12-13T20:44:39.421", "elapsed": 960.032, "virtual_ms": 422109, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:44:39.498", "elapsed": 960.11, "virtual_ms": 422359, "action": "step", "key": "250"}
+{"when": "2026-12-13T20:44:39.525", "elapsed": 960.141, "virtual_ms": 422455, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:44:39.614", "elapsed": 960.219, "virtual_ms": 422705, "action": "step", "key": "250"}
+{"when": "2026-12-13T20:44:39.643", "elapsed": 960.25, "virtual_ms": 422801, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:44:39.689", "elapsed": 960.297, "virtual_ms": 422897, "action": "image", "file": "154.jpg"}
+{"when": "2026-12-13T20:44:46.119", "elapsed": 966.735, "virtual_ms": 422897, "action": "command", "keys": "160 . g 260 j 245 j 266 j 225 q 860"}
+{"when": "2026-12-13T20:44:46.171", "elapsed": 966.782, "virtual_ms": 423057, "action": "step", "key": "160"}
+{"when": "2026-12-13T20:44:46.198", "elapsed": 966.813, "virtual_ms": 423057, "action": "image", "file": "155.jpg"}
+{"when": "2026-12-13T20:44:46.228", "elapsed": 966.844, "virtual_ms": 423153, "action": "step", "key": "g"}
+{"when": "2026-12-13T20:44:46.326", "elapsed": 966.938, "virtual_ms": 423413, "action": "step", "key": "260"}
+{"when": "2026-12-13T20:44:46.349", "elapsed": 966.954, "virtual_ms": 423509, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:44:46.440", "elapsed": 967.047, "virtual_ms": 423754, "action": "step", "key": "245"}
+{"when": "2026-12-13T20:44:46.472", "elapsed": 967.079, "virtual_ms": 423850, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:44:46.569", "elapsed": 967.172, "virtual_ms": 424116, "action": "step", "key": "266"}
+{"when": "2026-12-13T20:44:46.592", "elapsed": 967.204, "virtual_ms": 424212, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:44:46.667", "elapsed": 967.282, "virtual_ms": 424437, "action": "step", "key": "225"}
+{"when": "2026-12-13T20:44:46.691", "elapsed": 967.297, "virtual_ms": 424533, "action": "step", "key": "q"}
+{"when": "2026-12-13T20:44:47.037", "elapsed": 967.641, "virtual_ms": 425393, "action": "step", "key": "860"}
+{"when": "2026-12-13T20:44:47.077", "elapsed": 967.688, "virtual_ms": 425489, "action": "image", "file": "156.jpg"}
+{"when": "2026-12-13T20:44:53.324", "elapsed": 973.938, "virtual_ms": 425489, "action": "command", "keys": "q 890 3:96 285 e 730 1:96 200 e 750 2:96 240 s+e:284 650 j 200 j 210 j"}
+{"when": "2026-12-13T20:44:53.348", "elapsed": 973.954, "virtual_ms": 425585, "action": "step", "key": "q"}
+{"when": "2026-12-13T20:44:53.700", "elapsed": 974.313, "virtual_ms": 426475, "action": "step", "key": "890"}
+{"when": "2026-12-13T20:44:53.722", "elapsed": 974.329, "virtual_ms": 426571, "action": "step", "key": "3:96"}
+{"when": "2026-12-13T20:44:53.817", "elapsed": 974.422, "virtual_ms": 426856, "action": "step", "key": "285"}
+{"when": "2026-12-13T20:44:53.840", "elapsed": 974.454, "virtual_ms": 426952, "action": "step", "key": "e"}
+{"when": "2026-12-13T20:44:54.110", "elapsed": 974.719, "virtual_ms": 427682, "action": "step", "key": "730"}
+{"when": "2026-12-13T20:44:54.134", "elapsed": 974.75, "virtual_ms": 427778, "action": "step", "key": "1:96"}
+{"when": "2026-12-13T20:44:54.209", "elapsed": 974.813, "virtual_ms": 427978, "action": "step", "key": "200"}
+{"when": "2026-12-13T20:44:54.251", "elapsed": 974.86, "virtual_ms": 428074, "action": "step", "key": "e"}
+{"when": "2026-12-13T20:44:54.557", "elapsed": 975.172, "virtual_ms": 428824, "action": "step", "key": "750"}
+{"when": "2026-12-13T20:44:54.582", "elapsed": 975.188, "virtual_ms": 428920, "action": "step", "key": "2:96"}
+{"when": "2026-12-13T20:44:54.661", "elapsed": 975.266, "virtual_ms": 429160, "action": "step", "key": "240"}
+{"when": "2026-12-13T20:44:54.775", "elapsed": 975.391, "virtual_ms": 429444, "action": "step", "key": "s+e:284"}
+{"when": "2026-12-13T20:44:55.027", "elapsed": 975.641, "virtual_ms": 430094, "action": "step", "key": "650"}
+{"when": "2026-12-13T20:44:55.047", "elapsed": 975.657, "virtual_ms": 430190, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:44:55.102", "elapsed": 975.704, "virtual_ms": 430390, "action": "step", "key": "200"}
+{"when": "2026-12-13T20:44:55.123", "elapsed": 975.735, "virtual_ms": 430486, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:44:55.186", "elapsed": 975.797, "virtual_ms": 430696, "action": "step", "key": "210"}
+{"when": "2026-12-13T20:44:55.209", "elapsed": 975.813, "virtual_ms": 430792, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:44:55.248", "elapsed": 975.86, "virtual_ms": 430888, "action": "image", "file": "157.jpg"}
+{"when": "2026-12-13T20:45:01.780", "elapsed": 982.391, "virtual_ms": 430888, "action": "command", "keys": "w+d+Shift:260 w+d:470 f 435"}
+{"when": "2026-12-13T20:45:01.890", "elapsed": 982.5, "virtual_ms": 431148, "action": "step", "key": "w+d+Shift:260"}
+{"when": "2026-12-13T20:45:02.069", "elapsed": 982.672, "virtual_ms": 431618, "action": "step", "key": "w+d:470"}
+{"when": "2026-12-13T20:45:02.093", "elapsed": 982.704, "virtual_ms": 431714, "action": "step", "key": "f"}
+{"when": "2026-12-13T20:45:02.250", "elapsed": 982.86, "virtual_ms": 432149, "action": "step", "key": "435"}
+{"when": "2026-12-13T20:45:02.290", "elapsed": 982.907, "virtual_ms": 432245, "action": "image", "file": "158.jpg"}
+{"when": "2026-12-13T20:45:06.662", "elapsed": 987.266, "virtual_ms": 432245, "action": "command", "keys": "w+d:890 f 325"}
+{"when": "2026-12-13T20:45:07.026", "elapsed": 987.641, "virtual_ms": 433135, "action": "step", "key": "w+d:890"}
+{"when": "2026-12-13T20:45:07.050", "elapsed": 987.657, "virtual_ms": 433231, "action": "step", "key": "f"}
+{"when": "2026-12-13T20:45:07.164", "elapsed": 987.766, "virtual_ms": 433556, "action": "step", "key": "325"}
+{"when": "2026-12-13T20:45:07.206", "elapsed": 987.813, "virtual_ms": 433652, "action": "image", "file": "159.jpg"}
+{"when": "2026-12-13T20:45:12.777", "elapsed": 993.391, "virtual_ms": 433652, "action": "command", "keys": "296 ."}
+{"when": "2026-12-13T20:45:12.876", "elapsed": 993.485, "virtual_ms": 433948, "action": "step", "key": "296"}
+{"when": "2026-12-13T20:45:12.910", "elapsed": 993.516, "virtual_ms": 433948, "action": "image", "file": "160.jpg"}
+{"when": "2026-12-13T20:45:17.105", "elapsed": 997.719, "virtual_ms": 433948, "action": "command", "keys": "182 . g 430"}
+{"when": "2026-12-13T20:45:17.156", "elapsed": 997.766, "virtual_ms": 434130, "action": "step", "key": "182"}
+{"when": "2026-12-13T20:45:17.178", "elapsed": 997.782, "virtual_ms": 434130, "action": "image", "file": "161.jpg"}
+{"when": "2026-12-13T20:45:17.199", "elapsed": 997.813, "virtual_ms": 434226, "action": "step", "key": "g"}
+{"when": "2026-12-13T20:45:17.352", "elapsed": 997.954, "virtual_ms": 434656, "action": "step", "key": "430"}
+{"when": "2026-12-13T20:45:17.385", "elapsed": 998.0, "virtual_ms": 434752, "action": "image", "file": "162.jpg"}
+{"when": "2026-12-13T20:45:22.601", "elapsed": 1003.204, "virtual_ms": 434752, "action": "command", "keys": "3:96 a:370 e 510 a+t:1210 f 620"}
+{"when": "2026-12-13T20:45:22.633", "elapsed": 1003.235, "virtual_ms": 434848, "action": "step", "key": "3:96"}
+{"when": "2026-12-13T20:45:22.782", "elapsed": 1003.391, "virtual_ms": 435218, "action": "step", "key": "a:370"}
+{"when": "2026-12-13T20:45:22.806", "elapsed": 1003.407, "virtual_ms": 435314, "action": "step", "key": "e"}
+{"when": "2026-12-13T20:45:22.998", "elapsed": 1003.61, "virtual_ms": 435824, "action": "step", "key": "510"}
+{"when": "2026-12-13T20:45:23.514", "elapsed": 1004.125, "virtual_ms": 437034, "action": "step", "key": "a+t:1210"}
+{"when": "2026-12-13T20:45:23.543", "elapsed": 1004.157, "virtual_ms": 437130, "action": "step", "key": "f"}
+{"when": "2026-12-13T20:45:23.780", "elapsed": 1004.391, "virtual_ms": 437750, "action": "step", "key": "620"}
+{"when": "2026-12-13T20:45:23.826", "elapsed": 1004.438, "virtual_ms": 437846, "action": "image", "file": "163.jpg"}
+{"when": "2026-12-13T20:45:30.540", "elapsed": 1011.141, "virtual_ms": 437846, "action": "command", "keys": "e 760 4:96 d:430 e 720 1:96 d:450 e 720 j 254 j 255 j 249 j 242 j 258 j 253 j 256 j 244 j 300"}
+{"when": "2026-12-13T20:45:30.568", "elapsed": 1011.172, "virtual_ms": 437942, "action": "step", "key": "e"}
+{"when": "2026-12-13T20:45:30.911", "elapsed": 1011.516, "virtual_ms": 438702, "action": "step", "key": "760"}
+{"when": "2026-12-13T20:45:30.957", "elapsed": 1011.563, "virtual_ms": 438798, "action": "step", "key": "4:96"}
+{"when": "2026-12-13T20:45:31.155", "elapsed": 1011.766, "virtual_ms": 439228, "action": "step", "key": "d:430"}
+{"when": "2026-12-13T20:45:31.191", "elapsed": 1011.797, "virtual_ms": 439324, "action": "step", "key": "e"}
+{"when": "2026-12-13T20:45:31.496", "elapsed": 1012.11, "virtual_ms": 440044, "action": "step", "key": "720"}
+{"when": "2026-12-13T20:45:31.524", "elapsed": 1012.125, "virtual_ms": 440140, "action": "step", "key": "1:96"}
+{"when": "2026-12-13T20:45:31.700", "elapsed": 1012.313, "virtual_ms": 440590, "action": "step", "key": "d:450"}
+{"when": "2026-12-13T20:45:31.728", "elapsed": 1012.344, "virtual_ms": 440686, "action": "step", "key": "e"}
+{"when": "2026-12-13T20:45:32.063", "elapsed": 1012.672, "virtual_ms": 441406, "action": "step", "key": "720"}
+{"when": "2026-12-13T20:45:32.091", "elapsed": 1012.704, "virtual_ms": 441502, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:45:32.191", "elapsed": 1012.797, "virtual_ms": 441756, "action": "step", "key": "254"}
+{"when": "2026-12-13T20:45:32.220", "elapsed": 1012.829, "virtual_ms": 441852, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:45:32.312", "elapsed": 1012.922, "virtual_ms": 442107, "action": "step", "key": "255"}
+{"when": "2026-12-13T20:45:32.334", "elapsed": 1012.938, "virtual_ms": 442203, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:45:32.419", "elapsed": 1013.032, "virtual_ms": 442452, "action": "step", "key": "249"}
+{"when": "2026-12-13T20:45:32.447", "elapsed": 1013.063, "virtual_ms": 442548, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:45:32.530", "elapsed": 1013.141, "virtual_ms": 442790, "action": "step", "key": "242"}
+{"when": "2026-12-13T20:45:32.563", "elapsed": 1013.172, "virtual_ms": 442886, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:45:32.663", "elapsed": 1013.266, "virtual_ms": 443144, "action": "step", "key": "258"}
+{"when": "2026-12-13T20:45:32.691", "elapsed": 1013.297, "virtual_ms": 443240, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:45:32.783", "elapsed": 1013.391, "virtual_ms": 443493, "action": "step", "key": "253"}
+{"when": "2026-12-13T20:45:32.804", "elapsed": 1013.407, "virtual_ms": 443589, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:45:32.893", "elapsed": 1013.5, "virtual_ms": 443845, "action": "step", "key": "256"}
+{"when": "2026-12-13T20:45:32.921", "elapsed": 1013.532, "virtual_ms": 443941, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:45:33.003", "elapsed": 1013.61, "virtual_ms": 444185, "action": "step", "key": "244"}
+{"when": "2026-12-13T20:45:33.029", "elapsed": 1013.641, "virtual_ms": 444281, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:45:33.137", "elapsed": 1013.75, "virtual_ms": 444581, "action": "step", "key": "300"}
+{"when": "2026-12-13T20:45:33.180", "elapsed": 1013.782, "virtual_ms": 444677, "action": "image", "file": "164.jpg"}
+{"when": "2026-12-13T20:45:38.994", "elapsed": 1019.61, "virtual_ms": 444677, "action": "command", "keys": "g 270 q 830"}
+{"when": "2026-12-13T20:45:39.034", "elapsed": 1019.641, "virtual_ms": 444773, "action": "step", "key": "g"}
+{"when": "2026-12-13T20:45:39.155", "elapsed": 1019.766, "virtual_ms": 445043, "action": "step", "key": "270"}
+{"when": "2026-12-13T20:45:39.196", "elapsed": 1019.797, "virtual_ms": 445139, "action": "step", "key": "q"}
+{"when": "2026-12-13T20:45:39.619", "elapsed": 1020.235, "virtual_ms": 445969, "action": "step", "key": "830"}
+{"when": "2026-12-13T20:45:39.684", "elapsed": 1020.297, "virtual_ms": 446065, "action": "image", "file": "165.jpg"}
+{"when": "2026-12-13T20:45:45.501", "elapsed": 1026.11, "virtual_ms": 446065, "action": "command", "keys": "q 940 e 826 2:96 d+e:490 q 860 j 210 j 205 j 210 j 210 j 220 j 215 j 210 j"}
+{"when": "2026-12-13T20:45:45.528", "elapsed": 1026.141, "virtual_ms": 446161, "action": "step", "key": "q"}
+{"when": "2026-12-13T20:45:45.912", "elapsed": 1026.516, "virtual_ms": 447101, "action": "step", "key": "940"}
+{"when": "2026-12-13T20:45:45.938", "elapsed": 1026.547, "virtual_ms": 447197, "action": "step", "key": "e"}
+{"when": "2026-12-13T20:45:46.266", "elapsed": 1026.875, "virtual_ms": 448023, "action": "step", "key": "826"}
+{"when": "2026-12-13T20:45:46.297", "elapsed": 1026.907, "virtual_ms": 448119, "action": "step", "key": "2:96"}
+{"when": "2026-12-13T20:45:46.504", "elapsed": 1027.11, "virtual_ms": 448609, "action": "step", "key": "d+e:490"}
+{"when": "2026-12-13T20:45:46.527", "elapsed": 1027.141, "virtual_ms": 448705, "action": "step", "key": "q"}
+{"when": "2026-12-13T20:45:46.865", "elapsed": 1027.469, "virtual_ms": 449565, "action": "step", "key": "860"}
+{"when": "2026-12-13T20:45:46.886", "elapsed": 1027.5, "virtual_ms": 449661, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:45:46.946", "elapsed": 1027.547, "virtual_ms": 449871, "action": "step", "key": "210"}
+{"when": "2026-12-13T20:45:46.970", "elapsed": 1027.579, "virtual_ms": 449967, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:45:47.036", "elapsed": 1027.641, "virtual_ms": 450172, "action": "step", "key": "205"}
+{"when": "2026-12-13T20:45:47.062", "elapsed": 1027.672, "virtual_ms": 450268, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:45:47.130", "elapsed": 1027.735, "virtual_ms": 450478, "action": "step", "key": "210"}
+{"when": "2026-12-13T20:45:47.152", "elapsed": 1027.766, "virtual_ms": 450574, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:45:47.220", "elapsed": 1027.829, "virtual_ms": 450784, "action": "step", "key": "210"}
+{"when": "2026-12-13T20:45:47.243", "elapsed": 1027.86, "virtual_ms": 450880, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:45:47.315", "elapsed": 1027.922, "virtual_ms": 451100, "action": "step", "key": "220"}
+{"when": "2026-12-13T20:45:47.336", "elapsed": 1027.938, "virtual_ms": 451196, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:45:47.401", "elapsed": 1028.016, "virtual_ms": 451411, "action": "step", "key": "215"}
+{"when": "2026-12-13T20:45:47.426", "elapsed": 1028.032, "virtual_ms": 451507, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:45:47.492", "elapsed": 1028.094, "virtual_ms": 451717, "action": "step", "key": "210"}
+{"when": "2026-12-13T20:45:47.512", "elapsed": 1028.125, "virtual_ms": 451813, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:45:47.552", "elapsed": 1028.157, "virtual_ms": 451909, "action": "image", "file": "166.jpg"}
+{"when": "2026-12-13T20:45:53.964", "elapsed": 1034.579, "virtual_ms": 451909, "action": "command", "keys": "150 . g 662 q 886 3:96 300 e 620 4:96 245 e 592 j 220 j 225 j 220 j 276 j"}
+{"when": "2026-12-13T20:45:54.021", "elapsed": 1034.625, "virtual_ms": 452059, "action": "step", "key": "150"}
+{"when": "2026-12-13T20:45:54.051", "elapsed": 1034.657, "virtual_ms": 452059, "action": "image", "file": "167.jpg"}
+{"when": "2026-12-13T20:45:54.080", "elapsed": 1034.688, "virtual_ms": 452155, "action": "step", "key": "g"}
+{"when": "2026-12-13T20:45:54.348", "elapsed": 1034.954, "virtual_ms": 452817, "action": "step", "key": "662"}
+{"when": "2026-12-13T20:45:54.375", "elapsed": 1034.985, "virtual_ms": 452913, "action": "step", "key": "q"}
+{"when": "2026-12-13T20:45:54.705", "elapsed": 1035.313, "virtual_ms": 453799, "action": "step", "key": "886"}
+{"when": "2026-12-13T20:45:54.736", "elapsed": 1035.344, "virtual_ms": 453895, "action": "step", "key": "3:96"}
+{"when": "2026-12-13T20:45:54.845", "elapsed": 1035.454, "virtual_ms": 454195, "action": "step", "key": "300"}
+{"when": "2026-12-13T20:45:54.866", "elapsed": 1035.469, "virtual_ms": 454291, "action": "step", "key": "e"}
+{"when": "2026-12-13T20:45:55.099", "elapsed": 1035.704, "virtual_ms": 454911, "action": "step", "key": "620"}
+{"when": "2026-12-13T20:45:55.125", "elapsed": 1035.735, "virtual_ms": 455007, "action": "step", "key": "4:96"}
+{"when": "2026-12-13T20:45:55.209", "elapsed": 1035.813, "virtual_ms": 455252, "action": "step", "key": "245"}
+{"when": "2026-12-13T20:45:55.235", "elapsed": 1035.844, "virtual_ms": 455348, "action": "step", "key": "e"}
+{"when": "2026-12-13T20:45:55.468", "elapsed": 1036.079, "virtual_ms": 455940, "action": "step", "key": "592"}
+{"when": "2026-12-13T20:45:55.488", "elapsed": 1036.094, "virtual_ms": 456036, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:45:55.559", "elapsed": 1036.172, "virtual_ms": 456256, "action": "step", "key": "220"}
+{"when": "2026-12-13T20:45:55.582", "elapsed": 1036.188, "virtual_ms": 456352, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:45:55.657", "elapsed": 1036.266, "virtual_ms": 456577, "action": "step", "key": "225"}
+{"when": "2026-12-13T20:45:55.682", "elapsed": 1036.297, "virtual_ms": 456673, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:45:55.757", "elapsed": 1036.36, "virtual_ms": 456893, "action": "step", "key": "220"}
+{"when": "2026-12-13T20:45:55.782", "elapsed": 1036.391, "virtual_ms": 456989, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:45:55.886", "elapsed": 1036.5, "virtual_ms": 457265, "action": "step", "key": "276"}
+{"when": "2026-12-13T20:45:55.912", "elapsed": 1036.516, "virtual_ms": 457361, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:45:55.969", "elapsed": 1036.579, "virtual_ms": 457457, "action": "image", "file": "168.jpg"}
+{"when": "2026-12-13T20:46:12.924", "elapsed": 1053.532, "virtual_ms": 457457, "action": "command", "keys": "a:175 j 315 j 319 j 332 j 358 j 340 j 245 q 820 1:96 230 e 687 2:96 280 a+e:355"}
+{"when": "2026-12-13T20:46:12.980", "elapsed": 1053.594, "virtual_ms": 457632, "action": "step", "key": "a:175"}
+{"when": "2026-12-13T20:46:13.004", "elapsed": 1053.61, "virtual_ms": 457728, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:46:13.118", "elapsed": 1053.719, "virtual_ms": 458043, "action": "step", "key": "315"}
+{"when": "2026-12-13T20:46:13.140", "elapsed": 1053.75, "virtual_ms": 458139, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:46:13.251", "elapsed": 1053.86, "virtual_ms": 458458, "action": "step", "key": "319"}
+{"when": "2026-12-13T20:46:13.271", "elapsed": 1053.875, "virtual_ms": 458554, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:46:13.388", "elapsed": 1054.0, "virtual_ms": 458886, "action": "step", "key": "332"}
+{"when": "2026-12-13T20:46:13.408", "elapsed": 1054.016, "virtual_ms": 458982, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:46:13.539", "elapsed": 1054.141, "virtual_ms": 459340, "action": "step", "key": "358"}
+{"when": "2026-12-13T20:46:13.558", "elapsed": 1054.172, "virtual_ms": 459436, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:46:13.673", "elapsed": 1054.282, "virtual_ms": 459776, "action": "step", "key": "340"}
+{"when": "2026-12-13T20:46:13.693", "elapsed": 1054.297, "virtual_ms": 459872, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:46:13.775", "elapsed": 1054.391, "virtual_ms": 460117, "action": "step", "key": "245"}
+{"when": "2026-12-13T20:46:13.795", "elapsed": 1054.407, "virtual_ms": 460213, "action": "step", "key": "q"}
+{"when": "2026-12-13T20:46:14.120", "elapsed": 1054.735, "virtual_ms": 461033, "action": "step", "key": "820"}
+{"when": "2026-12-13T20:46:14.148", "elapsed": 1054.75, "virtual_ms": 461129, "action": "step", "key": "1:96"}
+{"when": "2026-12-13T20:46:14.236", "elapsed": 1054.844, "virtual_ms": 461359, "action": "step", "key": "230"}
+{"when": "2026-12-13T20:46:14.269", "elapsed": 1054.875, "virtual_ms": 461455, "action": "step", "key": "e"}
+{"when": "2026-12-13T20:46:14.557", "elapsed": 1055.172, "virtual_ms": 462142, "action": "step", "key": "687"}
+{"when": "2026-12-13T20:46:14.601", "elapsed": 1055.204, "virtual_ms": 462238, "action": "step", "key": "2:96"}
+{"when": "2026-12-13T20:46:14.730", "elapsed": 1055.344, "virtual_ms": 462518, "action": "step", "key": "280"}
+{"when": "2026-12-13T20:46:14.882", "elapsed": 1055.485, "virtual_ms": 462873, "action": "step", "key": "a+e:355"}
+{"when": "2026-12-13T20:46:14.928", "elapsed": 1055.532, "virtual_ms": 462969, "action": "image", "file": "169.jpg"}
+{"when": "2026-12-13T20:46:21.468", "elapsed": 1062.079, "virtual_ms": 462969, "action": "command", "keys": "4:96 d:100 e 620 j 277 j 276 j 286 j 269 j 290 j 240 j 272 j 240 j 240 j"}
+{"when": "2026-12-13T20:46:21.492", "elapsed": 1062.094, "virtual_ms": 463065, "action": "step", "key": "4:96"}
+{"when": "2026-12-13T20:46:21.521", "elapsed": 1062.125, "virtual_ms": 463165, "action": "step", "key": "d:100"}
+{"when": "2026-12-13T20:46:21.544", "elapsed": 1062.157, "virtual_ms": 463261, "action": "step", "key": "e"}
+{"when": "2026-12-13T20:46:21.768", "elapsed": 1062.375, "virtual_ms": 463881, "action": "step", "key": "620"}
+{"when": "2026-12-13T20:46:21.785", "elapsed": 1062.391, "virtual_ms": 463977, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:46:21.878", "elapsed": 1062.485, "virtual_ms": 464254, "action": "step", "key": "277"}
+{"when": "2026-12-13T20:46:21.898", "elapsed": 1062.5, "virtual_ms": 464350, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:46:21.984", "elapsed": 1062.594, "virtual_ms": 464626, "action": "step", "key": "276"}
+{"when": "2026-12-13T20:46:22.005", "elapsed": 1062.61, "virtual_ms": 464722, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:46:22.104", "elapsed": 1062.719, "virtual_ms": 465008, "action": "step", "key": "286"}
+{"when": "2026-12-13T20:46:22.127", "elapsed": 1062.735, "virtual_ms": 465104, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:46:22.217", "elapsed": 1062.829, "virtual_ms": 465373, "action": "step", "key": "269"}
+{"when": "2026-12-13T20:46:22.238", "elapsed": 1062.844, "virtual_ms": 465469, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:46:22.335", "elapsed": 1062.938, "virtual_ms": 465759, "action": "step", "key": "290"}
+{"when": "2026-12-13T20:46:22.356", "elapsed": 1062.969, "virtual_ms": 465855, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:46:22.442", "elapsed": 1063.047, "virtual_ms": 466095, "action": "step", "key": "240"}
+{"when": "2026-12-13T20:46:22.465", "elapsed": 1063.079, "virtual_ms": 466191, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:46:22.563", "elapsed": 1063.172, "virtual_ms": 466463, "action": "step", "key": "272"}
+{"when": "2026-12-13T20:46:22.587", "elapsed": 1063.188, "virtual_ms": 466559, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:46:22.672", "elapsed": 1063.282, "virtual_ms": 466799, "action": "step", "key": "240"}
+{"when": "2026-12-13T20:46:22.692", "elapsed": 1063.297, "virtual_ms": 466895, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:46:22.769", "elapsed": 1063.375, "virtual_ms": 467135, "action": "step", "key": "240"}
+{"when": "2026-12-13T20:46:22.793", "elapsed": 1063.407, "virtual_ms": 467231, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:46:22.831", "elapsed": 1063.438, "virtual_ms": 467327, "action": "image", "file": "170.jpg"}
+{"when": "2026-12-13T20:46:28.764", "elapsed": 1069.375, "virtual_ms": 467327, "action": "command", "keys": "3:96 w:420 e 420 w+a+t:1070 f 510"}
+{"when": "2026-12-13T20:46:28.793", "elapsed": 1069.407, "virtual_ms": 467423, "action": "step", "key": "3:96"}
+{"when": "2026-12-13T20:46:28.955", "elapsed": 1069.563, "virtual_ms": 467843, "action": "step", "key": "w:420"}
+{"when": "2026-12-13T20:46:28.978", "elapsed": 1069.594, "virtual_ms": 467939, "action": "step", "key": "e"}
+{"when": "2026-12-13T20:46:29.131", "elapsed": 1069.735, "virtual_ms": 468359, "action": "step", "key": "420"}
+{"when": "2026-12-13T20:46:29.564", "elapsed": 1070.172, "virtual_ms": 469429, "action": "step", "key": "w+a+t:1070"}
+{"when": "2026-12-13T20:46:29.593", "elapsed": 1070.204, "virtual_ms": 469525, "action": "step", "key": "f"}
+{"when": "2026-12-13T20:46:29.794", "elapsed": 1070.407, "virtual_ms": 470035, "action": "step", "key": "510"}
+{"when": "2026-12-13T20:46:29.846", "elapsed": 1070.454, "virtual_ms": 470131, "action": "image", "file": "171.jpg"}
+{"when": "2026-12-13T20:46:35.996", "elapsed": 1076.61, "virtual_ms": 470131, "action": "command", "keys": "w+a+Shift:264 w+a:612 f 310"}
+{"when": "2026-12-13T20:46:36.102", "elapsed": 1076.704, "virtual_ms": 470395, "action": "step", "key": "w+a+Shift:264"}
+{"when": "2026-12-13T20:46:36.335", "elapsed": 1076.938, "virtual_ms": 471007, "action": "step", "key": "w+a:612"}
+{"when": "2026-12-13T20:46:36.368", "elapsed": 1076.969, "virtual_ms": 471103, "action": "step", "key": "f"}
+{"when": "2026-12-13T20:46:36.473", "elapsed": 1077.079, "virtual_ms": 471413, "action": "step", "key": "310"}
+{"when": "2026-12-13T20:46:36.514", "elapsed": 1077.125, "virtual_ms": 471509, "action": "image", "file": "172.jpg"}
+{"when": "2026-12-13T20:46:40.949", "elapsed": 1081.563, "virtual_ms": 471509, "action": "command", "keys": "s+a+t:1300 f 360"}
+{"when": "2026-12-13T20:46:41.483", "elapsed": 1082.094, "virtual_ms": 472809, "action": "step", "key": "s+a+t:1300"}
+{"when": "2026-12-13T20:46:41.507", "elapsed": 1082.11, "virtual_ms": 472905, "action": "step", "key": "f"}
+{"when": "2026-12-13T20:46:41.641", "elapsed": 1082.25, "virtual_ms": 473265, "action": "step", "key": "360"}
+{"when": "2026-12-13T20:46:41.677", "elapsed": 1082.282, "virtual_ms": 473361, "action": "image", "file": "173.jpg"}
+{"when": "2026-12-13T20:46:47.146", "elapsed": 1087.75, "virtual_ms": 473361, "action": "command", "keys": "d:155 d+q:430 780 4:96 180 q 880 e 740 1:96 220 e 720 j 213 j 212 j 215 j 217 j 218 j 211 j 230 j"}
+{"when": "2026-12-13T20:46:47.198", "elapsed": 1087.813, "virtual_ms": 473516, "action": "step", "key": "d:155"}
+{"when": "2026-12-13T20:46:47.372", "elapsed": 1087.985, "virtual_ms": 473946, "action": "step", "key": "d+q:430"}
+{"when": "2026-12-13T20:46:47.686", "elapsed": 1088.297, "virtual_ms": 474726, "action": "step", "key": "780"}
+{"when": "2026-12-13T20:46:47.717", "elapsed": 1088.329, "virtual_ms": 474822, "action": "step", "key": "4:96"}
+{"when": "2026-12-13T20:46:47.782", "elapsed": 1088.391, "virtual_ms": 475002, "action": "step", "key": "180"}
+{"when": "2026-12-13T20:46:47.819", "elapsed": 1088.422, "virtual_ms": 475098, "action": "step", "key": "q"}
+{"when": "2026-12-13T20:46:48.184", "elapsed": 1088.797, "virtual_ms": 475978, "action": "step", "key": "880"}
+{"when": "2026-12-13T20:46:48.219", "elapsed": 1088.829, "virtual_ms": 476074, "action": "step", "key": "e"}
+{"when": "2026-12-13T20:46:48.524", "elapsed": 1089.125, "virtual_ms": 476814, "action": "step", "key": "740"}
+{"when": "2026-12-13T20:46:48.562", "elapsed": 1089.172, "virtual_ms": 476910, "action": "step", "key": "1:96"}
+{"when": "2026-12-13T20:46:48.649", "elapsed": 1089.25, "virtual_ms": 477130, "action": "step", "key": "220"}
+{"when": "2026-12-13T20:46:48.682", "elapsed": 1089.297, "virtual_ms": 477226, "action": "step", "key": "e"}
+{"when": "2026-12-13T20:46:49.005", "elapsed": 1089.61, "virtual_ms": 477946, "action": "step", "key": "720"}
+{"when": "2026-12-13T20:46:49.039", "elapsed": 1089.641, "virtual_ms": 478042, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:46:49.118", "elapsed": 1089.719, "virtual_ms": 478255, "action": "step", "key": "213"}
+{"when": "2026-12-13T20:46:49.151", "elapsed": 1089.766, "virtual_ms": 478351, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:46:49.221", "elapsed": 1089.829, "virtual_ms": 478563, "action": "step", "key": "212"}
+{"when": "2026-12-13T20:46:49.245", "elapsed": 1089.86, "virtual_ms": 478659, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:46:49.321", "elapsed": 1089.922, "virtual_ms": 478874, "action": "step", "key": "215"}
+{"when": "2026-12-13T20:46:49.345", "elapsed": 1089.954, "virtual_ms": 478970, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:46:49.420", "elapsed": 1090.032, "virtual_ms": 479187, "action": "step", "key": "217"}
+{"when": "2026-12-13T20:46:49.448", "elapsed": 1090.063, "virtual_ms": 479283, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:46:49.516", "elapsed": 1090.125, "virtual_ms": 479501, "action": "step", "key": "218"}
+{"when": "2026-12-13T20:46:49.540", "elapsed": 1090.141, "virtual_ms": 479597, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:46:49.600", "elapsed": 1090.204, "virtual_ms": 479808, "action": "step", "key": "211"}
+{"when": "2026-12-13T20:46:49.626", "elapsed": 1090.235, "virtual_ms": 479904, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:46:49.704", "elapsed": 1090.313, "virtual_ms": 480134, "action": "step", "key": "230"}
+{"when": "2026-12-13T20:46:49.729", "elapsed": 1090.344, "virtual_ms": 480230, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:46:49.775", "elapsed": 1090.391, "virtual_ms": 480326, "action": "image", "file": "174.jpg"}
+{"when": "2026-12-13T20:46:56.544", "elapsed": 1097.157, "virtual_ms": 480326, "action": "command", "keys": "3:96 390 e 665 2:96 a:243 e 643 q 810 j 209 j 213 j 216 j 204 j 213 j 217 j 220 j"}
+{"when": "2026-12-13T20:46:56.568", "elapsed": 1097.172, "virtual_ms": 480422, "action": "step", "key": "3:96"}
+{"when": "2026-12-13T20:46:56.707", "elapsed": 1097.313, "virtual_ms": 480812, "action": "step", "key": "390"}
+{"when": "2026-12-13T20:46:56.727", "elapsed": 1097.329, "virtual_ms": 480908, "action": "step", "key": "e"}
+{"when": "2026-12-13T20:46:56.982", "elapsed": 1097.594, "virtual_ms": 481573, "action": "step", "key": "665"}
+{"when": "2026-12-13T20:46:57.007", "elapsed": 1097.61, "virtual_ms": 481669, "action": "step", "key": "2:96"}
+{"when": "2026-12-13T20:46:57.094", "elapsed": 1097.704, "virtual_ms": 481912, "action": "step", "key": "a:243"}
+{"when": "2026-12-13T20:46:57.123", "elapsed": 1097.735, "virtual_ms": 482008, "action": "step", "key": "e"}
+{"when": "2026-12-13T20:46:57.383", "elapsed": 1097.985, "virtual_ms": 482651, "action": "step", "key": "643"}
+{"when": "2026-12-13T20:46:57.401", "elapsed": 1098.016, "virtual_ms": 482747, "action": "step", "key": "q"}
+{"when": "2026-12-13T20:46:57.701", "elapsed": 1098.313, "virtual_ms": 483557, "action": "step", "key": "810"}
+{"when": "2026-12-13T20:46:57.718", "elapsed": 1098.329, "virtual_ms": 483653, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:46:57.779", "elapsed": 1098.391, "virtual_ms": 483862, "action": "step", "key": "209"}
+{"when": "2026-12-13T20:46:57.795", "elapsed": 1098.407, "virtual_ms": 483958, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:46:57.860", "elapsed": 1098.469, "virtual_ms": 484171, "action": "step", "key": "213"}
+{"when": "2026-12-13T20:46:57.880", "elapsed": 1098.485, "virtual_ms": 484267, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:46:57.943", "elapsed": 1098.547, "virtual_ms": 484483, "action": "step", "key": "216"}
+{"when": "2026-12-13T20:46:57.963", "elapsed": 1098.579, "virtual_ms": 484579, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:46:58.026", "elapsed": 1098.641, "virtual_ms": 484783, "action": "step", "key": "204"}
+{"when": "2026-12-13T20:46:58.048", "elapsed": 1098.657, "virtual_ms": 484879, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:46:58.109", "elapsed": 1098.719, "virtual_ms": 485092, "action": "step", "key": "213"}
+{"when": "2026-12-13T20:46:58.128", "elapsed": 1098.735, "virtual_ms": 485188, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:46:58.194", "elapsed": 1098.797, "virtual_ms": 485405, "action": "step", "key": "217"}
+{"when": "2026-12-13T20:46:58.213", "elapsed": 1098.829, "virtual_ms": 485501, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:46:58.273", "elapsed": 1098.875, "virtual_ms": 485721, "action": "step", "key": "220"}
+{"when": "2026-12-13T20:46:58.288", "elapsed": 1098.891, "virtual_ms": 485817, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:46:58.331", "elapsed": 1098.938, "virtual_ms": 485913, "action": "image", "file": "175.jpg"}
+{"when": "2026-12-13T20:47:05.066", "elapsed": 1105.672, "virtual_ms": 485913, "action": "command", "keys": "q 870 4:96 d:275 e 680 j 250 j 260 j 236 j 247 j 241 j 230 j 238 j 247 j 255 j"}
+{"when": "2026-12-13T20:47:05.091", "elapsed": 1105.704, "virtual_ms": 486009, "action": "step", "key": "q"}
+{"when": "2026-12-13T20:47:05.516", "elapsed": 1106.125, "virtual_ms": 486879, "action": "step", "key": "870"}
+{"when": "2026-12-13T20:47:05.553", "elapsed": 1106.157, "virtual_ms": 486975, "action": "step", "key": "4:96"}
+{"when": "2026-12-13T20:47:05.672", "elapsed": 1106.282, "virtual_ms": 487250, "action": "step", "key": "d:275"}
+{"when": "2026-12-13T20:47:05.706", "elapsed": 1106.313, "virtual_ms": 487346, "action": "step", "key": "e"}
+{"when": "2026-12-13T20:47:06.013", "elapsed": 1106.625, "virtual_ms": 488026, "action": "step", "key": "680"}
+{"when": "2026-12-13T20:47:06.042", "elapsed": 1106.657, "virtual_ms": 488122, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:47:06.135", "elapsed": 1106.75, "virtual_ms": 488372, "action": "step", "key": "250"}
+{"when": "2026-12-13T20:47:06.172", "elapsed": 1106.782, "virtual_ms": 488468, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:47:06.294", "elapsed": 1106.907, "virtual_ms": 488728, "action": "step", "key": "260"}
+{"when": "2026-12-13T20:47:06.335", "elapsed": 1106.938, "virtual_ms": 488824, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:47:06.454", "elapsed": 1107.063, "virtual_ms": 489060, "action": "step", "key": "236"}
+{"when": "2026-12-13T20:47:06.501", "elapsed": 1107.11, "virtual_ms": 489156, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:47:06.630", "elapsed": 1107.235, "virtual_ms": 489403, "action": "step", "key": "247"}
+{"when": "2026-12-13T20:47:06.669", "elapsed": 1107.282, "virtual_ms": 489499, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:47:06.794", "elapsed": 1107.407, "virtual_ms": 489740, "action": "step", "key": "241"}
+{"when": "2026-12-13T20:47:06.826", "elapsed": 1107.438, "virtual_ms": 489836, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:47:06.926", "elapsed": 1107.532, "virtual_ms": 490066, "action": "step", "key": "230"}
+{"when": "2026-12-13T20:47:06.958", "elapsed": 1107.563, "virtual_ms": 490162, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:47:07.074", "elapsed": 1107.688, "virtual_ms": 490400, "action": "step", "key": "238"}
+{"when": "2026-12-13T20:47:07.113", "elapsed": 1107.719, "virtual_ms": 490496, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:47:07.235", "elapsed": 1107.844, "virtual_ms": 490743, "action": "step", "key": "247"}
+{"when": "2026-12-13T20:47:07.281", "elapsed": 1107.891, "virtual_ms": 490839, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:47:07.413", "elapsed": 1108.016, "virtual_ms": 491094, "action": "step", "key": "255"}
+{"when": "2026-12-13T20:47:07.452", "elapsed": 1108.063, "virtual_ms": 491190, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:47:07.514", "elapsed": 1108.125, "virtual_ms": 491286, "action": "image", "file": "176.jpg"}
+{"when": "2026-12-13T20:47:13.940", "elapsed": 1114.547, "virtual_ms": 491286, "action": "command", "keys": "g 625 q 905 3:96 280 e 725 1:96 d:102 e 685 j 240 j 248 j 237 j 240 j 241 j"}
+{"when": "2026-12-13T20:47:13.970", "elapsed": 1114.579, "virtual_ms": 491382, "action": "step", "key": "g"}
+{"when": "2026-12-13T20:47:14.231", "elapsed": 1114.844, "virtual_ms": 492007, "action": "step", "key": "625"}
+{"when": "2026-12-13T20:47:14.261", "elapsed": 1114.875, "virtual_ms": 492103, "action": "step", "key": "q"}
+{"when": "2026-12-13T20:47:14.701", "elapsed": 1115.313, "virtual_ms": 493008, "action": "step", "key": "905"}
+{"when": "2026-12-13T20:47:14.751", "elapsed": 1115.36, "virtual_ms": 493104, "action": "step", "key": "3:96"}
+{"when": "2026-12-13T20:47:14.870", "elapsed": 1115.485, "virtual_ms": 493384, "action": "step", "key": "280"}
+{"when": "2026-12-13T20:47:14.910", "elapsed": 1115.516, "virtual_ms": 493480, "action": "step", "key": "e"}
+{"when": "2026-12-13T20:47:15.212", "elapsed": 1115.829, "virtual_ms": 494205, "action": "step", "key": "725"}
+{"when": "2026-12-13T20:47:15.242", "elapsed": 1115.844, "virtual_ms": 494301, "action": "step", "key": "1:96"}
+{"when": "2026-12-13T20:47:15.277", "elapsed": 1115.891, "virtual_ms": 494403, "action": "step", "key": "d:102"}
+{"when": "2026-12-13T20:47:15.315", "elapsed": 1115.922, "virtual_ms": 494499, "action": "step", "key": "e"}
+{"when": "2026-12-13T20:47:15.613", "elapsed": 1116.219, "virtual_ms": 495184, "action": "step", "key": "685"}
+{"when": "2026-12-13T20:47:15.637", "elapsed": 1116.25, "virtual_ms": 495280, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:47:15.717", "elapsed": 1116.329, "virtual_ms": 495520, "action": "step", "key": "240"}
+{"when": "2026-12-13T20:47:15.742", "elapsed": 1116.344, "virtual_ms": 495616, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:47:15.823", "elapsed": 1116.438, "virtual_ms": 495864, "action": "step", "key": "248"}
+{"when": "2026-12-13T20:47:15.861", "elapsed": 1116.469, "virtual_ms": 495960, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:47:15.949", "elapsed": 1116.563, "virtual_ms": 496197, "action": "step", "key": "237"}
+{"when": "2026-12-13T20:47:15.981", "elapsed": 1116.594, "virtual_ms": 496293, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:47:16.074", "elapsed": 1116.688, "virtual_ms": 496533, "action": "step", "key": "240"}
+{"when": "2026-12-13T20:47:16.103", "elapsed": 1116.719, "virtual_ms": 496629, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:47:16.200", "elapsed": 1116.813, "virtual_ms": 496870, "action": "step", "key": "241"}
+{"when": "2026-12-13T20:47:16.226", "elapsed": 1116.829, "virtual_ms": 496966, "action": "step", "key": "j"}
+{"when": "2026-12-13T20:47:16.275", "elapsed": 1116.891, "virtual_ms": 497062, "action": "image", "file": "177.jpg"}
+{"when": "2026-12-13T20:47:22.868", "elapsed": 1123.485, "virtual_ms": 497062, "action": "command", "keys": "@567,505 705"}
+{"when": "2026-12-13T20:47:22.874", "elapsed": 1123.485, "virtual_ms": 497062, "action": "step", "key": "@567,505"}
+{"when": "2026-12-13T20:47:23.249", "elapsed": 1123.86, "virtual_ms": 497767, "action": "step", "key": "705"}
+{"when": "2026-12-13T20:47:23.300", "elapsed": 1123.907, "virtual_ms": 497863, "action": "image", "file": "178.jpg"}
+{"when": "2026-12-13T20:47:27.711", "elapsed": 1128.313, "virtual_ms": 497863, "action": "command", "keys": "w+t:1510"}
+{"when": "2026-12-13T20:47:28.371", "elapsed": 1128.985, "virtual_ms": 499373, "action": "step", "key": "w+t:1510"}
+{"when": "2026-12-13T20:47:28.437", "elapsed": 1129.047, "virtual_ms": 499469, "action": "image", "file": "179.jpg"}
+{"when": "2026-12-13T20:47:33.413", "elapsed": 1134.016, "virtual_ms": 499469, "action": "command", "keys": "f 752"}
+{"when": "2026-12-13T20:47:33.449", "elapsed": 1134.063, "virtual_ms": 499565, "action": "step", "key": "f"}
+{"when": "2026-12-13T20:47:33.804", "elapsed": 1134.407, "virtual_ms": 500317, "action": "step", "key": "752"}
+{"when": "2026-12-13T20:47:33.857", "elapsed": 1134.469, "virtual_ms": 500413, "action": "image", "file": "180.jpg"}
+{"when": "2026-12-13T20:47:39.286", "elapsed": 1139.891, "virtual_ms": 500413, "action": "command", "keys": "f 520 . w+d:1150"}
+{"when": "2026-12-13T20:47:39.327", "elapsed": 1139.938, "virtual_ms": 500509, "action": "step", "key": "f"}
+{"when": "2026-12-13T20:47:39.683", "elapsed": 1140.297, "virtual_ms": 501029, "action": "step", "key": "520"}
+{"when": "2026-12-13T20:47:39.732", "elapsed": 1140.344, "virtual_ms": 501029, "action": "image", "file": "181.jpg"}
+{"when": "2026-12-13T20:47:40.520", "elapsed": 1141.125, "virtual_ms": 502179, "action": "step", "key": "w+d:1150"}
+{"when": "2026-12-13T20:47:40.574", "elapsed": 1141.188, "virtual_ms": 502275, "action": "image", "file": "182.jpg"}
+{"when": "2026-12-13T20:47:45.233", "elapsed": 1145.844, "virtual_ms": 502275, "action": "command", "keys": "f 1000"}
+{"when": "2026-12-13T20:47:45.281", "elapsed": 1145.891, "virtual_ms": 502371, "action": "step", "key": "f"}
+{"when": "2026-12-13T20:47:45.895", "elapsed": 1146.5, "virtual_ms": 503371, "action": "step", "key": "1000"}
+{"when": "2026-12-13T20:47:45.944", "elapsed": 1146.547, "virtual_ms": 503467, "action": "image", "file": "183.jpg"}
+{"when": "2026-12-13T20:47:50.393", "elapsed": 1151.0, "virtual_ms": 503467, "action": "command", "keys": "2200 . 2550 . 2500 ."}
+{"when": "2026-12-13T20:47:51.782", "elapsed": 1152.391, "virtual_ms": 505667, "action": "step", "key": "2200"}
+{"when": "2026-12-13T20:47:51.829", "elapsed": 1152.438, "virtual_ms": 505667, "action": "image", "file": "184.jpg"}
+{"when": "2026-12-13T20:47:53.378", "elapsed": 1153.985, "virtual_ms": 508217, "action": "step", "key": "2550"}
+{"when": "2026-12-13T20:47:53.399", "elapsed": 1154.0, "virtual_ms": 508217, "action": "image", "file": "185.jpg"}
+{"when": "2026-12-13T20:47:54.640", "elapsed": 1155.25, "virtual_ms": 510717, "action": "step", "key": "2500"}
+{"when": "2026-12-13T20:47:54.666", "elapsed": 1155.282, "virtual_ms": 510717, "action": "image", "file": "186.jpg"}
+{"when": "2026-12-13T20:48:00.357", "elapsed": 1160.969, "virtual_ms": 510717, "action": "command", "keys": "2960 . 3000 . 2950 ."}
+{"when": "2026-12-13T20:48:01.768", "elapsed": 1162.375, "virtual_ms": 513677, "action": "step", "key": "2960"}
+{"when": "2026-12-13T20:48:01.792", "elapsed": 1162.407, "virtual_ms": 513677, "action": "image", "file": "187.jpg"}
+{"when": "2026-12-13T20:48:03.212", "elapsed": 1163.829, "virtual_ms": 516677, "action": "step", "key": "3000"}
+{"when": "2026-12-13T20:48:03.232", "elapsed": 1163.844, "virtual_ms": 516677, "action": "image", "file": "188.jpg"}
+{"when": "2026-12-13T20:48:04.641", "elapsed": 1165.25, "virtual_ms": 519627, "action": "step", "key": "2950"}
+{"when": "2026-12-13T20:48:04.662", "elapsed": 1165.266, "virtual_ms": 519627, "action": "image", "file": "189.jpg"}
+{"when": "2026-12-13T20:48:12.005", "elapsed": 1172.61, "virtual_ms": 519627, "action": "command", "keys": "2500 . 2700 . 2650 ."}
+{"when": "2026-12-13T20:48:13.250", "elapsed": 1173.86, "virtual_ms": 522127, "action": "step", "key": "2500"}
+{"when": "2026-12-13T20:48:13.270", "elapsed": 1173.875, "virtual_ms": 522127, "action": "image", "file": "190.jpg"}
+{"when": "2026-12-13T20:48:14.981", "elapsed": 1175.594, "virtual_ms": 524827, "action": "step", "key": "2700"}
+{"when": "2026-12-13T20:48:15.020", "elapsed": 1175.625, "virtual_ms": 524827, "action": "image", "file": "191.jpg"}
+{"when": "2026-12-13T20:48:16.728", "elapsed": 1177.344, "virtual_ms": 527477, "action": "step", "key": "2650"}
+{"when": "2026-12-13T20:48:16.760", "elapsed": 1177.375, "virtual_ms": 527477, "action": "image", "file": "192.jpg"}
+{"when": "2026-12-13T20:48:35.385", "elapsed": 1196.0, "virtual_ms": 527477, "action": "command", "keys": "@579,499 720"}
+{"when": "2026-12-13T20:48:35.396", "elapsed": 1196.0, "virtual_ms": 527477, "action": "step", "key": "@579,499"}
+{"when": "2026-12-13T20:48:36.008", "elapsed": 1196.61, "virtual_ms": 528197, "action": "step", "key": "720"}
+{"when": "2026-12-13T20:48:36.295", "elapsed": 1196.907, "virtual_ms": 528293, "action": "image", "file": "193.jpg"}
+{"when": "2026-12-13T20:48:41.793", "elapsed": 1202.407, "virtual_ms": 528293, "action": "command", "keys": "w:1400 . m 400"}
+{"when": "2026-12-13T20:48:43.027", "elapsed": 1203.641, "virtual_ms": 529693, "action": "step", "key": "w:1400"}
+{"when": "2026-12-13T20:48:43.082", "elapsed": 1203.688, "virtual_ms": 529693, "action": "image", "file": "194.jpg"}
+{"when": "2026-12-13T20:48:43.146", "elapsed": 1203.75, "virtual_ms": 529789, "action": "step", "key": "m"}
+{"when": "2026-12-13T20:48:43.484", "elapsed": 1204.094, "virtual_ms": 530189, "action": "step", "key": "400"}
+{"when": "2026-12-13T20:48:43.566", "elapsed": 1204.172, "virtual_ms": 530285, "action": "image", "file": "195.jpg"}
+{"when": "2026-12-13T20:48:52.465", "elapsed": 1213.079, "virtual_ms": 530285, "action": "command", "keys": "@810,243 340 . Escape d:641 f 410"}
+{"when": "2026-12-13T20:48:52.474", "elapsed": 1213.079, "virtual_ms": 530285, "action": "step", "key": "@810,243"}
+{"when": "2026-12-13T20:48:52.661", "elapsed": 1213.266, "virtual_ms": 530625, "action": "step", "key": "340"}
+{"when": "2026-12-13T20:48:52.694", "elapsed": 1213.297, "virtual_ms": 530625, "action": "image", "file": "196.jpg"}
+{"when": "2026-12-13T20:48:52.751", "elapsed": 1213.36, "virtual_ms": 530721, "action": "step", "key": "Escape"}
+{"when": "2026-12-13T20:48:53.248", "elapsed": 1213.86, "virtual_ms": 531362, "action": "step", "key": "d:641"}
+{"when": "2026-12-13T20:48:53.294", "elapsed": 1213.907, "virtual_ms": 531458, "action": "step", "key": "f"}
+{"when": "2026-12-13T20:48:53.567", "elapsed": 1214.172, "virtual_ms": 531868, "action": "step", "key": "410"}
+{"when": "2026-12-13T20:48:53.629", "elapsed": 1214.235, "virtual_ms": 531964, "action": "image", "file": "197.jpg"}
+{"when": "2026-12-13T20:49:00.777", "elapsed": 1221.391, "virtual_ms": 531964, "action": "command", "keys": "Escape d:743 f 512 . a+t:2320"}
+{"when": "2026-12-13T20:49:00.824", "elapsed": 1221.438, "virtual_ms": 532060, "action": "step", "key": "Escape"}
+{"when": "2026-12-13T20:49:01.311", "elapsed": 1221.922, "virtual_ms": 532803, "action": "step", "key": "d:743"}
+{"when": "2026-12-13T20:49:01.352", "elapsed": 1221.954, "virtual_ms": 532899, "action": "step", "key": "f"}
+{"when": "2026-12-13T20:49:01.654", "elapsed": 1222.266, "virtual_ms": 533411, "action": "step", "key": "512"}
+{"when": "2026-12-13T20:49:01.686", "elapsed": 1222.297, "virtual_ms": 533411, "action": "image", "file": "198.jpg"}
+{"when": "2026-12-13T20:49:03.147", "elapsed": 1223.75, "virtual_ms": 535731, "action": "step", "key": "a+t:2320"}
+{"when": "2026-12-13T20:49:03.222", "elapsed": 1223.829, "virtual_ms": 535827, "action": "image", "file": "199.jpg"}
+{"when": "2026-12-13T20:49:08.715", "elapsed": 1229.329, "virtual_ms": 535827, "action": "command", "keys": "w:789 a+t:3120"}
+{"when": "2026-12-13T20:49:09.091", "elapsed": 1229.704, "virtual_ms": 536616, "action": "step", "key": "w:789"}
+{"when": "2026-12-13T20:49:10.659", "elapsed": 1231.266, "virtual_ms": 539736, "action": "step", "key": "a+t:3120"}
+{"when": "2026-12-13T20:49:10.717", "elapsed": 1231.329, "virtual_ms": 539832, "action": "image", "file": "200.jpg"}
+{"when": "2026-12-13T20:49:16.782", "elapsed": 1237.391, "virtual_ms": 539832, "action": "command", "keys": "w+t:4050 f 340"}
+{"when": "2026-12-13T20:49:19.261", "elapsed": 1239.875, "virtual_ms": 543882, "action": "step", "key": "w+t:4050"}
+{"when": "2026-12-13T20:49:19.404", "elapsed": 1240.016, "virtual_ms": 543978, "action": "step", "key": "f"}
+{"when": "2026-12-13T20:49:19.604", "elapsed": 1240.219, "virtual_ms": 544318, "action": "step", "key": "340"}
+{"when": "2026-12-13T20:49:19.679", "elapsed": 1240.282, "virtual_ms": 544414, "action": "image", "file": "201.jpg"}
+{"when": "2026-12-13T20:49:25.239", "elapsed": 1245.844, "virtual_ms": 544414, "action": "command", "keys": "2:96 w+t:2070"}
+{"when": "2026-12-13T20:49:25.284", "elapsed": 1245.891, "virtual_ms": 544510, "action": "step", "key": "2:96"}
+{"when": "2026-12-13T20:49:26.550", "elapsed": 1247.157, "virtual_ms": 546580, "action": "step", "key": "w+t:2070"}
+{"when": "2026-12-13T20:49:26.620", "elapsed": 1247.235, "virtual_ms": 546676, "action": "image", "file": "202.jpg"}
+{"when": "2026-12-13T20:49:32.129", "elapsed": 1252.735, "virtual_ms": 546676, "action": "command", "keys": "w+a+t:1540 a+e:469 a+t:865"}
+{"when": "2026-12-13T20:49:33.079", "elapsed": 1253.688, "virtual_ms": 548216, "action": "step", "key": "w+a+t:1540"}
+{"when": "2026-12-13T20:49:33.380", "elapsed": 1253.985, "virtual_ms": 548685, "action": "step", "key": "a+e:469"}
+{"when": "2026-12-13T20:49:33.910", "elapsed": 1254.516, "virtual_ms": 549550, "action": "step", "key": "a+t:865"}
+{"when": "2026-12-13T20:49:33.983", "elapsed": 1254.594, "virtual_ms": 549646, "action": "image", "file": "203.jpg"}
+{"when": "2026-12-13T20:49:39.460", "elapsed": 1260.063, "virtual_ms": 549646, "action": "command", "keys": "w+d+t:430 w+t:1100 x 200"}
+{"when": "2026-12-13T20:49:39.717", "elapsed": 1260.329, "virtual_ms": 550076, "action": "step", "key": "w+d+t:430"}
+{"when": "2026-12-13T20:49:40.391", "elapsed": 1261.0, "virtual_ms": 551176, "action": "step", "key": "w+t:1100"}
+{"when": "2026-12-13T20:49:40.436", "elapsed": 1261.047, "virtual_ms": 551272, "action": "step", "key": "x"}
+{"when": "2026-12-13T20:49:40.549", "elapsed": 1261.157, "virtual_ms": 551472, "action": "step", "key": "200"}
+{"when": "2026-12-13T20:49:40.629", "elapsed": 1261.235, "virtual_ms": 551568, "action": "image", "file": "204.jpg"}
+{"when": "2026-12-13T20:49:46.757", "elapsed": 1267.36, "virtual_ms": 551568, "action": "command", "keys": "w+a+t:570 w+t:2580"}
+{"when": "2026-12-13T20:49:47.086", "elapsed": 1267.688, "virtual_ms": 552138, "action": "step", "key": "w+a+t:570"}
+{"when": "2026-12-13T20:49:48.606", "elapsed": 1269.219, "virtual_ms": 554718, "action": "step", "key": "w+t:2580"}
+{"when": "2026-12-13T20:49:48.668", "elapsed": 1269.282, "virtual_ms": 554814, "action": "image", "file": "205.jpg"}
+{"when": "2026-12-13T20:49:53.819", "elapsed": 1274.422, "virtual_ms": 554814, "action": "command", "keys": "w+a+t:1520 w+t:1400"}
+{"when": "2026-12-13T20:49:54.685", "elapsed": 1275.297, "virtual_ms": 556334, "action": "step", "key": "w+a+t:1520"}
+{"when": "2026-12-13T20:49:55.491", "elapsed": 1276.094, "virtual_ms": 557734, "action": "step", "key": "w+t:1400"}
+{"when": "2026-12-13T20:49:55.549", "elapsed": 1276.157, "virtual_ms": 557830, "action": "image", "file": "206.jpg"}
+{"when": "2026-12-13T20:50:01.919", "elapsed": 1282.532, "virtual_ms": 557830, "action": "command", "keys": "w+a+t:883 w+e:405 w+t:1430"}
+{"when": "2026-12-13T20:50:02.430", "elapsed": 1283.032, "virtual_ms": 558713, "action": "step", "key": "w+a+t:883"}
+{"when": "2026-12-13T20:50:02.670", "elapsed": 1283.282, "virtual_ms": 559118, "action": "step", "key": "w+e:405"}
+{"when": "2026-12-13T20:50:03.529", "elapsed": 1284.141, "virtual_ms": 560548, "action": "step", "key": "w+t:1430"}
+{"when": "2026-12-13T20:50:03.585", "elapsed": 1284.188, "virtual_ms": 560644, "action": "image", "file": "207.jpg"}
+{"when": "2026-12-13T20:50:09.512", "elapsed": 1290.125, "virtual_ms": 560644, "action": "command", "keys": "w+t:3280"}
+{"when": "2026-12-13T20:50:11.485", "elapsed": 1292.094, "virtual_ms": 563924, "action": "step", "key": "w+t:3280"}
+{"when": "2026-12-13T20:50:11.547", "elapsed": 1292.157, "virtual_ms": 564020, "action": "image", "file": "208.jpg"}
+{"when": "2026-12-13T20:50:16.923", "elapsed": 1297.532, "virtual_ms": 564020, "action": "command", "keys": "w+t:970 w+d+t:720 w+e:450 w+t:1670"}
+{"when": "2026-12-13T20:50:17.506", "elapsed": 1298.11, "virtual_ms": 564990, "action": "step", "key": "w+t:970"}
+{"when": "2026-12-13T20:50:17.930", "elapsed": 1298.532, "virtual_ms": 565710, "action": "step", "key": "w+d+t:720"}
+{"when": "2026-12-13T20:50:18.181", "elapsed": 1298.797, "virtual_ms": 566160, "action": "step", "key": "w+e:450"}
+{"when": "2026-12-13T20:50:19.133", "elapsed": 1299.735, "virtual_ms": 567830, "action": "step", "key": "w+t:1670"}
+{"when": "2026-12-13T20:50:19.205", "elapsed": 1299.813, "virtual_ms": 567926, "action": "image", "file": "209.jpg"}
+{"when": "2026-12-13T20:50:24.223", "elapsed": 1304.829, "virtual_ms": 567926, "action": "command", "keys": "w+t:1820"}
+{"when": "2026-12-13T20:50:25.296", "elapsed": 1305.907, "virtual_ms": 569746, "action": "step", "key": "w+t:1820"}
+{"when": "2026-12-13T20:50:25.353", "elapsed": 1305.969, "virtual_ms": 569842, "action": "image", "file": "210.jpg"}
+{"when": "2026-12-13T20:50:30.859", "elapsed": 1311.469, "virtual_ms": 569842, "action": "command", "keys": "w+d+t:1080 w+t:1480 w+e:540 w+t:1040"}
+{"when": "2026-12-13T20:50:31.417", "elapsed": 1312.032, "virtual_ms": 570922, "action": "step", "key": "w+d+t:1080"}
+{"when": "2026-12-13T20:50:32.205", "elapsed": 1312.813, "virtual_ms": 572402, "action": "step", "key": "w+t:1480"}
+{"when": "2026-12-13T20:50:32.527", "elapsed": 1313.141, "virtual_ms": 572942, "action": "step", "key": "w+e:540"}
+{"when": "2026-12-13T20:50:33.073", "elapsed": 1313.688, "virtual_ms": 573982, "action": "step", "key": "w+t:1040"}
+{"when": "2026-12-13T20:50:33.126", "elapsed": 1313.735, "virtual_ms": 574078, "action": "image", "file": "211.jpg"}
+{"when": "2026-12-13T20:50:48.426", "elapsed": 1329.032, "virtual_ms": 574078, "action": "quit"}

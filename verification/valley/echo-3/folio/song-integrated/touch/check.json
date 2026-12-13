@@ -1,0 +1,268 @@
+{
+  "mode": "touch",
+  "finished": true,
+  "checks": {
+    "newStamps": {
+      "pageHeight": 192.78125,
+      "yEnd": 308.375,
+      "stamps": [
+        {
+          "text": "钓鱼",
+          "top": 116.59375,
+          "bottom": 182.984375,
+          "height": 66.390625,
+          "width": 74.4375,
+          "inBounds": true
+        },
+        {
+          "text": "掌勺",
+          "top": 116.59375,
+          "bottom": 182.984375,
+          "height": 66.390625,
+          "width": 74.4375,
+          "inBounds": true
+        },
+        {
+          "text": "碗舟",
+          "top": 116.59375,
+          "bottom": 182.984375,
+          "height": 66.390625,
+          "width": 74.4375,
+          "inBounds": true
+        },
+        {
+          "text": "晚萤",
+          "top": 116.59375,
+          "bottom": 182.984375,
+          "height": 66.390625,
+          "width": 74.4375,
+          "inBounds": true
+        },
+        {
+          "text": "邮局",
+          "top": 116.59375,
+          "bottom": 182.984375,
+          "height": 66.390625,
+          "width": 74.4375,
+          "inBounds": true
+        },
+        {
+          "text": "饭铃",
+          "top": 116.59375,
+          "bottom": 182.984375,
+          "height": 66.390625,
+          "width": 74.4375,
+          "inBounds": true
+        },
+        {
+          "text": "飞信",
+          "top": 187.984375,
+          "bottom": 254.375,
+          "height": 66.390625,
+          "width": 74.4375,
+          "inBounds": true
+        },
+        {
+          "text": "小獭",
+          "top": 187.984375,
+          "bottom": 254.375,
+          "height": 66.390625,
+          "width": 74.4375,
+          "inBounds": true
+        },
+        {
+          "text": "栗壳车",
+          "top": 187.984375,
+          "bottom": 254.375,
+          "height": 66.390625,
+          "width": 74.4375,
+          "inBounds": true
+        },
+        {
+          "text": "合奏",
+          "top": 187.984375,
+          "bottom": 254.375,
+          "height": 66.390625,
+          "width": 74.4375,
+          "inBounds": true
+        },
+        {
+          "text": "双影舞",
+          "top": 187.984375,
+          "bottom": 254.375,
+          "height": 66.390625,
+          "width": 74.4375,
+          "inBounds": true
+        },
+        {
+          "text": "琴菇",
+          "top": 187.984375,
+          "bottom": 254.375,
+          "height": 66.390625,
+          "width": 74.4375,
+          "inBounds": true
+        },
+        {
+          "text": "附近 · 掌勺",
+          "top": 260.375,
+          "bottom": 305.375,
+          "height": 45,
+          "width": 471.625,
+          "inBounds": true
+        }
+      ]
+    },
+    "playChoice": "fishCamp",
+    "freshInputs": {
+      "touch": 13
+    },
+    "finishedStamps": {
+      "pageHeight": 192.78125,
+      "yEnd": 308.375,
+      "stamps": [
+        {
+          "text": "钓鱼",
+          "top": 116.59375,
+          "bottom": 182.984375,
+          "height": 66.390625,
+          "width": 63.078125,
+          "inBounds": true
+        },
+        {
+          "text": "掌勺",
+          "top": 116.59375,
+          "bottom": 182.984375,
+          "height": 66.390625,
+          "width": 63.09375,
+          "inBounds": true
+        },
+        {
+          "text": "碗舟",
+          "top": 116.59375,
+          "bottom": 182.984375,
+          "height": 66.390625,
+          "width": 63.09375,
+          "inBounds": true
+        },
+        {
+          "text": "晚萤",
+          "top": 116.59375,
+          "bottom": 182.984375,
+          "height": 66.390625,
+          "width": 63.078125,
+          "inBounds": true
+        },
+        {
+          "text": "邮局",
+          "top": 116.59375,
+          "bottom": 182.984375,
+          "height": 66.390625,
+          "width": 63.09375,
+          "inBounds": true
+        },
+        {
+          "text": "饭铃",
+          "top": 116.59375,
+          "bottom": 182.984375,
+          "height": 66.390625,
+          "width": 63.09375,
+          "inBounds": true
+        },
+        {
+          "text": "飞信",
+          "top": 116.59375,
+          "bottom": 182.984375,
+          "height": 66.390625,
+          "width": 63.09375,
+          "inBounds": true
+        },
+        {
+          "text": "小獭",
+          "top": 187.984375,
+          "bottom": 254.375,
+          "height": 66.390625,
+          "width": 63.078125,
+          "inBounds": true
+        },
+        {
+          "text": "栗壳车",
+          "top": 187.984375,
+          "bottom": 254.375,
+          "height": 66.390625,
+          "width": 63.09375,
+          "inBounds": true
+        },
+        {
+          "text": "合奏",
+          "top": 187.984375,
+          "bottom": 254.375,
+          "height": 66.390625,
+          "width": 63.09375,
+          "inBounds": true
+        },
+        {
+          "text": "双影舞",
+          "top": 187.984375,
+          "bottom": 254.375,
+          "height": 66.390625,
+          "width": 63.078125,
+          "inBounds": true
+        },
+        {
+          "text": "琴菇",
+          "top": 187.984375,
+          "bottom": 254.375,
+          "height": 66.390625,
+          "width": 63.09375,
+          "inBounds": true
+        },
+        {
+          "text": "切磋",
+          "top": 187.984375,
+          "bottom": 254.375,
+          "height": 66.390625,
+          "width": 63.09375,
+          "inBounds": true
+        },
+        {
+          "text": "附近 · 掌勺",
+          "top": 260.375,
+          "bottom": 305.375,
+          "height": 45,
+          "width": 471.625,
+          "inBounds": true
+        }
+      ]
+    },
+    "nextStepTitle": "从这里过溪 · 去飞信接力",
+    "recordsAndPet": -1,
+    "laterInputs": {
+      "touch": 12
+    },
+    "songStampAfterReload": "已设饭铃"
+  },
+  "errors": [],
+  "captures": [
+    "01-route.jpg",
+    "02-pin-and-next-step.jpg",
+    "03-stamps.jpg",
+    "04-fishing.jpg",
+    "05-recall.jpg",
+    "06-notes.jpg",
+    "07-stamps-later.jpg",
+    "08-lantern-record.jpg",
+    "09-postal-crossing.jpg",
+    "10-saved-bell.jpg"
+  ],
+  "hashes": {
+    "runtime/valley.js": "04f707575dfb0551c42078aabb696950dc8a059356b049a09913a59f7cf85a1a",
+    "valley.css": "da4798f23cc6dc15c3eebb5e89592c767cd6957c2e29ac24264f89bc00b88a2b",
+    "assets/valley.json": "ca13446e68c8fb36c2fb0c1e1fee3fcc49008d9bfbc2865180f351487ae67fea"
+  },
+  "browser": "161.0.8212.0",
+  "extent": [
+    844,
+    390
+  ],
+  "elapsedSeconds": 16.073848
+}

@@ -1,0 +1,101 @@
+{
+  "browser": "161.0.8212.0",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "input": "desktop-walk",
+  "method": "邮筒旁独立检查点，其后全部使用浏览器真实输入事件，不调用模拟器移动或交互接口",
+  "bundleSha256": "c5e6c14b6d3c9d7503c2451be80677976012a36f7afe86b81c5f637f06071e18",
+  "worldSha256": "dfeedaf049bc5643d5eecd1381ba9b05b8068c55665e5d08ceb623cedde73dc8",
+  "errors": [],
+  "splits": [
+    {
+      "gate": 1,
+      "seconds": 2.35,
+      "gap": 1.16,
+      "letters": 0,
+      "stamina": 100
+    },
+    {
+      "gate": 2,
+      "seconds": 7.733,
+      "gap": 2.971,
+      "letters": 0,
+      "stamina": 100
+    },
+    {
+      "gate": 3,
+      "seconds": 12.733,
+      "gap": 4.818,
+      "letters": 0,
+      "stamina": 100
+    },
+    {
+      "gate": 4,
+      "seconds": 18.267,
+      "gap": 6.876,
+      "letters": 0,
+      "stamina": 100
+    },
+    {
+      "gate": 5,
+      "seconds": 23.6,
+      "gap": 8.699,
+      "letters": 0,
+      "stamina": 100
+    },
+    {
+      "gate": 6,
+      "seconds": 29.4,
+      "gap": 10.558,
+      "letters": 0,
+      "stamina": 100
+    },
+    {
+      "gate": 7,
+      "seconds": 36.067,
+      "gap": 12.467,
+      "letters": 0,
+      "stamina": 100
+    }
+  ],
+  "captures": [
+    "desktop-walk-mailbox.jpg",
+    "desktop-walk-chase.jpg",
+    "desktop-walk-letter.jpg",
+    "desktop-walk-finish.jpg"
+  ],
+  "lastInRace": {
+    "x": -134.83248962435243,
+    "z": 26.395835058793207,
+    "time": 40.74999999999897,
+    "cameraYaw": -1.048254639860114,
+    "mode": "ground",
+    "race": {
+      "index": 7,
+      "start": 0.6833333333333338,
+      "gap": 12.466699151461306,
+      "rival": {
+        "x": -143.48724012324908,
+        "z": 37.172352992951595,
+        "yaw": -0.8654931079107625,
+        "speed": 0
+      },
+      "stamp": null,
+      "stamps": 0,
+      "pickedGate": -1,
+      "pickup": null,
+      "pickedAt": -100
+    }
+  },
+  "letters": 0,
+  "best": 43.11666666666546,
+  "fruit": 3,
+  "summary": "飞信送到 43.12 秒 · 比阿鼠慢 14.87 秒 · 新纪录 · 下次试试切内侧",
+  "finishGapSeconds": 14.87,
+  "cancelAndRestart": true,
+  "character": "frog",
+  "reloadBestAndFruit": true,
+  "fieldbookTracksMailbox": true
+}

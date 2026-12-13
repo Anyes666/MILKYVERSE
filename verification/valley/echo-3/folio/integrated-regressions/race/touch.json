@@ -1,0 +1,107 @@
+{
+  "browser": "161.0.8212.0",
+  "viewport": {
+    "width": 844,
+    "height": 390
+  },
+  "input": "touch",
+  "method": "邮筒旁独立检查点，其后全部使用浏览器真实输入事件，不调用模拟器移动或交互接口",
+  "bundleSha256": "04f707575dfb0551c42078aabb696950dc8a059356b049a09913a59f7cf85a1a",
+  "worldSha256": "ca13446e68c8fb36c2fb0c1e1fee3fcc49008d9bfbc2865180f351487ae67fea",
+  "errors": [],
+  "splits": [
+    {
+      "gate": 1,
+      "seconds": 1.483,
+      "gap": 0.31,
+      "letters": 0,
+      "stamina": 90.43
+    },
+    {
+      "gate": 2,
+      "seconds": 4.5,
+      "gap": -0.262,
+      "letters": 0,
+      "stamina": 69.32
+    },
+    {
+      "gate": 3,
+      "seconds": 7.367,
+      "gap": -0.516,
+      "letters": 1,
+      "stamina": 86.25
+    },
+    {
+      "gate": 4,
+      "seconds": 10.433,
+      "gap": -0.957,
+      "letters": 1,
+      "stamina": 64.78
+    },
+    {
+      "gate": 5,
+      "seconds": 13.433,
+      "gap": -1.451,
+      "letters": 1,
+      "stamina": 43.78
+    },
+    {
+      "gate": 6,
+      "seconds": 17.033,
+      "gap": -1.826,
+      "letters": 2,
+      "stamina": 55.58
+    },
+    {
+      "gate": 7,
+      "seconds": 21.05,
+      "gap": -2.567,
+      "letters": 2,
+      "stamina": 27.47
+    }
+  ],
+  "captures": [
+    "touch-mailbox.jpg",
+    "touch-chase.jpg",
+    "touch-letter.jpg",
+    "touch-overtake.jpg",
+    "touch-finish.jpg"
+  ],
+  "lastInRace": {
+    "x": -136.18611303625607,
+    "z": 30.052503360503792,
+    "time": 24.833333333333204,
+    "cameraYaw": -1.048254639860114,
+    "mode": "ground",
+    "race": {
+      "index": 7,
+      "start": 0.7833333333333341,
+      "gap": -2.56663418187118,
+      "rival": {
+        "x": -125.403411518674,
+        "z": 21.777961908073383,
+        "yaw": -0.9461455440264418,
+        "speed": 4.44
+      },
+      "stamp": null,
+      "stamps": 2,
+      "pickedGate": 5,
+      "pickup": {
+        "x": -105.47760719600065,
+        "z": 6.89646251015982,
+        "y": 0.756398216724059
+      },
+      "pickedAt": 17.366666666666962
+    }
+  },
+  "sixthGateClue": "接住青色飞信可恢复体力",
+  "letters": 2,
+  "best": 25.316666666666464,
+  "fruit": 3,
+  "summary": "飞信送到 25.32 秒 · 比阿鼠快 2.93 秒 · 新纪录",
+  "finishGapSeconds": -2.93,
+  "cancelAndRestart": true,
+  "character": "mouse",
+  "reloadBestAndFruit": true,
+  "fieldbookTracksMailbox": true
+}

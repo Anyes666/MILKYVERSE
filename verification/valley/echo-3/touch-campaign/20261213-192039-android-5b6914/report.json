@@ -1,0 +1,57 @@
+{
+  "started": "2026-12-13T19:20:39.807214+08:00",
+  "chrome": "133.0.6943.137",
+  "platform": "android",
+  "device": {
+    "avd": "EchoValleyQA",
+    "serial": "emulator-5574",
+    "android": "16",
+    "api": "36",
+    "resolution": "Physical size: 1080x2400",
+    "density": "Physical density: 420",
+    "airplane": true
+  },
+  "url": "http://127.0.0.1:8768/game/?trial=play&quality=low&fps=30&slot=touch-742c235b6914",
+  "loads": [],
+  "events": [
+    {
+      "name": "failed",
+      "wall": 11.891,
+      "game": 0.52,
+      "pos": [
+        3,
+        1.03,
+        -44
+      ],
+      "party": [
+        "frog"
+      ],
+      "character": "frog",
+      "mode": "ground",
+      "hp": 110,
+      "near": "camp",
+      "fruit": 1,
+      "stones": [],
+      "fallen": [],
+      "won": false,
+      "meal": false,
+      "revision": 0,
+      "bridge": false,
+      "rift": false,
+      "chimes": [],
+      "vines": [],
+      "gates": 0,
+      "reason": "Response.body: Protocol error (Network.getResponseBody): Request content was evicted from inspector cache",
+      "photo": "00-failed.jpg"
+    }
+  ],
+  "errors": [],
+  "passed": false,
+  "driverSha256": {
+    "touch_campaign.py": "256b2829983fd7d38a935fd788de25b343adf914e52db8ed34242d96296f0713",
+    "adventure_browser.py": "eabcc6d25983a19acd20897b2b0c47e508c1ee79519134d5aa7cfdaae2d83e6b",
+    "browser_route.ts": "7c2973979cad2c8327c7fb7710f087769657ab15171f64a2e58209a0166e95e0"
+  },
+  "method": "Chrome CDP Input.dispatchTouchEvent，空白试验档，读取 #playState，地图寻路 findTrail",
+  "elapsed": 12.797
+}

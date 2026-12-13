@@ -1,0 +1,38 @@
+{
+  "settingsBeforeKey": {
+    "x": 692,
+    "y": 9,
+    "width": 27,
+    "height": 27
+  },
+  "settingsAfterKey": {
+    "x": 692,
+    "y": 9,
+    "width": 27,
+    "height": 27
+  },
+  "settingsAfterTap": {
+    "x": 692.5399780273438,
+    "y": 9.539999961853027,
+    "width": 25.9200439453125,
+    "height": 25.91999912261963
+  },
+  "panelOpened": "settings",
+  "events": [
+    {
+      "type": "pointerdown",
+      "id": "settingsBtn",
+      "x": 705.5
+    },
+    {
+      "type": "pointerup",
+      "id": "settingsBtn",
+      "x": 705.5
+    },
+    {
+      "type": "click",
+      "id": "settingsBtn",
+      "x": 706
+    }
+  ]
+}

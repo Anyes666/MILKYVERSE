@@ -1,0 +1,264 @@
+{
+  "browser": "161.0.8212.0",
+  "environment": "http://127.0.0.1:8766/game/",
+  "checks": [
+    "五种视口均可见且控件命中",
+    "首次直接开始及空白位无进度、未创建数据库",
+    "键盘与触摸打开关闭、焦点返回",
+    "旧档与新档摘要，实读记录没有写入",
+    "切槽记忆与显式地址优先，参数和锚点保留",
+    "试验入口和素材图鉴原样跳转",
+    "两个存储接口均不可访问时如实显示，仍可进入指定旅程"
+  ],
+  "layouts": {
+    "desktop": {
+      "title": {
+        "#begin": {
+          "x": 935.9921875,
+          "y": 413.5,
+          "width": 316.796875,
+          "height": 80.265625
+        },
+        "#open-journeys": {
+          "x": 1031.3828125,
+          "y": 508.34375,
+          "width": 126,
+          "height": 44
+        }
+      },
+      "menu": {
+        ".journeys-close": {
+          "x": 969,
+          "y": 262.40625,
+          "width": 84,
+          "height": 44
+        },
+        ".journey-card[data-journey=\"1\"]": {
+          "x": 387,
+          "y": 323.40625,
+          "width": 214,
+          "height": 196
+        },
+        ".journey-card[data-journey=\"2\"]": {
+          "x": 613,
+          "y": 323.40625,
+          "width": 214,
+          "height": 196
+        },
+        ".journey-card[data-journey=\"3\"]": {
+          "x": 839,
+          "y": 323.40625,
+          "width": 214,
+          "height": 196
+        }
+      }
+    },
+    "ultrawide": {
+      "title": {
+        "#begin": {
+          "x": 1207.671875,
+          "y": 421.859375,
+          "width": 372.46875,
+          "height": 88.3125
+        },
+        "#open-journeys": {
+          "x": 1323.609375,
+          "y": 524.5625,
+          "width": 140.59375,
+          "height": 44
+        }
+      },
+      "menu": {
+        ".journeys-close": {
+          "x": 1209,
+          "y": 257.40625,
+          "width": 84,
+          "height": 44
+        },
+        ".journey-card[data-journey=\"1\"]": {
+          "x": 627,
+          "y": 318.40625,
+          "width": 214,
+          "height": 196
+        },
+        ".journey-card[data-journey=\"2\"]": {
+          "x": 853,
+          "y": 318.40625,
+          "width": 214,
+          "height": 196
+        },
+        ".journey-card[data-journey=\"3\"]": {
+          "x": 1079,
+          "y": 318.40625,
+          "width": 214,
+          "height": 196
+        }
+      }
+    },
+    "landscape": {
+      "title": {
+        "#begin": {
+          "x": 544.703125,
+          "y": 163.84375,
+          "width": 168,
+          "height": 44
+        },
+        "#open-journeys": {
+          "x": 565.703125,
+          "y": 216.84375,
+          "width": 126,
+          "height": 44
+        }
+      },
+      "menu": {
+        ".journeys-close": {
+          "x": 690,
+          "y": 33.125,
+          "width": 84,
+          "height": 44
+        },
+        ".journey-card[data-journey=\"1\"]": {
+          "x": 92,
+          "y": 86.125,
+          "width": 219.328125,
+          "height": 163.546875
+        },
+        ".journey-card[data-journey=\"2\"]": {
+          "x": 323.328125,
+          "y": 86.125,
+          "width": 219.328125,
+          "height": 163.546875
+        },
+        ".journey-card[data-journey=\"3\"]": {
+          "x": 554.65625,
+          "y": 86.125,
+          "width": 219.328125,
+          "height": 163.546875
+        }
+      }
+    },
+    "portrait": {
+      "title": {
+        "#begin": {
+          "x": 109.203125,
+          "y": 477.109375,
+          "width": 171.59375,
+          "height": 62
+        },
+        "#open-journeys": {
+          "x": 132,
+          "y": 554.296875,
+          "width": 126,
+          "height": 44
+        }
+      },
+      "menu": {
+        ".journeys-close": {
+          "x": 279,
+          "y": 208.140625,
+          "width": 84,
+          "height": 44
+        },
+        ".journey-card[data-journey=\"1\"]": {
+          "x": 27,
+          "y": 262.140625,
+          "width": 336,
+          "height": 108.171875
+        },
+        ".journey-card[data-journey=\"2\"]": {
+          "x": 27,
+          "y": 379.3125,
+          "width": 336,
+          "height": 108.171875
+        },
+        ".journey-card[data-journey=\"3\"]": {
+          "x": 27,
+          "y": 496.484375,
+          "width": 336,
+          "height": 108.171875
+        }
+      }
+    },
+    "compact-landscape": {
+      "title": {
+        "#begin": {
+          "x": 369.234375,
+          "y": 163.359375,
+          "width": 125,
+          "height": 44
+        },
+        "#open-journeys": {
+          "x": 382.234375,
+          "y": 215.359375,
+          "width": 99,
+          "height": 44
+        }
+      },
+      "menu": {
+        ".journeys-close": {
+          "x": 457,
+          "y": 38,
+          "width": 84,
+          "height": 44
+        },
+        ".journey-card[data-journey=\"1\"]": {
+          "x": 27,
+          "y": 99,
+          "width": 166.65625,
+          "height": 196
+        },
+        ".journey-card[data-journey=\"2\"]": {
+          "x": 200.65625,
+          "y": 99,
+          "width": 166.671875,
+          "height": 196
+        },
+        ".journey-card[data-journey=\"3\"]": {
+          "x": 374.328125,
+          "y": 99,
+          "width": 166.671875,
+          "height": 196
+        }
+      }
+    }
+  },
+  "errors": [],
+  "resources": {
+    "style": "title.css?v=b1f62e6a2a29",
+    "script": "journeyMenu.js?v=3dc5f0a8a7f0"
+  },
+  "game": {
+    "checks": [
+      "实际游戏三槽分别写入，前两槽记录没有被后续旅程写入改变",
+      "触摸从设置保存回到标题，选择空槽并进入，从标题再次直接继续第三旅程"
+    ],
+    "runtime": "runtime/valley.js?v=7c1da57a7baf",
+    "saves": {
+      "milkwa.echo-valley.v1": {
+        "revision": 2,
+        "seconds": 1.7499999999999987,
+        "checkpoint": {
+          "x": 3.0000004087175345,
+          "z": -41.524999591282665
+        }
+      },
+      "milkwa.echo-valley.v1.journey2": {
+        "revision": 2,
+        "seconds": 0.21666666666666665,
+        "checkpoint": {
+          "x": 3,
+          "z": -44
+        }
+      },
+      "milkwa.echo-valley.v1.journey3": {
+        "revision": 2,
+        "seconds": 0.35,
+        "checkpoint": {
+          "x": 3,
+          "z": -44
+        }
+      }
+    },
+    "errors": []
+  }
+}

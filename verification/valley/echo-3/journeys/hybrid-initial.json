@@ -1,0 +1,63 @@
+{
+  "viewport": {
+    "width": 866,
+    "height": 308
+  },
+  "browser": "161.0.8212.0",
+  "settingsBeforeKey": {
+    "x": 692,
+    "y": 9,
+    "width": 27,
+    "height": 27
+  },
+  "settingsAfterKey": {
+    "x": 742,
+    "y": 9,
+    "width": 27,
+    "height": 27
+  },
+  "settingsAfterTap": {
+    "x": 692,
+    "y": 9,
+    "width": 27,
+    "height": 27
+  },
+  "panelOpened": "map",
+  "events": [
+    {
+      "type": "pointerdown",
+      "element": "settingsBtn",
+      "x": 755.5,
+      "y": 22.5,
+      "touch": true
+    },
+    {
+      "type": "touchstart",
+      "element": "settingsBtn",
+      "x": 755.5,
+      "y": 22.5,
+      "touch": true
+    },
+    {
+      "type": "pointerup",
+      "element": "settingsBtn",
+      "x": 755.5,
+      "y": 22.5,
+      "touch": true
+    },
+    {
+      "type": "touchend",
+      "element": "settingsBtn",
+      "x": 755.5,
+      "y": 22.5,
+      "touch": true
+    },
+    {
+      "type": "click",
+      "element": "mapBtn",
+      "x": 756,
+      "y": 23,
+      "touch": true
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "viewport": [
+    844,
+    390
+  ],
+  "touch": true,
+  "slot": "album-touch-844-1797165230283678800",
+  "browser": "161.0.8212.0",
+  "savedPhotos": {
+    "turned-away": {
+      "file": "touch-844-turned-away-photo.jpg",
+      "pixels": [
+        650,
+        266
+      ],
+      "bytes": 26672,
+      "sha256": "4bbcfd377869104c347ebef2dd72d309c11cb427c4b314b3c4f1c4a253c90bfd"
+    },
+    "bowl": {
+      "file": "touch-844-bowl-photo.jpg",
+      "pixels": [
+        650,
+        266
+      ],
+      "bytes": 36553,
+      "sha256": "26ffb63b7f787ef2514bfe3e0dab0555f39c58d0733574bdac43e58f3e044173"
+    },
+    "bowl-reloaded": {
+      "file": "touch-844-bowl-reloaded-photo.jpg",
+      "pixels": [
+        650,
+        266
+      ],
+      "bytes": 36553,
+      "sha256": "26ffb63b7f787ef2514bfe3e0dab0555f39c58d0733574bdac43e58f3e044173"
+    },
+    "bowl-retaken": {
+      "file": "touch-844-bowl-retaken-photo.jpg",
+      "pixels": [
+        650,
+        266
+      ],
+      "bytes": 36568,
+      "sha256": "08b6daca6ce9971d5c1b6afb1ccdb20a5296a36b2d4106da481ca7f7bf5b9bf4"
+    }
+  },
+  "screenshots": [
+    "touch-844-entry.jpg",
+    "touch-844-finder.jpg",
+    "touch-844-album.jpg"
+  ],
+  "errors": [],
+  "cameraRestored": true,
+  "touchPageScroll": true,
+  "retakeReplaced": true,
+  "trialSlotsIsolated": true
+}

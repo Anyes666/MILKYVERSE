@@ -1,0 +1,4598 @@
+{
+  "browser": "161.0.8212.0",
+  "method": "独立检查点，进入之后使用键鼠或触摸操作。仅用于局部场景验证。",
+  "scope": "post",
+  "bundle": "04f707575dfb0551c42078aabb696950dc8a059356b049a09913a59f7cf85a1a",
+  "captures": {
+    "post-approach": {
+      "time": 0.5666666666666668,
+      "x": -21.44,
+      "y": 0.455,
+      "z": 9.5,
+      "cameraYaw": 0,
+      "near": null,
+      "target": "office",
+      "mode": "ground",
+      "quest": {
+        "id": "office",
+        "kind": "office",
+        "title": "水帘邮局",
+        "x": -21.5,
+        "z": 29.35,
+        "y": 0.951
+      },
+      "battle": false,
+      "meal": false,
+      "fish": {
+        "phase": "idle",
+        "tension": 0.37,
+        "rush": false,
+        "progress": 0
+      },
+      "pan": {
+        "phase": "idle",
+        "heat": 0.12,
+        "goal": 0.37,
+        "round": 0
+      },
+      "spring": {
+        "active": false,
+        "stars": 0,
+        "leg": 0,
+        "ready": false
+      },
+      "picnic": {
+        "charm": 0,
+        "dusk": false,
+        "flies": [],
+        "tracks": [
+          0,
+          0,
+          0
+        ],
+        "voyages": [
+          0,
+          0
+        ],
+        "lamps": [
+          0,
+          0
+        ],
+        "perfect": [
+          0,
+          0
+        ],
+        "rowing": [
+          0,
+          0
+        ],
+        "fish": 0,
+        "catches": [
+          0,
+          0,
+          0
+        ],
+        "largest": [
+          0,
+          0,
+          0
+        ],
+        "soups": [
+          0,
+          0,
+          0
+        ],
+        "meal": -1,
+        "rescued": [],
+        "pet": -1,
+        "jumps": [
+          0,
+          0,
+          0
+        ],
+        "encore": 0,
+        "duets": 0
+      },
+      "follow": -1,
+      "hp": 110,
+      "character": "frog",
+      "model": "frog",
+      "drum": {
+        "pads": [],
+        "encore": false
+      },
+      "duo": {
+        "stage": -1,
+        "part": "record",
+        "index": 0,
+        "near": false,
+        "inBeat": false,
+        "clock": 0,
+        "marks": [],
+        "ghost": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "yaw": 0,
+          "clip": "Idle",
+          "at": 0
+        }
+      },
+      "light": 0,
+      "sail": {
+        "port": -1,
+        "remaining": 0,
+        "along": 0,
+        "lane": 0,
+        "drift": 0,
+        "next": 0,
+        "elapsed": 0,
+        "ready": false,
+        "warning": false,
+        "perfect": 0,
+        "total": 0,
+        "lift": 0,
+        "misses": 0
+      },
+      "fireflies": {
+        "target": -1,
+        "trust": 0,
+        "flash": false,
+        "shy": false,
+        "distance": null
+      },
+      "mail": {
+        "best": [
+          0,
+          0,
+          0
+        ],
+        "word": -1,
+        "sent": false,
+        "read": false
+      },
+      "office": {
+        "stage": -1,
+        "phase": "play",
+        "board": {
+          "actor": 20,
+          "boxes": [
+            14
+          ]
+        },
+        "steps": 0,
+        "covered": 0,
+        "drift": -1,
+        "gusts": 0,
+        "hint": -1,
+        "selection": 0,
+        "motion": 0,
+        "ready": true,
+        "notice": ""
+      },
+      "pack": null,
+      "enemies": [],
+      "cart": {
+        "active": false,
+        "friends": [],
+        "ready": true,
+        "boost": false,
+        "speed": 0,
+        "travel": 0
+      },
+      "view": null,
+      "grown": [],
+      "animation": "Idle",
+      "animations": [
+        {
+          "id": "frog",
+          "clip": "Idle"
+        }
+      ],
+      "acting": {
+        "bowls": [],
+        "fruit": null
+      },
+      "approach": 0,
+      "overIsle": false,
+      "gates": 0,
+      "flight": null
+    },
+    "post-under": {
+      "time": 2.9499999999999944,
+      "x": -21.44,
+      "y": 0.7080750000000003,
+      "z": 16.745000000000005,
+      "cameraYaw": 0,
+      "near": null,
+      "target": "office",
+      "mode": "ground",
+      "quest": {
+        "id": "office",
+        "kind": "office",
+        "title": "水帘邮局",
+        "x": -21.5,
+        "z": 29.35,
+        "y": 0.951
+      },
+      "battle": false,
+      "meal": false,
+      "fish": {
+        "phase": "idle",
+        "tension": 0.37,
+        "rush": false,
+        "progress": 0
+      },
+      "pan": {
+        "phase": "idle",
+        "heat": 0.12,
+        "goal": 0.37,
+        "round": 0
+      },
+      "spring": {
+        "active": false,
+        "stars": 0,
+        "leg": 0,
+        "ready": false
+      },
+      "picnic": {
+        "charm": 0,
+        "dusk": false,
+        "flies": [],
+        "tracks": [
+          0,
+          0,
+          0
+        ],
+        "voyages": [
+          0,
+          0
+        ],
+        "lamps": [
+          0,
+          0
+        ],
+        "perfect": [
+          0,
+          0
+        ],
+        "rowing": [
+          0,
+          0
+        ],
+        "fish": 0,
+        "catches": [
+          0,
+          0,
+          0
+        ],
+        "largest": [
+          0,
+          0,
+          0
+        ],
+        "soups": [
+          0,
+          0,
+          0
+        ],
+        "meal": -1,
+        "rescued": [],
+        "pet": -1,
+        "jumps": [
+          0,
+          0,
+          0
+        ],
+        "encore": 0,
+        "duets": 0
+      },
+      "follow": -1,
+      "hp": 110,
+      "character": "frog",
+      "model": "frog",
+      "drum": {
+        "pads": [],
+        "encore": false
+      },
+      "duo": {
+        "stage": -1,
+        "part": "record",
+        "index": 0,
+        "near": false,
+        "inBeat": false,
+        "clock": 0,
+        "marks": [],
+        "ghost": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "yaw": 0,
+          "clip": "Idle",
+          "at": 0
+        }
+      },
+      "light": 0,
+      "sail": {
+        "port": -1,
+        "remaining": 0,
+        "along": 0,
+        "lane": 0,
+        "drift": 0,
+        "next": 0,
+        "elapsed": 0,
+        "ready": false,
+        "warning": false,
+        "perfect": 0,
+        "total": 0,
+        "lift": 0,
+        "misses": 0
+      },
+      "fireflies": {
+        "target": -1,
+        "trust": 0,
+        "flash": false,
+        "shy": false,
+        "distance": null
+      },
+      "mail": {
+        "best": [
+          0,
+          0,
+          0
+        ],
+        "word": -1,
+        "sent": false,
+        "read": false
+      },
+      "office": {
+        "stage": -1,
+        "phase": "play",
+        "board": {
+          "actor": 20,
+          "boxes": [
+            14
+          ]
+        },
+        "steps": 0,
+        "covered": 0,
+        "drift": -1,
+        "gusts": 0,
+        "hint": -1,
+        "selection": 0,
+        "motion": 0,
+        "ready": true,
+        "notice": ""
+      },
+      "pack": null,
+      "enemies": [],
+      "cart": {
+        "active": false,
+        "friends": [],
+        "ready": true,
+        "boost": false,
+        "speed": 0,
+        "travel": 0
+      },
+      "view": null,
+      "grown": [],
+      "animation": "Walk",
+      "animations": [
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        }
+      ],
+      "acting": {
+        "bowls": [],
+        "fruit": null
+      },
+      "approach": 0,
+      "overIsle": false,
+      "gates": 0,
+      "flight": null
+    },
+    "post-front": {
+      "time": 6.766666666666648,
+      "x": -21.44,
+      "y": 0.9399250000000015,
+      "z": 27.454999999999686,
+      "cameraYaw": 0,
+      "near": "office",
+      "target": "office",
+      "mode": "ground",
+      "quest": {
+        "id": "office",
+        "kind": "office",
+        "title": "水帘邮局",
+        "x": -21.5,
+        "z": 29.35,
+        "y": 0.951
+      },
+      "battle": false,
+      "meal": false,
+      "fish": {
+        "phase": "idle",
+        "tension": 0.37,
+        "rush": false,
+        "progress": 0
+      },
+      "pan": {
+        "phase": "idle",
+        "heat": 0.12,
+        "goal": 0.37,
+        "round": 0
+      },
+      "spring": {
+        "active": false,
+        "stars": 0,
+        "leg": 0,
+        "ready": false
+      },
+      "picnic": {
+        "charm": 0,
+        "dusk": false,
+        "flies": [],
+        "tracks": [
+          0,
+          0,
+          0
+        ],
+        "voyages": [
+          0,
+          0
+        ],
+        "lamps": [
+          0,
+          0
+        ],
+        "perfect": [
+          0,
+          0
+        ],
+        "rowing": [
+          0,
+          0
+        ],
+        "fish": 0,
+        "catches": [
+          0,
+          0,
+          0
+        ],
+        "largest": [
+          0,
+          0,
+          0
+        ],
+        "soups": [
+          0,
+          0,
+          0
+        ],
+        "meal": -1,
+        "rescued": [],
+        "pet": -1,
+        "jumps": [
+          0,
+          0,
+          0
+        ],
+        "encore": 0,
+        "duets": 0
+      },
+      "follow": -1,
+      "hp": 110,
+      "character": "frog",
+      "model": "frog",
+      "drum": {
+        "pads": [],
+        "encore": false
+      },
+      "duo": {
+        "stage": -1,
+        "part": "record",
+        "index": 0,
+        "near": false,
+        "inBeat": false,
+        "clock": 0,
+        "marks": [],
+        "ghost": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "yaw": 0,
+          "clip": "Idle",
+          "at": 0
+        }
+      },
+      "light": 0,
+      "sail": {
+        "port": -1,
+        "remaining": 0,
+        "along": 0,
+        "lane": 0,
+        "drift": 0,
+        "next": 0,
+        "elapsed": 0,
+        "ready": false,
+        "warning": false,
+        "perfect": 0,
+        "total": 0,
+        "lift": 0,
+        "misses": 0
+      },
+      "fireflies": {
+        "target": -1,
+        "trust": 0,
+        "flash": false,
+        "shy": false,
+        "distance": null
+      },
+      "mail": {
+        "best": [
+          0,
+          0,
+          0
+        ],
+        "word": -1,
+        "sent": false,
+        "read": false
+      },
+      "office": {
+        "stage": -1,
+        "phase": "play",
+        "board": {
+          "actor": 20,
+          "boxes": [
+            14
+          ]
+        },
+        "steps": 0,
+        "covered": 0,
+        "drift": -1,
+        "gusts": 0,
+        "hint": -1,
+        "selection": 0,
+        "motion": 0,
+        "ready": true,
+        "notice": ""
+      },
+      "pack": null,
+      "enemies": [],
+      "cart": {
+        "active": false,
+        "friends": [],
+        "ready": true,
+        "boost": false,
+        "speed": 0,
+        "travel": 0
+      },
+      "view": null,
+      "grown": [],
+      "animation": "Idle",
+      "animations": [
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        }
+      ],
+      "acting": {
+        "bowls": [],
+        "fruit": null
+      },
+      "approach": 0,
+      "overIsle": false,
+      "gates": 0,
+      "flight": null
+    },
+    "post-start": {
+      "time": 6.899999999999981,
+      "x": -30.92,
+      "y": 0.989,
+      "z": 31.08,
+      "cameraYaw": 0,
+      "near": null,
+      "target": null,
+      "mode": "ground",
+      "quest": {
+        "id": "chest0",
+        "kind": "chest",
+        "x": -17,
+        "z": -8.812,
+        "y": 0.363,
+        "title": "溪石木匣"
+      },
+      "battle": false,
+      "meal": false,
+      "fish": {
+        "phase": "idle",
+        "tension": 0.37,
+        "rush": false,
+        "progress": 0
+      },
+      "pan": {
+        "phase": "idle",
+        "heat": 0.12,
+        "goal": 0.37,
+        "round": 0
+      },
+      "spring": {
+        "active": false,
+        "stars": 0,
+        "leg": 0,
+        "ready": false
+      },
+      "picnic": {
+        "charm": 0,
+        "dusk": false,
+        "flies": [],
+        "tracks": [
+          0,
+          0,
+          0
+        ],
+        "voyages": [
+          0,
+          0
+        ],
+        "lamps": [
+          0,
+          0
+        ],
+        "perfect": [
+          0,
+          0
+        ],
+        "rowing": [
+          0,
+          0
+        ],
+        "fish": 0,
+        "catches": [
+          0,
+          0,
+          0
+        ],
+        "largest": [
+          0,
+          0,
+          0
+        ],
+        "soups": [
+          0,
+          0,
+          0
+        ],
+        "meal": -1,
+        "rescued": [],
+        "pet": -1,
+        "jumps": [
+          0,
+          0,
+          0
+        ],
+        "encore": 0,
+        "duets": 0
+      },
+      "follow": -1,
+      "hp": 110,
+      "character": "frog",
+      "model": "frog",
+      "drum": {
+        "pads": [],
+        "encore": false
+      },
+      "duo": {
+        "stage": -1,
+        "part": "record",
+        "index": 0,
+        "near": false,
+        "inBeat": false,
+        "clock": 0,
+        "marks": [],
+        "ghost": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "yaw": 0,
+          "clip": "Idle",
+          "at": 0
+        }
+      },
+      "light": 0,
+      "sail": {
+        "port": -1,
+        "remaining": 0,
+        "along": 0,
+        "lane": 0,
+        "drift": 0,
+        "next": 0,
+        "elapsed": 0,
+        "ready": false,
+        "warning": false,
+        "perfect": 0,
+        "total": 0,
+        "lift": 0,
+        "misses": 0
+      },
+      "fireflies": {
+        "target": -1,
+        "trust": 0,
+        "flash": false,
+        "shy": false,
+        "distance": null
+      },
+      "mail": {
+        "best": [
+          0,
+          0,
+          0
+        ],
+        "word": -1,
+        "sent": false,
+        "read": false
+      },
+      "office": {
+        "stage": 0,
+        "phase": "play",
+        "board": {
+          "actor": 20,
+          "boxes": [
+            14
+          ]
+        },
+        "steps": 0,
+        "covered": 0,
+        "drift": -1,
+        "gusts": 0,
+        "hint": -1,
+        "selection": 0,
+        "motion": 0,
+        "ready": true,
+        "notice": ""
+      },
+      "pack": null,
+      "enemies": [],
+      "cart": {
+        "active": false,
+        "friends": [],
+        "ready": true,
+        "boost": false,
+        "speed": 0,
+        "travel": 0
+      },
+      "view": null,
+      "grown": [],
+      "animation": "Idle",
+      "animations": [
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        }
+      ],
+      "acting": {
+        "bowls": [],
+        "fruit": null
+      },
+      "approach": 0,
+      "overIsle": false,
+      "gates": 0,
+      "flight": null
+    },
+    "post-level-1": {
+      "time": 7.699999999999978,
+      "x": -30.92,
+      "y": 0.989,
+      "z": 31.08,
+      "cameraYaw": 0,
+      "near": null,
+      "target": null,
+      "mode": "ground",
+      "quest": {
+        "id": "chest0",
+        "kind": "chest",
+        "x": -17,
+        "z": -8.812,
+        "y": 0.363,
+        "title": "溪石木匣"
+      },
+      "battle": false,
+      "meal": false,
+      "fish": {
+        "phase": "idle",
+        "tension": 0.37,
+        "rush": false,
+        "progress": 0
+      },
+      "pan": {
+        "phase": "idle",
+        "heat": 0.12,
+        "goal": 0.37,
+        "round": 0
+      },
+      "spring": {
+        "active": false,
+        "stars": 0,
+        "leg": 0,
+        "ready": false
+      },
+      "picnic": {
+        "charm": 0,
+        "dusk": false,
+        "flies": [],
+        "tracks": [
+          0,
+          0,
+          0
+        ],
+        "voyages": [
+          0,
+          0
+        ],
+        "lamps": [
+          0,
+          0
+        ],
+        "perfect": [
+          0,
+          0
+        ],
+        "rowing": [
+          0,
+          0
+        ],
+        "fish": 0,
+        "catches": [
+          0,
+          0,
+          0
+        ],
+        "largest": [
+          0,
+          0,
+          0
+        ],
+        "soups": [
+          0,
+          0,
+          0
+        ],
+        "meal": -1,
+        "rescued": [],
+        "pet": -1,
+        "jumps": [
+          0,
+          0,
+          0
+        ],
+        "encore": 0,
+        "duets": 0
+      },
+      "follow": -1,
+      "hp": 110,
+      "character": "frog",
+      "model": "frog",
+      "drum": {
+        "pads": [],
+        "encore": false
+      },
+      "duo": {
+        "stage": -1,
+        "part": "record",
+        "index": 0,
+        "near": false,
+        "inBeat": false,
+        "clock": 0,
+        "marks": [],
+        "ghost": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "yaw": 0,
+          "clip": "Idle",
+          "at": 0
+        }
+      },
+      "light": 0,
+      "sail": {
+        "port": -1,
+        "remaining": 0,
+        "along": 0,
+        "lane": 0,
+        "drift": 0,
+        "next": 0,
+        "elapsed": 0,
+        "ready": false,
+        "warning": false,
+        "perfect": 0,
+        "total": 0,
+        "lift": 0,
+        "misses": 0
+      },
+      "fireflies": {
+        "target": -1,
+        "trust": 0,
+        "flash": false,
+        "shy": false,
+        "distance": null
+      },
+      "mail": {
+        "best": [
+          0,
+          0,
+          0
+        ],
+        "word": -1,
+        "sent": false,
+        "read": false
+      },
+      "office": {
+        "stage": 0,
+        "phase": "play",
+        "board": {
+          "actor": 20,
+          "boxes": [
+            14
+          ]
+        },
+        "steps": 0,
+        "covered": 0,
+        "drift": -1,
+        "gusts": 0,
+        "hint": 0,
+        "selection": 0,
+        "motion": 0,
+        "ready": true,
+        "notice": ""
+      },
+      "pack": null,
+      "enemies": [],
+      "cart": {
+        "active": false,
+        "friends": [],
+        "ready": true,
+        "boost": false,
+        "speed": 0,
+        "travel": 0
+      },
+      "view": null,
+      "grown": [],
+      "animation": "Idle",
+      "animations": [
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        }
+      ],
+      "acting": {
+        "bowls": [],
+        "fruit": null
+      },
+      "approach": 0,
+      "overIsle": false,
+      "gates": 0,
+      "flight": null
+    },
+    "post-cleared-1": {
+      "time": 8.366666666666662,
+      "x": -30.92,
+      "y": 0.989,
+      "z": 34.76,
+      "cameraYaw": 0,
+      "near": null,
+      "target": null,
+      "mode": "ground",
+      "quest": {
+        "id": "chest0",
+        "kind": "chest",
+        "x": -17,
+        "z": -8.812,
+        "y": 0.363,
+        "title": "溪石木匣"
+      },
+      "battle": false,
+      "meal": false,
+      "fish": {
+        "phase": "idle",
+        "tension": 0.37,
+        "rush": false,
+        "progress": 0
+      },
+      "pan": {
+        "phase": "idle",
+        "heat": 0.12,
+        "goal": 0.37,
+        "round": 0
+      },
+      "spring": {
+        "active": false,
+        "stars": 0,
+        "leg": 0,
+        "ready": false
+      },
+      "picnic": {
+        "charm": 0,
+        "dusk": false,
+        "flies": [],
+        "tracks": [
+          0,
+          0,
+          0
+        ],
+        "voyages": [
+          0,
+          0
+        ],
+        "lamps": [
+          0,
+          0
+        ],
+        "perfect": [
+          0,
+          0
+        ],
+        "rowing": [
+          0,
+          0
+        ],
+        "fish": 0,
+        "catches": [
+          0,
+          0,
+          0
+        ],
+        "largest": [
+          0,
+          0,
+          0
+        ],
+        "soups": [
+          0,
+          0,
+          0
+        ],
+        "meal": -1,
+        "rescued": [],
+        "pet": -1,
+        "jumps": [
+          0,
+          0,
+          0
+        ],
+        "encore": 0,
+        "duets": 0
+      },
+      "follow": -1,
+      "hp": 110,
+      "character": "frog",
+      "model": "frog",
+      "drum": {
+        "pads": [],
+        "encore": false
+      },
+      "duo": {
+        "stage": -1,
+        "part": "record",
+        "index": 0,
+        "near": false,
+        "inBeat": false,
+        "clock": 0,
+        "marks": [],
+        "ghost": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "yaw": 0,
+          "clip": "Idle",
+          "at": 0
+        }
+      },
+      "light": 0,
+      "sail": {
+        "port": -1,
+        "remaining": 0,
+        "along": 0,
+        "lane": 0,
+        "drift": 0,
+        "next": 0,
+        "elapsed": 0,
+        "ready": false,
+        "warning": false,
+        "perfect": 0,
+        "total": 0,
+        "lift": 0,
+        "misses": 0
+      },
+      "fireflies": {
+        "target": -1,
+        "trust": 0,
+        "flash": false,
+        "shy": false,
+        "distance": null
+      },
+      "mail": {
+        "best": [
+          2,
+          0,
+          0
+        ],
+        "word": -1,
+        "sent": false,
+        "read": false
+      },
+      "office": {
+        "stage": 0,
+        "phase": "page",
+        "board": {
+          "actor": 8,
+          "boxes": [
+            2
+          ]
+        },
+        "steps": 2,
+        "covered": 1,
+        "drift": -1,
+        "gusts": 0,
+        "hint": -1,
+        "selection": 0,
+        "motion": 0,
+        "ready": true,
+        "notice": ""
+      },
+      "pack": null,
+      "enemies": [],
+      "cart": {
+        "active": false,
+        "friends": [],
+        "ready": true,
+        "boost": false,
+        "speed": 0,
+        "travel": 0
+      },
+      "view": null,
+      "grown": [],
+      "animation": "Idle",
+      "animations": [
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        }
+      ],
+      "acting": {
+        "bowls": [],
+        "fruit": null
+      },
+      "approach": 0,
+      "overIsle": false,
+      "gates": 0,
+      "flight": null
+    },
+    "post-level-2": {
+      "time": 0.2833333333333333,
+      "x": -29.08,
+      "y": 0.989,
+      "z": 27.4,
+      "cameraYaw": 0,
+      "near": null,
+      "target": null,
+      "mode": "ground",
+      "quest": {
+        "id": "chest0",
+        "kind": "chest",
+        "x": -17,
+        "z": -8.812,
+        "y": 0.363,
+        "title": "溪石木匣"
+      },
+      "battle": false,
+      "meal": false,
+      "fish": {
+        "phase": "idle",
+        "tension": 0.37,
+        "rush": false,
+        "progress": 0
+      },
+      "pan": {
+        "phase": "idle",
+        "heat": 0.12,
+        "goal": 0.37,
+        "round": 0
+      },
+      "spring": {
+        "active": false,
+        "stars": 0,
+        "leg": 0,
+        "ready": false
+      },
+      "picnic": {
+        "charm": 0,
+        "dusk": false,
+        "flies": [],
+        "tracks": [
+          0,
+          0,
+          0
+        ],
+        "voyages": [
+          0,
+          0
+        ],
+        "lamps": [
+          0,
+          0
+        ],
+        "perfect": [
+          0,
+          0
+        ],
+        "rowing": [
+          0,
+          0
+        ],
+        "fish": 0,
+        "catches": [
+          0,
+          0,
+          0
+        ],
+        "largest": [
+          0,
+          0,
+          0
+        ],
+        "soups": [
+          0,
+          0,
+          0
+        ],
+        "meal": -1,
+        "rescued": [],
+        "pet": -1,
+        "jumps": [
+          0,
+          0,
+          0
+        ],
+        "encore": 0,
+        "duets": 0
+      },
+      "follow": -1,
+      "hp": 110,
+      "character": "frog",
+      "model": "frog",
+      "drum": {
+        "pads": [],
+        "encore": false
+      },
+      "duo": {
+        "stage": -1,
+        "part": "record",
+        "index": 0,
+        "near": false,
+        "inBeat": false,
+        "clock": 0,
+        "marks": [],
+        "ghost": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "yaw": 0,
+          "clip": "Idle",
+          "at": 0
+        }
+      },
+      "light": 0,
+      "sail": {
+        "port": -1,
+        "remaining": 0,
+        "along": 0,
+        "lane": 0,
+        "drift": 0,
+        "next": 0,
+        "elapsed": 0,
+        "ready": false,
+        "warning": false,
+        "perfect": 0,
+        "total": 0,
+        "lift": 0,
+        "misses": 0
+      },
+      "fireflies": {
+        "target": -1,
+        "trust": 0,
+        "flash": false,
+        "shy": false,
+        "distance": null
+      },
+      "mail": {
+        "best": [
+          2,
+          0,
+          0
+        ],
+        "word": -1,
+        "sent": false,
+        "read": false
+      },
+      "office": {
+        "stage": 1,
+        "phase": "play",
+        "board": {
+          "actor": 33,
+          "boxes": [
+            20
+          ]
+        },
+        "steps": 0,
+        "covered": 0,
+        "drift": -1,
+        "gusts": 0,
+        "hint": 3,
+        "selection": 0,
+        "motion": 0,
+        "ready": true,
+        "notice": ""
+      },
+      "pack": null,
+      "enemies": [],
+      "cart": {
+        "active": false,
+        "friends": [],
+        "ready": true,
+        "boost": false,
+        "speed": 0,
+        "travel": 0
+      },
+      "view": null,
+      "grown": [],
+      "animation": "Idle",
+      "animations": [
+        {
+          "id": "frog",
+          "clip": "Idle"
+        }
+      ],
+      "acting": {
+        "bowls": [],
+        "fruit": null
+      },
+      "approach": 0,
+      "overIsle": false,
+      "gates": 0,
+      "flight": null
+    },
+    "post-cleared-2": {
+      "time": 4.033333333333324,
+      "x": -27.24,
+      "y": 0.989,
+      "z": 34.76,
+      "cameraYaw": 0,
+      "near": null,
+      "target": null,
+      "mode": "ground",
+      "quest": {
+        "id": "chest0",
+        "kind": "chest",
+        "x": -17,
+        "z": -8.812,
+        "y": 0.363,
+        "title": "溪石木匣"
+      },
+      "battle": false,
+      "meal": false,
+      "fish": {
+        "phase": "idle",
+        "tension": 0.37,
+        "rush": false,
+        "progress": 0
+      },
+      "pan": {
+        "phase": "idle",
+        "heat": 0.12,
+        "goal": 0.37,
+        "round": 0
+      },
+      "spring": {
+        "active": false,
+        "stars": 0,
+        "leg": 0,
+        "ready": false
+      },
+      "picnic": {
+        "charm": 0,
+        "dusk": false,
+        "flies": [],
+        "tracks": [
+          0,
+          0,
+          0
+        ],
+        "voyages": [
+          0,
+          0
+        ],
+        "lamps": [
+          0,
+          0
+        ],
+        "perfect": [
+          0,
+          0
+        ],
+        "rowing": [
+          0,
+          0
+        ],
+        "fish": 0,
+        "catches": [
+          0,
+          0,
+          0
+        ],
+        "largest": [
+          0,
+          0,
+          0
+        ],
+        "soups": [
+          0,
+          0,
+          0
+        ],
+        "meal": -1,
+        "rescued": [],
+        "pet": -1,
+        "jumps": [
+          0,
+          0,
+          0
+        ],
+        "encore": 0,
+        "duets": 0
+      },
+      "follow": -1,
+      "hp": 110,
+      "character": "frog",
+      "model": "frog",
+      "drum": {
+        "pads": [],
+        "encore": false
+      },
+      "duo": {
+        "stage": -1,
+        "part": "record",
+        "index": 0,
+        "near": false,
+        "inBeat": false,
+        "clock": 0,
+        "marks": [],
+        "ghost": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "yaw": 0,
+          "clip": "Idle",
+          "at": 0
+        }
+      },
+      "light": 0,
+      "sail": {
+        "port": -1,
+        "remaining": 0,
+        "along": 0,
+        "lane": 0,
+        "drift": 0,
+        "next": 0,
+        "elapsed": 0,
+        "ready": false,
+        "warning": false,
+        "perfect": 0,
+        "total": 0,
+        "lift": 0,
+        "misses": 0
+      },
+      "fireflies": {
+        "target": -1,
+        "trust": 0,
+        "flash": false,
+        "shy": false,
+        "distance": null
+      },
+      "mail": {
+        "best": [
+          2,
+          13,
+          0
+        ],
+        "word": -1,
+        "sent": false,
+        "read": false
+      },
+      "office": {
+        "stage": 1,
+        "phase": "page",
+        "board": {
+          "actor": 10,
+          "boxes": [
+            9
+          ]
+        },
+        "steps": 13,
+        "covered": 1,
+        "drift": -1,
+        "gusts": 0,
+        "hint": -1,
+        "selection": 0,
+        "motion": 0,
+        "ready": true,
+        "notice": ""
+      },
+      "pack": null,
+      "enemies": [],
+      "cart": {
+        "active": false,
+        "friends": [],
+        "ready": true,
+        "boost": false,
+        "speed": 0,
+        "travel": 0
+      },
+      "view": null,
+      "grown": [],
+      "animation": "Idle",
+      "animations": [
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        }
+      ],
+      "acting": {
+        "bowls": [],
+        "fruit": null
+      },
+      "approach": 0,
+      "overIsle": false,
+      "gates": 0,
+      "flight": null
+    },
+    "post-level-3": {
+      "time": 4.166666666666657,
+      "x": -27.24,
+      "y": 0.989,
+      "z": 31.08,
+      "cameraYaw": 0,
+      "near": null,
+      "target": null,
+      "mode": "ground",
+      "quest": {
+        "id": "chest0",
+        "kind": "chest",
+        "x": -17,
+        "z": -8.812,
+        "y": 0.363,
+        "title": "溪石木匣"
+      },
+      "battle": false,
+      "meal": false,
+      "fish": {
+        "phase": "idle",
+        "tension": 0.37,
+        "rush": false,
+        "progress": 0
+      },
+      "pan": {
+        "phase": "idle",
+        "heat": 0.12,
+        "goal": 0.37,
+        "round": 0
+      },
+      "spring": {
+        "active": false,
+        "stars": 0,
+        "leg": 0,
+        "ready": false
+      },
+      "picnic": {
+        "charm": 0,
+        "dusk": false,
+        "flies": [],
+        "tracks": [
+          0,
+          0,
+          0
+        ],
+        "voyages": [
+          0,
+          0
+        ],
+        "lamps": [
+          0,
+          0
+        ],
+        "perfect": [
+          0,
+          0
+        ],
+        "rowing": [
+          0,
+          0
+        ],
+        "fish": 0,
+        "catches": [
+          0,
+          0,
+          0
+        ],
+        "largest": [
+          0,
+          0,
+          0
+        ],
+        "soups": [
+          0,
+          0,
+          0
+        ],
+        "meal": -1,
+        "rescued": [],
+        "pet": -1,
+        "jumps": [
+          0,
+          0,
+          0
+        ],
+        "encore": 0,
+        "duets": 0
+      },
+      "follow": -1,
+      "hp": 110,
+      "character": "frog",
+      "model": "frog",
+      "drum": {
+        "pads": [],
+        "encore": false
+      },
+      "duo": {
+        "stage": -1,
+        "part": "record",
+        "index": 0,
+        "near": false,
+        "inBeat": false,
+        "clock": 0,
+        "marks": [],
+        "ghost": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "yaw": 0,
+          "clip": "Idle",
+          "at": 0
+        }
+      },
+      "light": 0,
+      "sail": {
+        "port": -1,
+        "remaining": 0,
+        "along": 0,
+        "lane": 0,
+        "drift": 0,
+        "next": 0,
+        "elapsed": 0,
+        "ready": false,
+        "warning": false,
+        "perfect": 0,
+        "total": 0,
+        "lift": 0,
+        "misses": 0
+      },
+      "fireflies": {
+        "target": -1,
+        "trust": 0,
+        "flash": false,
+        "shy": false,
+        "distance": null
+      },
+      "mail": {
+        "best": [
+          2,
+          13,
+          0
+        ],
+        "word": -1,
+        "sent": false,
+        "read": false
+      },
+      "office": {
+        "stage": 2,
+        "phase": "play",
+        "board": {
+          "actor": 22,
+          "boxes": [
+            16,
+            27
+          ]
+        },
+        "steps": 0,
+        "covered": 0,
+        "drift": -1,
+        "gusts": 0,
+        "hint": 0,
+        "selection": 0,
+        "motion": 0,
+        "ready": true,
+        "notice": ""
+      },
+      "pack": null,
+      "enemies": [],
+      "cart": {
+        "active": false,
+        "friends": [],
+        "ready": true,
+        "boost": false,
+        "speed": 0,
+        "travel": 0
+      },
+      "view": null,
+      "grown": [],
+      "animation": "Idle",
+      "animations": [
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        }
+      ],
+      "acting": {
+        "bowls": [],
+        "fruit": null
+      },
+      "approach": 0,
+      "overIsle": false,
+      "gates": 0,
+      "flight": null
+    },
+    "post-cleared-3": {
+      "time": 10.383333333333429,
+      "x": -30.92,
+      "y": 0.989,
+      "z": 34.76,
+      "cameraYaw": 0,
+      "near": null,
+      "target": null,
+      "mode": "ground",
+      "quest": {
+        "id": "chest0",
+        "kind": "chest",
+        "x": -17,
+        "z": -8.812,
+        "y": 0.363,
+        "title": "溪石木匣"
+      },
+      "battle": false,
+      "meal": false,
+      "fish": {
+        "phase": "idle",
+        "tension": 0.37,
+        "rush": false,
+        "progress": 0
+      },
+      "pan": {
+        "phase": "idle",
+        "heat": 0.12,
+        "goal": 0.37,
+        "round": 0
+      },
+      "spring": {
+        "active": false,
+        "stars": 0,
+        "leg": 0,
+        "ready": false
+      },
+      "picnic": {
+        "charm": 0,
+        "dusk": false,
+        "flies": [],
+        "tracks": [
+          0,
+          0,
+          0
+        ],
+        "voyages": [
+          0,
+          0
+        ],
+        "lamps": [
+          0,
+          0
+        ],
+        "perfect": [
+          0,
+          0
+        ],
+        "rowing": [
+          0,
+          0
+        ],
+        "fish": 0,
+        "catches": [
+          0,
+          0,
+          0
+        ],
+        "largest": [
+          0,
+          0,
+          0
+        ],
+        "soups": [
+          0,
+          0,
+          0
+        ],
+        "meal": -1,
+        "rescued": [],
+        "pet": -1,
+        "jumps": [
+          0,
+          0,
+          0
+        ],
+        "encore": 0,
+        "duets": 0
+      },
+      "follow": -1,
+      "hp": 110,
+      "character": "frog",
+      "model": "frog",
+      "drum": {
+        "pads": [],
+        "encore": false
+      },
+      "duo": {
+        "stage": -1,
+        "part": "record",
+        "index": 0,
+        "near": false,
+        "inBeat": false,
+        "clock": 0,
+        "marks": [],
+        "ghost": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "yaw": 0,
+          "clip": "Idle",
+          "at": 0
+        }
+      },
+      "light": 0,
+      "sail": {
+        "port": -1,
+        "remaining": 0,
+        "along": 0,
+        "lane": 0,
+        "drift": 0,
+        "next": 0,
+        "elapsed": 0,
+        "ready": false,
+        "warning": false,
+        "perfect": 0,
+        "total": 0,
+        "lift": 0,
+        "misses": 0
+      },
+      "fireflies": {
+        "target": -1,
+        "trust": 0,
+        "flash": false,
+        "shy": false,
+        "distance": null
+      },
+      "mail": {
+        "best": [
+          2,
+          13,
+          22
+        ],
+        "word": -1,
+        "sent": false,
+        "read": false
+      },
+      "office": {
+        "stage": 2,
+        "phase": "page",
+        "board": {
+          "actor": 8,
+          "boxes": [
+            11,
+            9
+          ]
+        },
+        "steps": 22,
+        "covered": 2,
+        "drift": -1,
+        "gusts": 0,
+        "hint": -1,
+        "selection": 0,
+        "motion": 0,
+        "ready": true,
+        "notice": ""
+      },
+      "pack": null,
+      "enemies": [],
+      "cart": {
+        "active": false,
+        "friends": [],
+        "ready": true,
+        "boost": false,
+        "speed": 0,
+        "travel": 0
+      },
+      "view": null,
+      "grown": [],
+      "animation": "Idle",
+      "animations": [
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        }
+      ],
+      "acting": {
+        "bowls": [],
+        "fruit": null
+      },
+      "approach": 0,
+      "overIsle": false,
+      "gates": 0,
+      "flight": null
+    },
+    "post-write": {
+      "time": 10.650000000000109,
+      "x": -30.92,
+      "y": 0.989,
+      "z": 34.76,
+      "cameraYaw": 0,
+      "near": null,
+      "target": null,
+      "mode": "ground",
+      "quest": {
+        "id": "chest0",
+        "kind": "chest",
+        "x": -17,
+        "z": -8.812,
+        "y": 0.363,
+        "title": "溪石木匣"
+      },
+      "battle": false,
+      "meal": false,
+      "fish": {
+        "phase": "idle",
+        "tension": 0.37,
+        "rush": false,
+        "progress": 0
+      },
+      "pan": {
+        "phase": "idle",
+        "heat": 0.12,
+        "goal": 0.37,
+        "round": 0
+      },
+      "spring": {
+        "active": false,
+        "stars": 0,
+        "leg": 0,
+        "ready": false
+      },
+      "picnic": {
+        "charm": 0,
+        "dusk": false,
+        "flies": [],
+        "tracks": [
+          0,
+          0,
+          0
+        ],
+        "voyages": [
+          0,
+          0
+        ],
+        "lamps": [
+          0,
+          0
+        ],
+        "perfect": [
+          0,
+          0
+        ],
+        "rowing": [
+          0,
+          0
+        ],
+        "fish": 0,
+        "catches": [
+          0,
+          0,
+          0
+        ],
+        "largest": [
+          0,
+          0,
+          0
+        ],
+        "soups": [
+          0,
+          0,
+          0
+        ],
+        "meal": -1,
+        "rescued": [],
+        "pet": -1,
+        "jumps": [
+          0,
+          0,
+          0
+        ],
+        "encore": 0,
+        "duets": 0
+      },
+      "follow": -1,
+      "hp": 110,
+      "character": "frog",
+      "model": "frog",
+      "drum": {
+        "pads": [],
+        "encore": false
+      },
+      "duo": {
+        "stage": -1,
+        "part": "record",
+        "index": 0,
+        "near": false,
+        "inBeat": false,
+        "clock": 0,
+        "marks": [],
+        "ghost": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "yaw": 0,
+          "clip": "Idle",
+          "at": 0
+        }
+      },
+      "light": 0,
+      "sail": {
+        "port": -1,
+        "remaining": 0,
+        "along": 0,
+        "lane": 0,
+        "drift": 0,
+        "next": 0,
+        "elapsed": 0,
+        "ready": false,
+        "warning": false,
+        "perfect": 0,
+        "total": 0,
+        "lift": 0,
+        "misses": 0
+      },
+      "fireflies": {
+        "target": -1,
+        "trust": 0,
+        "flash": false,
+        "shy": false,
+        "distance": null
+      },
+      "mail": {
+        "best": [
+          2,
+          13,
+          22
+        ],
+        "word": -1,
+        "sent": false,
+        "read": false
+      },
+      "office": {
+        "stage": 2,
+        "phase": "write",
+        "board": {
+          "actor": 8,
+          "boxes": [
+            11,
+            9
+          ]
+        },
+        "steps": 22,
+        "covered": 2,
+        "drift": -1,
+        "gusts": 0,
+        "hint": -1,
+        "selection": 0,
+        "motion": 0,
+        "ready": true,
+        "notice": ""
+      },
+      "pack": null,
+      "enemies": [],
+      "cart": {
+        "active": false,
+        "friends": [],
+        "ready": true,
+        "boost": false,
+        "speed": 0,
+        "travel": 0
+      },
+      "view": null,
+      "grown": [],
+      "animation": "Idle",
+      "animations": [
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        }
+      ],
+      "acting": {
+        "bowls": [],
+        "fruit": null
+      },
+      "approach": 0,
+      "overIsle": false,
+      "gates": 0,
+      "flight": null
+    },
+    "post-take-boat": {
+      "time": 11.033333333333461,
+      "x": -21.44,
+      "y": 0.9399250000000015,
+      "z": 27.454999999999686,
+      "cameraYaw": -3.1304471729359635,
+      "near": "office",
+      "target": "launchMail",
+      "mode": "ground",
+      "quest": {
+        "id": "launchMail",
+        "kind": "mailing",
+        "title": "放纸船的小溪",
+        "x": -21.6,
+        "z": 13.1,
+        "y": 0.68
+      },
+      "battle": false,
+      "meal": false,
+      "fish": {
+        "phase": "idle",
+        "tension": 0.37,
+        "rush": false,
+        "progress": 0
+      },
+      "pan": {
+        "phase": "idle",
+        "heat": 0.12,
+        "goal": 0.37,
+        "round": 0
+      },
+      "spring": {
+        "active": false,
+        "stars": 0,
+        "leg": 0,
+        "ready": false
+      },
+      "picnic": {
+        "charm": 0,
+        "dusk": false,
+        "flies": [],
+        "tracks": [
+          0,
+          0,
+          0
+        ],
+        "voyages": [
+          0,
+          0
+        ],
+        "lamps": [
+          0,
+          0
+        ],
+        "perfect": [
+          0,
+          0
+        ],
+        "rowing": [
+          0,
+          0
+        ],
+        "fish": 0,
+        "catches": [
+          0,
+          0,
+          0
+        ],
+        "largest": [
+          0,
+          0,
+          0
+        ],
+        "soups": [
+          0,
+          0,
+          0
+        ],
+        "meal": -1,
+        "rescued": [],
+        "pet": -1,
+        "jumps": [
+          0,
+          0,
+          0
+        ],
+        "encore": 0,
+        "duets": 0
+      },
+      "follow": -1,
+      "hp": 110,
+      "character": "frog",
+      "model": "frog",
+      "drum": {
+        "pads": [],
+        "encore": false
+      },
+      "duo": {
+        "stage": -1,
+        "part": "record",
+        "index": 0,
+        "near": false,
+        "inBeat": false,
+        "clock": 0,
+        "marks": [],
+        "ghost": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "yaw": 0,
+          "clip": "Idle",
+          "at": 0
+        }
+      },
+      "light": 0,
+      "sail": {
+        "port": -1,
+        "remaining": 0,
+        "along": 0,
+        "lane": 0,
+        "drift": 0,
+        "next": 0,
+        "elapsed": 0,
+        "ready": false,
+        "warning": false,
+        "perfect": 0,
+        "total": 0,
+        "lift": 0,
+        "misses": 0
+      },
+      "fireflies": {
+        "target": -1,
+        "trust": 0,
+        "flash": false,
+        "shy": false,
+        "distance": null
+      },
+      "mail": {
+        "best": [
+          2,
+          13,
+          22
+        ],
+        "word": 0,
+        "sent": false,
+        "read": false
+      },
+      "office": {
+        "stage": -1,
+        "phase": "write",
+        "board": {
+          "actor": 8,
+          "boxes": [
+            11,
+            9
+          ]
+        },
+        "steps": 22,
+        "covered": 0,
+        "drift": -1,
+        "gusts": 0,
+        "hint": -1,
+        "selection": 0,
+        "motion": 0,
+        "ready": true,
+        "notice": ""
+      },
+      "pack": null,
+      "enemies": [],
+      "cart": {
+        "active": false,
+        "friends": [],
+        "ready": true,
+        "boost": false,
+        "speed": 0,
+        "travel": 0
+      },
+      "view": null,
+      "grown": [],
+      "animation": "Idle",
+      "animations": [
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        }
+      ],
+      "acting": {
+        "bowls": [],
+        "fruit": null
+      },
+      "approach": 0,
+      "overIsle": false,
+      "gates": 0,
+      "flight": null
+    },
+    "post-let-go": {
+      "time": 15.166666666667,
+      "x": -21.582185525643332,
+      "y": 0.4794046424829969,
+      "z": 14.698292371215222,
+      "cameraYaw": -3.1304471729359635,
+      "near": "launchMail",
+      "target": "launchMail",
+      "mode": "ground",
+      "quest": {
+        "id": "launchMail",
+        "kind": "mailing",
+        "title": "放纸船的小溪",
+        "x": -21.6,
+        "z": 13.1,
+        "y": 0.68
+      },
+      "battle": false,
+      "meal": false,
+      "fish": {
+        "phase": "idle",
+        "tension": 0.37,
+        "rush": false,
+        "progress": 0
+      },
+      "pan": {
+        "phase": "idle",
+        "heat": 0.12,
+        "goal": 0.37,
+        "round": 0
+      },
+      "spring": {
+        "active": false,
+        "stars": 0,
+        "leg": 0,
+        "ready": false
+      },
+      "picnic": {
+        "charm": 0,
+        "dusk": false,
+        "flies": [],
+        "tracks": [
+          0,
+          0,
+          0
+        ],
+        "voyages": [
+          0,
+          0
+        ],
+        "lamps": [
+          0,
+          0
+        ],
+        "perfect": [
+          0,
+          0
+        ],
+        "rowing": [
+          0,
+          0
+        ],
+        "fish": 0,
+        "catches": [
+          0,
+          0,
+          0
+        ],
+        "largest": [
+          0,
+          0,
+          0
+        ],
+        "soups": [
+          0,
+          0,
+          0
+        ],
+        "meal": -1,
+        "rescued": [],
+        "pet": -1,
+        "jumps": [
+          0,
+          0,
+          0
+        ],
+        "encore": 0,
+        "duets": 0
+      },
+      "follow": -1,
+      "hp": 110,
+      "character": "frog",
+      "model": "frog",
+      "drum": {
+        "pads": [],
+        "encore": false
+      },
+      "duo": {
+        "stage": -1,
+        "part": "record",
+        "index": 0,
+        "near": false,
+        "inBeat": false,
+        "clock": 0,
+        "marks": [],
+        "ghost": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "yaw": 0,
+          "clip": "Idle",
+          "at": 0
+        }
+      },
+      "light": 0,
+      "sail": {
+        "port": -1,
+        "remaining": 0,
+        "along": 0,
+        "lane": 0,
+        "drift": 0,
+        "next": 0,
+        "elapsed": 0,
+        "ready": false,
+        "warning": false,
+        "perfect": 0,
+        "total": 0,
+        "lift": 0,
+        "misses": 0
+      },
+      "fireflies": {
+        "target": -1,
+        "trust": 0,
+        "flash": false,
+        "shy": false,
+        "distance": null
+      },
+      "mail": {
+        "best": [
+          2,
+          13,
+          22
+        ],
+        "word": 0,
+        "sent": false,
+        "read": false
+      },
+      "office": {
+        "stage": -1,
+        "phase": "write",
+        "board": {
+          "actor": 8,
+          "boxes": [
+            11,
+            9
+          ]
+        },
+        "steps": 22,
+        "covered": 0,
+        "drift": -1,
+        "gusts": 0,
+        "hint": -1,
+        "selection": 0,
+        "motion": 0,
+        "ready": true,
+        "notice": ""
+      },
+      "pack": null,
+      "enemies": [],
+      "cart": {
+        "active": false,
+        "friends": [],
+        "ready": true,
+        "boost": false,
+        "speed": 0,
+        "travel": 0
+      },
+      "view": null,
+      "grown": [],
+      "animation": "Walk",
+      "animations": [
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        }
+      ],
+      "acting": {
+        "bowls": [],
+        "fruit": null
+      },
+      "approach": 0,
+      "overIsle": false,
+      "gates": 0,
+      "flight": null
+    },
+    "post-skiff": {
+      "time": 15.63333333333369,
+      "x": -21.583355776883195,
+      "y": 0.464728960528125,
+      "z": 14.59329889278901,
+      "cameraYaw": -3.1304471729359635,
+      "near": null,
+      "target": "homePost",
+      "mode": "ground",
+      "quest": {
+        "x": -16.881598872866917,
+        "z": -32,
+        "y": 1.198359746395053,
+        "id": "ford",
+        "title": "溪边踏石",
+        "kind": "waypoint"
+      },
+      "battle": false,
+      "meal": false,
+      "fish": {
+        "phase": "idle",
+        "tension": 0.37,
+        "rush": false,
+        "progress": 0
+      },
+      "pan": {
+        "phase": "idle",
+        "heat": 0.12,
+        "goal": 0.37,
+        "round": 0
+      },
+      "spring": {
+        "active": false,
+        "stars": 0,
+        "leg": 0,
+        "ready": false
+      },
+      "picnic": {
+        "charm": 0,
+        "dusk": false,
+        "flies": [],
+        "tracks": [
+          0,
+          0,
+          0
+        ],
+        "voyages": [
+          0,
+          0
+        ],
+        "lamps": [
+          0,
+          0
+        ],
+        "perfect": [
+          0,
+          0
+        ],
+        "rowing": [
+          0,
+          0
+        ],
+        "fish": 0,
+        "catches": [
+          0,
+          0,
+          0
+        ],
+        "largest": [
+          0,
+          0,
+          0
+        ],
+        "soups": [
+          0,
+          0,
+          0
+        ],
+        "meal": -1,
+        "rescued": [],
+        "pet": -1,
+        "jumps": [
+          0,
+          0,
+          0
+        ],
+        "encore": 0,
+        "duets": 0
+      },
+      "follow": -1,
+      "hp": 110,
+      "character": "frog",
+      "model": "frog",
+      "drum": {
+        "pads": [],
+        "encore": false
+      },
+      "duo": {
+        "stage": -1,
+        "part": "record",
+        "index": 0,
+        "near": false,
+        "inBeat": false,
+        "clock": 0,
+        "marks": [],
+        "ghost": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "yaw": 0,
+          "clip": "Idle",
+          "at": 0
+        }
+      },
+      "light": 0,
+      "sail": {
+        "port": -1,
+        "remaining": 0,
+        "along": 0,
+        "lane": 0,
+        "drift": 0,
+        "next": 0,
+        "elapsed": 0,
+        "ready": false,
+        "warning": false,
+        "perfect": 0,
+        "total": 0,
+        "lift": 0,
+        "misses": 0
+      },
+      "fireflies": {
+        "target": -1,
+        "trust": 0,
+        "flash": false,
+        "shy": false,
+        "distance": null
+      },
+      "mail": {
+        "best": [
+          2,
+          13,
+          22
+        ],
+        "word": 0,
+        "sent": true,
+        "read": false
+      },
+      "office": {
+        "stage": -1,
+        "phase": "write",
+        "board": {
+          "actor": 8,
+          "boxes": [
+            11,
+            9
+          ]
+        },
+        "steps": 22,
+        "covered": 0,
+        "drift": 0.36666666666666664,
+        "gusts": 0,
+        "hint": -1,
+        "selection": 0,
+        "motion": 0,
+        "ready": true,
+        "notice": ""
+      },
+      "pack": null,
+      "enemies": [],
+      "cart": {
+        "active": false,
+        "friends": [],
+        "ready": true,
+        "boost": false,
+        "speed": 0,
+        "travel": 0
+      },
+      "view": null,
+      "grown": [],
+      "animation": "Cheer",
+      "animations": [
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Cheer"
+        }
+      ],
+      "acting": {
+        "bowls": [],
+        "fruit": null
+      },
+      "approach": 0,
+      "overIsle": false,
+      "gates": 0,
+      "flight": null
+    },
+    "post-wind": {
+      "time": 19.033333333333534,
+      "x": -21.583355776883195,
+      "y": 0.464728960528125,
+      "z": 14.59329889278901,
+      "cameraYaw": -3.1304471729359635,
+      "near": null,
+      "target": "homePost",
+      "mode": "ground",
+      "quest": {
+        "x": -16.881598872866917,
+        "z": -32,
+        "y": 1.198359746395053,
+        "id": "ford",
+        "title": "溪边踏石",
+        "kind": "waypoint"
+      },
+      "battle": false,
+      "meal": false,
+      "fish": {
+        "phase": "idle",
+        "tension": 0.37,
+        "rush": false,
+        "progress": 0
+      },
+      "pan": {
+        "phase": "idle",
+        "heat": 0.12,
+        "goal": 0.37,
+        "round": 0
+      },
+      "spring": {
+        "active": false,
+        "stars": 0,
+        "leg": 0,
+        "ready": false
+      },
+      "picnic": {
+        "charm": 0,
+        "dusk": false,
+        "flies": [],
+        "tracks": [
+          0,
+          0,
+          0
+        ],
+        "voyages": [
+          0,
+          0
+        ],
+        "lamps": [
+          0,
+          0
+        ],
+        "perfect": [
+          0,
+          0
+        ],
+        "rowing": [
+          0,
+          0
+        ],
+        "fish": 0,
+        "catches": [
+          0,
+          0,
+          0
+        ],
+        "largest": [
+          0,
+          0,
+          0
+        ],
+        "soups": [
+          0,
+          0,
+          0
+        ],
+        "meal": -1,
+        "rescued": [],
+        "pet": -1,
+        "jumps": [
+          0,
+          0,
+          0
+        ],
+        "encore": 0,
+        "duets": 0
+      },
+      "follow": -1,
+      "hp": 110,
+      "character": "frog",
+      "model": "frog",
+      "drum": {
+        "pads": [],
+        "encore": false
+      },
+      "duo": {
+        "stage": -1,
+        "part": "record",
+        "index": 0,
+        "near": false,
+        "inBeat": false,
+        "clock": 0,
+        "marks": [],
+        "ghost": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "yaw": 0,
+          "clip": "Idle",
+          "at": 0
+        }
+      },
+      "light": 0,
+      "sail": {
+        "port": -1,
+        "remaining": 0,
+        "along": 0,
+        "lane": 0,
+        "drift": 0,
+        "next": 0,
+        "elapsed": 0,
+        "ready": false,
+        "warning": false,
+        "perfect": 0,
+        "total": 0,
+        "lift": 0,
+        "misses": 0
+      },
+      "fireflies": {
+        "target": -1,
+        "trust": 0,
+        "flash": false,
+        "shy": false,
+        "distance": null
+      },
+      "mail": {
+        "best": [
+          2,
+          13,
+          22
+        ],
+        "word": 0,
+        "sent": true,
+        "read": false
+      },
+      "office": {
+        "stage": -1,
+        "phase": "write",
+        "board": {
+          "actor": 8,
+          "boxes": [
+            11,
+            9
+          ]
+        },
+        "steps": 22,
+        "covered": 0,
+        "drift": 4.737999999999995,
+        "gusts": 1,
+        "hint": -1,
+        "selection": 0,
+        "motion": 0,
+        "ready": true,
+        "notice": ""
+      },
+      "pack": null,
+      "enemies": [],
+      "cart": {
+        "active": false,
+        "friends": [],
+        "ready": true,
+        "boost": false,
+        "speed": 0,
+        "travel": 0
+      },
+      "view": null,
+      "grown": [],
+      "animation": "Cheer",
+      "animations": [
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Cheer"
+        }
+      ],
+      "acting": {
+        "bowls": [],
+        "fruit": null
+      },
+      "approach": 0,
+      "overIsle": false,
+      "gates": 0,
+      "flight": null
+    },
+    "post-reply": {
+      "time": 3.21666666666666,
+      "x": -0.09659469300809254,
+      "y": 0.9694909469300781,
+      "z": -36.755905306991636,
+      "cameraYaw": 0,
+      "near": "homePost",
+      "target": null,
+      "mode": "ground",
+      "quest": {
+        "id": "table",
+        "kind": "table",
+        "title": "第五只碗",
+        "x": 6.1,
+        "z": -38.95,
+        "y": 1.067
+      },
+      "battle": false,
+      "meal": false,
+      "fish": {
+        "phase": "idle",
+        "tension": 0.37,
+        "rush": false,
+        "progress": 0
+      },
+      "pan": {
+        "phase": "idle",
+        "heat": 0.12,
+        "goal": 0.37,
+        "round": 0
+      },
+      "spring": {
+        "active": false,
+        "stars": 0,
+        "leg": 0,
+        "ready": false
+      },
+      "picnic": {
+        "charm": 0,
+        "dusk": false,
+        "flies": [],
+        "tracks": [
+          0,
+          0,
+          0
+        ],
+        "voyages": [
+          0,
+          0
+        ],
+        "lamps": [
+          0,
+          0
+        ],
+        "perfect": [
+          0,
+          0
+        ],
+        "rowing": [
+          0,
+          0
+        ],
+        "fish": 0,
+        "catches": [
+          0,
+          0,
+          0
+        ],
+        "largest": [
+          0,
+          0,
+          0
+        ],
+        "soups": [
+          0,
+          0,
+          0
+        ],
+        "meal": -1,
+        "rescued": [],
+        "pet": -1,
+        "jumps": [
+          0,
+          0,
+          0
+        ],
+        "encore": 0,
+        "duets": 0
+      },
+      "follow": -1,
+      "hp": 110,
+      "character": "frog",
+      "model": "frog",
+      "drum": {
+        "pads": [],
+        "encore": false
+      },
+      "duo": {
+        "stage": -1,
+        "part": "record",
+        "index": 0,
+        "near": false,
+        "inBeat": false,
+        "clock": 0,
+        "marks": [],
+        "ghost": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "yaw": 0,
+          "clip": "Idle",
+          "at": 0
+        }
+      },
+      "light": 0,
+      "sail": {
+        "port": -1,
+        "remaining": 0,
+        "along": 0,
+        "lane": 0,
+        "drift": 0,
+        "next": 0,
+        "elapsed": 0,
+        "ready": false,
+        "warning": false,
+        "perfect": 0,
+        "total": 0,
+        "lift": 0,
+        "misses": 0
+      },
+      "fireflies": {
+        "target": -1,
+        "trust": 0,
+        "flash": false,
+        "shy": false,
+        "distance": null
+      },
+      "mail": {
+        "best": [
+          2,
+          13,
+          22
+        ],
+        "word": 0,
+        "sent": true,
+        "read": true
+      },
+      "office": {
+        "stage": -1,
+        "phase": "play",
+        "board": {
+          "actor": 20,
+          "boxes": [
+            14
+          ]
+        },
+        "steps": 0,
+        "covered": 0,
+        "drift": -1,
+        "gusts": 0,
+        "hint": -1,
+        "selection": 0,
+        "motion": 0,
+        "ready": true,
+        "notice": ""
+      },
+      "pack": null,
+      "enemies": [],
+      "cart": {
+        "active": false,
+        "friends": [],
+        "ready": true,
+        "boost": false,
+        "speed": 0,
+        "travel": 0
+      },
+      "view": null,
+      "grown": [],
+      "animation": "Idle",
+      "animations": [
+        {
+          "id": "frog",
+          "clip": "Idle"
+        },
+        {
+          "id": "frog",
+          "clip": "Walk"
+        },
+        {
+          "id": "frog",
+          "clip": "Idle"
+        }
+      ],
+      "acting": {
+        "bowls": [],
+        "fruit": null
+      },
+      "approach": 0,
+      "overIsle": false,
+      "gates": 0,
+      "flight": null
+    }
+  },
+  "errors": [],
+  "post": {
+    "routes": [
+      "↑↑",
+      "←←↑↑→→↓→↑↑→↑←",
+      "↑→↑↑←←↓→↓↓↓←←↓←↑↑↑←↑→→"
+    ],
+    "reloaded": {
+      "best": [
+        2,
+        13,
+        22
+      ],
+      "word": 0,
+      "sent": true,
+      "read": true
+    },
+    "reply": "石鼓的手印\n“我走得慢，能不能替我把汤吹凉一点？” 信纸一直垂到了地上。"
+  }
+}

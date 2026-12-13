@@ -1,0 +1,271 @@
+{
+  "startedUtc": "2026-12-13T12:19:25.411664+00:00",
+  "status": "passed",
+  "harness": {
+    "beforeGesture": {
+      "peak": 0,
+      "rms": 0,
+      "windows": 0,
+      "nodes": []
+    },
+    "gesture": {
+      "peak": 0.0242723,
+      "rms": 0.0039769,
+      "windows": 26,
+      "nodes": [
+        {
+          "state": "running",
+          "sampleRate": 48000,
+          "oscillator": 3,
+          "buffer": 1
+        }
+      ]
+    },
+    "dialogueBurst": {
+      "peak": 0.0153485,
+      "rms": 0.0033874,
+      "windows": 16,
+      "nodes": [
+        {
+          "state": "running",
+          "sampleRate": 48000,
+          "oscillator": 7,
+          "buffer": 1
+        }
+      ]
+    },
+    "share": {
+      "peak": 0.0164,
+      "rms": 0.0034531,
+      "windows": 28,
+      "nodes": [
+        {
+          "state": "running",
+          "sampleRate": 48000,
+          "oscillator": 9,
+          "buffer": 2
+        }
+      ]
+    },
+    "cart": {
+      "peak": 0.0177092,
+      "rms": 0.0021937,
+      "windows": 61,
+      "nodes": [
+        {
+          "state": "running",
+          "sampleRate": 48000,
+          "oscillator": 14,
+          "buffer": 5
+        }
+      ]
+    },
+    "boost": {
+      "peak": 0.0328688,
+      "rms": 0.0043976,
+      "windows": 28,
+      "nodes": [
+        {
+          "state": "running",
+          "sampleRate": 48000,
+          "oscillator": 18,
+          "buffer": 9
+        }
+      ]
+    },
+    "stock": {
+      "peak": 0.009949,
+      "rms": 0.0012086,
+      "windows": 28,
+      "nodes": [
+        {
+          "state": "running",
+          "sampleRate": 48000,
+          "oscillator": 21,
+          "buffer": 10
+        }
+      ]
+    },
+    "sail": {
+      "peak": 0.0206408,
+      "rms": 0.002901,
+      "windows": 60,
+      "nodes": [
+        {
+          "state": "running",
+          "sampleRate": 48000,
+          "oscillator": 23,
+          "buffer": 12
+        }
+      ]
+    },
+    "stamp": {
+      "peak": 0.0226057,
+      "rms": 0.0031123,
+      "windows": 28,
+      "nodes": [
+        {
+          "state": "running",
+          "sampleRate": 48000,
+          "oscillator": 27,
+          "buffer": 14
+        }
+      ]
+    },
+    "cues": {
+      "peak": 0.0571091,
+      "rms": 0.0096662,
+      "windows": 28,
+      "nodes": [
+        {
+          "state": "running",
+          "sampleRate": 48000,
+          "oscillator": 33,
+          "buffer": 16
+        }
+      ]
+    },
+    "dusk": {
+      "peak": 0.008247,
+      "rms": 0.0012743,
+      "windows": 52,
+      "nodes": [
+        {
+          "state": "running",
+          "sampleRate": 48000,
+          "oscillator": 37,
+          "buffer": 16
+        }
+      ]
+    },
+    "pause": {
+      "peak": 0,
+      "rms": 0,
+      "windows": 20,
+      "nodes": [
+        {
+          "state": "running",
+          "sampleRate": 48000,
+          "oscillator": 37,
+          "buffer": 16
+        }
+      ]
+    },
+    "resume": {
+      "peak": 0.0108033,
+      "rms": 0.0033492,
+      "windows": 33,
+      "nodes": [
+        {
+          "state": "running",
+          "sampleRate": 48000,
+          "oscillator": 38,
+          "buffer": 17
+        }
+      ]
+    },
+    "mute": {
+      "peak": 0,
+      "rms": 0,
+      "windows": 0,
+      "nodes": [
+        {
+          "state": "suspended",
+          "sampleRate": 48000,
+          "oscillator": 38,
+          "buffer": 17
+        }
+      ]
+    }
+  },
+  "game": {
+    "beforeGesture": {
+      "peak": 0,
+      "rms": 0,
+      "windows": 0,
+      "nodes": []
+    },
+    "enable": {
+      "peak": 0.0244943,
+      "rms": 0.0040982,
+      "windows": 26,
+      "nodes": [
+        {
+          "state": "running",
+          "sampleRate": 48000,
+          "oscillator": 4,
+          "buffer": 1
+        }
+      ]
+    },
+    "keyBowl": {
+      "peak": 0.0480447,
+      "rms": 0.0086942,
+      "windows": 26,
+      "nodes": [
+        {
+          "state": "running",
+          "sampleRate": 48000,
+          "oscillator": 9,
+          "buffer": 1
+        }
+      ]
+    },
+    "mapPause": {
+      "peak": 0,
+      "rms": 0,
+      "windows": 20,
+      "nodes": [
+        {
+          "state": "running",
+          "sampleRate": 48000,
+          "oscillator": 9,
+          "buffer": 1
+        }
+      ]
+    },
+    "leaveMap": {
+      "peak": 0.0161689,
+      "rms": 0.0025255,
+      "windows": 35,
+      "nodes": [
+        {
+          "state": "running",
+          "sampleRate": 48000,
+          "oscillator": 10,
+          "buffer": 2
+        }
+      ]
+    },
+    "mutedReload": {
+      "peak": 0,
+      "rms": 0,
+      "windows": 0,
+      "nodes": []
+    },
+    "reloadEnable": {
+      "peak": 0.0244943,
+      "rms": 0.0040368,
+      "windows": 26,
+      "nodes": [
+        {
+          "state": "running",
+          "sampleRate": 48000,
+          "oscillator": 4,
+          "buffer": 1
+        }
+      ]
+    }
+  },
+  "pageErrors": [],
+  "chrome": "161.0.8212.0",
+  "offline": {
+    "sampleRate": 48000,
+    "seconds": 32,
+    "frames": 1536000,
+    "peak": 0.0620901,
+    "rms": 0.0059314,
+    "clipped": 0,
+    "nonzero": 1497015
+  }
+}

@@ -1,0 +1,1651 @@
+{
+  "browser": "161.0.8212.0",
+  "mode": "desktop-high",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "drawingBuffer": [
+    1280,
+    720
+  ],
+  "bundleSha256": "c52160bf28ee54e5207209e0b9350b30cfafc79c57d75ad02355c97080bb2d58",
+  "shots": {
+    "rest": {
+      "time": 0.31666666666666665,
+      "character": "frog",
+      "hero": [
+        3.85,
+        37.2,
+        413
+      ],
+      "busy": null,
+      "hp": 1120,
+      "mode": "recover",
+      "attack": "",
+      "clock": 13.699999999999985,
+      "wet": false,
+      "mark": false,
+      "guard": 0,
+      "guardHp": 0,
+      "bubbles": 0,
+      "beams": 0,
+      "fields": [],
+      "rush": null,
+      "echoes": 0,
+      "skill": 0,
+      "burst": 0,
+      "energy": 50,
+      "reactions": [],
+      "relay": null,
+      "draw": 0,
+      "warning": 0,
+      "notes": []
+    },
+    "frog-wave": {
+      "time": 0.4666666666666666,
+      "character": "frog",
+      "hero": [
+        3.85,
+        37.2,
+        413
+      ],
+      "busy": "Slam",
+      "hp": 1120,
+      "mode": "recover",
+      "attack": "",
+      "clock": 13.549999999999978,
+      "wet": false,
+      "mark": false,
+      "guard": 0,
+      "guardHp": 0,
+      "bubbles": 1,
+      "beams": 0,
+      "fields": [],
+      "rush": null,
+      "echoes": 0,
+      "skill": 6.866666666666667,
+      "burst": 0,
+      "energy": 50,
+      "reactions": [],
+      "relay": null,
+      "draw": 366,
+      "warning": 0,
+      "notes": [
+        {
+          "kind": "charge",
+          "value": 0,
+          "label": "frog",
+          "time": 0.3333333333333333
+        },
+        {
+          "kind": "tide",
+          "value": 1,
+          "label": "",
+          "time": 0.3333333333333333
+        }
+      ],
+      "changedPixelsInPlayArea": 3864
+    },
+    "frog-hit": {
+      "time": 0.6833333333333338,
+      "character": "frog",
+      "hero": [
+        3.85,
+        37.2,
+        413
+      ],
+      "busy": "Slam",
+      "hp": 1089,
+      "mode": "recover",
+      "attack": "",
+      "clock": 13.3333333333333,
+      "wet": true,
+      "mark": false,
+      "guard": 0,
+      "guardHp": 0,
+      "bubbles": 0,
+      "beams": 0,
+      "fields": [],
+      "rush": null,
+      "echoes": 0,
+      "skill": 6.650000000000001,
+      "burst": 0,
+      "energy": 50,
+      "reactions": [],
+      "relay": null,
+      "draw": 558,
+      "warning": 0,
+      "notes": [
+        {
+          "kind": "charge",
+          "value": 0,
+          "label": "frog",
+          "time": 0.3333333333333333
+        },
+        {
+          "kind": "tide",
+          "value": 1,
+          "label": "",
+          "time": 0.3333333333333333
+        },
+        {
+          "kind": "hit",
+          "value": 31,
+          "label": "",
+          "time": 0.5833333333333335
+        },
+        {
+          "kind": "tide",
+          "value": 2,
+          "label": "",
+          "time": 0.5833333333333335
+        }
+      ]
+    },
+    "aban-refraction": {
+      "time": 0.8333333333333343,
+      "character": "aban",
+      "hero": [
+        3.85,
+        37.2,
+        413
+      ],
+      "busy": "Slam",
+      "hp": 1025,
+      "mode": "recover",
+      "attack": "",
+      "clock": 13.183333333333293,
+      "wet": false,
+      "mark": false,
+      "guard": 0,
+      "guardHp": 0,
+      "bubbles": 0,
+      "beams": 1,
+      "fields": [],
+      "rush": null,
+      "echoes": 0,
+      "skill": 5.883333333333334,
+      "burst": 0,
+      "energy": 50,
+      "reactions": [
+        {
+          "at": 0.7166666666666672,
+          "reaction": "折光共鸣",
+          "target": "boss"
+        }
+      ],
+      "relay": null,
+      "draw": 1092,
+      "warning": 0,
+      "notes": [
+        {
+          "kind": "charge",
+          "value": 0,
+          "label": "frog",
+          "time": 0.3333333333333333
+        },
+        {
+          "kind": "tide",
+          "value": 1,
+          "label": "",
+          "time": 0.3333333333333333
+        },
+        {
+          "kind": "hit",
+          "value": 31,
+          "label": "",
+          "time": 0.5833333333333335
+        },
+        {
+          "kind": "tide",
+          "value": 2,
+          "label": "",
+          "time": 0.5833333333333335
+        },
+        {
+          "kind": "swap",
+          "value": 0,
+          "label": "阿斑",
+          "time": 0.7000000000000005
+        },
+        {
+          "kind": "charge",
+          "value": 0,
+          "label": "aban",
+          "time": 0.7166666666666672
+        },
+        {
+          "kind": "reaction",
+          "value": 0,
+          "label": "折光共鸣",
+          "time": 0.7166666666666672
+        },
+        {
+          "kind": "hit",
+          "value": 50,
+          "label": "",
+          "time": 0.7166666666666672
+        },
+        {
+          "kind": "hit",
+          "value": 14,
+          "label": "",
+          "time": 0.7166666666666672
+        },
+        {
+          "kind": "prism",
+          "value": 0,
+          "label": "",
+          "time": 0.7166666666666672
+        }
+      ],
+      "changedPixelsInPlayArea": 12956
+    },
+    "mouse-wave": {
+      "time": 1.6166666666666658,
+      "character": "mouse",
+      "hero": [
+        5,
+        37.2,
+        415.3333333333333
+      ],
+      "busy": "Slam",
+      "hp": 1089,
+      "mode": "recover",
+      "attack": "",
+      "clock": 13.216666666666628,
+      "wet": true,
+      "mark": false,
+      "guard": 0,
+      "guardHp": 0,
+      "bubbles": 0,
+      "beams": 0,
+      "fields": [],
+      "rush": "mouse",
+      "echoes": 0,
+      "skill": 6.383333333333334,
+      "burst": 0,
+      "energy": 45,
+      "reactions": [],
+      "relay": null,
+      "draw": 804,
+      "warning": 0,
+      "notes": [
+        {
+          "kind": "prism",
+          "value": 0,
+          "label": "",
+          "time": 0.7166666666666672
+        },
+        {
+          "kind": "swap",
+          "value": 0,
+          "label": "奶蛙",
+          "time": 0.850000000000001
+        },
+        {
+          "kind": "charge",
+          "value": 0,
+          "label": "frog",
+          "time": 1.1500000000000008
+        },
+        {
+          "kind": "tide",
+          "value": 1,
+          "label": "",
+          "time": 1.1500000000000008
+        },
+        {
+          "kind": "hit",
+          "value": 31,
+          "label": "",
+          "time": 1.3333333333333335
+        },
+        {
+          "kind": "tide",
+          "value": 2,
+          "label": "",
+          "time": 1.3333333333333335
+        },
+        {
+          "kind": "swap",
+          "value": 0,
+          "label": "奶鼠·阿鼠",
+          "time": 1.483333333333333
+        },
+        {
+          "kind": "charge",
+          "value": 0,
+          "label": "mouse",
+          "time": 1.4999999999999996
+        },
+        {
+          "kind": "listen",
+          "value": 0,
+          "label": "蜜果",
+          "time": 1.4999999999999996
+        },
+        {
+          "kind": "dash",
+          "value": 0,
+          "label": "",
+          "time": 1.4999999999999996
+        }
+      ],
+      "changedPixelsInPlayArea": 10136
+    },
+    "mouse-spread": {
+      "time": 1.8499999999999983,
+      "character": "mouse",
+      "hero": [
+        5,
+        37.2,
+        418.0166666666666
+      ],
+      "busy": "Slam",
+      "hp": 1032,
+      "mode": "recover",
+      "attack": "",
+      "clock": 12.983333333333283,
+      "wet": false,
+      "mark": false,
+      "guard": 0,
+      "guardHp": 0,
+      "bubbles": 0,
+      "beams": 0,
+      "fields": [],
+      "rush": "mouse",
+      "echoes": 0,
+      "skill": 6.150000000000001,
+      "burst": 0,
+      "energy": 45,
+      "reactions": [
+        {
+          "at": 1.7166666666666655,
+          "reaction": "扩散回响",
+          "target": "boss"
+        }
+      ],
+      "relay": null,
+      "draw": 768,
+      "warning": 0,
+      "notes": [
+        {
+          "kind": "hit",
+          "value": 31,
+          "label": "",
+          "time": 1.3333333333333335
+        },
+        {
+          "kind": "tide",
+          "value": 2,
+          "label": "",
+          "time": 1.3333333333333335
+        },
+        {
+          "kind": "swap",
+          "value": 0,
+          "label": "奶鼠·阿鼠",
+          "time": 1.483333333333333
+        },
+        {
+          "kind": "charge",
+          "value": 0,
+          "label": "mouse",
+          "time": 1.4999999999999996
+        },
+        {
+          "kind": "listen",
+          "value": 0,
+          "label": "蜜果",
+          "time": 1.4999999999999996
+        },
+        {
+          "kind": "dash",
+          "value": 0,
+          "label": "",
+          "time": 1.4999999999999996
+        },
+        {
+          "kind": "reaction",
+          "value": 0,
+          "label": "扩散回响",
+          "time": 1.7166666666666655
+        },
+        {
+          "kind": "hit",
+          "value": 24,
+          "label": "",
+          "time": 1.7166666666666655
+        },
+        {
+          "kind": "tide",
+          "value": 2,
+          "label": "",
+          "time": 1.7166666666666655
+        },
+        {
+          "kind": "hit",
+          "value": 33,
+          "label": "",
+          "time": 1.7166666666666655
+        }
+      ]
+    },
+    "mouse-burst": {
+      "time": 3.0666666666666607,
+      "character": "mouse",
+      "hero": [
+        3.85,
+        37.199999999999996,
+        413.2
+      ],
+      "busy": null,
+      "hp": 1082,
+      "mode": "recover",
+      "attack": "",
+      "clock": 12.783333333333273,
+      "wet": false,
+      "mark": false,
+      "guard": 0,
+      "guardHp": 0,
+      "bubbles": 0,
+      "beams": 1,
+      "fields": [
+        "mouse"
+      ],
+      "rush": null,
+      "echoes": 0,
+      "skill": 0,
+      "burst": 10.116666666666623,
+      "energy": 0,
+      "reactions": [],
+      "relay": null,
+      "draw": 480,
+      "warning": 0,
+      "notes": [
+        {
+          "kind": "dash",
+          "value": 0,
+          "label": "",
+          "time": 1.4999999999999996
+        },
+        {
+          "kind": "reaction",
+          "value": 0,
+          "label": "扩散回响",
+          "time": 1.7166666666666655
+        },
+        {
+          "kind": "hit",
+          "value": 24,
+          "label": "",
+          "time": 1.7166666666666655
+        },
+        {
+          "kind": "tide",
+          "value": 2,
+          "label": "",
+          "time": 1.7166666666666655
+        },
+        {
+          "kind": "hit",
+          "value": 33,
+          "label": "",
+          "time": 1.7166666666666655
+        },
+        {
+          "kind": "swap",
+          "value": 0,
+          "label": "奶蛙",
+          "time": 1.866666666666665
+        },
+        {
+          "kind": "swap",
+          "value": 0,
+          "label": "奶鼠·阿鼠",
+          "time": 2.166666666666664
+        },
+        {
+          "kind": "burst",
+          "value": 0,
+          "label": "奶鼠快递风暴",
+          "time": 2.1833333333333305
+        },
+        {
+          "kind": "hit",
+          "value": 19,
+          "label": "",
+          "time": 2.1833333333333305
+        },
+        {
+          "kind": "hit",
+          "value": 19,
+          "label": "",
+          "time": 2.9999999999999942
+        }
+      ],
+      "changedPixelsInPlayArea": 9322
+    },
+    "egg-guard": {
+      "time": 3.6166666666666587,
+      "character": "egg",
+      "hero": [
+        3.85,
+        37.2,
+        414.9
+      ],
+      "busy": "Slam",
+      "hp": 1120,
+      "mode": "recover",
+      "attack": "",
+      "clock": 13.449999999999973,
+      "wet": false,
+      "mark": false,
+      "guard": 6.7666666666666675,
+      "guardHp": 42,
+      "bubbles": 0,
+      "beams": 0,
+      "fields": [],
+      "rush": null,
+      "echoes": 0,
+      "skill": 7.783333333333334,
+      "burst": 0,
+      "energy": 45,
+      "reactions": [],
+      "relay": null,
+      "draw": 750,
+      "warning": 0,
+      "notes": [
+        {
+          "kind": "hit",
+          "value": 33,
+          "label": "",
+          "time": 1.7166666666666655
+        },
+        {
+          "kind": "swap",
+          "value": 0,
+          "label": "奶蛙",
+          "time": 1.866666666666665
+        },
+        {
+          "kind": "swap",
+          "value": 0,
+          "label": "奶鼠·阿鼠",
+          "time": 2.166666666666664
+        },
+        {
+          "kind": "burst",
+          "value": 0,
+          "label": "奶鼠快递风暴",
+          "time": 2.1833333333333305
+        },
+        {
+          "kind": "hit",
+          "value": 19,
+          "label": "",
+          "time": 2.1833333333333305
+        },
+        {
+          "kind": "hit",
+          "value": 19,
+          "label": "",
+          "time": 2.9999999999999942
+        },
+        {
+          "kind": "swap",
+          "value": 0,
+          "label": "奶蛙",
+          "time": 3.0833333333333273
+        },
+        {
+          "kind": "swap",
+          "value": 0,
+          "label": "奶蛋",
+          "time": 3.383333333333326
+        },
+        {
+          "kind": "charge",
+          "value": 0,
+          "label": "egg",
+          "time": 3.399999999999993
+        },
+        {
+          "kind": "shellLand",
+          "value": 0,
+          "label": "",
+          "time": 3.399999999999993
+        }
+      ],
+      "changedPixelsInPlayArea": 7926
+    },
+    "egg-transfer": {
+      "time": 4.266666666666657,
+      "character": "frog",
+      "hero": [
+        3.85,
+        37.2,
+        414.9
+      ],
+      "busy": null,
+      "hp": 1120,
+      "mode": "recover",
+      "attack": "",
+      "clock": 12.79999999999994,
+      "wet": false,
+      "mark": false,
+      "guard": 6.11666666666667,
+      "guardHp": 42,
+      "bubbles": 0,
+      "beams": 0,
+      "fields": [],
+      "rush": null,
+      "echoes": 0,
+      "skill": 0,
+      "burst": 0,
+      "energy": 50,
+      "reactions": [],
+      "relay": null,
+      "draw": 456,
+      "warning": 0,
+      "notes": [
+        {
+          "kind": "swap",
+          "value": 0,
+          "label": "奶蛙",
+          "time": 1.866666666666665
+        },
+        {
+          "kind": "swap",
+          "value": 0,
+          "label": "奶鼠·阿鼠",
+          "time": 2.166666666666664
+        },
+        {
+          "kind": "burst",
+          "value": 0,
+          "label": "奶鼠快递风暴",
+          "time": 2.1833333333333305
+        },
+        {
+          "kind": "hit",
+          "value": 19,
+          "label": "",
+          "time": 2.1833333333333305
+        },
+        {
+          "kind": "hit",
+          "value": 19,
+          "label": "",
+          "time": 2.9999999999999942
+        },
+        {
+          "kind": "swap",
+          "value": 0,
+          "label": "奶蛙",
+          "time": 3.0833333333333273
+        },
+        {
+          "kind": "swap",
+          "value": 0,
+          "label": "奶蛋",
+          "time": 3.383333333333326
+        },
+        {
+          "kind": "charge",
+          "value": 0,
+          "label": "egg",
+          "time": 3.399999999999993
+        },
+        {
+          "kind": "shellLand",
+          "value": 0,
+          "label": "",
+          "time": 3.399999999999993
+        },
+        {
+          "kind": "swap",
+          "value": 0,
+          "label": "奶蛙",
+          "time": 4.016666666666658
+        }
+      ],
+      "changedPixelsInPlayArea": 4830
+    },
+    "frog-shock": {
+      "time": 4.466666666666656,
+      "character": "frog",
+      "hero": [
+        3.85,
+        37.2,
+        414.9
+      ],
+      "busy": "Burst",
+      "hp": 1020,
+      "mode": "exposed",
+      "attack": "",
+      "clock": 3.000000000000001,
+      "wet": false,
+      "mark": false,
+      "guard": 0,
+      "guardHp": 0,
+      "bubbles": 0,
+      "beams": 0,
+      "fields": [],
+      "rush": null,
+      "echoes": 0,
+      "skill": 0,
+      "burst": 11.816666666666658,
+      "energy": 0,
+      "reactions": [
+        {
+          "at": 4.2833333333333234,
+          "reaction": "震荡共鸣",
+          "target": "boss"
+        }
+      ],
+      "relay": null,
+      "draw": 1032,
+      "warning": 0,
+      "notes": [
+        {
+          "kind": "hit",
+          "value": 19,
+          "label": "",
+          "time": 2.9999999999999942
+        },
+        {
+          "kind": "swap",
+          "value": 0,
+          "label": "奶蛙",
+          "time": 3.0833333333333273
+        },
+        {
+          "kind": "swap",
+          "value": 0,
+          "label": "奶蛋",
+          "time": 3.383333333333326
+        },
+        {
+          "kind": "charge",
+          "value": 0,
+          "label": "egg",
+          "time": 3.399999999999993
+        },
+        {
+          "kind": "shellLand",
+          "value": 0,
+          "label": "",
+          "time": 3.399999999999993
+        },
+        {
+          "kind": "swap",
+          "value": 0,
+          "label": "奶蛙",
+          "time": 4.016666666666658
+        },
+        {
+          "kind": "burst",
+          "value": 0,
+          "label": "雷霆狂笑",
+          "time": 4.2833333333333234
+        },
+        {
+          "kind": "reaction",
+          "value": 0,
+          "label": "震荡共鸣",
+          "time": 4.2833333333333234
+        },
+        {
+          "kind": "hit",
+          "value": 100,
+          "label": "",
+          "time": 4.2833333333333234
+        },
+        {
+          "kind": "quake",
+          "value": 0,
+          "label": "",
+          "time": 4.2833333333333234
+        }
+      ]
+    },
+    "egg-burst": {
+      "time": 4.983333333333321,
+      "character": "egg",
+      "hero": [
+        4.348211487981303,
+        37.2,
+        415.84626404724276
+      ],
+      "busy": "Burst",
+      "hp": 1120,
+      "mode": "recover",
+      "attack": "",
+      "clock": 13.483333333333308,
+      "wet": false,
+      "mark": false,
+      "guard": 0,
+      "guardHp": 0,
+      "bubbles": 0,
+      "beams": 0,
+      "fields": [],
+      "rush": "egg",
+      "echoes": 0,
+      "skill": 0,
+      "burst": 11.816666666666658,
+      "energy": 0,
+      "reactions": [],
+      "relay": null,
+      "draw": 522,
+      "warning": 0,
+      "notes": [
+        {
+          "kind": "charge",
+          "value": 0,
+          "label": "egg",
+          "time": 3.399999999999993
+        },
+        {
+          "kind": "shellLand",
+          "value": 0,
+          "label": "",
+          "time": 3.399999999999993
+        },
+        {
+          "kind": "swap",
+          "value": 0,
+          "label": "奶蛙",
+          "time": 4.016666666666658
+        },
+        {
+          "kind": "burst",
+          "value": 0,
+          "label": "雷霆狂笑",
+          "time": 4.2833333333333234
+        },
+        {
+          "kind": "reaction",
+          "value": 0,
+          "label": "震荡共鸣",
+          "time": 4.2833333333333234
+        },
+        {
+          "kind": "hit",
+          "value": 100,
+          "label": "",
+          "time": 4.2833333333333234
+        },
+        {
+          "kind": "quake",
+          "value": 0,
+          "label": "",
+          "time": 4.2833333333333234
+        },
+        {
+          "kind": "swap",
+          "value": 0,
+          "label": "奶蛋",
+          "time": 4.783333333333322
+        },
+        {
+          "kind": "burst",
+          "value": 0,
+          "label": "滚滚蛋冲",
+          "time": 4.799999999999988
+        },
+        {
+          "kind": "shellLand",
+          "value": 0,
+          "label": "",
+          "time": 4.799999999999988
+        }
+      ]
+    },
+    "aban-burst": {
+      "time": 6.333333333333316,
+      "character": "aban",
+      "hero": [
+        3.85,
+        37.199999999999996,
+        413.2
+      ],
+      "busy": "Burst",
+      "hp": 1100,
+      "mode": "recover",
+      "attack": "",
+      "clock": 13.53333333333331,
+      "wet": false,
+      "mark": false,
+      "guard": 0,
+      "guardHp": 0,
+      "bubbles": 0,
+      "beams": 2,
+      "fields": [
+        "aban"
+      ],
+      "rush": null,
+      "echoes": 0,
+      "skill": 0,
+      "burst": 12.86666666666666,
+      "energy": 0,
+      "reactions": [],
+      "relay": null,
+      "draw": 852,
+      "warning": 0,
+      "notes": [
+        {
+          "kind": "swap",
+          "value": 0,
+          "label": "奶蛋",
+          "time": 4.783333333333322
+        },
+        {
+          "kind": "burst",
+          "value": 0,
+          "label": "滚滚蛋冲",
+          "time": 4.799999999999988
+        },
+        {
+          "kind": "shellLand",
+          "value": 0,
+          "label": "",
+          "time": 4.799999999999988
+        },
+        {
+          "kind": "hit",
+          "value": 66,
+          "label": "",
+          "time": 4.999999999999988
+        },
+        {
+          "kind": "shellLand",
+          "value": 0,
+          "label": "",
+          "time": 5.616666666666652
+        },
+        {
+          "kind": "swap",
+          "value": 0,
+          "label": "奶蛙",
+          "time": 5.883333333333318
+        },
+        {
+          "kind": "swap",
+          "value": 0,
+          "label": "阿斑",
+          "time": 6.183333333333317
+        },
+        {
+          "kind": "burst",
+          "value": 0,
+          "label": "万花筒折射",
+          "time": 6.199999999999983
+        },
+        {
+          "kind": "hit",
+          "value": 20,
+          "label": "",
+          "time": 6.199999999999983
+        },
+        {
+          "kind": "hit",
+          "value": 12,
+          "label": "",
+          "time": 6.199999999999983
+        }
+      ],
+      "changedPixelsInPlayArea": 10948
+    },
+    "aban-offhand": {
+      "time": 7.316666666666646,
+      "character": "frog",
+      "hero": [
+        3.85,
+        37.199999999999996,
+        413.2
+      ],
+      "busy": null,
+      "hp": 1080,
+      "mode": "recover",
+      "attack": "",
+      "clock": 12.549999999999928,
+      "wet": false,
+      "mark": false,
+      "guard": 0,
+      "guardHp": 0,
+      "bubbles": 0,
+      "beams": 2,
+      "fields": [
+        "aban"
+      ],
+      "rush": null,
+      "echoes": 0,
+      "skill": 0,
+      "burst": 0,
+      "energy": 50,
+      "reactions": [],
+      "relay": null,
+      "draw": 684,
+      "warning": 0,
+      "notes": [
+        {
+          "kind": "hit",
+          "value": 66,
+          "label": "",
+          "time": 4.999999999999988
+        },
+        {
+          "kind": "shellLand",
+          "value": 0,
+          "label": "",
+          "time": 5.616666666666652
+        },
+        {
+          "kind": "swap",
+          "value": 0,
+          "label": "奶蛙",
+          "time": 5.883333333333318
+        },
+        {
+          "kind": "swap",
+          "value": 0,
+          "label": "阿斑",
+          "time": 6.183333333333317
+        },
+        {
+          "kind": "burst",
+          "value": 0,
+          "label": "万花筒折射",
+          "time": 6.199999999999983
+        },
+        {
+          "kind": "hit",
+          "value": 20,
+          "label": "",
+          "time": 6.199999999999983
+        },
+        {
+          "kind": "hit",
+          "value": 12,
+          "label": "",
+          "time": 6.199999999999983
+        },
+        {
+          "kind": "swap",
+          "value": 0,
+          "label": "奶蛙",
+          "time": 6.849999999999981
+        },
+        {
+          "kind": "hit",
+          "value": 20,
+          "label": "",
+          "time": 7.0833333333333135
+        },
+        {
+          "kind": "hit",
+          "value": 12,
+          "label": "",
+          "time": 7.0833333333333135
+        }
+      ]
+    },
+    "relay-start": {
+      "time": 7.849999999999977,
+      "character": "egg",
+      "hero": [
+        4.5,
+        37.2,
+        415.9
+      ],
+      "busy": null,
+      "hp": 1120,
+      "mode": "recover",
+      "attack": "",
+      "clock": 13.46666666666664,
+      "wet": false,
+      "mark": false,
+      "guard": 0,
+      "guardHp": 0,
+      "bubbles": 0,
+      "beams": 0,
+      "fields": [],
+      "rush": null,
+      "echoes": 0,
+      "skill": 0,
+      "burst": 0,
+      "energy": 45,
+      "reactions": [],
+      "relay": 0.046666666666667744,
+      "draw": 348,
+      "warning": 0,
+      "notes": [
+        {
+          "kind": "swap",
+          "value": 0,
+          "label": "奶蛙",
+          "time": 5.883333333333318
+        },
+        {
+          "kind": "swap",
+          "value": 0,
+          "label": "阿斑",
+          "time": 6.183333333333317
+        },
+        {
+          "kind": "burst",
+          "value": 0,
+          "label": "万花筒折射",
+          "time": 6.199999999999983
+        },
+        {
+          "kind": "hit",
+          "value": 20,
+          "label": "",
+          "time": 6.199999999999983
+        },
+        {
+          "kind": "hit",
+          "value": 12,
+          "label": "",
+          "time": 6.199999999999983
+        },
+        {
+          "kind": "swap",
+          "value": 0,
+          "label": "奶蛙",
+          "time": 6.849999999999981
+        },
+        {
+          "kind": "hit",
+          "value": 20,
+          "label": "",
+          "time": 7.0833333333333135
+        },
+        {
+          "kind": "hit",
+          "value": 12,
+          "label": "",
+          "time": 7.0833333333333135
+        },
+        {
+          "kind": "swap",
+          "value": 0,
+          "label": "奶蛋",
+          "time": 7.6333333333333115
+        },
+        {
+          "kind": "charmStart",
+          "value": 0,
+          "label": "奶蛙 · 接棒",
+          "time": 7.6333333333333115
+        }
+      ]
+    },
+    "relay-hit": {
+      "time": 7.999999999999977,
+      "character": "egg",
+      "hero": [
+        4.5,
+        37.2,
+        415.9
+      ],
+      "busy": null,
+      "hp": 1098,
+      "mode": "recover",
+      "attack": "",
+      "clock": 13.316666666666633,
+      "wet": true,
+      "mark": false,
+      "guard": 0,
+      "guardHp": 0,
+      "bubbles": 0,
+      "beams": 1,
+      "fields": [],
+      "rush": null,
+      "echoes": 0,
+      "skill": 0,
+      "burst": 0,
+      "energy": 45,
+      "reactions": [],
+      "relay": null,
+      "draw": 582,
+      "warning": 0,
+      "notes": [
+        {
+          "kind": "burst",
+          "value": 0,
+          "label": "万花筒折射",
+          "time": 6.199999999999983
+        },
+        {
+          "kind": "hit",
+          "value": 20,
+          "label": "",
+          "time": 6.199999999999983
+        },
+        {
+          "kind": "hit",
+          "value": 12,
+          "label": "",
+          "time": 6.199999999999983
+        },
+        {
+          "kind": "swap",
+          "value": 0,
+          "label": "奶蛙",
+          "time": 6.849999999999981
+        },
+        {
+          "kind": "hit",
+          "value": 20,
+          "label": "",
+          "time": 7.0833333333333135
+        },
+        {
+          "kind": "hit",
+          "value": 12,
+          "label": "",
+          "time": 7.0833333333333135
+        },
+        {
+          "kind": "swap",
+          "value": 0,
+          "label": "奶蛋",
+          "time": 7.6333333333333115
+        },
+        {
+          "kind": "charmStart",
+          "value": 0,
+          "label": "奶蛙 · 接棒",
+          "time": 7.6333333333333115
+        },
+        {
+          "kind": "hit",
+          "value": 22,
+          "label": "",
+          "time": 7.899999999999977
+        },
+        {
+          "kind": "listenTone",
+          "value": 0,
+          "label": "",
+          "time": 7.899999999999977
+        }
+      ],
+      "changedPixelsInPlayArea": 10184
+    },
+    "warning-red": {
+      "time": 8.399999999999997,
+      "character": "frog",
+      "hero": [
+        4.5,
+        37.2,
+        415.9
+      ],
+      "busy": "Slam",
+      "hp": 1087,
+      "mode": "tell",
+      "attack": "swipe",
+      "clock": 0.33,
+      "wet": true,
+      "mark": false,
+      "guard": 0,
+      "guardHp": 0,
+      "bubbles": 0,
+      "beams": 0,
+      "fields": [],
+      "rush": null,
+      "echoes": 0,
+      "skill": 6.916666666666667,
+      "burst": 0,
+      "energy": 50,
+      "reactions": [],
+      "relay": null,
+      "draw": 558,
+      "warning": 1140,
+      "notes": [
+        {
+          "kind": "swap",
+          "value": 0,
+          "label": "奶蛙",
+          "time": 6.849999999999981
+        },
+        {
+          "kind": "hit",
+          "value": 20,
+          "label": "",
+          "time": 7.0833333333333135
+        },
+        {
+          "kind": "hit",
+          "value": 12,
+          "label": "",
+          "time": 7.0833333333333135
+        },
+        {
+          "kind": "swap",
+          "value": 0,
+          "label": "奶蛋",
+          "time": 7.6333333333333115
+        },
+        {
+          "kind": "charmStart",
+          "value": 0,
+          "label": "奶蛙 · 接棒",
+          "time": 7.6333333333333115
+        },
+        {
+          "kind": "hit",
+          "value": 22,
+          "label": "",
+          "time": 7.899999999999977
+        },
+        {
+          "kind": "listenTone",
+          "value": 0,
+          "label": "",
+          "time": 7.899999999999977
+        },
+        {
+          "kind": "swap",
+          "value": 0,
+          "label": "奶蛙",
+          "time": 8.016666666666644
+        },
+        {
+          "kind": "charge",
+          "value": 0,
+          "label": "frog",
+          "time": 8.31666666666666
+        },
+        {
+          "kind": "tide",
+          "value": 1,
+          "label": "",
+          "time": 8.31666666666666
+        }
+      ]
+    },
+    "warning-gold": {
+      "time": 8.483333333333334,
+      "character": "frog",
+      "hero": [
+        4.5,
+        37.2,
+        415.9
+      ],
+      "busy": "Slam",
+      "hp": 1087,
+      "mode": "tell",
+      "attack": "swipe",
+      "clock": 0.2466666666666667,
+      "wet": true,
+      "mark": false,
+      "guard": 0,
+      "guardHp": 0,
+      "bubbles": 0,
+      "beams": 0,
+      "fields": [],
+      "rush": null,
+      "echoes": 0,
+      "skill": 6.833333333333334,
+      "burst": 0,
+      "energy": 50,
+      "reactions": [],
+      "relay": null,
+      "draw": 558,
+      "warning": 1374,
+      "notes": [
+        {
+          "kind": "hit",
+          "value": 12,
+          "label": "",
+          "time": 7.0833333333333135
+        },
+        {
+          "kind": "swap",
+          "value": 0,
+          "label": "奶蛋",
+          "time": 7.6333333333333115
+        },
+        {
+          "kind": "charmStart",
+          "value": 0,
+          "label": "奶蛙 · 接棒",
+          "time": 7.6333333333333115
+        },
+        {
+          "kind": "hit",
+          "value": 22,
+          "label": "",
+          "time": 7.899999999999977
+        },
+        {
+          "kind": "listenTone",
+          "value": 0,
+          "label": "",
+          "time": 7.899999999999977
+        },
+        {
+          "kind": "swap",
+          "value": 0,
+          "label": "奶蛙",
+          "time": 8.016666666666644
+        },
+        {
+          "kind": "charge",
+          "value": 0,
+          "label": "frog",
+          "time": 8.31666666666666
+        },
+        {
+          "kind": "tide",
+          "value": 1,
+          "label": "",
+          "time": 8.31666666666666
+        },
+        {
+          "kind": "hit",
+          "value": 33,
+          "label": "",
+          "time": 8.366666666666662
+        },
+        {
+          "kind": "tide",
+          "value": 2,
+          "label": "",
+          "time": 8.366666666666662
+        }
+      ]
+    },
+    "warning-answered": {
+      "time": 8.500000000000002,
+      "character": "frog",
+      "hero": [
+        4.5,
+        37.2,
+        415.9
+      ],
+      "busy": "Slam",
+      "hp": 1087,
+      "mode": "exposed",
+      "attack": "swipe",
+      "clock": 2.3333333333333335,
+      "wet": true,
+      "mark": false,
+      "guard": 0,
+      "guardHp": 0,
+      "bubbles": 0,
+      "beams": 0,
+      "fields": [],
+      "rush": null,
+      "echoes": 0,
+      "skill": 6.816666666666667,
+      "burst": 0,
+      "energy": 50,
+      "reactions": [],
+      "relay": null,
+      "draw": 558,
+      "warning": 0,
+      "notes": [
+        {
+          "kind": "swap",
+          "value": 0,
+          "label": "奶蛋",
+          "time": 7.6333333333333115
+        },
+        {
+          "kind": "charmStart",
+          "value": 0,
+          "label": "奶蛙 · 接棒",
+          "time": 7.6333333333333115
+        },
+        {
+          "kind": "hit",
+          "value": 22,
+          "label": "",
+          "time": 7.899999999999977
+        },
+        {
+          "kind": "listenTone",
+          "value": 0,
+          "label": "",
+          "time": 7.899999999999977
+        },
+        {
+          "kind": "swap",
+          "value": 0,
+          "label": "奶蛙",
+          "time": 8.016666666666644
+        },
+        {
+          "kind": "charge",
+          "value": 0,
+          "label": "frog",
+          "time": 8.31666666666666
+        },
+        {
+          "kind": "tide",
+          "value": 1,
+          "label": "",
+          "time": 8.31666666666666
+        },
+        {
+          "kind": "hit",
+          "value": 33,
+          "label": "",
+          "time": 8.366666666666662
+        },
+        {
+          "kind": "tide",
+          "value": 2,
+          "label": "",
+          "time": 8.366666666666662
+        },
+        {
+          "kind": "reply",
+          "value": 0,
+          "label": "回声招架",
+          "time": 8.500000000000002
+        }
+      ]
+    },
+    "close-hit": {
+      "time": 9.05000000000003,
+      "character": "frog",
+      "hero": [
+        4.65,
+        37.2,
+        415.9
+      ],
+      "busy": "JabL",
+      "hp": 1110,
+      "mode": "recover",
+      "attack": "swipe",
+      "clock": 13.449999999999973,
+      "wet": false,
+      "mark": false,
+      "guard": 0,
+      "guardHp": 0,
+      "bubbles": 0,
+      "beams": 0,
+      "fields": [],
+      "rush": null,
+      "echoes": 0,
+      "skill": 0,
+      "burst": 0,
+      "energy": 50,
+      "reactions": [],
+      "relay": null,
+      "draw": 66,
+      "warning": 0,
+      "notes": [
+        {
+          "kind": "swap",
+          "value": 0,
+          "label": "奶蛋",
+          "time": 7.6333333333333115
+        },
+        {
+          "kind": "charmStart",
+          "value": 0,
+          "label": "奶蛙 · 接棒",
+          "time": 7.6333333333333115
+        },
+        {
+          "kind": "hit",
+          "value": 22,
+          "label": "",
+          "time": 7.899999999999977
+        },
+        {
+          "kind": "listenTone",
+          "value": 0,
+          "label": "",
+          "time": 7.899999999999977
+        },
+        {
+          "kind": "swap",
+          "value": 0,
+          "label": "奶蛙",
+          "time": 8.016666666666644
+        },
+        {
+          "kind": "charge",
+          "value": 0,
+          "label": "frog",
+          "time": 8.31666666666666
+        },
+        {
+          "kind": "tide",
+          "value": 1,
+          "label": "",
+          "time": 8.31666666666666
+        },
+        {
+          "kind": "hit",
+          "value": 33,
+          "label": "",
+          "time": 8.366666666666662
+        },
+        {
+          "kind": "tide",
+          "value": 2,
+          "label": "",
+          "time": 8.366666666666662
+        },
+        {
+          "kind": "reply",
+          "value": 0,
+          "label": "回声招架",
+          "time": 8.500000000000002
+        }
+      ]
+    }
+  },
+  "errors": []
+}

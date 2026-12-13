@@ -1,0 +1,1144 @@
+{
+  "utc": "2026-12-13T10:40:59.862208+00:00",
+  "url": "http://127.0.0.1:8765/game/?trial=play&quality=low&fps=60&slot=android-echo-20261213104059862208",
+  "browser": "133.0.6943.137",
+  "input": "Android Debug Bridge (adb) shell input touchscreen",
+  "device": {
+    "avd": "EchoValleyQA",
+    "serial": "emulator-5574",
+    "android": "16",
+    "api": "36",
+    "size": "Physical size: 1080x2400",
+    "density": "Physical density: 420",
+    "airplaneMode": "1",
+    "wifi": "0",
+    "defaultRouteIpv4": ""
+  },
+  "actions": [
+    [
+      "swipe",
+      528,
+      797,
+      528,
+      797,
+      720
+    ],
+    [
+      "tap",
+      1122,
+      876
+    ],
+    [
+      "swipe",
+      1378,
+      519,
+      1640,
+      556,
+      430
+    ],
+    [
+      "tap",
+      1524,
+      716
+    ],
+    [
+      "tap",
+      2057,
+      675
+    ],
+    [
+      "swipe",
+      2070,
+      840,
+      2070,
+      840,
+      590
+    ],
+    [
+      "tap",
+      1780,
+      728
+    ],
+    [
+      "tap",
+      2133,
+      335
+    ],
+    [
+      "tap",
+      1694,
+      408
+    ],
+    [
+      "tap",
+      1792,
+      716
+    ],
+    [
+      "tap",
+      2133,
+      335
+    ],
+    [
+      "tap",
+      2112,
+      408
+    ],
+    [
+      "tap",
+      1792,
+      648
+    ],
+    [
+      "tap",
+      1980,
+      271
+    ],
+    [
+      "tap",
+      615,
+      579
+    ],
+    [
+      "tap",
+      1314,
+      282
+    ],
+    [
+      "swipe",
+      1524,
+      716,
+      1780,
+      728,
+      600
+    ],
+    [
+      "tap",
+      1604,
+      282
+    ],
+    [
+      "tap",
+      1314,
+      282
+    ],
+    [
+      "swipe",
+      1524,
+      716,
+      1379,
+      685,
+      420
+    ],
+    [
+      "tap",
+      1604,
+      282
+    ]
+  ],
+  "consoleErrors": [],
+  "status": "failed",
+  "startAssetHashes": {
+    "runtime/valley.js": "ffa0135854909d2923fde04b4014047e8d07389d058a6c314bcebef0cd4cccc1",
+    "assets/valley.json": "1d8d96e1e679734b50bb9b02eafc3f9e5dae0951f9b7843560d3ab25d7b7ea66",
+    "valley.css": "5ca30b6c126e46b191dc4a8e73a23a382f655db5891af5ce016fc4101088a8f7"
+  },
+  "portrait": [
+    412,
+    786
+  ],
+  "landscape": {
+    "css": [
+      866,
+      308
+    ],
+    "bounds": [
+      128,
+      212,
+      2400,
+      1020
+    ],
+    "devicePixelRatio": 2.625,
+    "source": "world"
+  },
+  "actionButtons": {
+    "bowl": {
+      "x": 508.0007019042969,
+      "y": 168.20761108398438,
+      "w": 48,
+      "h": 48,
+      "centerHit": true
+    },
+    "dodge": {
+      "x": 607.8237915039062,
+      "y": 174.51072692871094,
+      "w": 44,
+      "h": 44,
+      "centerHit": true
+    },
+    "jump": {
+      "x": 713.1912231445312,
+      "y": 154.59524536132812,
+      "w": 44,
+      "h": 44,
+      "centerHit": true
+    },
+    "wave": {
+      "x": 612.5128173828125,
+      "y": 233.184814453125,
+      "w": 52,
+      "h": 52,
+      "centerHit": true
+    },
+    "burst": {
+      "x": 506.9423828125,
+      "y": 222.31976318359375,
+      "w": 44,
+      "h": 44,
+      "centerHit": true
+    },
+    "attack": {
+      "x": 708.1909790039062,
+      "y": 207.30833435058594,
+      "w": 64,
+      "h": 64,
+      "centerHit": true
+    }
+  },
+  "stick": {
+    "before": [
+      3,
+      -44
+    ],
+    "after": [
+      4.850336601439028,
+      -44.09879747922176
+    ]
+  },
+  "camera": {
+    "before": 0,
+    "after": 0.5905023193359376
+  },
+  "firstCampBeforeReload": {
+    "x": 7.370634672928289,
+    "y": 0.8250373070556727,
+    "z": -45.992701209901014,
+    "near": "moomoo",
+    "time": 15.066666666666995,
+    "actions": [
+      "ground/Idle",
+      "ground/Run",
+      "ground/Idle",
+      "air/Jump",
+      "ground/Idle",
+      "ground/Charged",
+      "ground/Idle",
+      "ground/Evade",
+      "ground/Idle"
+    ],
+    "cameraYaw": 0.5905023193359376,
+    "target": null,
+    "character": "frog",
+    "model": "frog",
+    "party": {
+      "revision": 1,
+      "unlocked": [
+        "frog"
+      ],
+      "order": [
+        "frog"
+      ],
+      "active": "frog",
+      "members": {
+        "frog": {
+          "hp": 110,
+          "energy": 0,
+          "skillCd": 0,
+          "burstCd": 0,
+          "mastery": 0
+        },
+        "mouse": {
+          "hp": 90,
+          "energy": 0,
+          "skillCd": 0,
+          "burstCd": 0,
+          "mastery": 0
+        },
+        "egg": {
+          "hp": 140,
+          "energy": 0,
+          "skillCd": 0,
+          "burstCd": 0,
+          "mastery": 0
+        },
+        "aban": {
+          "hp": 95,
+          "energy": 0,
+          "skillCd": 0,
+          "burstCd": 0,
+          "mastery": 0
+        }
+      }
+    },
+    "supper": {
+      "spouts": [
+        0,
+        3,
+        1
+      ],
+      "song": 0,
+      "heard": false,
+      "wind": false,
+      "memories": [],
+      "rest": [],
+      "best": 0,
+      "parcel": "none",
+      "lookout": false,
+      "invited": false,
+      "dinner": false,
+      "intro": true,
+      "mistakes": 0
+    },
+    "mode": "ground",
+    "echo": 0,
+    "effects": [
+      {
+        "kind": "dialogue",
+        "value": 0,
+        "label": "哞哞｜桌上那只蓝碗有多大？以前涨水，能装下四个奶家小孩。",
+        "time": 8.51666666666667
+      },
+      {
+        "kind": "bowl",
+        "value": 0,
+        "label": "",
+        "time": 10.950000000000124
+      },
+      {
+        "kind": "jump",
+        "value": 0,
+        "label": "",
+        "time": 11.483333333333483
+      },
+      {
+        "kind": "land",
+        "value": 0,
+        "label": "",
+        "time": 12.23333333333352
+      },
+      {
+        "kind": "swing",
+        "value": 3,
+        "label": "frog",
+        "time": 13.76666666666693
+      },
+      {
+        "kind": "dodge",
+        "value": 0,
+        "label": "",
+        "time": 14.63333333333364
+      }
+    ],
+    "busy": null,
+    "actionAge": 0.4333333333333333,
+    "stamina": 95.19999999999997
+  },
+  "map": {
+    "selected": "fishCamp",
+    "returned": [
+      3,
+      -44
+    ]
+  },
+  "layoutOverlapTrial": {
+    "original": [
+      532.0007171630859,
+      192.20761108398438
+    ],
+    "target": [
+      629.8237915039062,
+      196.51072692871094
+    ],
+    "after": [
+      629.6864013671875,
+      196.78460693359375
+    ]
+  },
+  "overlapHint": "请稍微分开闪避、敲碗",
+  "failure": "TimeoutError: Locator.wait_for: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator(\"#touchEditor\") to be hidden\n    18 × locator resolved to visible <section role=\"dialog\" id=\"touchEditor\" aria-modal=\"true\" aria-labelledby=\"layoutHeading\">…</section>\n",
+  "stateAtFailure": {
+    "x": 3,
+    "y": 1.03,
+    "z": -44,
+    "near": "camp",
+    "time": 16.916666666666988,
+    "actions": [
+      "ground/Idle",
+      "ground/Run",
+      "ground/Idle",
+      "air/Jump",
+      "ground/Idle",
+      "ground/Charged",
+      "ground/Idle",
+      "ground/Evade",
+      "ground/Idle"
+    ],
+    "cameraYaw": 0,
+    "target": null,
+    "character": "frog",
+    "model": "frog",
+    "party": {
+      "revision": 2,
+      "unlocked": [
+        "frog"
+      ],
+      "order": [
+        "frog"
+      ],
+      "active": "frog",
+      "members": {
+        "frog": {
+          "hp": 110,
+          "energy": 0,
+          "skillCd": 0,
+          "burstCd": 0,
+          "mastery": 0
+        },
+        "mouse": {
+          "hp": 90,
+          "energy": 0,
+          "skillCd": 0,
+          "burstCd": 0,
+          "mastery": 0
+        },
+        "egg": {
+          "hp": 140,
+          "energy": 0,
+          "skillCd": 0,
+          "burstCd": 0,
+          "mastery": 0
+        },
+        "aban": {
+          "hp": 95,
+          "energy": 0,
+          "skillCd": 0,
+          "burstCd": 0,
+          "mastery": 0
+        }
+      }
+    },
+    "supper": {
+      "spouts": [
+        0,
+        3,
+        1
+      ],
+      "song": 0,
+      "heard": false,
+      "wind": false,
+      "memories": [],
+      "rest": [],
+      "best": 0,
+      "parcel": "none",
+      "lookout": false,
+      "invited": false,
+      "dinner": false,
+      "intro": true,
+      "mistakes": 0
+    },
+    "mode": "ground",
+    "echo": 0,
+    "effects": [
+      {
+        "kind": "dialogue",
+        "value": 0,
+        "label": "哞哞｜桌上那只蓝碗有多大？以前涨水，能装下四个奶家小孩。",
+        "time": 8.51666666666667
+      },
+      {
+        "kind": "bowl",
+        "value": 0,
+        "label": "",
+        "time": 10.950000000000124
+      },
+      {
+        "kind": "jump",
+        "value": 0,
+        "label": "",
+        "time": 11.483333333333483
+      },
+      {
+        "kind": "land",
+        "value": 0,
+        "label": "",
+        "time": 12.23333333333352
+      },
+      {
+        "kind": "swing",
+        "value": 3,
+        "label": "frog",
+        "time": 13.76666666666693
+      },
+      {
+        "kind": "dodge",
+        "value": 0,
+        "label": "",
+        "time": 14.63333333333364
+      },
+      {
+        "kind": "travel",
+        "value": 0,
+        "label": "",
+        "time": 16.25000000000036
+      },
+      {
+        "kind": "bell",
+        "value": 0,
+        "label": "",
+        "time": 16.25000000000036
+      }
+    ],
+    "busy": null,
+    "actionAge": 0.4333333333333333,
+    "stamina": 100
+  },
+  "pointersAtFailure": [
+    [
+      "pointerdown",
+      "touch",
+      "movePad",
+      152.38095092773438,
+      223.61904907226562
+    ],
+    [
+      "pointerup",
+      "touch",
+      "movePad",
+      152.38095092773438,
+      223.61904907226562
+    ],
+    [
+      "pointerdown",
+      "touch",
+      "F与哞哞交谈",
+      378.66668701171875,
+      253.71429443359375
+    ],
+    [
+      "pointerup",
+      "touch",
+      "F与哞哞交谈",
+      378.66668701171875,
+      253.71429443359375
+    ],
+    [
+      "click",
+      "touch",
+      "F与哞哞交谈",
+      378,
+      253
+    ],
+    [
+      "pointerdown",
+      "touch",
+      "world",
+      476.19049072265625,
+      117.71428680419922
+    ],
+    [
+      "pointerup",
+      "touch",
+      "world",
+      576,
+      131.8095245361328
+    ],
+    [
+      "pointerdown",
+      "touch",
+      "bowl",
+      531.8095092773438,
+      192.76190185546875
+    ],
+    [
+      "pointerup",
+      "touch",
+      "bowl",
+      531.8095092773438,
+      192.76190185546875
+    ],
+    [
+      "pointerdown",
+      "touch",
+      "jump",
+      734.857177734375,
+      177.1428680419922
+    ],
+    [
+      "pointerup",
+      "touch",
+      "jump",
+      734.857177734375,
+      177.1428680419922
+    ],
+    [
+      "click",
+      "touch",
+      "jump",
+      734,
+      177
+    ],
+    [
+      "pointerdown",
+      "touch",
+      "attack",
+      739.8095092773438,
+      240
+    ],
+    [
+      "pointerup",
+      "touch",
+      "attack",
+      739.8095092773438,
+      240
+    ],
+    [
+      "pointerdown",
+      "touch",
+      "dodge",
+      629.3333740234375,
+      197.33334350585938
+    ],
+    [
+      "pointerup",
+      "touch",
+      "dodge",
+      629.3333740234375,
+      197.33334350585938
+    ],
+    [
+      "click",
+      "touch",
+      "dodge",
+      629,
+      197
+    ],
+    [
+      "pointerdown",
+      "touch",
+      "mapBtn",
+      763.8095092773438,
+      47.619049072265625
+    ],
+    [
+      "pointerup",
+      "touch",
+      "mapBtn",
+      763.8095092773438,
+      47.619049072265625
+    ],
+    [
+      "click",
+      "touch",
+      "mapBtn",
+      763,
+      47
+    ],
+    [
+      "pointerdown",
+      "touch",
+      "野趣",
+      596.5714111328125,
+      75.42857360839844
+    ],
+    [
+      "pointerup",
+      "touch",
+      "野趣",
+      596.5714111328125,
+      75.42857360839844
+    ],
+    [
+      "click",
+      "touch",
+      "野趣",
+      596,
+      75
+    ],
+    [
+      "pointerdown",
+      "touch",
+      "踏石旁的浅滩",
+      633.90478515625,
+      192.76190185546875
+    ],
+    [
+      "pointerup",
+      "touch",
+      "踏石旁的浅滩",
+      633.90478515625,
+      192.76190185546875
+    ],
+    [
+      "click",
+      "touch",
+      "踏石旁的浅滩",
+      633,
+      192
+    ],
+    [
+      "pointerdown",
+      "touch",
+      "mapBtn",
+      763.8095092773438,
+      47.619049072265625
+    ],
+    [
+      "pointerup",
+      "touch",
+      "mapBtn",
+      763.8095092773438,
+      47.619049072265625
+    ],
+    [
+      "click",
+      "touch",
+      "mapBtn",
+      763,
+      47
+    ],
+    [
+      "pointerdown",
+      "touch",
+      "回访",
+      755.8095092773438,
+      75.42857360839844
+    ],
+    [
+      "pointerup",
+      "touch",
+      "回访",
+      755.8095092773438,
+      75.42857360839844
+    ],
+    [
+      "click",
+      "touch",
+      "回访",
+      755,
+      75
+    ],
+    [
+      "pointerdown",
+      "touch",
+      "回到溪边营地",
+      633.90478515625,
+      166.85714721679688
+    ],
+    [
+      "pointerup",
+      "touch",
+      "回到溪边营地",
+      633.90478515625,
+      166.85714721679688
+    ],
+    [
+      "click",
+      "touch",
+      "回到溪边营地",
+      633,
+      166
+    ],
+    [
+      "pointerdown",
+      "touch",
+      "settingsBtn",
+      705.5238037109375,
+      23.238096237182617
+    ],
+    [
+      "pointerup",
+      "touch",
+      "settingsBtn",
+      705.5238037109375,
+      23.238096237182617
+    ],
+    [
+      "click",
+      "touch",
+      "settingsBtn",
+      705,
+      23
+    ],
+    [
+      "pointerdown",
+      "touch",
+      "editTouchLayout",
+      185.52381896972656,
+      140.57142639160156
+    ],
+    [
+      "pointerup",
+      "touch",
+      "editTouchLayout",
+      185.52381896972656,
+      140.57142639160156
+    ],
+    [
+      "click",
+      "touch",
+      "editTouchLayout",
+      185,
+      140
+    ],
+    [
+      "pointerdown",
+      "touch",
+      "layoutDefault",
+      451.8095397949219,
+      27.428571701049805
+    ],
+    [
+      "pointerup",
+      "touch",
+      "layoutDefault",
+      451.8095397949219,
+      27.428571701049805
+    ],
+    [
+      "click",
+      "touch",
+      "layoutDefault",
+      451,
+      27
+    ],
+    [
+      "pointerdown",
+      "touch",
+      "bowl",
+      531.8095092773438,
+      192.76190185546875
+    ],
+    [
+      "pointermove",
+      "touch",
+      "bowl",
+      534.5725708007812,
+      192.89137268066406
+    ],
+    [
+      "pointermove",
+      "touch",
+      "bowl",
+      536.0357055664062,
+      192.96018981933594
+    ],
+    [
+      "pointermove",
+      "touch",
+      "bowl",
+      537.3359375,
+      193.02084350585938
+    ],
+    [
+      "pointermove",
+      "touch",
+      "bowl",
+      541.8869018554688,
+      193.234375
+    ],
+    [
+      "pointermove",
+      "touch",
+      "bowl",
+      544.3251342773438,
+      193.3485870361328
+    ],
+    [
+      "pointermove",
+      "touch",
+      "bowl",
+      545.4628295898438,
+      193.40179443359375
+    ],
+    [
+      "pointermove",
+      "touch",
+      "bowl",
+      555.0528564453125,
+      193.8515625
+    ],
+    [
+      "pointermove",
+      "touch",
+      "bowl",
+      564.6425170898438,
+      194.30096435546875
+    ],
+    [
+      "pointermove",
+      "touch",
+      "bowl",
+      567.0807495117188,
+      194.41517639160156
+    ],
+    [
+      "pointermove",
+      "touch",
+      "bowl",
+      577.9710693359375,
+      194.92559814453125
+    ],
+    [
+      "pointermove",
+      "touch",
+      "bowl",
+      582.1968383789062,
+      195.12388610839844
+    ],
+    [
+      "pointermove",
+      "touch",
+      "bowl",
+      587.3980712890625,
+      195.36756896972656
+    ],
+    [
+      "pointermove",
+      "touch",
+      "bowl",
+      591.2991943359375,
+      195.55059814453125
+    ],
+    [
+      "pointermove",
+      "touch",
+      "bowl",
+      595.5249633789062,
+      195.74851989746094
+    ],
+    [
+      "pointermove",
+      "touch",
+      "bowl",
+      599.9136962890625,
+      195.95423889160156
+    ],
+    [
+      "pointermove",
+      "touch",
+      "bowl",
+      602.3519287109375,
+      196.06845092773438
+    ],
+    [
+      "pointermove",
+      "touch",
+      "bowl",
+      611.779052734375,
+      196.5104217529297
+    ],
+    [
+      "pointermove",
+      "touch",
+      "bowl",
+      618.443115234375,
+      196.8229217529297
+    ],
+    [
+      "pointermove",
+      "touch",
+      "bowl",
+      621.3690795898438,
+      196.96018981933594
+    ],
+    [
+      "pointermove",
+      "touch",
+      "bowl",
+      626.73291015625,
+      197.21131896972656
+    ],
+    [
+      "pointermove",
+      "touch",
+      "bowl",
+      629.4959106445312,
+      197.34115600585938
+    ],
+    [
+      "pointerup",
+      "touch",
+      "bowl",
+      629.3333740234375,
+      197.33334350585938
+    ],
+    [
+      "pointerdown",
+      "touch",
+      "layoutSave",
+      562.2857055664062,
+      27.428571701049805
+    ],
+    [
+      "pointerup",
+      "touch",
+      "layoutSave",
+      562.2857055664062,
+      27.428571701049805
+    ],
+    [
+      "pointerdown",
+      "touch",
+      "layoutDefault",
+      451.8095397949219,
+      27.428571701049805
+    ],
+    [
+      "pointerup",
+      "touch",
+      "layoutDefault",
+      451.8095397949219,
+      27.428571701049805
+    ],
+    [
+      "click",
+      "touch",
+      "layoutDefault",
+      451,
+      27
+    ],
+    [
+      "pointerdown",
+      "touch",
+      "bowl",
+      531.8095092773438,
+      192.76190185546875
+    ],
+    [
+      "pointermove",
+      "touch",
+      "bowl",
+      528.389892578125,
+      192.0308837890625
+    ],
+    [
+      "pointermove",
+      "touch",
+      "bowl",
+      526.2857055664062,
+      191.5811004638672
+    ],
+    [
+      "pointermove",
+      "touch",
+      "bowl",
+      524.0498657226562,
+      191.1030731201172
+    ],
+    [
+      "pointermove",
+      "touch",
+      "bowl",
+      521.8140258789062,
+      190.625
+    ],
+    [
+      "pointermove",
+      "touch",
+      "bowl",
+      511.9501647949219,
+      188.51600646972656
+    ],
+    [
+      "pointermove",
+      "touch",
+      "bowl",
+      509.71429443359375,
+      188.03794860839844
+    ],
+    [
+      "pointermove",
+      "touch",
+      "bowl",
+      503.26971435546875,
+      186.66033935546875
+    ],
+    [
+      "pointermove",
+      "touch",
+      "bowl",
+      498.53533935546875,
+      185.6480712890625
+    ],
+    [
+      "pointermove",
+      "touch",
+      "bowl",
+      494.4579772949219,
+      184.7764129638672
+    ],
+    [
+      "pointermove",
+      "touch",
+      "bowl",
+      492.3537902832031,
+      184.32664489746094
+    ],
+    [
+      "pointermove",
+      "touch",
+      "bowl",
+      489.06585693359375,
+      183.62351989746094
+    ],
+    [
+      "pointermove",
+      "touch",
+      "bowl",
+      486.9613037109375,
+      183.17373657226562
+    ],
+    [
+      "pointermove",
+      "touch",
+      "bowl",
+      484.725830078125,
+      182.69569396972656
+    ],
+    [
+      "pointermove",
+      "touch",
+      "bowl",
+      479.9910888671875,
+      181.68341064453125
+    ],
+    [
+      "pointermove",
+      "touch",
+      "bowl",
+      476.83447265625,
+      181.00856018066406
+    ],
+    [
+      "pointerup",
+      "touch",
+      "bowl",
+      476.5714416503906,
+      180.95237731933594
+    ],
+    [
+      "pointerdown",
+      "touch",
+      "layoutSave",
+      562.2857055664062,
+      27.428571701049805
+    ],
+    [
+      "pointerup",
+      "touch",
+      "layoutSave",
+      562.2857055664062,
+      27.428571701049805
+    ]
+  ]
+}
