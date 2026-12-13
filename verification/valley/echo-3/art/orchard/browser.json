@@ -1,0 +1,41 @@
+{
+  "renderer": {
+    "vendor": "Google Inc. (Google)",
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+  },
+  "webgl": 2,
+  "models": {
+    "FruitBucket": {
+      "colorComponents": 3,
+      "triangles": 7840,
+      "cloneGeometryShared": true
+    },
+    "HoneyPear": {
+      "colorComponents": 3,
+      "triangles": 1254,
+      "cloneGeometryShared": true
+    },
+    "LittleBowl": {
+      "colorComponents": 3,
+      "triangles": 3078,
+      "cloneGeometryShared": true
+    },
+    "MeadowRail": {
+      "colorComponents": 3,
+      "triangles": 4076,
+      "cloneGeometryShared": true
+    },
+    "PearShoot": {
+      "colorComponents": 3,
+      "triangles": 1118,
+      "cloneGeometryShared": true
+    },
+    "RestTrough": {
+      "colorComponents": 3,
+      "triangles": 7060,
+      "cloneGeometryShared": true
+    }
+  },
+  "chrome": "161.0.8212.0"
+}

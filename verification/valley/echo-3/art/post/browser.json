@@ -1,0 +1,61 @@
+{
+  "renderer": {
+    "vendor": "Google Inc. (Google)",
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+  },
+  "webgl": 2,
+  "models": {
+    "LeafTile": {
+      "triangles": 92,
+      "vertices": 168,
+      "colorComponents": 3,
+      "emissiveTexture": false,
+      "cloneGeometryShared": true
+    },
+    "LetterCube": {
+      "triangles": 5018,
+      "vertices": 5309,
+      "colorComponents": 3,
+      "emissiveTexture": false,
+      "cloneGeometryShared": true
+    },
+    "MailLodge": {
+      "triangles": 19822,
+      "vertices": 15741,
+      "colorComponents": 3,
+      "emissiveTexture": false,
+      "cloneGeometryShared": true
+    },
+    "MossLamp": {
+      "triangles": 2874,
+      "vertices": 2413,
+      "colorComponents": 3,
+      "emissiveTexture": true,
+      "cloneGeometryShared": true
+    },
+    "PaperSkiff": {
+      "triangles": 1734,
+      "vertices": 1708,
+      "colorComponents": 3,
+      "emissiveTexture": false,
+      "cloneGeometryShared": true
+    },
+    "ParcelRock": {
+      "triangles": 4756,
+      "vertices": 3214,
+      "colorComponents": 3,
+      "emissiveTexture": false,
+      "cloneGeometryShared": true
+    },
+    "PostSeal": {
+      "triangles": 2256,
+      "vertices": 3108,
+      "colorComponents": 3,
+      "emissiveTexture": false,
+      "cloneGeometryShared": true
+    }
+  },
+  "chrome": "161.0.8212.0",
+  "gamePaintConversionIdempotent": true
+}

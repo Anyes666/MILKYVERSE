@@ -1,0 +1,124 @@
+{
+  "blender": "5.2.0 LTS",
+  "glb_bytes": 617172,
+  "glb_sha256": "439efa9e57f13db2e2994a6674c65164c5e52261fe23eb8a4ec73c0e53c10b6f",
+  "blend_sha256": "ff08f80da26c9a5f225d14f3a992126040a56c5f207edc970dd3cf8964d4fe53",
+  "models": {
+    "ChestnutCart": {
+      "triangles": 13104,
+      "vertices": 8526,
+      "gltf_bounds": [
+        [
+          -0.8788099884986877,
+          0.210999995470047,
+          -1.9774800539016724
+        ],
+        [
+          0.8788700103759766,
+          1.0196599960327148,
+          0.7918400168418884
+        ]
+      ],
+      "source_colors_and_positions_match": true,
+      "closed_manifold_mesh_components": true
+    },
+    "ChestnutWheel": {
+      "triangles": 6668,
+      "vertices": 4540,
+      "gltf_bounds": [
+        [
+          -0.09000000357627869,
+          -0.5,
+          -0.5
+        ],
+        [
+          0.09989999979734421,
+          0.5,
+          0.5
+        ]
+      ],
+      "source_colors_and_positions_match": true,
+      "closed_manifold_mesh_components": true
+    },
+    "FondHeart": {
+      "triangles": 1052,
+      "vertices": 528,
+      "gltf_bounds": [
+        [
+          -0.10999999940395355,
+          -0.10999999940395355,
+          -0.06449999660253525
+        ],
+        [
+          0.10999999940395355,
+          0.10999999940395355,
+          0.06449999660253525
+        ]
+      ],
+      "source_colors_and_positions_match": true,
+      "closed_manifold_mesh_components": true
+    }
+  },
+  "assembly": {
+    "beast_blend_sha256": "1a6ca5f13233f3ab7c337be3f0bde5112bb59fcb99f58097e6a172c0850f4cb5",
+    "beast_root_blender": [
+      0,
+      1.98,
+      0
+    ],
+    "rest_pose_overlap_triangle_pairs": {
+      "BeastTail": 0,
+      "BeastHead": 0,
+      "BeastFootR": 0,
+      "BeastFootL": 0,
+      "BeastEyes": 0,
+      "BeastArmR": 0,
+      "BeastArmL": 0,
+      "Beast": 0
+    },
+    "rod_surface_vertex_sample_min_clearance_m": 0.0466,
+    "cart_body_without_shafts_xyz_m": [
+      1.706,
+      1.605,
+      0.8087
+    ],
+    "shell_with_trim_xyz_m": [
+      1.5488,
+      1.5487,
+      0.6743
+    ],
+    "deck_upward_surface_hit_z": {
+      "-0.35,-0.31": 0.54,
+      "-0.35,-0.155": 0.54,
+      "-0.35,0": 0.54,
+      "-0.35,0.155": 0.54,
+      "-0.35,0.31": 0.54,
+      "-0.175,-0.31": 0.54,
+      "-0.175,-0.155": 0.54,
+      "-0.175,0": 0.54,
+      "-0.175,0.155": 0.54,
+      "-0.175,0.31": 0.54,
+      "0,-0.31": 0.54,
+      "0,-0.155": 0.54,
+      "0,0": 0.54,
+      "0,0.155": 0.54,
+      "0,0.31": 0.54,
+      "0.175,-0.31": 0.54,
+      "0.175,-0.155": 0.54,
+      "0.175,0": 0.54,
+      "0.175,0.155": 0.54,
+      "0.175,0.31": 0.54,
+      "0.35,-0.31": 0.54,
+      "0.35,-0.155": 0.54,
+      "0.35,0": 0.54,
+      "0.35,0.155": 0.54,
+      "0.35,0.31": 0.54
+    },
+    "central_passenger_vertical_clearance_m": 1.7,
+    "left_and_right_wheel_floor_z": [
+      0.0,
+      0.0
+    ]
+  },
+  "total_triangles": 20824
+}

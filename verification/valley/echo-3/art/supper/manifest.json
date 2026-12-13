@@ -1,0 +1,288 @@
+{
+  "blender": "5.2.0 LTS",
+  "glb_bytes": 3428904,
+  "triangles": 99054,
+  "models": {
+    "DryingRack": {
+      "triangles": 4132,
+      "size_xyz_blender": [
+        3.738,
+        0.792,
+        2.144
+      ],
+      "bounds_gltf": [
+        [
+          -1.8689,
+          0,
+          -0.3958
+        ],
+        [
+          1.8686,
+          2.1443,
+          0.3958
+        ]
+      ],
+      "axis_mount_blender": null
+    },
+    "EchoBowl": {
+      "triangles": 3950,
+      "size_xyz_blender": [
+        1.511,
+        1.551,
+        1.132
+      ],
+      "bounds_gltf": [
+        [
+          -0.7554,
+          0,
+          -0.7554
+        ],
+        [
+          0.7554,
+          1.1318,
+          0.7956
+        ]
+      ],
+      "axis_mount_blender": null
+    },
+    "FloralGate": {
+      "triangles": 9982,
+      "size_xyz_blender": [
+        6.132,
+        0.994,
+        4.894
+      ],
+      "bounds_gltf": [
+        [
+          -3.066,
+          0,
+          -0.372
+        ],
+        [
+          3.066,
+          4.8943,
+          0.6215
+        ]
+      ],
+      "axis_mount_blender": null
+    },
+    "MemoryArch": {
+      "triangles": 11534,
+      "size_xyz_blender": [
+        6.387,
+        1.332,
+        4.875
+      ],
+      "bounds_gltf": [
+        [
+          -3.1936,
+          0,
+          -0.612
+        ],
+        [
+          3.1936,
+          4.8754,
+          0.7204
+        ]
+      ],
+      "axis_mount_blender": null
+    },
+    "MillHouse": {
+      "triangles": 14384,
+      "size_xyz_blender": [
+        5.858,
+        4.448,
+        5.894
+      ],
+      "bounds_gltf": [
+        [
+          -2.9288,
+          0,
+          -2.2238
+        ],
+        [
+          2.9288,
+          5.8942,
+          2.2238
+        ]
+      ],
+      "axis_mount_blender": null
+    },
+    "MillWheel": {
+      "triangles": 6320,
+      "size_xyz_blender": [
+        2.882,
+        0.873,
+        2.933
+      ],
+      "bounds_gltf": [
+        [
+          -1.4406,
+          -1.4665,
+          -0.3755
+        ],
+        [
+          1.441,
+          1.4665,
+          0.497
+        ]
+      ],
+      "axis_mount_blender": [
+        1.45,
+        -2.05,
+        1.6
+      ]
+    },
+    "PostBox": {
+      "triangles": 2826,
+      "size_xyz_blender": [
+        1.453,
+        1.019,
+        2.241
+      ],
+      "bounds_gltf": [
+        [
+          -0.7265,
+          0,
+          -0.4454
+        ],
+        [
+          0.7265,
+          2.2409,
+          0.574
+        ]
+      ],
+      "axis_mount_blender": null
+    },
+    "RopePost": {
+      "triangles": 1568,
+      "size_xyz_blender": [
+        0.603,
+        0.67,
+        1.654
+      ],
+      "bounds_gltf": [
+        [
+          -0.3087,
+          0,
+          -0.2955
+        ],
+        [
+          0.2947,
+          1.6543,
+          0.3741
+        ]
+      ],
+      "axis_mount_blender": null
+    },
+    "SoupStall": {
+      "triangles": 6470,
+      "size_xyz_blender": [
+        2.928,
+        1.825,
+        2.614
+      ],
+      "bounds_gltf": [
+        [
+          -1.464,
+          0,
+          -0.834
+        ],
+        [
+          1.464,
+          2.6141,
+          0.991
+        ]
+      ],
+      "axis_mount_blender": null
+    },
+    "SupperHouse": {
+      "triangles": 19188,
+      "size_xyz_blender": [
+        6.236,
+        6.236,
+        5.01
+      ],
+      "bounds_gltf": [
+        [
+          -3.118,
+          0,
+          -3.118
+        ],
+        [
+          3.118,
+          5.01,
+          3.118
+        ]
+      ],
+      "axis_mount_blender": null
+    },
+    "SupperTable": {
+      "triangles": 11714,
+      "size_xyz_blender": [
+        2.84,
+        1.468,
+        1.272
+      ],
+      "bounds_gltf": [
+        [
+          -1.42,
+          0,
+          -0.727
+        ],
+        [
+          1.42,
+          1.2719,
+          0.741
+        ]
+      ],
+      "axis_mount_blender": null
+    },
+    "WindMast": {
+      "triangles": 3312,
+      "size_xyz_blender": [
+        4.129,
+        2.736,
+        9.63
+      ],
+      "bounds_gltf": [
+        [
+          -1.368,
+          0,
+          -1.368
+        ],
+        [
+          2.7609,
+          9.6301,
+          1.368
+        ]
+      ],
+      "axis_mount_blender": null
+    },
+    "WindRotor": {
+      "triangles": 3674,
+      "size_xyz_blender": [
+        3.783,
+        0.519,
+        3.894
+      ],
+      "bounds_gltf": [
+        [
+          -1.8913,
+          -1.947,
+          -0.275
+        ],
+        [
+          1.8913,
+          1.947,
+          0.2435
+        ]
+      ],
+      "axis_mount_blender": [
+        0,
+        -1.35,
+        7.15
+      ]
+    }
+  }
+}

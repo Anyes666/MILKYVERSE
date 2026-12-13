@@ -1,0 +1,35 @@
+{
+  "supper-kit.glb": {
+    "bytes": 3428904,
+    "sha256": "0231e0fdf3f9518cf6b40cc03ac402e2103d3d21092b7b6fda5d62d125de616c",
+    "nodes": 13,
+    "triangles": 99054,
+    "normal_max_error": 1.1920928955078125e-07,
+    "minimum_triangle_area": 5.1926726882811636e-06,
+    "FloralGate_clear_half_width_at_2.4m": 1.314,
+    "MemoryArch_clear_half_width_at_2.4m": 1.5718
+  },
+  "supper-friends.glb": {
+    "bytes": 1016836,
+    "sha256": "f3af18ecf0da18b95bcdda46608683fa9fe9da7539e74a9fcd7d14d38c2ec8b5",
+    "nodes": 21,
+    "triangles": 41294,
+    "normal_max_error": 1.1920928955078125e-07,
+    "minimum_triangle_area": 3.4444418872681126e-08,
+    "Moomoo": [
+      1.324,
+      0.853,
+      1.584
+    ],
+    "Huhu": [
+      1.06,
+      1.085,
+      1.587
+    ],
+    "Guoguo": [
+      0.953,
+      0.967,
+      1.611
+    ]
+  }
+}

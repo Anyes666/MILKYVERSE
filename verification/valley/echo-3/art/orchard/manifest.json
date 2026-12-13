@@ -1,0 +1,143 @@
+{
+  "blender": "5.2.0 LTS",
+  "glb_bytes": 680404,
+  "glb_sha256": "9cb5e057dd52f1a576c4e4a7f2ec7fcb0e8b764ad6a67028c0d1a1af82c4ea54",
+  "blend_sha256": "31ff1d6f09508cd1b7c5556d461d98564b3670d8b0b9176cd08160b5d9c2cfde",
+  "models": {
+    "FruitBucket": {
+      "triangles": 7840,
+      "vertices": 4016,
+      "gltf_bounds_m": [
+        [
+          -0.4099999964237213,
+          0.0,
+          -0.4099999964237213
+        ],
+        [
+          0.4099999964237213,
+          0.699999988079071,
+          0.4099999964237213
+        ]
+      ],
+      "source_positions_and_rgb_match": true,
+      "closed_manifold_mesh_components": true
+    },
+    "HoneyPear": {
+      "triangles": 1254,
+      "vertices": 657,
+      "gltf_bounds_m": [
+        [
+          -0.125,
+          -0.1550000011920929,
+          -0.11500000208616257
+        ],
+        [
+          0.125,
+          0.1550000011920929,
+          0.11500000208616257
+        ]
+      ],
+      "source_positions_and_rgb_match": true,
+      "closed_manifold_mesh_components": true
+    },
+    "LittleBowl": {
+      "triangles": 3078,
+      "vertices": 1955,
+      "gltf_bounds_m": [
+        [
+          -0.1850000023841858,
+          -0.07100000232458115,
+          -0.1850000023841858
+        ],
+        [
+          0.1850000023841858,
+          0.09399999678134918,
+          0.1850000023841858
+        ]
+      ],
+      "source_positions_and_rgb_match": true,
+      "closed_manifold_mesh_components": true,
+      "open_basin_first_surface_hit_y_m": {
+        "-0.04,-0.044": 0.0658,
+        "-0.04,-0.014": 0.0658,
+        "-0.04,0.025": 0.0774,
+        "0,-0.044": 0.0658,
+        "0,-0.014": 0.0658,
+        "0,0.025": 0.0658,
+        "0.04,-0.044": 0.0658,
+        "0.04,-0.014": 0.0754,
+        "0.04,0.025": 0.0658
+      }
+    },
+    "MeadowRail": {
+      "triangles": 4076,
+      "vertices": 2164,
+      "gltf_bounds_m": [
+        [
+          -1.2999999523162842,
+          -0.3499999940395355,
+          -0.19499999284744263
+        ],
+        [
+          1.2999999523162842,
+          0.7699999809265137,
+          0.19499999284744263
+        ]
+      ],
+      "source_positions_and_rgb_match": true,
+      "closed_manifold_mesh_components": true,
+      "post_tip_clearance_below_20_percent_slope_m": [
+        0.0996,
+        0.6004
+      ]
+    },
+    "PearShoot": {
+      "triangles": 1118,
+      "vertices": 593,
+      "gltf_bounds_m": [
+        [
+          -0.18000000715255737,
+          0.0,
+          -0.1599999964237213
+        ],
+        [
+          0.18000000715255737,
+          0.44999998807907104,
+          0.1599999964237213
+        ]
+      ],
+      "source_positions_and_rgb_match": true,
+      "closed_manifold_mesh_components": true
+    },
+    "RestTrough": {
+      "triangles": 7060,
+      "vertices": 5298,
+      "gltf_bounds_m": [
+        [
+          -1.2000000476837158,
+          0.0,
+          -0.550000011920929
+        ],
+        [
+          1.2000000476837158,
+          0.7699999809265137,
+          0.550000011920929
+        ]
+      ],
+      "source_positions_and_rgb_match": true,
+      "closed_manifold_mesh_components": true,
+      "open_basin_first_surface_hit_y_m": {
+        "-0.58,-0.18": 0.4834,
+        "-0.58,-0.055": 0.4834,
+        "-0.58,0.09": 0.4834,
+        "0,-0.18": 0.4834,
+        "0,-0.055": 0.4834,
+        "0,0.09": 0.4834,
+        "0.58,-0.18": 0.4834,
+        "0.58,-0.055": 0.4834,
+        "0.58,0.09": 0.4834
+      }
+    }
+  },
+  "total_triangles": 24426
+}

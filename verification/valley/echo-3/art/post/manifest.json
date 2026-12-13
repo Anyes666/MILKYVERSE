@@ -1,0 +1,214 @@
+{
+  "blender": "5.2.0 LTS",
+  "glb_bytes": 1385312,
+  "glb_sha256": "f3f47ac561ccae3adb115d6ad0b1465c996034a3d5b86c60db27943517ba9e12",
+  "blend_sha256": "3146589546b3598b1eee7554613038e2eb5ecf05016609a6f3f54ce079bbaff3",
+  "nodes": {
+    "LeafTile": {
+      "triangles": 92,
+      "vertices": 168,
+      "size_m": [
+        1.78,
+        1.78,
+        0.12
+      ],
+      "min_triangle_m2": 0.002467692829668522,
+      "glb_bounds": [
+        [
+          -0.8899999856948853,
+          -0.11999999731779099,
+          -0.8899999856948853
+        ],
+        [
+          0.8899999856948853,
+          -2.6822091214739885e-09,
+          0.8899999856948853
+        ]
+      ],
+      "upward_face_hit_y": {
+        "-0.25,-0.25": -0.009,
+        "-0.25,0": -0.009,
+        "-0.25,0.25": -0.009,
+        "0,-0.25": -0.009,
+        "0,0": -0.009,
+        "0,0.25": -0.009,
+        "0.25,-0.25": -0.009,
+        "0.25,0": -0.009,
+        "0.25,0.25": -0.009
+      },
+      "manifold_closed_components": true,
+      "source_position_and_rgb_match": true
+    },
+    "LetterCube": {
+      "triangles": 5018,
+      "vertices": 5309,
+      "size_m": [
+        1.25,
+        1.25,
+        0.97
+      ],
+      "min_triangle_m2": 1.0809364994202042e-06,
+      "glb_bounds": [
+        [
+          -0.625,
+          0.0,
+          -0.625
+        ],
+        [
+          0.625,
+          0.9700000286102295,
+          0.625
+        ]
+      ],
+      "upward_face_hit_y": {
+        "-0.25,-0.25": 0.91564,
+        "-0.25,0": 0.92095,
+        "-0.25,0.25": 0.90163,
+        "0,-0.25": 0.91564,
+        "0,0": 0.96207,
+        "0,0.25": 0.90163,
+        "0.25,-0.25": 0.91564,
+        "0.25,0": 0.92095,
+        "0.25,0.25": 0.90163
+      },
+      "manifold_closed_components": true,
+      "source_position_and_rgb_match": true
+    },
+    "MailLodge": {
+      "triangles": 19822,
+      "vertices": 15741,
+      "size_m": [
+        3.2,
+        1.65,
+        2.8
+      ],
+      "min_triangle_m2": 2.216315095893151e-07,
+      "glb_bounds": [
+        [
+          -1.600000023841858,
+          0.0,
+          -0.824999988079071
+        ],
+        [
+          1.600000023841858,
+          2.799999952316284,
+          0.824999988079071
+        ]
+      ],
+      "upward_face_hit_y": null,
+      "manifold_closed_components": true,
+      "source_position_and_rgb_match": true
+    },
+    "MossLamp": {
+      "triangles": 2874,
+      "vertices": 2413,
+      "size_m": [
+        0.45,
+        0.45,
+        1.9
+      ],
+      "min_triangle_m2": 2.0744450921483804e-06,
+      "glb_bounds": [
+        [
+          -0.22499999403953552,
+          0.0,
+          -0.22499999403953552
+        ],
+        [
+          0.22499999403953552,
+          1.899999976158142,
+          0.22499999403953552
+        ]
+      ],
+      "upward_face_hit_y": null,
+      "manifold_closed_components": true,
+      "source_position_and_rgb_match": true
+    },
+    "PaperSkiff": {
+      "triangles": 1734,
+      "vertices": 1708,
+      "size_m": [
+        0.8,
+        1.4,
+        0.75
+      ],
+      "min_triangle_m2": 5.406815034803003e-06,
+      "glb_bounds": [
+        [
+          -0.4000000059604645,
+          0.0,
+          -0.699999988079071
+        ],
+        [
+          0.4000000059604645,
+          0.75,
+          0.699999988079071
+        ]
+      ],
+      "upward_face_hit_y": null,
+      "manifold_closed_components": true,
+      "source_position_and_rgb_match": true
+    },
+    "ParcelRock": {
+      "triangles": 4756,
+      "vertices": 3214,
+      "size_m": [
+        1.65,
+        1.65,
+        1.1
+      ],
+      "min_triangle_m2": 3.1618586149306793e-07,
+      "glb_bounds": [
+        [
+          -0.824999988079071,
+          0.0,
+          -0.824999988079071
+        ],
+        [
+          0.824999988079071,
+          1.100000023841858,
+          0.824999988079071
+        ]
+      ],
+      "upward_face_hit_y": null,
+      "manifold_closed_components": true,
+      "source_position_and_rgb_match": true
+    },
+    "PostSeal": {
+      "triangles": 2256,
+      "vertices": 3108,
+      "size_m": [
+        1.57,
+        1.57,
+        0.095
+      ],
+      "min_triangle_m2": 1.6929499224715983e-06,
+      "glb_bounds": [
+        [
+          -0.7850000262260437,
+          0.0,
+          -0.7850000262260437
+        ],
+        [
+          0.7850000262260437,
+          0.0949999988079071,
+          0.7850000262260437
+        ]
+      ],
+      "upward_face_hit_y": {
+        "-0.25,-0.25": 0.07689,
+        "-0.25,0": 0.07204,
+        "-0.25,0.25": 0.07204,
+        "0,-0.25": 0.07204,
+        "0,0": 0.08039,
+        "0,0.25": 0.07907,
+        "0.25,-0.25": 0.07204,
+        "0.25,0": 0.07204,
+        "0.25,0.25": 0.07204
+      },
+      "manifold_closed_components": true,
+      "source_position_and_rgb_match": true
+    }
+  },
+  "triangles": 36552
+}

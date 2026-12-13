@@ -1,0 +1,553 @@
+[
+  {
+    "filename": "第五只碗-阿斑-表演.blend",
+    "cleared_directory_fields": 1,
+    "source_sha256": "16d801b3c11e12fc58881c5220ab311145f88b7a3a87a66d2ebc70b9d2e6346c",
+    "sanitized_sha256": "2c60fecd707c30bcb864b2a74dfa587b45d9146a6dd69d8af893918446fd12be",
+    "sanitized_bytes": 2703550,
+    "decoded_sha256": "60302fdc163fdff5e7814f086209a762cf23679cb5cf266564d37d59cbc4b558",
+    "verified_unchanged_outside_fields": true,
+    "blender_reopen": {
+      "version": [
+        5,
+        2,
+        44
+      ],
+      "objects": 14,
+      "object_types": {
+        "MESH": 13,
+        "ARMATURE": 1
+      },
+      "meshes": 13,
+      "vertices": 39166,
+      "polygons": 47150,
+      "materials": 10,
+      "actions": 25,
+      "scenes": 1,
+      "libraries": 0,
+      "images": [],
+      "missing_data_ids": 0,
+      "dependency_kinds": {
+        "unpacked": 0,
+        "all": 0
+      }
+    }
+  },
+  {
+    "filename": "第五只碗-阿鼠-表演.blend",
+    "cleared_directory_fields": 1,
+    "source_sha256": "283fca79dfcb5dc2607d2fa2f7eb13cb6a0bcd373981b65f42132256f857850d",
+    "sanitized_sha256": "86cfddd4113e56361564c025441776abd1f1ab8dd58d9db382123f8ee5a1510e",
+    "sanitized_bytes": 1973684,
+    "decoded_sha256": "4313949c5076f6fe446176a6b8da326c91c90c9eaff95828479c5852b40983dd",
+    "verified_unchanged_outside_fields": true,
+    "blender_reopen": {
+      "version": [
+        5,
+        2,
+        44
+      ],
+      "objects": 5,
+      "object_types": {
+        "EMPTY": 1,
+        "MESH": 3,
+        "ARMATURE": 1
+      },
+      "meshes": 3,
+      "vertices": 9151,
+      "polygons": 17766,
+      "materials": 2,
+      "actions": 19,
+      "scenes": 1,
+      "libraries": 0,
+      "images": [
+        [
+          "FILE",
+          1,
+          384,
+          384
+        ],
+        [
+          "FILE",
+          1,
+          1024,
+          1024
+        ]
+      ],
+      "missing_data_ids": 0,
+      "dependency_kinds": {
+        "unpacked": 0,
+        "all": 0
+      }
+    }
+  },
+  {
+    "filename": "第五只碗-饭铃节.blend",
+    "cleared_directory_fields": 1,
+    "source_sha256": "8e3c6bbb6ea729c62176e6437f414c8b2da6cd5fc7d16d3e74cb1b56289d3371",
+    "sanitized_sha256": "9d4d317a01cfe7d14f395d476cf600f37edd67d3616f9b58ad1a36c5e68ea07a",
+    "sanitized_bytes": 1477694,
+    "decoded_sha256": "16f0e80c621e7e87084c4859491bb2ba4741dc9d7f9fa45f0187f31828368296",
+    "verified_unchanged_outside_fields": true,
+    "blender_reopen": {
+      "version": [
+        5,
+        2,
+        44
+      ],
+      "objects": 13,
+      "object_types": {
+        "MESH": 13
+      },
+      "meshes": 13,
+      "vertices": 52147,
+      "polygons": 44728,
+      "materials": 1,
+      "actions": 0,
+      "scenes": 1,
+      "libraries": 0,
+      "images": [],
+      "missing_data_ids": 0,
+      "dependency_kinds": {
+        "unpacked": 0,
+        "all": 0
+      }
+    }
+  },
+  {
+    "filename": "第五只碗-饭铃挎包与信物.blend",
+    "cleared_directory_fields": 1,
+    "source_sha256": "6d2795ea8874006af1161170a81612311b30c147f1ccf9f6966db5f4de613b8f",
+    "sanitized_sha256": "8728786ab7a5a2046e76a4d516ce73b01f0b099c56dcc801bb6edd993f23c794",
+    "sanitized_bytes": 219836,
+    "decoded_sha256": "82ac711aad589ecced087adfef0e8ab2852529f4b0247366bc6e54e4c25df33e",
+    "verified_unchanged_outside_fields": true,
+    "blender_reopen": {
+      "version": [
+        5,
+        2,
+        44
+      ],
+      "objects": 10,
+      "object_types": {
+        "MESH": 10
+      },
+      "meshes": 10,
+      "vertices": 5250,
+      "polygons": 4679,
+      "materials": 1,
+      "actions": 0,
+      "scenes": 1,
+      "libraries": 0,
+      "images": [],
+      "missing_data_ids": 0,
+      "dependency_kinds": {
+        "unpacked": 0,
+        "all": 0
+      }
+    }
+  },
+  {
+    "filename": "第五只碗-栗壳车.blend",
+    "cleared_directory_fields": 1,
+    "source_sha256": "739e8147275e1e91d8c6c0683c16b5d88264c5f1be0281c7d676dee666839eb1",
+    "sanitized_sha256": "ff08f80da26c9a5f225d14f3a992126040a56c5f207edc970dd3cf8964d4fe53",
+    "sanitized_bytes": 471838,
+    "decoded_sha256": "c90111794e07197677724eee47613e7176c58513925e1a77b424d9bacea85e08",
+    "verified_unchanged_outside_fields": true,
+    "blender_reopen": {
+      "version": [
+        5,
+        2,
+        44
+      ],
+      "objects": 4,
+      "object_types": {
+        "MESH": 4
+      },
+      "meshes": 3,
+      "vertices": 10794,
+      "polygons": 9732,
+      "materials": 1,
+      "actions": 0,
+      "scenes": 1,
+      "libraries": 0,
+      "images": [],
+      "missing_data_ids": 0,
+      "dependency_kinds": {
+        "unpacked": 0,
+        "all": 0
+      }
+    }
+  },
+  {
+    "filename": "第五只碗-留声与灯会.blend",
+    "cleared_directory_fields": 1,
+    "source_sha256": "3b1fb792b4937035acff5b8fbb57b366d16084acf668b97db5a2f0be27ea7605",
+    "sanitized_sha256": "ff4dbb72265d1cd1133a89233cfe6a93dcd74db9af8fdff7f6784b7e8616d5a7",
+    "sanitized_bytes": 413866,
+    "decoded_sha256": "2ac1c58ad6226ba0a49f29d06ade03841a19bf418817a8f7c2881fcdded48a60",
+    "verified_unchanged_outside_fields": true,
+    "blender_reopen": {
+      "version": [
+        5,
+        2,
+        44
+      ],
+      "objects": 7,
+      "object_types": {
+        "MESH": 7
+      },
+      "meshes": 7,
+      "vertices": 12677,
+      "polygons": 11148,
+      "materials": 5,
+      "actions": 0,
+      "scenes": 1,
+      "libraries": 0,
+      "images": [],
+      "missing_data_ids": 0,
+      "dependency_kinds": {
+        "unpacked": 0,
+        "all": 0
+      }
+    }
+  },
+  {
+    "filename": "第五只碗-六色碗琴.blend",
+    "cleared_directory_fields": 1,
+    "source_sha256": "da08129288db67b2659d5d84659af325d63998e2ed44be3c258573b5b6249153",
+    "sanitized_sha256": "6fe525368aa54b8faba8d9eb55e4e20ea4ed01ed0fe03cf744f18cd016316779",
+    "sanitized_bytes": 344505,
+    "decoded_sha256": "81595d498315f628766bbaf009ef72788acf96450a30a024698daf6ca19af79b",
+    "verified_unchanged_outside_fields": true,
+    "blender_reopen": {
+      "version": [
+        5,
+        2,
+        44
+      ],
+      "objects": 7,
+      "object_types": {
+        "MESH": 7
+      },
+      "meshes": 7,
+      "vertices": 12802,
+      "polygons": 11736,
+      "materials": 1,
+      "actions": 0,
+      "scenes": 1,
+      "libraries": 0,
+      "images": [],
+      "missing_data_ids": 0,
+      "dependency_kinds": {
+        "unpacked": 0,
+        "all": 0
+      }
+    }
+  },
+  {
+    "filename": "第五只碗-蜜果坡.blend",
+    "cleared_directory_fields": 1,
+    "source_sha256": "623bf5b0f0ba62da5c09c145523e21c478e72a34b3876ecf66ad223b75439e1a",
+    "sanitized_sha256": "31ff1d6f09508cd1b7c5556d461d98564b3670d8b0b9176cd08160b5d9c2cfde",
+    "sanitized_bytes": 526152,
+    "decoded_sha256": "13f6c3641e68e03c7d4bb6e764d724a7ae20dae22ace95abe83ee156b8b0d45f",
+    "verified_unchanged_outside_fields": true,
+    "blender_reopen": {
+      "version": [
+        5,
+        2,
+        44
+      ],
+      "objects": 6,
+      "object_types": {
+        "MESH": 6
+      },
+      "meshes": 6,
+      "vertices": 12715,
+      "polygons": 11554,
+      "materials": 1,
+      "actions": 0,
+      "scenes": 1,
+      "libraries": 0,
+      "images": [],
+      "missing_data_ids": 0,
+      "dependency_kinds": {
+        "unpacked": 0,
+        "all": 0
+      }
+    }
+  },
+  {
+    "filename": "第五只碗-奶蛋-表演.blend",
+    "cleared_directory_fields": 1,
+    "source_sha256": "70d112cd02298542723f721d1a924300169929294a4a2456f4e66ba1b952396e",
+    "sanitized_sha256": "3e4dcbd2e3510db0bedd744cc9b42f25ae373ebce7139679dba3c825dfd81dbb",
+    "sanitized_bytes": 726076,
+    "decoded_sha256": "da264d4608b9e8fc6bb743681870f47bbb2818d97dad39323bded6dc014d3d17",
+    "verified_unchanged_outside_fields": true,
+    "blender_reopen": {
+      "version": [
+        5,
+        2,
+        44
+      ],
+      "objects": 7,
+      "object_types": {
+        "MESH": 4,
+        "EMPTY": 2,
+        "ARMATURE": 1
+      },
+      "meshes": 4,
+      "vertices": 5286,
+      "polygons": 10028,
+      "materials": 2,
+      "actions": 20,
+      "scenes": 1,
+      "libraries": 0,
+      "images": [
+        [
+          "FILE",
+          1,
+          512,
+          512
+        ]
+      ],
+      "missing_data_ids": 0,
+      "dependency_kinds": {
+        "unpacked": 0,
+        "all": 0
+      }
+    }
+  },
+  {
+    "filename": "第五只碗-奶蛙-表演.blend",
+    "cleared_directory_fields": 1,
+    "source_sha256": "c52fb6d584a61cf178799abc4cea10c030aab979f62e7ec8feb089b1fadf18ac",
+    "sanitized_sha256": "34243e0e3ad2aad94273629007c3d9fe44455bf6d3e8b8afad7429aac3182ca8",
+    "sanitized_bytes": 4424154,
+    "decoded_sha256": "5d853f432a7ffc97b22d47874fa8748146e13d0aa20d590d2dd40ee1501c8e11",
+    "verified_unchanged_outside_fields": true,
+    "blender_reopen": {
+      "version": [
+        5,
+        2,
+        44
+      ],
+      "objects": 5,
+      "object_types": {
+        "MESH": 4,
+        "ARMATURE": 1
+      },
+      "meshes": 4,
+      "vertices": 14662,
+      "polygons": 28332,
+      "materials": 5,
+      "actions": 19,
+      "scenes": 1,
+      "libraries": 0,
+      "images": [
+        [
+          "FILE",
+          1,
+          1024,
+          1024
+        ],
+        [
+          "FILE",
+          1,
+          1024,
+          1024
+        ]
+      ],
+      "missing_data_ids": 0,
+      "dependency_kinds": {
+        "unpacked": 0,
+        "all": 0
+      }
+    }
+  },
+  {
+    "filename": "第五只碗-全谷.blend",
+    "cleared_directory_fields": 1,
+    "source_sha256": "395a7c06ddc3c6e5b0d476bbdfa06629b3135fc2a634f5e60fa89666e6c3249d",
+    "sanitized_sha256": "a2881ff648344f7c74aebcf37309eb9f10f09ea48952297eb1393d8274e430f3",
+    "sanitized_bytes": 26315821,
+    "decoded_sha256": "03d9e569a6d1e1ae172f2207ff41ffbc1dea2ebe5630279965ddeb790a471c3c",
+    "verified_unchanged_outside_fields": true,
+    "blender_reopen": {
+      "version": [
+        5,
+        2,
+        44
+      ],
+      "objects": 5974,
+      "object_types": {
+        "MESH": 5903,
+        "CAMERA": 4,
+        "EMPTY": 66,
+        "LIGHT": 1
+      },
+      "meshes": 151,
+      "vertices": 918126,
+      "polygons": 717806,
+      "materials": 13,
+      "actions": 0,
+      "scenes": 1,
+      "libraries": 0,
+      "images": [
+        [
+          "FILE",
+          1,
+          2,
+          1
+        ]
+      ],
+      "missing_data_ids": 0,
+      "dependency_kinds": {
+        "unpacked": 10,
+        "all": 10
+      }
+    }
+  },
+  {
+    "filename": "第五只碗-山谷邻居.blend",
+    "cleared_directory_fields": 1,
+    "source_sha256": "0996dd122bfe95433d83c88089e854f26736dc6c6820909940f25ab5188ee416",
+    "sanitized_sha256": "919d0324032d3196f6cb87883f4fb4e5570016d1eef834f148ad9d3f80966591",
+    "sanitized_bytes": 601637,
+    "decoded_sha256": "b94742de3bd742520573ae362889b524dcccd69cb23de6015639da0eec296eed",
+    "verified_unchanged_outside_fields": true,
+    "blender_reopen": {
+      "version": [
+        5,
+        2,
+        44
+      ],
+      "objects": 21,
+      "object_types": {
+        "MESH": 21
+      },
+      "meshes": 21,
+      "vertices": 21131,
+      "polygons": 18898,
+      "materials": 1,
+      "actions": 0,
+      "scenes": 1,
+      "libraries": 0,
+      "images": [],
+      "missing_data_ids": 0,
+      "dependency_kinds": {
+        "unpacked": 0,
+        "all": 0
+      }
+    }
+  },
+  {
+    "filename": "第五只碗-山谷守护者.blend",
+    "cleared_directory_fields": 1,
+    "source_sha256": "2d16f3afa4c6b1105e1571b5d04f3dd787c1343181b1df5974392e1eb43cf89c",
+    "sanitized_sha256": "1a6ca5f13233f3ab7c337be3f0bde5112bb59fcb99f58097e6a172c0850f4cb5",
+    "sanitized_bytes": 580695,
+    "decoded_sha256": "9db83426a0bac80b8842e86dc63fe9b388d0b1af3b731562faf7001db5876f9d",
+    "verified_unchanged_outside_fields": true,
+    "blender_reopen": {
+      "version": [
+        5,
+        2,
+        44
+      ],
+      "objects": 23,
+      "object_types": {
+        "MESH": 23
+      },
+      "meshes": 23,
+      "vertices": 19692,
+      "polygons": 17795,
+      "materials": 1,
+      "actions": 0,
+      "scenes": 1,
+      "libraries": 0,
+      "images": [],
+      "missing_data_ids": 0,
+      "dependency_kinds": {
+        "unpacked": 0,
+        "all": 0
+      }
+    }
+  },
+  {
+    "filename": "第五只碗-山野野餐.blend",
+    "cleared_directory_fields": 1,
+    "source_sha256": "e2e9346a6ad18490b85ecbc5656b17feceabacb490e6647ee2e0661a4c7d6adc",
+    "sanitized_sha256": "2202f34424c479ab14ca1c1327f55c32d93046a99b25e48207dc961de29b0097",
+    "sanitized_bytes": 845044,
+    "decoded_sha256": "4b5054d89260af5d1cd9793ff7586124781204bfcfb2893240c4b094a1009133",
+    "verified_unchanged_outside_fields": true,
+    "blender_reopen": {
+      "version": [
+        5,
+        2,
+        44
+      ],
+      "objects": 18,
+      "object_types": {
+        "MESH": 18
+      },
+      "meshes": 18,
+      "vertices": 26145,
+      "polygons": 23429,
+      "materials": 1,
+      "actions": 0,
+      "scenes": 1,
+      "libraries": 0,
+      "images": [],
+      "missing_data_ids": 0,
+      "dependency_kinds": {
+        "unpacked": 0,
+        "all": 0
+      }
+    }
+  },
+  {
+    "filename": "第五只碗-水帘邮局.blend",
+    "cleared_directory_fields": 1,
+    "source_sha256": "ed9cfd0a0ffdcfa8075aa6bd762424410f4ad191fb2b3aa5d396fa261c797f8d",
+    "sanitized_sha256": "3146589546b3598b1eee7554613038e2eb5ecf05016609a6f3f54ce079bbaff3",
+    "sanitized_bytes": 707573,
+    "decoded_sha256": "9eaa3d5e3b7f641b417b99c38379497643cf420a116cb97e8ab2974e9c4065f0",
+    "verified_unchanged_outside_fields": true,
+    "blender_reopen": {
+      "version": [
+        5,
+        2,
+        44
+      ],
+      "objects": 7,
+      "object_types": {
+        "MESH": 7
+      },
+      "meshes": 7,
+      "vertices": 19582,
+      "polygons": 16815,
+      "materials": 2,
+      "actions": 0,
+      "scenes": 1,
+      "libraries": 0,
+      "images": [
+        [
+          "FILE",
+          1,
+          2,
+          1
+        ]
+      ],
+      "missing_data_ids": 0,
+      "dependency_kinds": {
+        "unpacked": 0,
+        "all": 0
+      }
+    }
+  }
+]

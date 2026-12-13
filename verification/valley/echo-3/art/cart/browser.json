@@ -1,0 +1,35 @@
+{
+  "renderer": {
+    "vendor": "Google Inc. (Google)",
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+  },
+  "webgl": 2,
+  "models": {
+    "ChestnutCart": {
+      "colorComponents": 3,
+      "triangles": 13104
+    },
+    "ChestnutWheel": {
+      "colorComponents": 3,
+      "triangles": 6668
+    },
+    "FondHeart": {
+      "colorComponents": 3,
+      "triangles": 1052
+    }
+  },
+  "clonedWheelCenters": [
+    [
+      0.875,
+      0.5,
+      0
+    ],
+    [
+      -0.875,
+      0.5,
+      0
+    ]
+  ],
+  "chrome": "161.0.8212.0"
+}

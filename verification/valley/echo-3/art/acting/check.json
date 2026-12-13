@@ -1,0 +1,373 @@
+{
+  "frog": {
+    "baseBytes": 3587556,
+    "finalBytes": 3825780,
+    "baseSHA256": "1abdc761bc56e969a2ce36225c5198991989139a6f29574d1ab351248286134b",
+    "finalSHA256": "99b96cada7041ccb5d72318bdd97e28f2b181e3aee855d6ccb071917c4d81547",
+    "originalClips": 14,
+    "identicalBase": true,
+    "repeatIdentical": true,
+    "clips": {
+      "Drive": {
+        "soleVertices": 528,
+        "groundError": 8.17493400973035e-06,
+        "soleShift": 9.050027074408717e-06,
+        "left": [
+          0.068648,
+          1.1625
+        ],
+        "right": [
+          0.133277,
+          0.55
+        ],
+        "handsGap": 0.36344914352725616,
+        "seconds": 1.5,
+        "samples": 121,
+        "maxDegreesPerKey": 2.917,
+        "fastestBoneExceptLids": "Hand.R"
+      },
+      "Greet": {
+        "soleVertices": 528,
+        "groundError": 9.139267785940319e-05,
+        "soleShift": 7.541434752056375e-05,
+        "left": [
+          0.001235,
+          0.0
+        ],
+        "right": [
+          -0.007524,
+          0.15
+        ],
+        "handsGap": 0.23925273789288473,
+        "seconds": 1.35,
+        "samples": 109,
+        "maxDegreesPerKey": 19.193,
+        "fastestBoneExceptLids": "Forearm.L"
+      },
+      "Knock": {
+        "soleVertices": 528,
+        "groundError": 0.0005374874453991652,
+        "soleShift": 0.0005695287836715579,
+        "left": [
+          -0.001687,
+          0.15
+        ],
+        "right": [
+          0.000598,
+          0.15
+        ],
+        "handsGap": 0.10831682373894273,
+        "seconds": 0.65,
+        "samples": 53,
+        "maxDegreesPerKey": 19.773,
+        "fastestBoneExceptLids": "Forearm.L"
+      },
+      "Offer": {
+        "soleVertices": 528,
+        "groundError": 1.8185850422014482e-05,
+        "soleShift": 1.7559348634677008e-05,
+        "left": [
+          0.001235,
+          0.0
+        ],
+        "right": [
+          0.001142,
+          1.15
+        ],
+        "handsGap": 0.025850872589635917,
+        "seconds": 1.15,
+        "samples": 93,
+        "maxDegreesPerKey": 13.761,
+        "fastestBoneExceptLids": "Forearm.L"
+      },
+      "Taste": {
+        "soleVertices": 528,
+        "groundError": 3.528780507622287e-05,
+        "soleShift": 3.312225089757703e-05,
+        "left": [
+          0.006609,
+          1.0625
+        ],
+        "right": [
+          0.006354,
+          1.075
+        ],
+        "handsGap": 0.025338298488637463,
+        "seconds": 2.0,
+        "samples": 161,
+        "maxDegreesPerKey": 9.749,
+        "fastestBoneExceptLids": "Forearm.L"
+      }
+    },
+    "missingMarkerRejected": true,
+    "modifiedBaseRejected": true,
+    "blenderHeadError": 4.4889667949465917e-07
+  },
+  "mouse": {
+    "baseBytes": 1238800,
+    "finalBytes": 1461320,
+    "baseSHA256": "6c0468b23f27d224b5b1f8fbf3ca96363372080235c65c11461f2f9d657d6a22",
+    "finalSHA256": "602e7dfadd561d5d90dc284cdea4526d7dea8276ebe4145d8f5bc0ee7094e95e",
+    "originalClips": 14,
+    "identicalBase": true,
+    "repeatIdentical": true,
+    "clips": {
+      "Drive": {
+        "soleVertices": 254,
+        "groundError": 1.0100578037963714e-05,
+        "soleShift": 1.1619124961725902e-05,
+        "left": [
+          0.125618,
+          1.225
+        ],
+        "right": [
+          0.117811,
+          0.55
+        ],
+        "handsGap": 0.5111407709182098,
+        "seconds": 1.5,
+        "samples": 121,
+        "maxDegreesPerKey": 6.993,
+        "fastestBoneExceptLids": "Forearm.L"
+      },
+      "GreetEar": {
+        "soleVertices": 254,
+        "groundError": 0.00011583474406506866,
+        "soleShift": 0.00010635073704179376,
+        "left": [
+          0.015019,
+          0.0
+        ],
+        "right": [
+          0.013902,
+          1.225
+        ],
+        "handsGap": 0.5421285424487957,
+        "seconds": 1.35,
+        "samples": 109,
+        "maxDegreesPerKey": 20.808,
+        "fastestBoneExceptLids": "Forearm.R"
+      },
+      "Knock": {
+        "soleVertices": 254,
+        "groundError": 0.0006243334501050413,
+        "soleShift": 0.0006211816798895597,
+        "left": [
+          0.01017,
+          0.325
+        ],
+        "right": [
+          0.001576,
+          0.15
+        ],
+        "handsGap": 0.3127717182761439,
+        "seconds": 0.65,
+        "samples": 53,
+        "maxDegreesPerKey": 34.818,
+        "fastestBoneExceptLids": "Forearm.R"
+      },
+      "Offer": {
+        "soleVertices": 254,
+        "groundError": 2.086189851979725e-05,
+        "soleShift": 2.3198155759018846e-05,
+        "left": [
+          0.015019,
+          0.0
+        ],
+        "right": [
+          0.015019,
+          0.0
+        ],
+        "handsGap": 0.1449184570788058,
+        "seconds": 1.15,
+        "samples": 93,
+        "maxDegreesPerKey": 21.822,
+        "fastestBoneExceptLids": "Forearm.L"
+      },
+      "Taste": {
+        "soleVertices": 254,
+        "groundError": 3.927656507585198e-05,
+        "soleShift": 3.687136268126778e-05,
+        "left": [
+          0.040358,
+          0.65
+        ],
+        "right": [
+          0.037045,
+          0.475
+        ],
+        "handsGap": 0.14694181161337203,
+        "seconds": 2.0,
+        "samples": 161,
+        "maxDegreesPerKey": 19.257,
+        "fastestBoneExceptLids": "Forearm.L"
+      }
+    },
+    "missingMarkerRejected": true,
+    "modifiedBaseRejected": true,
+    "blenderHeadError": 5.677714222662722e-07
+  },
+  "egg": {
+    "baseBytes": 684144,
+    "finalBytes": 732628,
+    "baseSHA256": "c953febf46004ebe1f62fa83ef1e8253b15b8abcb0c55b2168dfa38d2e3c77dd",
+    "finalSHA256": "74148722792dd18ebffd8224f6410c07b9e04a63fda8a73ff1145d276ca64525",
+    "originalClips": 15,
+    "identicalBase": true,
+    "repeatIdentical": true,
+    "clips": {
+      "Drive": {
+        "soleVertices": 285,
+        "groundError": 0.0,
+        "soleShift": 0.0,
+        "seconds": 1.5,
+        "samples": 121,
+        "maxDegreesPerKey": 1.068,
+        "fastestBoneExceptLids": "Belly"
+      },
+      "Greet": {
+        "soleVertices": 285,
+        "groundError": 0.0,
+        "soleShift": 0.0,
+        "seconds": 1.35,
+        "samples": 109,
+        "maxDegreesPerKey": 4.94,
+        "fastestBoneExceptLids": "Belly"
+      },
+      "Knock": {
+        "soleVertices": 285,
+        "groundError": 0.0,
+        "soleShift": 0.0,
+        "seconds": 0.65,
+        "samples": 53,
+        "maxDegreesPerKey": 12.931,
+        "fastestBoneExceptLids": "Belly"
+      },
+      "Offer": {
+        "soleVertices": 285,
+        "groundError": 0.0,
+        "soleShift": 0.0,
+        "seconds": 1.15,
+        "samples": 93,
+        "maxDegreesPerKey": 2.333,
+        "fastestBoneExceptLids": "Head"
+      },
+      "Taste": {
+        "soleVertices": 285,
+        "groundError": 0.0,
+        "soleShift": 0.0,
+        "seconds": 2.0,
+        "samples": 161,
+        "maxDegreesPerKey": 5.847,
+        "fastestBoneExceptLids": "Belly"
+      }
+    },
+    "missingMarkerRejected": true,
+    "modifiedBaseRejected": true,
+    "blenderHeadError": 6.561162180229729e-07
+  },
+  "aban": {
+    "baseBytes": 2831616,
+    "finalBytes": 2979920,
+    "baseSHA256": "c0def0caeca4197631fe23c9e4cf71b7d8c3cd9a21b58798d5226251800b9ac8",
+    "finalSHA256": "a49338ad991b9a933e4b8b6ce3be7f1e9cf9d14e671d4ce832cbc69f4b4a8a37",
+    "originalClips": 20,
+    "identicalBase": true,
+    "repeatIdentical": true,
+    "clips": {
+      "Drive": {
+        "soleVertices": 330,
+        "groundError": 7.067655587889021e-06,
+        "soleShift": 5.239893198449863e-06,
+        "left": [
+          0.046746,
+          1.225
+        ],
+        "right": [
+          0.041047,
+          0.525
+        ],
+        "handsGap": 0.5818037882138768,
+        "seconds": 1.5,
+        "samples": 121,
+        "maxDegreesPerKey": 3.912,
+        "fastestBoneExceptLids": "Hand.R"
+      },
+      "Greet": {
+        "soleVertices": 330,
+        "groundError": 4.456020542420447e-05,
+        "soleShift": 3.129359902231954e-05,
+        "left": [
+          0.009465,
+          1.35
+        ],
+        "right": [
+          0.006739,
+          0.0
+        ],
+        "handsGap": 0.4889498852248834,
+        "seconds": 1.35,
+        "samples": 109,
+        "maxDegreesPerKey": 17.387,
+        "fastestBoneExceptLids": "Forearm.L"
+      },
+      "Knock": {
+        "soleVertices": 330,
+        "groundError": 0.0006953228730708361,
+        "soleShift": 0.0003965024370700121,
+        "left": [
+          0.004845,
+          0.15
+        ],
+        "right": [
+          0.006739,
+          0.0
+        ],
+        "handsGap": 0.5318269937333012,
+        "seconds": 0.65,
+        "samples": 53,
+        "maxDegreesPerKey": 27.356,
+        "fastestBoneExceptLids": "Forearm.L"
+      },
+      "Offer": {
+        "soleVertices": 330,
+        "groundError": 3.360176560818218e-05,
+        "soleShift": 2.879933344956953e-05,
+        "left": [
+          0.009465,
+          1.15
+        ],
+        "right": [
+          0.006739,
+          0.0
+        ],
+        "handsGap": 0.48832294706045937,
+        "seconds": 1.15,
+        "samples": 93,
+        "maxDegreesPerKey": 20.069,
+        "fastestBoneExceptLids": "Forearm.L"
+      },
+      "Taste": {
+        "soleVertices": 330,
+        "groundError": 3.81465615646448e-05,
+        "soleShift": 1.782386243576184e-05,
+        "left": [
+          0.035823,
+          1.0875
+        ],
+        "right": [
+          0.030713,
+          1.025
+        ],
+        "handsGap": 0.41336169685631935,
+        "seconds": 2.0,
+        "samples": 161,
+        "maxDegreesPerKey": 19.547,
+        "fastestBoneExceptLids": "Forearm.L"
+      }
+    },
+    "missingMarkerRejected": true,
+    "modifiedBaseRejected": true,
+    "blenderHeadError": 8.525766135303314e-07
+  }
+}

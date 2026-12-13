@@ -1,0 +1,48 @@
+{
+  "blender": "5.2.0 LTS",
+  "layout_sha256": "ca13446e68c8fb36c2fb0c1e1fee3fcc49008d9bfbc2865180f351487ae67fea",
+  "grid": [
+    236,
+    262
+  ],
+  "terrain_triangles": 122670,
+  "placements_checked": 5660,
+  "original_props": 5487,
+  "festival_props": 161,
+  "waterfalls": 3,
+  "items": 87,
+  "enemies": 18,
+  "neighbours": 3,
+  "shared_archetypes": 140,
+  "guardian_objects": 128,
+  "guardian_meshes": 23,
+  "picnic_roots": {
+    "MusicStand": 1,
+    "FordStone": 14,
+    "Bounce": 9,
+    "Stove": 5,
+    "Angler": 3,
+    "Nest": 3,
+    "Tangtang": 3
+  },
+  "picnic_objects": 79,
+  "picnic_meshes": 18,
+  "echo_objects": {
+    "EchoDesk": 3,
+    "FestivalOar": 2,
+    "StepBlue": 6,
+    "StepGold": 6
+  },
+  "water_surfaces": {
+    "浅潭 1": 570,
+    "出水道 1": 168,
+    "浅潭 2": 570,
+    "出水道 2": 192,
+    "浅潭 3": 570,
+    "出水道 3": 336
+  },
+  "meshes": 151,
+  "mesh_objects": 5903,
+  "village_parts": 18,
+  "scene_bytes": 26617286
+}

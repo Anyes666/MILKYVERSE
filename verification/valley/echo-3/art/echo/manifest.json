@@ -1,0 +1,170 @@
+{
+  "blender": "5.2.0 LTS",
+  "glb_bytes": 909524,
+  "triangles": 24274,
+  "models": {
+    "EchoDesk": {
+      "triangles": 7512,
+      "size_xyz_blender": [
+        1.478,
+        0.948,
+        1.925
+      ],
+      "bounds_gltf": [
+        [
+          -0.6198,
+          0,
+          -0.4705
+        ],
+        [
+          0.858,
+          1.9255,
+          0.4775
+        ]
+      ],
+      "axis_mount_blender": null
+    },
+    "FestivalOar": {
+      "triangles": 7640,
+      "size_xyz_blender": [
+        2.438,
+        2.534,
+        1.122
+      ],
+      "bounds_gltf": [
+        [
+          -1.2191,
+          -0.163,
+          -1.2639
+        ],
+        [
+          1.2191,
+          0.9587,
+          1.27
+        ]
+      ],
+      "axis_mount_blender": [
+        0,
+        0,
+        0
+      ]
+    },
+    "LanternBoat": {
+      "triangles": 2720,
+      "size_xyz_blender": [
+        0.8,
+        0.801,
+        0.84
+      ],
+      "bounds_gltf": [
+        [
+          -0.4005,
+          -0.071,
+          -0.3999
+        ],
+        [
+          0.399,
+          0.7686,
+          0.4009
+        ]
+      ],
+      "axis_mount_blender": [
+        0,
+        0,
+        0
+      ]
+    },
+    "MoodLamp": {
+      "triangles": 1194,
+      "size_xyz_blender": [
+        0.594,
+        0.366,
+        0.559
+      ],
+      "bounds_gltf": [
+        [
+          -0.297,
+          -0.2741,
+          -0.1796
+        ],
+        [
+          0.297,
+          0.2849,
+          0.1861
+        ]
+      ],
+      "axis_mount_blender": [
+        0,
+        0,
+        0
+      ]
+    },
+    "StepBlue": {
+      "triangles": 2200,
+      "size_xyz_blender": [
+        2.6,
+        2.6,
+        0.083
+      ],
+      "bounds_gltf": [
+        [
+          -1.3,
+          0,
+          -1.3
+        ],
+        [
+          1.3,
+          0.0828,
+          1.3
+        ]
+      ],
+      "axis_mount_blender": null
+    },
+    "StepGold": {
+      "triangles": 2200,
+      "size_xyz_blender": [
+        2.6,
+        2.6,
+        0.083
+      ],
+      "bounds_gltf": [
+        [
+          -1.3,
+          0,
+          -1.3
+        ],
+        [
+          1.3,
+          0.0828,
+          1.3
+        ]
+      ],
+      "axis_mount_blender": null
+    },
+    "WoodPaddle": {
+      "triangles": 808,
+      "size_xyz_blender": [
+        0.326,
+        0.133,
+        1.799
+      ],
+      "bounds_gltf": [
+        [
+          -0.163,
+          -1.75,
+          -0.0666
+        ],
+        [
+          0.163,
+          0.0495,
+          0.0666
+        ]
+      ],
+      "axis_mount_blender": [
+        0,
+        0,
+        0
+      ]
+    }
+  }
+}

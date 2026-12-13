@@ -1,0 +1,106 @@
+{
+  "blender": "5.2.0 LTS",
+  "blend_sha256": "ff4dbb72265d1cd1133a89233cfe6a93dcd74db9af8fdff7f6784b7e8616d5a7",
+  "glb_sha256": "4dffd2eb222212939526a3d7ffc4d70e110ee541365c47cb54d7c65450642115",
+  "nodes": {
+    "EchoDesk": {
+      "source_vertices": 3878,
+      "glb_vertices": 6616,
+      "triangles": 7512,
+      "min_triangle_m2": 5.213827535044402e-06,
+      "manifold_edges": 7228,
+      "same_positions_and_rgb": true,
+      "emission": null
+    },
+    "FestivalOar": {
+      "source_vertices": 3992,
+      "glb_vertices": 5248,
+      "triangles": 7640,
+      "min_triangle_m2": 5.59840509595233e-06,
+      "manifold_edges": 7468,
+      "same_positions_and_rgb": true,
+      "emission": null
+    },
+    "LanternBoat": {
+      "source_vertices": 1420,
+      "glb_vertices": 1420,
+      "triangles": 2720,
+      "min_triangle_m2": 4.967098357155919e-05,
+      "manifold_edges": 2652,
+      "same_positions_and_rgb": true,
+      "emission": [
+        0.08749999850988388,
+        0.024250000715255737,
+        0.0020000000949949026
+      ]
+    },
+    "MoodLamp": {
+      "source_vertices": 631,
+      "glb_vertices": 631,
+      "triangles": 1194,
+      "min_triangle_m2": 1.2294076441321522e-06,
+      "manifold_edges": 1143,
+      "same_positions_and_rgb": true,
+      "emission": [
+        0.05999999865889549,
+        0.02800000086426735,
+        0.0020000000949949026
+      ]
+    },
+    "StepBlue": {
+      "source_vertices": 1162,
+      "glb_vertices": 3492,
+      "triangles": 2200,
+      "min_triangle_m2": 0.00025972738512791693,
+      "manifold_edges": 2018,
+      "same_positions_and_rgb": true,
+      "emission": [
+        0.005499999970197678,
+        0.10175000131130219,
+        0.14249999821186066
+      ]
+    },
+    "StepGold": {
+      "source_vertices": 1162,
+      "glb_vertices": 3492,
+      "triangles": 2200,
+      "min_triangle_m2": 0.00025972738512791693,
+      "manifold_edges": 2018,
+      "same_positions_and_rgb": true,
+      "emission": [
+        0.19750000536441803,
+        0.05874999985098839,
+        0.005499999970197678
+      ]
+    },
+    "WoodPaddle": {
+      "source_vertices": 432,
+      "glb_vertices": 496,
+      "triangles": 808,
+      "min_triangle_m2": 2.3657901692786254e-05,
+      "manifold_edges": 758,
+      "same_positions_and_rgb": true,
+      "emission": null
+    }
+  },
+  "deck_first_hit_y_by_gltf_xz": {
+    "-0.73,-0.22": 0.09,
+    "-0.73,0.00": 0.09,
+    "-0.73,0.22": 0.09,
+    "-0.54,-0.22": 0.09,
+    "-0.54,0.00": 0.09,
+    "-0.54,0.22": 0.09,
+    "-0.35,-0.22": 0.09,
+    "-0.35,0.00": 0.09,
+    "-0.35,0.22": 0.09,
+    "0.35,-0.22": 0.09,
+    "0.35,0.00": 0.09,
+    "0.35,0.22": 0.09,
+    "0.54,-0.22": 0.09,
+    "0.54,0.00": 0.09,
+    "0.54,0.22": 0.09,
+    "0.73,-0.22": 0.09,
+    "0.73,0.00": 0.09,
+    "0.73,0.22": 0.09
+  }
+}
