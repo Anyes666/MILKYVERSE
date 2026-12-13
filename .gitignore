@@ -18,3 +18,8 @@ local.properties
 !android-releases/*.apk
 !game/download/EchoValley.apk
 !交付/奶家物语-回响谷-2.4-四人编队.apk
+
+# Keep extra local test captures and portable builds outside milestone releases.
+# Selected, reviewed evidence remains tracked under the same directory.
+/verification/valley/echo-3/
+/交付/奶家物语-回响谷-3.0-电脑浏览器版.zip
