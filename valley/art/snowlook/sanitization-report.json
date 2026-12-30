@@ -1,0 +1,35 @@
+[
+  {
+    "filename": "snowlook.blend",
+    "cleared_directory_fields": 1,
+    "source_sha256": "0a9f47af2cb050c6a5207a2b6aef0a3c9e60256ff88c7700457e9fa42e54f435",
+    "sanitized_sha256": "02e14aecd16d5c90a802e3f1b2df36b18dd8172b74d70b389ad6c4a77b7a0b9d",
+    "sanitized_bytes": 1499807,
+    "decoded_sha256": "1a07d1ac8cd08765acb8a56fd66cb6560eec9290a4c449fa364d2b561cbbde8d",
+    "verified_unchanged_outside_fields": true,
+    "blender_reopen": {
+      "version": [
+        5,
+        2,
+        44
+      ],
+      "objects": 6,
+      "object_types": {
+        "MESH": 6
+      },
+      "meshes": 4,
+      "vertices": 42228,
+      "polygons": 36900,
+      "materials": 1,
+      "actions": 0,
+      "scenes": 1,
+      "libraries": 0,
+      "images": [],
+      "missing_data_ids": 0,
+      "dependency_kinds": {
+        "unpacked": 0,
+        "all": 0
+      }
+    }
+  }
+]

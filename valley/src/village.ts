@@ -1,10 +1,14 @@
 import {LoadAssetContainerAsync} from '@babylonjs/core/Loading/sceneLoader';
+import {footprints,masonry} from './plinths.ts';
+import {gather,type Cargo} from './landfall.ts';
 import {localAsset} from './assets.ts';
 import {Mesh} from '@babylonjs/core/Meshes/mesh';
 import {TransformNode} from '@babylonjs/core/Meshes/transformNode';
 import type {ValleyView} from './render.ts';
 import type {Adventure} from './simulation.ts';
-import {deltaAngle,distance,type Place} from './world.ts';
+import {postInLens} from './followCamera.ts';
+import {houseLensRadius,deltaAngle,distance,solidFootprints,type Prop,type Place} from './world.ts';
+import {WorkshopView} from './workshopView.ts';
 import {preparePaintColors,v3} from './scenery.ts';
 
 type Hierarchy=Record<string,{parent:string|null,pivot:[number,number,number]}>;
@@ -26,13 +30,23 @@ export class Village {
   neighbors:Neighbor[]=[];
   houses:Mesh[]=[];
   private cottages:Mesh[]=[];
+  private arches:{m:Mesh;posts:Prop[]}[]=[];
+  private workshops=new Set<Mesh>();
+  private yards:WorkshopView[]=[];
   meals=new Map<string,Record<string,Mesh>>();
   wheels:{m:Mesh,speed:number}[]=[];
   constructor(view:ValleyView){this.view=view;}
-  async build(){
+  async build(count?:Cargo){
     const v=this.view;
-    const kit=async (name:string,prefix='')=>{
-      const lib=await LoadAssetContainerAsync(localAsset(name+'.glb'),v.scene);
+    // Keep the old files reusable by earlier editions. Drop replaced root
+    // nodes before decompression rather than loading both sets of puppets.
+    const kit=async (name:string,prefix='',omit?:RegExp)=>{
+      const lib=await LoadAssetContainerAsync(localAsset(name+'.glb'),v.scene,omit?{
+        pluginOptions:{gltf:{onParsed:({json})=>{
+          const lib=json as {scenes:{nodes:number[]}[],nodes:{name:string}[]};
+          for(const scene of lib.scenes)scene.nodes=scene.nodes.filter(i=>!omit.test(lib.nodes[i].name));
+        }}}
+      }:{});
       lib.addAllToScene();
       for(const m of lib.meshes)if(m instanceof Mesh&&m.getTotalVertices()>0){
         if(v.kit.has(prefix+m.name))throw Error('重复的模型名 '+m.name);
@@ -41,7 +55,16 @@ export class Village {
       }
     };
     const rig=async(name:string)=>Object.assign(this.hierarchy,await (await fetch(localAsset(name+'.json'))).json());
-    await Promise.all([kit('supper-kit'),kit('supper-friends'),kit('supper-guardians','rig/'),kit('supper-picnic'),kit('supper-echo'),kit('supper-pack'),kit('supper-post'),kit('supper-cart'),kit('supper-orchard'),kit('supper-song'),rig('supper-picnic'),rig('supper-friends'),rig('supper-guardians')]);
+    await gather([
+      kit('supper-kit','',/^DryingRack$/),kit('valley-neighbors'),kit('valley-guardians','rig/'),
+      kit('supper-picnic','',/^(Tangtang.*|Angler|Nest|FordStone|Stove|StoveSoup)$/),kit('valley-riverotter'),
+      kit('valley-snowlook'),kit('supper-echo'),kit('supper-pack'),kit('supper-post','',/^(LeafTile|MossLamp)$/),kit('valley-ford'),
+      kit('supper-cart'),kit('supper-orchard','',/^(FruitBucket|RestTrough)$/),kit('valley-pantry'),kit('supper-song'),
+      rig('supper-picnic'),rig('supper-friends'),rig('supper-guardians')
+    ],count);
+  }
+  placeHouses(){
+    const v=this.view;
     for(const p of v.world.data.village){
       if(p.k==='LeafTile')continue; // instanced as a single batch by PostOfficeView
       const m=v.clone(p.k,p.tag||p.k);
@@ -53,9 +76,20 @@ export class Village {
         child.position.set(pos[0],pos[2],-pos[1]);
         this.meals.set(p.tag,{Body:m,part:child});
       }
+      // The old light versions share the same pivots, so rotors, wheels,
+      // glowing windows and doorways do not jump on the distance boundary.
+      const landmark=v.kit.has(p.k+'Lod');
+      if(landmark&&p.k!=='MilkTree'&&!p.k.startsWith('Snow')){this.workshops.add(m);this.yards.push(new WorkshopView(v,p,m));}
+      const wide=landmark?p.k+'Lod':'Wide/'+p.k;
+      if(v.kit.has(wide)){
+        const remote=v.clone(wide,'远景 '+p.k);
+        m.addLODLevel(landmark?77:p.k.endsWith('House')||p.k==='WindMast'?58:44,remote);
+      }
       m.freezeWorldMatrix();
       this.houses.push(m);
+      v.ground.slope.feet.push(...footprints(v.world,p,m.getVerticesData('position')!));
       if(p.k==='SupperHouse')this.cottages.push(m);
+      if(p.k==='MemoryArch'||p.k==='FloralGate'||p.k==='SnowLight')this.arches.push({m,posts:solidFootprints(p)});
       if(p.k==='WindMast'||p.k==='MillHouse'){
         const wind=p.k==='WindMast';
         const child=v.clone(wind?'WindRotor':'MillWheel',wind?'信风轮':'引水轮',m);
@@ -63,6 +97,15 @@ export class Village {
         else child.position.set(1.45,1.60,2.05);
         this.wheels.push({m:child,speed:wind?.78:0});
       }
+    }
+    const d=masonry(v.ground.slope.feet);
+    if(d.indices.length){
+      const m=new Mesh('山路上的木墩与石脚',v.scene);
+      m.setVerticesData('position',new Float32Array(d.positions));
+      m.setVerticesData('normal',new Float32Array(d.normals));
+      m.setVerticesData('color',new Float32Array(d.colors),false,4);
+      m.setIndices(d.positions.length/3<=65535?new Uint16Array(d.indices):new Uint32Array(d.indices));
+      m.isPickable=false;m.material=v.paint;m.freezeWorldMatrix();
     }
   }
   puppet(name:string,node:TransformNode,group=''){
@@ -90,9 +133,17 @@ export class Village {
   }
   // A neighbour can walk between the follow camera and the lead character.
   // Test against the final position of the lens, including activity cameras.
-  protectLens(){
+  protectLens(focus:{x:number;y:number;z:number}|null){
     const camera=this.view.camera.position;
+    for(const {m,posts} of this.arches){
+      if(!m.isEnabled()||Math.abs(m.position.x-camera.x)>24||Math.abs(m.position.z-camera.z)>24)continue;
+      if(posts.some(p=>postInLens(camera,focus,p)))m.setEnabled(false);
+    }
     // Pull the roof out of the frame before the lens crosses its eaves.
+    for(const m of this.workshops){
+      const p=m.position;
+      if(camera.y-p.y<15.9&&Math.hypot(p.x-camera.x,p.z-camera.z)<houseLensRadius(camera.y-p.y))m.setEnabled(false);
+    }
     for(const m of this.cottages){
       const p=m.position;
       if(camera.y-p.y<5.38*m.scaling.y&&Math.hypot(p.x-camera.x,p.z-camera.z)<5.24*m.scaling.x)m.setEnabled(false);
@@ -104,13 +155,13 @@ export class Village {
       if(r<1.82){n.node.setEnabled(false);n.shade.setEnabled(false);}
     }
   }
-  update(sim:Adventure,t:number,dt:number,flow:boolean){
-    const h=sim.hero;
+  update(sim:Adventure,t:number,dt:number,flow:boolean,h:{x:number;z:number}=sim.hero){
     for(const m of this.houses){
       const dx=h.x-m.position.x,dz=h.z+m.position.z;
-      const show=dx*dx+dz*dz<(m.name==='tower'?44000:12800)&&!(sim.sail.active&&m.name.startsWith('ferry'));
+      const show=dx*dx+dz*dz<(m.name==='mother'?142000:m.name.startsWith('snow')?52900:this.workshops.has(m)?77900:m.name==='tower'?44000:12800)&&!(sim.sail.active&&m.name.startsWith('ferry'));
       if(m.isEnabled()!==show)m.setEnabled(show);
     }
+    for(const yard of this.yards)yard.update(h,t,this.view.dusk);
     for(const {m,speed} of this.wheels){
       if(speed)m.rotation.z=t*speed+.17*Math.sin(t*1.6);
       else if(flow)m.rotation.z+=dt*.92;

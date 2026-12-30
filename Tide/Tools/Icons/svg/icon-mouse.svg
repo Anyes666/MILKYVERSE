@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -8 106 106" width="192" height="192" fill="white" fill-rule="evenodd">
+  <title>极速投递</title>
+  <g transform="translate(11 -2) skewX(-15)">
+  <path d="M28 27H89L58 49ZM27 35 52 54 27 70ZM90 35 65 54 90 70ZM31 75 58 57 86 75Z" opacity="1"/>
+  </g>
+  <path d="M9 35H26L24 42ZM6 51H22L20 58ZM9 67H18L16 73Z" opacity="0.75"/>
+  <g transform="translate(68 15) scale(0.8)">
+  <path d="M0 -11 Q1 -1 10 0 Q1 1 0 11 Q-1 1 -10 0 Q-1 -1 0 -11Z" opacity="1"/>
+  </g>
+</svg>

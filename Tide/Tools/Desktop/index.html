@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#102830">
+  <title>风起千屿</title>
+  <link rel="icon" href="launch/crest.png" type="image/png">
+  <link rel="preload" href="launch/pier.jpg" as="image">
+  <link rel="stylesheet" href="launch/launch.css">
+  <script defer src="launch/launch.js"></script>
+</head>
+<body>
+  <main class="viewport">
+    <canvas id="unity-canvas" tabindex="0" aria-label="风起千屿游戏画布" inert></canvas>
+    <section id="loading" class="loading" aria-labelledby="game-title">
+      <div class="loading-content">
+        <img class="crest" src="launch/crest.png" width="512" height="384" alt="">
+        <h1 id="game-title">风起千屿</h1>
+        <img class="divider" src="launch/divider.png" width="1024" height="128" alt="">
+        <div id="launch-progress" class="launch-progress">
+          <div class="meter-label">
+            <p id="loading-status" role="status">正在准备游戏</p>
+            <span id="percentage" aria-hidden="true">0%</span>
+          </div>
+          <div id="progressbar" class="progressbar" role="progressbar" aria-labelledby="loading-status"
+               aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+            <div id="progress-fill"></div>
+          </div>
+        </div>
+        <div id="launch-error" class="launch-error" hidden>
+          <div role="alert">
+            <p id="error-heading" class="error-heading"></p>
+            <p id="error-message"></p>
+          </div>
+          <pre id="error-detail" hidden></pre>
+          <button id="retry" type="button">重新加载</button>
+        </div>
+        <noscript><p>请在浏览器中启用 JavaScript，然后刷新此页。</p></noscript>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

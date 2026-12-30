@@ -1,0 +1,35 @@
+[
+  {
+    "filename": "pantry.blend",
+    "cleared_directory_fields": 1,
+    "source_sha256": "f17b4997d556f25477f0489160e90247697a6f58337dfdd322d389b4548b0c00",
+    "sanitized_sha256": "4b4e3eb505bbd2edb0a02d04422e4e3634e93bcdfd1afe53a873574f15960d9a",
+    "sanitized_bytes": 1235520,
+    "decoded_sha256": "e79f6cb4e5fe4a9141f48f5dba88de5092f0545ebb80ca54be2e2c61a5951230",
+    "verified_unchanged_outside_fields": true,
+    "blender_reopen": {
+      "version": [
+        5,
+        2,
+        44
+      ],
+      "objects": 5,
+      "object_types": {
+        "MESH": 5
+      },
+      "meshes": 5,
+      "vertices": 30260,
+      "polygons": 27466,
+      "materials": 1,
+      "actions": 0,
+      "scenes": 1,
+      "libraries": 0,
+      "images": [],
+      "missing_data_ids": 0,
+      "dependency_kinds": {
+        "unpacked": 0,
+        "all": 0
+      }
+    }
+  }
+]

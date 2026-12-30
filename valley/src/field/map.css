@@ -1,0 +1,234 @@
+/* Survey sheet. Every control sits at the edge of the same north-up plate. */
+body.charting #hud{visibility:hidden}
+#valleyAtlas{
+  --brass:#f3cf8a;--milk:#fff6df;--wash:#173446;--ink:#1c3f4b;--soft:#bedcd4;
+  --shade:#0a2037d9;--pale:#f6efd8;--sun:#c38b42;
+  --etched:0 2px 8px #071a37a8,inset 0 0 0 1px #ffe3a450;
+  --serif:"Noto Serif CJK SC","Songti SC","STSong","SimSun",serif;
+  --space:clamp(17px,2.38vw,60px);--round:clamp(40px,min(3.6vw,6vh),58px);
+  --left:max(var(--space),env(safe-area-inset-left));
+  --right:max(var(--space),env(safe-area-inset-right));
+  --top:max(env(safe-area-inset-top),clamp(17px,3.3vh,50px));
+  --bottom:max(clamp(16px,3.5vh,50px),env(safe-area-inset-bottom));
+  position:absolute;isolation:isolate;inset:0;z-index:47;overflow:hidden;
+  font:500 clamp(14px,min(1.15vw,1.83vh),20px)/1.5 "Microsoft YaHei","PingFang SC",system-ui,sans-serif;
+  background:#071d32;color:var(--milk);text-shadow:none;user-select:none;
+  touch-action:none;-webkit-tap-highlight-color:transparent;font-variant-numeric:tabular-nums
+}
+#valleyAtlas :is(button,input){font:inherit;cursor:pointer}
+#valleyAtlas button:focus-visible,#valleyAtlas input:focus-visible{outline:2px solid #ffce79;outline-offset:3px}
+#valleyAtlas button{transition:background-color .18s,box-shadow .18s,color .18s}
+#valleyAtlas :is(.ink-shadow,#bigMap){position:absolute;inset:0;width:100%;height:100%}
+#valleyAtlas #bigMap{touch-action:none;border-radius:0px;border:0;outline:none;cursor:grab}
+#valleyAtlas .ink-shadow{
+  pointer-events:none;
+  background:linear-gradient(180deg,#071628ca,transparent 15%,transparent 81%,#07192f98),
+    radial-gradient(ellipse 50% 60% at 0 4%,#081d34aa,transparent),linear-gradient(270deg,#0b223344,transparent 13%),
+    radial-gradient(ellipse 86% 88% at 52% 50%,transparent 52%,#061b3390)
+}
+#valleyAtlas :is(button,.ink-detail-head,.ink-input,.ink-lock)>svg{width:1.52em;height:1.52em;flex:none;pointer-events:none}
+.ink-north,.ink-bottom{position:absolute;left:var(--left);right:var(--right);display:flex;justify-content:space-between;align-items:center;pointer-events:none}
+#valleyAtlas :is(.ink-north,.ink-bottom)>:is(button,nav,div.ink-tools){pointer-events:auto}
+.ink-north{top:var(--top)}
+.ink-word{display:flex;align-items:center;gap:.7em;color:var(--brass);white-space:nowrap;text-shadow:0 1px 6px #0b1832}
+.ink-word>svg{width:3.82em;height:3.82em;stroke-width:1.2;filter:drop-shadow(0 2px 3px #0a1b2ca3)}
+.ink-word strong{display:block;color:var(--milk);font:700 1.96em/1.22 var(--serif);letter-spacing:.15em}
+.ink-word small{color:#ffedc1;font-size:.87em;letter-spacing:.05em}
+.ink-filter,.ink-tools,.ink-zoom>div{
+  background:linear-gradient(137deg,#193849ed,#102439e6);
+  box-shadow:var(--etched);border:1px solid #e8e0b962;border-radius:50px;padding:4px;
+  display:flex;align-items:stretch;gap:2px
+}
+.ink-filter{position:absolute;left:50%;transform:translateX(-50%)}
+#valleyAtlas :is(.ink-filter,.ink-tools) button{
+  min-height:calc(var(--round) - 10px);
+  display:flex;align-items:center;justify-content:center;gap:.36em;
+  white-space:nowrap;padding:.24em .92em;border-radius:40px;color:#eef4e6;font-weight:600
+}
+#valleyAtlas :is(.ink-filter,.ink-tools) button>svg{height:1.32em;width:1.32em}
+#valleyAtlas :is(.ink-filter,.ink-tools) button[aria-pressed=true],
+#valleyAtlas[data-drawer=search] [data-map=search],#valleyAtlas[data-drawer=book] [data-map=book]{
+  color:#183949;background:#fff1cb;box-shadow:inset 0 0 0 1px #fffae3,inset 0 -4px 8px #dfb67180
+}
+#valleyAtlas .ink-north>[data-map],#valleyAtlas .ink-zoom>[data-map],#valleyAtlas .ink-drawer>header button{
+  display:grid;place-items:center;width:var(--round);height:var(--round);border-radius:50%;padding:0;
+  background:linear-gradient(144deg,#fff6de,#ebd8ad);color:#203f50;box-shadow:0 2px 6px #071c3398,0 0 0 3px #0c213562,inset 0 0 0 2px #fff8dc
+}
+.ink-north>[data-map] svg{stroke-width:2.4}
+.ink-goals{position:absolute;top:calc(var(--top) + 5.25em);left:0;width:clamp(215px,22vw,413px);display:grid;justify-items:start;gap:6px}
+#valleyAtlas .ink-goals button{
+  width:100%;position:relative;display:flex;gap:.83em;align-items:center;text-align:left;
+  padding:.72em 12% .72em var(--left);text-shadow:0 1px 4px #0b2732;
+  background:linear-gradient(90deg,#0c293ddb 4%,#162d40b8 74%,#0c273b00);color:var(--milk)
+}
+#valleyAtlas .ink-goals button:before,#valleyAtlas .ink-goals button:after{content:"";position:absolute;left:0;right:6%;height:1px;background:linear-gradient(90deg,#f0d69e9e,#efd4a861,transparent)}
+#valleyAtlas .ink-goals button:before{top:0}
+#valleyAtlas .ink-goals button:after{bottom:0}
+#valleyAtlas .ink-goals button svg:first-child{color:#ffd985;filter:drop-shadow(0 1px 3px #ffa84e71);width:1.97em;height:1.97em}
+#valleyAtlas .ink-goals [data-map=pinned] svg:first-child{color:#9af6f4}
+#valleyAtlas .ink-goals button span{flex:1;min-width:0}
+.ink-goals b,.ink-goals small{display:block;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+.ink-goals small{color:#f9dca3;font-size:.86em;margin-bottom:.18em}
+.ink-goals [data-map=pinned] small{color:#a9e5ed}
+.ink-goals b{font-size:1.12em;letter-spacing:.042em}
+#valleyAtlas .ink-goals button svg:last-child{color:#ffedd3;width:1.1em}
+#valleyAtlas .ink-goals .ink-cancel{width:auto;padding:.44em .95em;margin-left:var(--left);background:#153144cc;border:1px solid #fff4d55c;border-radius:2em;font-size:.89em}
+#valleyAtlas .ink-goals .ink-cancel::before,#valleyAtlas .ink-goals .ink-cancel::after{display:none}
+.ink-zoom{position:absolute;right:var(--right);top:50%;transform:translateY(-50%);display:flex;flex-direction:column;align-items:center;gap:.8em}
+#valleyAtlas .ink-zoom>[data-map]{background:#102f45e3;color:#ffedc1;box-shadow:var(--etched);border:1px solid #fff2ca71}
+.ink-zoom>div{flex-direction:column;padding:0;align-items:center;width:var(--round);gap:.6em}
+.ink-zoom>div button{display:grid;place-items:center;width:var(--round);height:var(--round);border-radius:50%;padding:0}
+#valleyAtlas .ink-zoom input{
+ width:21px;height:clamp(70px,15vh,192px);margin:0;
+ appearance:none;writing-mode:vertical-lr;direction:rtl;background:linear-gradient(90deg,transparent 9px,#ffe5ad 9px 11px,transparent 11px);
+ touch-action:none
+}
+#valleyAtlas .ink-zoom input::-webkit-slider-thumb{appearance:none;width:13px;height:13px;background:#ffecbd;border:2px solid white;transform:rotate(45deg);box-shadow:0 0 9px #e4b660}
+.ink-bottom{bottom:var(--bottom);align-items:end}
+.ink-tools button[data-map=bare]{color:#f8dfa8}
+.ink-scale{
+  color:#fff6d4;text-shadow:0 2px 4px #061629;font-family:Georgia,serif;
+  position:absolute;left:50%;transform:translateX(-50%);pointer-events:none;text-align:center;letter-spacing:.08em;
+  border-bottom:2px solid;border-image:linear-gradient(90deg,#fff8dd 50%,#d8c68c 50%) 1;padding-bottom:3px;white-space:nowrap;
+  filter:drop-shadow(0 1px 2px #071e2a)
+}
+.ink-scale:before,.ink-scale:after{content:"";width:2px;height:7px;background:currentColor;position:absolute;bottom:0}
+.ink-scale:before{left:0}.ink-scale:after{right:0}
+.ink-coord{display:grid;justify-items:end;gap:.1em;text-shadow:0 1px 3px #071931,0 0 9px #0c1728}
+.ink-coord b{font:bold 1.35em/1.25 var(--serif);letter-spacing:.1em}
+.ink-coord span{font-size:.85em;letter-spacing:.055em;color:#ffeac9}
+.ink-hint,.ink-tooltip{
+ position:absolute;color:#fff5d8;background:#0f2f46ec;padding:.5em 1.2em;border:1px solid #fce4b466;
+ border-radius:3em;box-shadow:0 4px 16px #14243950;pointer-events:none;z-index:3
+}
+.ink-hint{bottom:15%;left:50%;transform:translateX(-50%);width:max-content;max-width:80%}
+.ink-tooltip{left:0;top:0;white-space:nowrap;font-size:.88em}
+.ink-hint:empty,.ink-tooltip:empty{display:none}
+
+
+.ink-drawer{
+  --folio-ink:#273f42;--folio-muted:#506567;--folio-rule:#b1a27891;--folio-accent:#26685e;
+  position:absolute;right:var(--right);top:50%;transform:translateY(-50%);display:flex;flex-direction:column;
+  color:var(--ink);width:clamp(310px,30vw,440px);overflow:hidden;
+  max-height:calc(100% - var(--top) - var(--bottom) - 9em);
+  background:linear-gradient(138deg,#fff7df,#f3ecd8 40%,#f9efda);
+  border:1px solid #f9e5b5;border-radius:14px;box-shadow:0 10px 28px #091c30a6,0 0 0 3px #0c202e6b,inset 0 0 0 4px #d7bd8240
+}
+.ink-drawer[hidden]{display:none}
+#valleyAtlas:is([data-drawer=search],[data-drawer=book]) .ink-drawer{right:auto;left:var(--left);width:clamp(346px,32vw,506px);height:100%}
+#valleyAtlas:is([data-drawer=search],[data-drawer=book]) .ink-goals,
+#valleyAtlas:is([data-drawer=detail],[data-drawer=mark]) .ink-zoom{display:none}
+.ink-drawer>header{
+  display:flex;align-items:center;justify-content:space-between;gap:.8em;color:var(--milk);
+  padding:.62em 1em .62em 1.28em;
+  background:repeating-linear-gradient(135deg,transparent 0 3px,#0001 3px 4px),linear-gradient(120deg,#244857,#20605e);
+  border-bottom:2px solid #c6a35e
+}
+.ink-drawer>header h2{margin:0;letter-spacing:.09em;font:700 1.28em/1.35 var(--serif);display:flex;align-items:center;gap:.7em}
+.ink-drawer>header h2:before{content:"";width:.42em;height:.42em;background:#ffde98;transform:rotate(45deg);outline:1px solid #f4cd7b;outline-offset:3px}
+#valleyAtlas .ink-drawer>header button{color:#ffeeca;width:2.25em;height:2.25em;background:none;box-shadow:none}
+.ink-page{overflow-y:auto;min-height:0;padding:1.15em 1.4em 1.28em;scrollbar-width:thin;scrollbar-color:#77a59d transparent;overscroll-behavior:contain;touch-action:pan-y}
+.ink-page>p{margin:.6em 0 0;line-height:1.7}
+.ink-page>h3{font:700 1.1em/1.55 var(--serif);margin:1em 0 .25em;color:#735323;letter-spacing:.1em}
+.ink-detail-head,.ink-where,.ink-input,.ink-list>button,.ink-choice,.ink-lock{display:flex;align-items:center;gap:.83em}
+.ink-detail-head{border-bottom:1px solid var(--folio-rule);padding-bottom:.9em;margin-bottom:.8em}
+#valleyAtlas .ink-detail-head>:is(svg,img){
+ width:4.35em;height:4.35em;border-radius:50%;object-fit:cover;object-position:center 32%;flex:none;
+ background:radial-gradient(circle at 63% 32%,#457b7a,#1a4356);box-shadow:0 0 0 2px #c9ad6a,inset 0 0 0 2px #fff6ca;
+ color:#fff2c3
+}
+#valleyAtlas .ink-detail-head>svg{padding:.88em}
+.ink-detail-head b{font:700 1.46em/1.4 var(--serif);letter-spacing:.04em}
+.ink-detail-head small,.ink-where small,.ink-list small{display:block;line-height:1.45;margin-top:.2em;font-size:.87em;color:#566763}
+.ink-where{display:block}
+.ink-where b{color:#20695e;letter-spacing:.02em}
+.ink-where small{font-variant-numeric:tabular-nums}
+.ink-progress{display:inline-block;background:#21655818;color:#245f54;border-radius:3px;padding:.22em .48em;margin-top:.84em;font-size:.89em}
+.ink-lock,.ink-clue{color:#7c5420;background:#f0dfb498;padding:.6em .8em;font-size:.94em;border-radius:6px}
+.ink-page>.ink-choice:not(:empty){padding-top:1.15em}
+#valleyAtlas .ink-choice button{
+  padding:.63em .85em;flex:1 0 auto;min-height:42px;border-radius:32px;color:#f9efd4;background:#1a4950;
+  display:flex;justify-content:center;align-items:center;gap:.39em;font-weight:650;box-shadow:inset 0 0 0 2px #f9efd450,0 1px 3px #4443
+}
+#valleyAtlas .ink-choice .gold-pin{color:#2a3940;background:linear-gradient(150deg,#ffe9ad,#e8b667);border:1px solid #d2a352}
+.ink-input{background:#fff9eb;border:1px solid #bca476bd;border-radius:2em;padding:.37em 1em;box-shadow:inset 0 2px 5px #a396821f}
+#valleyAtlas .ink-input input{display:block;background:none;border:none;min-width:0;width:100%;min-height:2em;cursor:text;outline:none;color:var(--ink);user-select:text}
+.ink-input:focus-within{border-color:#3a8676;box-shadow:0 0 0 1px #3a8676}
+.ink-count{font-size:.88em;color:var(--folio-muted);margin:.88em 0 .38em}
+#valleyAtlas[data-drawer=search] .ink-page{display:flex;flex-direction:column;overflow:hidden;padding-bottom:.5em}
+#valleyAtlas[data-drawer=search] .ink-list{overflow:auto;min-height:0;scrollbar-color:#77a59d transparent;scrollbar-width:thin;touch-action:pan-y;overscroll-behavior:contain}
+#valleyAtlas .ink-list>button{
+  width:100%;padding:.75em .2em;text-align:left;line-height:1.4;border-top:1px solid #a89a775b;
+  background:none;color:#23494a
+}
+#valleyAtlas .ink-list>button>:is(svg,img){display:block;width:2.5em;height:2.5em;flex:none;object-fit:cover;border-radius:50%;background:#c4d4c798}
+#valleyAtlas .ink-list>button>svg{color:#276058;padding:.45em}
+.ink-list>button>span{flex:1;min-width:0}
+.ink-list b,.ink-list small{display:block;text-overflow:ellipsis;white-space:nowrap;overflow:hidden}
+.ink-list em{font:500 .9em/1.55 Georgia,"Microsoft YaHei",serif;color:#735427;display:flex;gap:.4em;align-items:center}
+.ink-list em svg{width:1em;height:1em}
+#valleyAtlas[data-drawer=book] .ink-page{padding:.45em .75em 1em;height:100%;overflow:hidden}
+#valleyAtlas .ink-page .atlas-layout,#valleyAtlas .atlas-layout .ledger{height:100%;max-height:none;display:flex;flex-direction:column;min-height:0}
+#valleyAtlas .ledger #entries{overflow-y:auto;min-height:0;flex:1;scrollbar-width:thin;scrollbar-color:#77a59d transparent;touch-action:pan-y}
+#valleyAtlas .ledger nav button.folio-tab{font-size:.95em;padding:4px 2px;gap:4px}
+#valleyAtlas .ledger nav button.folio-tab svg{width:1.27em;height:1.27em}
+#valleyAtlas #entries .folio-stamps{grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}
+#valleyAtlas #entries button.folio-stamp{padding:4px 1px;min-height:60px}
+@media (hover:hover){
+  #valleyAtlas .ink-list button:hover{background-color:#b6d6c877}
+  #valleyAtlas .ink-north button:hover,#valleyAtlas .ink-tools button:hover,#valleyAtlas .ink-zoom button:hover,#valleyAtlas .ink-drawer>header button:hover{color:#173446;background:#ffe3a8}
+  #valleyAtlas .ink-goals button:hover{background:linear-gradient(90deg,#1d4959 10%,#23485fc9 80%,#0c273b00)}
+  #valleyAtlas .ink-choice button:hover{box-shadow:inset 0 0 0 2px #f9efd4,0 2px 5px #4333}
+}
+@media(max-width:1260px){
+  #valleyAtlas .ink-filter button{padding:.28em .64em}
+}
+@media(max-width:1020px),(max-height:600px){
+  #valleyAtlas{--space:15px;--round:38px;--top:max(12px,env(safe-area-inset-top));--bottom:max(12px,env(safe-area-inset-bottom));font-size:13px}
+  #valleyAtlas .ink-filter button{min-width:2.5em;min-height:2.45em;padding:.25em .5em}
+  #valleyAtlas .ink-filter button[aria-pressed=false] span{display:none}
+  .ink-word>svg{width:3em;height:3em}
+  .ink-word strong{font-size:1.53em}
+  .ink-goals{top:calc(var(--top) + 4.4em);width:202px}
+  .ink-goals b{font-size:1em}
+  #valleyAtlas .ink-goals button{padding:.64em 10% .64em var(--left);gap:.55em}
+  #valleyAtlas .ink-drawer{max-height:calc(100% - 128px)}
+  #valleyAtlas .ink-page{padding:.92em 1.15em}
+  #valleyAtlas .ink-drawer>header{padding:.5em .94em .5em 1.14em}
+  #valleyAtlas .ink-choice button{min-height:38px;padding:.4em .8em}
+  #valleyAtlas .ink-detail-head>:is(svg,img){width:3.6em;height:3.6em}
+}
+@media(max-height:474px),(max-width:680px){
+  #valleyAtlas{--round:34px;--space:10px;--top:max(7px,env(safe-area-inset-top));--bottom:max(7px,env(safe-area-inset-bottom));font-size:12px}
+  #valleyAtlas .ink-goals{top:calc(var(--top) + 3.76em);width:185px;gap:4px}
+  #valleyAtlas .ink-zoom{gap:4px}
+  #valleyAtlas .ink-zoom>div{gap:2px}
+  #valleyAtlas .ink-zoom input{height:12vh}
+  #valleyAtlas .ink-tools span{display:none}
+  #valleyAtlas .ink-tools button{min-width:30px;min-height:28px;padding:.2em .5em}
+  #valleyAtlas .ink-drawer,#valleyAtlas:is([data-drawer=search],[data-drawer=book]) .ink-drawer{
+    max-height:calc(100% - 98px);width:min(47vw,338px)
+  }
+  #valleyAtlas .ink-drawer>header{padding:.27em .77em .27em 1.2em}
+  #valleyAtlas .ink-list>button{padding:.5em .1em}
+  #valleyAtlas .ink-page{padding:.8em .9em}
+  #valleyAtlas .ink-north .ink-filter{padding:2px}
+  #valleyAtlas .ink-filter button{min-width:29px;min-height:29px;padding:3px}
+  .ink-word>svg{display:none}
+  .ink-coord b{font-size:1.15em}
+  .ink-coord span{font-size:.78em}
+  #valleyAtlas .ink-page .folio-tab svg{display:none}
+  #valleyAtlas .ink-scale{max-width:22vw}
+}
+@media(max-width:500px){
+  #valleyAtlas .ink-word{display:none}
+  #valleyAtlas .ink-filter{left:0;transform:none}
+  .ink-north{justify-content:flex-end}
+  .ink-coord span{display:none}
+  #valleyAtlas .ink-drawer,#valleyAtlas:is([data-drawer=search],[data-drawer=book]) .ink-drawer{
+    inset:auto var(--right) calc(52px + var(--bottom)) var(--left);transform:none;max-height:42%;width:auto
+  }
+  #valleyAtlas .ink-filter button span{display:none}
+}
+@media(max-height:348px){#valleyAtlas .ink-zoom input{height:30px}#valleyAtlas .ink-zoom{gap:1px}}
+

@@ -1,0 +1,58 @@
+/* Transparent, under the game-wide settings and system notifications. */
+.field-session{
+  position:absolute;inset:0;z-index:32;overflow:hidden;outline:0;
+  pointer-events:none;touch-action:none;text-shadow:none;
+  color:#fff9e8;isolation:isolate;
+  font:500 clamp(13px,min(1.45vw,2.45vh),19px)/1.52 "Microsoft YaHei UI","Microsoft YaHei","PingFang SC",system-ui,sans-serif
+}
+.field-session :is(button,a,input,summary,select,textarea,[tabindex="0"]){pointer-events:auto}
+.field-session button{cursor:pointer}
+.field-session [hidden]{display:none!important}
+.field-session :focus-visible{outline:2px solid #ffedb2;outline-offset:3px}
+body.on-trail #hud,body.on-trail #nightRun,body.on-trail #rainStage{visibility:hidden;pointer-events:none}
+.field-session .on-path{background:none;pointer-events:auto;touch-action:none;z-index:auto}
+.on-path .vd-course{outline:0}
+.on-path .vd-bar button,.on-path .vd-stick,.on-path button[data-key]{pointer-events:auto}
+.on-path .vd-course[data-waiting] :is(.vd-stick,.vd-keys,.vd-points,.vd-squad,.vd-live i){visibility:hidden}
+.on-path .vd-course[data-waiting] .vd-live{max-width:70vw}
+.on-path .vd-course[data-waiting] .vd-target::after{content:" · 等旅伴跟上";color:#b7e8ef;font-size:.8em}
+.on-path .trail-callout{
+  position:absolute;inset:0;display:grid;place-items:center;background:#081c3052;
+  padding:max(12px,env(safe-area-inset-top)) max(14px,env(safe-area-inset-right)) max(12px,env(safe-area-inset-bottom)) max(14px,env(safe-area-inset-left));
+  pointer-events:auto
+}
+.on-path .trail-callout section{
+  width:min(100%,28em);max-height:100%;overflow:auto;overscroll-behavior:contain;touch-action:pan-y;
+  background:linear-gradient(151deg,#20495cee,#101f39f8);
+  border:1px solid #ffe9b782;border-radius:22px;text-align:center;box-shadow:0 15px 60px #08223865;
+  padding:clamp(14px,3.6vh,42px) clamp(14px,3vw,42px)
+}
+.on-path .trail-callout small{color:#8de2db;letter-spacing:.12em}
+.on-path .trail-callout h2{color:#ffe0a1;margin:.35em 0;font-size:1.68em}
+.on-path .trail-callout p{line-height:1.75;text-wrap:pretty}
+.on-path .trail-callout .trail-goal{margin-top:.55em;color:#b3dbe4;font-size:.9em}
+.on-path .trail-callout section>div{display:flex;gap:.7em;justify-content:center;margin-top:1.3em}
+.on-path .trail-callout button{min-height:42px;padding:.44em 1em}
+.on-path .vd-skip-door{position:absolute;top:calc(var(--bar) + env(safe-area-inset-top) + 12px);right:var(--right);z-index:4}
+@media(max-height:430px){
+  .on-path .trail-callout section{padding:12px 24px;width:min(100%,36em)}
+  .on-path .trail-callout section>div{margin-top:.65em}
+}
+
+
+#windbells{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+#windbells span{
+  position:absolute;left:0;top:0;white-space:nowrap;display:block;
+  padding:2px 12px;color:#f1fff7;text-align:center;letter-spacing:.05em;
+  font:bold clamp(12px,1.04vw,18px)/1.48 "Microsoft YaHei UI","Microsoft YaHei",sans-serif;
+  background:linear-gradient(90deg,transparent,#102f39b3 18%,#102f39b3 82%,transparent);
+  text-shadow:0 1px 2px #0c2334,0 0 6px #162f3c
+}
+#windbells span::after{content:"";display:block;width:8px;height:8px;position:absolute;
+  left:50%;top:100%;border-top:2px solid #fff9cf;border-left:2px solid #fff9cf;box-shadow:-1px -1px 0 #1b3249;transform:translate(-50%,-20%) rotate(-135deg)}
+#windbells [data-kind=main]{color:#ffe397;font-size:clamp(14px,1.24vw,21px);padding-inline:18px}
+#windbells [data-kind=main]::before{content:"";display:block;height:2px;background:linear-gradient(90deg,transparent,#ffd689,transparent);margin-bottom:2px}
+#windbells [data-kind=main]::after{border-color:#ffe397;width:10px;height:10px}
+#windbells [data-kind=spark]{width:9px;height:9px;min-width:0;border:1px solid white;background:#99efea;box-shadow:0 0 4px #164256;rotate:0deg;border-radius:100%;padding:0}
+#windbells [hidden]{display:none}
+

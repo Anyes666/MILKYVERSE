@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="192" height="192" fill="white" fill-rule="evenodd">
+  <title>跳弦</title>
+  <path d="M49 9H76L55 40H78L30 93 43 55H22Z M20 23H36L31 33H9ZM11 68H31L28 77H17ZM77 60H92L83 70H68Z" opacity="1"/>
+  <g transform="translate(85 22) scale(0.8)">
+  <path d="M0 -11 Q1 -1 10 0 Q1 1 0 11 Q-1 1 -10 0 Q-1 -1 0 -11Z" opacity="1"/>
+  </g>
+</svg>

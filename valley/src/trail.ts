@@ -1,7 +1,7 @@
-import {bounds,Z} from './space.ts';
-import {deckHalf,deckEnd,distance,riverX,solidAt,waterY,type Point,type Valley} from './world.ts';
+import {traversableBounds as bounds,Z} from './space.ts';
+import {deckHalf,deckEnd,deckPull,deckMouth,distance,riverX,solidAt,waterY,type Point,type Valley} from './world.ts';
 
-type Flags={bridge:boolean,rift:boolean};
+type Flags={bridge:boolean,rift:boolean,visitors?:readonly (Point&{y:number;radius?:number;height?:number})[]};
 const minX=Math.ceil(bounds.x0),minZ=Math.ceil(bounds.z0);
 const width=Math.floor(bounds.x1)-minX+1,height=Math.floor(bounds.z1)-minZ+1;
 const size=width*height;
@@ -58,8 +58,8 @@ export function findTrail(world:Valley,from:Point,to:Point,flags:Flags):Point[]{
   if(!inside(from.x,from.z)||!inside(to.x,to.z))return [];
   const rift=world.places.get('rift'),bridge=world.data.bridge;
   const start={x:from.x,z:from.z},goal={x:to.x,z:to.z};
-  function free(x:number,z:number,pad:number){
-    if(!inside(x,z))return false;
+  function free(x:number,z:number,pad:number,contact=0){
+    if(!inside(x,z)||!world.canTraverse(x,z))return false;
     if(!flags.rift&&rift&&(x-rift.x)**2+(z-rift.z)**2<(1.22+pad)**2)return false;
     for(const p of world.data.platforms){
       if((x-p.x)**2+(z-p.z)**2<(p.r+.28+pad)**2)return false;
@@ -69,8 +69,11 @@ export function findTrail(world:Valley,from:Point,to:Point,flags:Flags):Point[]{
     const y=river||ford||flags.bridge&&Math.abs(x-bridge.x)<8&&Math.abs(z-bridge.z)<2
       ?world.floor(x,z,-Infinity,flags.bridge):world.ground(x,z);
     if(river&&y<waterY(z)-.38)return false;
+    if(flags.visitors)for(const p of flags.visitors){
+      if(Math.abs(y-p.y)<(p.height??1.32)&&(x-p.x)**2+(z-p.z)**2<((p.radius??.938)+pad)**2)return false;
+    }
     for(const p of world.nearby(x,z)){
-      if((x-p.x)**2+(z-p.z)**2<(p.c+.28+pad)**2&&solidAt(p,y))return false;
+      if((x-p.x)**2+(z-p.z)**2<(p.c+.28+pad-contact)**2&&solidAt(p,y))return false;
     }
     return true;
   }
@@ -78,10 +81,16 @@ export function findTrail(world:Valley,from:Point,to:Point,flags:Flags):Point[]{
     const dx=bx-x,dz=bz-z,len=Math.hypot(dx,dz),n=Math.max(1,Math.ceil(len/.20));
     // Do not cut diagonally across the side of a raised deck. A narrow
     // strip of deep water may lie between two otherwise walkable samples.
-    if(flags.bridge&&dz&&Math.min(z,bz)<=bridge.z+deckHalf&&Math.max(z,bz)>=bridge.z-deckHalf){
-      for(const edge of [bridge.z-deckHalf,bridge.z+deckHalf]){
-        const t=(edge-z)/dz;
-        if(t>0&&t<1&&Math.abs(x+t*dx-bridge.x)<deckEnd-.19)return false;
+    // Beyond the bank the hero is still pulled between the rope posts.
+    // Leave a turning margin outside the full end of the rail.
+    if(flags.bridge&&dz&&Math.min(z,bz)<=bridge.z+deckPull&&Math.max(z,bz)>=bridge.z-deckPull){
+      for(const side of [-1,1]){
+        const rail=(bridge.z+side*deckHalf-z)/dz;
+        if(rail>0&&rail<1&&Math.abs(x+rail*dx-bridge.x)<deckEnd+.24)return false;
+        // Cross the funnel outside the posts. via() can turn up to .53 m
+        // early, otherwise the inbound assist catches a walk *off* the bridge.
+        const turn=(bridge.z+side*deckPull-z)/dz;
+        if(turn>0&&turn<1&&Math.abs(x+turn*dx-bridge.x)<deckMouth+.53)return false;
       }
     }
     for(let i=1;i<=n;i++){
@@ -91,7 +100,10 @@ export function findTrail(world:Valley,from:Point,to:Point,flags:Flags):Point[]{
     return true;
   }
   const openGoal=free(goal.x,goal.z,0);
-  if(!free(start.x,start.z,-1e-5))return [];
+  // A character brushed against two overlapping stall colliders can settle a
+  // few millimetres inside the first circle. Permit that contact only here.
+  // Every subsequent sample still has to clear the complete surface.
+  if(!free(start.x,start.z,-1e-5,.012))return [];
   if(distance(start,goal)<1e-6)return [start];
   if(openGoal&&clear(start.x,start.z,goal.x,goal.z))return [start,goal];
   if(!openGoal){
@@ -145,6 +157,8 @@ export function findTrail(world:Valley,from:Point,to:Point,flags:Flags):Point[]{
     const state=Number(flags.bridge)*2+Number(flags.rift);
     if(search.flags!==state){search.flags=state;samples.fill(0);}
     function sample(x:number,z:number){
+      // A guest or a stall is not part of the permanent terrain cache.
+      if(flags.visitors?.length)return free(x,z,.15);
       const k=2*(x-minX)+4*width*(z-minZ);
       if(!samples[k])samples[k]=free(x,z,.15)?1:2;
       return samples[k]===1;
@@ -181,7 +195,7 @@ export function findTrail(world:Valley,from:Point,to:Point,flags:Flags):Point[]{
         const cost=costs[id]+(dx&&dz?Math.SQRT2:1);
         if(seen[k]&&costs[k]<=cost)continue;
         if(!sample(nx,nz)||!sample(x+dx*.5,z+dz*.5))continue;
-        const nearDeck=flags.bridge&&Math.abs(x-bridge.x)<9&&Math.abs(z-bridge.z)<3;
+        const nearDeck=flags.bridge&&Math.abs(x-bridge.x)<deckMouth+1.6&&Math.abs(z-bridge.z)<3;
         if((fine||nearDeck)&&!clear(x,z,nx,nz))continue;
         seen[k]=1;previous[k]=id;costs[k]=cost;search.push(k,cost+heuristic(nx,nz));
       }

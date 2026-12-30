@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-3 -3 106 106" width="192" height="192" fill="white" fill-rule="evenodd">
+  <title>镜中锋</title>
+  <path d="M9 18 35 39V61L17 43Z M15 51 34 70 36 80 23 70Z" opacity="0.78"/>
+  <g transform="translate(100 0) scale(-1 1)">
+  <path d="M9 18 35 39V61L17 43Z M15 51 34 70 36 80 23 70Z" opacity="0.78"/>
+  </g>
+  <path d="M50 6 61 31 55 62 70 57 63 70H37L30 57 45 62 39 31ZM50 22 46 33 50 49 54 33Z" opacity="1"/>
+  <path d="M50 72.6l8 10.4 -8 10.4 -8 -10.4Z" opacity="1"/>
+</svg>

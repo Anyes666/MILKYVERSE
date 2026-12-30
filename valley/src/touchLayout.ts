@@ -43,7 +43,7 @@ export class TouchLayoutEditor {
   private draft:Layout;
   private field = by('layoutField');
   private live = by('touchDeck');
-  private drag:{id:number; key:TouchKey; dx:number; dy:number} | null = null;
+  private drag:{id:number; key:TouchKey; x:number; y:number; dx:number; dy:number; before:Point} | null = null;
   private handles = new Map<TouchKey,HTMLButtonElement>();
   private write:(value:string)=>boolean;
   private finish:(result:Finish)=>void;
@@ -56,8 +56,8 @@ export class TouchLayoutEditor {
     this.apply();
     this.field.onpointerdown = event => this.beginDrag(event);
     this.field.onpointermove = event => this.moveDrag(event);
-    this.field.onpointerup = event => this.endDrag(event);
-    this.field.onpointercancel = this.field.onlostpointercapture = event => this.endDrag(event);
+    this.field.onpointerup = event => this.endDrag(event,false);
+    this.field.onpointercancel = this.field.onlostpointercapture = event => this.endDrag(event,true);
     this.field.onkeydown = event => {
       const delta:Record<string,Point> = {ArrowLeft:{x:-1,y:0},ArrowRight:{x:1,y:0},ArrowUp:{x:0,y:-1},ArrowDown:{x:0,y:1}};
       const key = (event.target as HTMLElement).closest<HTMLElement>('[data-control-id]')?.dataset.controlId as TouchKey;
@@ -78,15 +78,15 @@ export class TouchLayoutEditor {
     // Chrome on Android can suppress the synthetic click following a fling.
     // Trust touch release only on the same button. Keyboard and mouse use click.
     const finishDraft = () => {
-      if (by('touchEditor').hidden || !this.feedback()) return;
+      if (by('touchEditor').hidden || this.drag || !this.feedback()) return;
       this.saved = {...this.draft};
       this.apply();
       const persisted = this.write(JSON.stringify({version:1,positions:this.saved}));
       this.finish(persisted?'saved':'session');
     };
     let press:number|null=null;
-    save.onpointerdown=e=>{if(e.pointerType==='touch'&&e.isPrimary)press=e.pointerId;};
-    save.onpointercancel=()=>{press=null;};
+    save.onpointerdown=e=>{if(e.pointerType==='touch'&&press===null)press=e.pointerId;};
+    save.onpointercancel=save.onlostpointercapture=e=>{if(e.pointerId===press)press=null;};
     save.onpointerup=e=>{
       if(e.pointerId!==press)return;
       press=null;
@@ -127,7 +127,7 @@ export class TouchLayoutEditor {
     by('layoutCancel').focus({preventScroll:true});
   }
   close() {
-    this.drag=null; by('touchEditor').hidden=true;
+    this.releaseDrag(); by('touchEditor').hidden=true;
     document.body.classList.remove('editing-keys'); by('hud').inert=false;
   }
 
@@ -136,12 +136,20 @@ export class TouchLayoutEditor {
     if (!handle || this.drag || event.button!==0) return;
     event.preventDefault();
     const rect=handle.getBoundingClientRect();
-    this.drag={id:event.pointerId,key:handle.dataset.controlId as TouchKey,dx:event.clientX-rect.left,dy:event.clientY-rect.top};
+    const key=handle.dataset.controlId as TouchKey;
+    this.drag={
+      id:event.pointerId,key,x:event.clientX,y:event.clientY,
+      dx:event.clientX-rect.left,dy:event.clientY-rect.top,before:this.draft[key]
+    };
     handle.classList.add('dragging'); handle.focus({preventScroll:true}); handle.setPointerCapture(event.pointerId);
   }
   private moveDrag(event:PointerEvent) {
     const drag=this.drag;
     if (!drag || event.pointerId!==drag.id) return;
+    if (Math.hypot(event.clientX-drag.x,event.clientY-drag.y)<1) {
+      this.setPoint(drag.key,drag.before);
+      return;
+    }
     const field=this.field.getBoundingClientRect(), handle=this.handles.get(drag.key)!;
     this.setPoint(drag.key,{
       x:dragFraction(event.clientX,drag.dx,field.left,field.width,handle.offsetWidth),
@@ -151,10 +159,21 @@ export class TouchLayoutEditor {
   private setPoint(key:TouchKey,point:Point) {
     this.draft[key]=point; place(this.handles.get(key)!,point);
   }
-  private endDrag(event:PointerEvent) {
-    if (this.drag?.id!==event.pointerId) return;
-    this.handles.get(this.drag.key)!.classList.remove('dragging');
-    this.drag=null; this.feedback();
+  private releaseDrag() {
+    const drag=this.drag;
+    if(!drag)return;
+    this.drag=null;
+    const handle=this.handles.get(drag.key)!;
+    handle.classList.remove('dragging');
+    if(handle.hasPointerCapture(drag.id))handle.releasePointerCapture(drag.id);
+  }
+  private endDrag(event:PointerEvent,cancelled:boolean) {
+    const drag=this.drag;
+    if(drag?.id!==event.pointerId)return;
+    if(cancelled)this.setPoint(drag.key,drag.before);
+    else this.moveDrag(event);
+    this.releaseDrag();
+    this.feedback();
   }
   private feedback(message='拖动按键到顺手的位置') {
     const bounds = keys.map(key=>this.handles.get(key)!.getBoundingClientRect());

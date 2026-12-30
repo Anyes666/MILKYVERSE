@@ -118,6 +118,28 @@ test('锁定方向后不会掉头，冲锋的侧边与尾端内外同预警一�
   }
 });
 
+test('攀爬时风种从脚底擦过，起手、敲碗窗口和实际命中共享身体高度',()=>{
+  for(const [feet,inside] of [[1.34,true],[1.36,false],[-1.04,true],[-1.06,false]] as const){
+    const {g,e}=arena('wisp');g.hero.mode='climb';g.hero.y=feet;
+    updateEnemies(g,dt);assert.equal(e.mode==='tell',inside);
+    // Move vertically after the warning has locked in.
+    g.hero.y=0;updateEnemies(g,dt);e.clock=.2;g.hero.y=feet;
+    assert.equal(canAnswerBeat(g),inside);
+    g.seeds.push({x:g.hero.x,z:g.hero.z,y:e.y+1.15,dx:0,dz:0,life:1});
+    g.rings(dt);
+    assert.equal(g.hero.hp<g.profile.hp,inside);
+  }
+});
+test('抓墙攀出小兽前爪的高度后，已发起的扑击无法隔空命中',()=>{
+  for(const [feet,inside] of [[1.39,true],[1.41,false]] as const){
+    const {g,e}=arena();updateEnemies(g,dt);
+    g.hero.mode='climb';g.hero.y=feet;e.clock=.2;
+    assert.equal(canAnswerBeat(g),inside);
+    for(let i=0;i<50;i++)updateEnemies(g,dt);
+    assert.equal(g.hero.hp<g.profile.hp,inside);
+  }
+});
+
 test('风种每第三击分三道，听距外或避开全部射线不能招架',()=>{
   const {g,e}=arena('wisp');e.count=2;updateEnemies(g,dt);
   const lanes=forecast(g,e);assert.equal(lanes.length,3);

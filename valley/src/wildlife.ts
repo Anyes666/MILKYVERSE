@@ -111,7 +111,8 @@ export class Wildlife {
         }
         y=floor;
       }
-      if(clear&&!g.festival.inhabitants.some(p=>distance(p.p,{x,z})<.89)){
+      if(clear&&!g.festival.inhabitants.some(p=>distance(p.p,{x,z})<.89)&&
+         !g.visitors.some(p=>Math.abs(p.y-y)<1.32&&distance(p,{x,z})<1.07)){
         Object.assign(k,{x,z,y,route:[],next:0,yaw:a+Math.PI});
         return true;
       }
@@ -129,13 +130,18 @@ export class Wildlife {
     }
     if(h.mode!=='ground'||this.frightened&&escort)return;
     if(d<.58&&h.speed<.06){this.shoulder(k);return;}
+    if(!escort&&g.visitors.some(p=>Math.abs(p.y-k.y)<1.32&&distance(k,p)<.934)){
+      // The player may have changed their answer while the kit waited.
+      // Pick a safe shoulder using the same ground tests as a recall.
+      if(this.shoulder(k))return;
+    }
     if(d<1.42)return;
     if(g.now>=k.next){
       k.next=g.now+.47;
       const dx=h.x-k.x,dz=h.z-k.z;
       const beside={x:h.x-dx/d*1.04,z:h.z-dz/d*1.04};
       k.want=beside;
-      k.route=findTrail(g.world,k,beside,{bridge:g.save.groveBridge,rift:g.save.rift}).slice(1);
+      k.route=findTrail(g.world,k,beside,{bridge:g.save.groveBridge,rift:g.save.rift,visitors:escort?undefined:g.visitors}).slice(1);
     }
     const goal=k.route[0];
     if(!goal)return;
@@ -144,7 +150,12 @@ export class Wildlife {
     const pace=escort?Math.min(4.45,1.15+d*.66):Math.min(6.75,1.45+d*.89);
     const amount=Math.min(pace*dt,r);
     k.yaw=facing(goal.x-k.x,goal.z-k.z);
-    k.x+=Math.sin(k.yaw)*amount;k.z+=Math.cos(k.yaw)*amount;
+    const x=k.x+Math.sin(k.yaw)*amount,z=k.z+Math.cos(k.yaw)*amount;
+    // If furniture appeared partway through a stride, replan immediately.
+    if(!escort&&g.visitors.some(p=>Math.abs(p.y-k.y)<1.32&&distance(p,{x,z})<.93)){
+      k.next=0;k.route=[];return;
+    }
+    k.x=x;k.z=z;
     k.y=g.world.floor(k.x,k.z,k.y,g.save.groveBridge);
     k.pace=pace;k.step+=amount*3.72;
   }

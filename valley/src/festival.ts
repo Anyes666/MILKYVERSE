@@ -1,7 +1,8 @@
 import type {Adventure} from './simulation.ts';
+import {festivalOrder} from './characters.ts';
 import type {Place,Point} from './world.ts';
 import {distance,facing,waterY,clamp} from './world.ts';
-import {findTrail} from './trail.ts';
+import {walkingTrail} from './pedestrians.ts';
 import {maxStamina} from './save.ts';
 import {directions,flow,keepsakes,score,voices,tableSetting} from './supper.ts';
 import {rollCall,tableTime} from './homecoming.ts';
@@ -26,6 +27,15 @@ const dinnerSpeech=[
   ['阿斑','我数过了，碗上四个小手印。还差一个大的。'],
   ['奶蛙','把手给我。好啦！明年换你来敲第一声。'],
   ['哞哞','手先别收回去呀。来，锅底最后一勺，归你了。']
+] as const;
+// Heard only when replaying supper after all eight relatives have returned.
+const reunionSpeech=[
+  ['栗芽','我数了两遍，大家都有碗。石鼓，你怎么还往旁边挪呀？'],
+  ['石鼓','我坐的这儿……从前是个空位。每年都有人摆一只蓝碗。'],
+  ['砂砾','嗯，桌子接长了两回，那只碗一寸也没挪过。'],
+  ['石鼓','那我挪一挪，咱们就又有一个空位了。'],
+  ['绯灯','小蛙，你看！大家的灯都往河边去了。'],
+  ['奶蛙','我给它们指的路。万一今晚，还有人找不到家呢？']
 ] as const;
 interface Resident {p:Place;leg:number;wait:number}
 export class Festival {
@@ -67,7 +77,7 @@ export class Festival {
   }
   melodyStart=-100;melodyBeat=0;flash=-1;flashEnd=0;
   hintUntil=0;hint='';banter=new Set<string>();
-  feastStart=-100;feastBeat=0;feast=false;
+  feastStart=-100;feastBeat=0;feast=false;reunion=false;lastReunion=false;
   ringing=false;ringStart=-100;private answered=0;
   get scene(){return this.ringing||this.feast;}
   get ringAge(){return this.g.now-this.ringStart;}
@@ -80,10 +90,12 @@ export class Festival {
   get quest(){return destination(this.g);}
   objective(){return this.g.sail.active?this.quest:viaRiver(this.g,this.quest);}
   get a(){return this.g.save.supper;}
+  knownWorkshops=():readonly string[]=>[];
   get locations(){
     const s=this.g.save;
     const unlocked=['camp',...s.stones,...(s.won?['bell']:[]),...this.a.rest];
-    return unlocked.map(id=>({id,title:names[id]||(['西桥','东桥','枫坡','西邮路','上游','暖坡','飞岩','岩洞外'][Number(id.slice(-1))]+'汤摊')}));
+    const visits=this.knownWorkshops().map(id=>this.g.world.places.get(id)).filter(p=>p?.kind==='workshop');
+    return unlocked.map(id=>({id,title:names[id]||(['西桥','东桥','枫坡','西邮路','上游','暖坡','飞岩','岩洞外'][Number(id.slice(-1))]+'汤摊')})).concat(visits.map(p=>({id:p!.id,title:p!.title})));
   }
   stopRace(){
     if(!this.race)return;
@@ -108,6 +120,13 @@ export class Festival {
     if(g.inBattle||g.hero.mode!=='ground'||this.race||g.busy||g.activity||g.wildlife.guiding>=0||this.a.parcel==='carrying')return false;
     if(!this.locations.some(d=>d.id===id))return false;
     let dest:Point;
+    const arrival=g.world.places.get(id);
+    if(arrival?.kind==='workshop'){
+      const entry=g.world.data.village.find(p=>p.tag===id);
+      if(!entry)return false;
+      this.travel(arrival,true,entry);
+      g.checkpoint(true);return true;
+    }
     if(locations[id]){const [x,z]=locations[id];dest={x,z};}
     else{
       const p=g.world.places.get(id)!;
@@ -119,11 +138,14 @@ export class Festival {
     this.travel(dest);g.checkpoint(true);
     return true;
   }
-  private travel(p:Point,ring=true){
+  private travel(p:Point,ring=true,entry?:Point){
     const g=this.g;
     g.wildlife.release();this.signalTime=-100;g.heard=null;g.target=null;g.combat.clear();
-    g.teleport(p);g.hero.speed=0;g.hero.clip='Idle';g.hero.yaw=0;g.invincible=1;
-    g.pulses=[];g.seeds=[];g.near=undefined;g.sound('travel',g.hero);if(ring)g.sound('bell',g.hero);
+    g.teleport(p);g.hero.speed=0;g.hero.clip='Idle';g.invincible=1;
+    g.hero.yaw=entry?facing(entry.x-p.x,entry.z-p.z):0;
+    g.pulses=[];g.seeds=[];g.near=undefined;
+    g.sound('travel',g.hero,entry?'workshop':'',g.hero.yaw);
+    if(ring)g.sound('bell',g.hero);
   }
   say(who:string,line:string,p:Point=this.g.hero){
     this.g.sound('dialogue',p,who+'｜'+line);
@@ -228,15 +250,24 @@ export class Festival {
   trace(){
     const g=this.g,h=g.hero,to=this.objective();
     const goal=to.id==='lookout'?{x:to.x,z:to.z-4.64}:to;
-    const path=findTrail(g.world,h,goal,{bridge:g.save.groveBridge,rift:g.save.rift});
+    const path=walkingTrail(g,goal);
     this.trail=path.length?path:h.mode==='glide'?[{x:h.x,z:h.z},{x:goal.x,z:goal.z}]:[];
     this.trailFor=to.id;this.nextTurn=1;this.recheck=g.now+.36;
   }
   private followSignal(){
     const g=this.g,h=g.hero;
     if(g.now-this.signalTime>=10||g.inBattle||g.activity)return;
-    while(this.nextTurn<this.trail.length-1&&distance(h,this.trail[this.nextTurn])<.53)this.nextTurn++;
-    if(g.now<this.recheck)return;
+    while(this.nextTurn<this.trail.length-1){
+      const turn=this.trail[this.nextTurn],start=this.trail[this.nextTurn-1];
+      if(distance(h,turn)>=Math.min(.53,.46*distance(start,turn)))break;
+      this.nextTurn++;
+    }
+    // A bank can be narrower than half a second of walking. Change the
+    // guide as we clear it, before the next footstep turns back onto the deck.
+    if(g.now<this.recheck){
+      if((this.trailFor==='crossing'||this.trailFor==='ford')&&this.trailFor!==this.objective().id)this.trace();
+      return;
+    }
     this.recheck=g.now+.53;
     if(this.trailFor!==this.objective().id){this.trace();return;}
     const a=this.trail[this.nextTurn-1],b=this.trail[this.nextTurn];
@@ -251,8 +282,10 @@ export class Festival {
       case 'guide':this.guide(p);return true;
       case 'table':
         if(!a.invited){
+          const door=g.field&&!g.save.voyage.pages[1]?.reply&&!g.save.won&&!g.save.opened.includes('chest0')&&!g.save.stones.length;
           if(!a.intro)g.commit('intro',{type:'intro'});
-          this.say('奶蛙',g.save.won?'得去山上敲一声饭铃，他才肯下来。':
+          this.say('奶蛙',door?'四只小碗，一只大碗。咦？我还没进屋呢，谁在里面喊我回来啦？':
+            g.save.won?'得去山上敲一声饭铃，他才肯下来。':
             g.save.opened.includes('chest0')?'饭帖说的那双大手，正好握得住这只碗。':'四只小的，一只大的。碗底有阿鼠的字！“饭帖藏在对岸木匣里。”');
           if(g.target==='table')g.target=null;
         }else if(g.inBattle||h.mode!=='ground'||g.busy){
@@ -329,11 +362,17 @@ export class Festival {
       g.sound('safeHome',g.hero,'',this.answered);
     }
     if(this.answered===4&&t>=rollCall.answer){
+      // The four notes are free to ring beneath the leader's voice. Wait for
+      // the last syllable before the fifth note answers, unless the player skips.
+      if(!skip&&g.dialogueActive()){this.ringStart+=1/60;return;}
       this.answered++;
       g.sound('bell',g.world.places.get('bell')!);
       this.say('石鼓','第五声……石鼓，平安。');
     }
-    if(!(skip&&t>.72)&&t<rollCall.end)return;
+    if(!(skip&&t>.72)){
+      if(t<rollCall.end)return;
+      if(g.dialogueActive()){this.ringStart+=1/60;return;}
+    }
     const position={x:4.29,z:-40.83};
     g.commit('invite',{type:'invite',position},o=>{
       this.ringing=false;
@@ -345,6 +384,7 @@ export class Festival {
   startFeast(){
     const g=this.g;
     this.feast=true;this.feastStart=g.now;this.feastBeat=0;
+    this.reunion=this.a.dinner&&festivalOrder.every(id=>g.party.state.unlocked.includes(id));
     g.checkpoint(true);this.travel({x:4.35,z:-40.37},false);g.hero.yaw=facing(1.75,1.42);
     g.party.restore();g.saveParty();g.sound('meal');g.dancing=true;
   }
@@ -352,7 +392,8 @@ export class Festival {
     const g=this.g;
     if(g.pending.has('dinner'))return;
     const finish=(ok:boolean)=>{
-      this.feast=false;g.dancing=false;g.hero.clip='Idle';g.near=undefined;
+      this.lastReunion=this.reunion;
+      this.feast=false;this.reunion=false;g.dancing=false;g.hero.clip='Idle';g.near=undefined;
       g.checkpoint(true);
       if(ok)g.sound('credits',g.hero,'',tableSetting(this.a));
     };
@@ -363,8 +404,15 @@ export class Festival {
   }
   feastTick(skip:boolean){
     const g=this.g,t=g.now-this.feastStart;
-    if(skip&&t>.62||t>=tableTime.end){this.endFeast();return;}
+    if(skip&&t>.62){this.endFeast();return;}
+    const cue=this.feastBeat<dinnerSpeech.length?this.feastBeat*tableTime.step:tableTime.end;
+    if(this.feastBeat&&t>=cue&&g.dialogueActive()){this.feastStart+=1/60;return;}
+    if(t>=tableTime.end){this.endFeast();return;}
     if(t>=this.feastBeat*tableTime.step&&this.feastBeat<dinnerSpeech.length){
+      if(this.reunion){
+        const [who,line]=reunionSpeech[this.feastBeat++];
+        this.say(who,line);g.hero.clip='Groove';return;
+      }
       let [who,line]:readonly [string,string]=dinnerSpeech[this.feastBeat++];
       if(this.feastBeat===2&&g.save.mail.sent){
         line=g.save.mail.word===0?'汤凉得刚好。你们真的……等我吃饭了。':'我照着纸船上的地址走，果然一粒米都没走错。';

@@ -1,0 +1,222 @@
+{
+  "tide_hammer": {
+    "name": "陶绯跳",
+    "role": "锤 · 星钉匠",
+    "attack": "小心脚趾",
+    "skill": "钉一颗星",
+    "description": "把冲击存在星钉里。再击中时，星钉带动周围的敌人一同震颤。",
+    "color": "#ff9268",
+    "cooldown": 8,
+    "scale": 1.46,
+    "walk": "Run",
+    "dance": "Groove",
+    "hp": 126,
+    "attackPower": 118,
+    "defense": 13,
+    "cost": 55,
+    "burstCooldown": 14,
+    "burst": "整条街都听见",
+    "light": {
+      "clip": "JabL",
+      "frames": 15,
+      "hit": 6,
+      "damage": 17,
+      "reach": 2.65,
+      "arc": 1.62,
+      "push": 0.28
+    },
+    "follow": {
+      "clip": "JabR",
+      "frames": 17,
+      "hit": 7,
+      "damage": 20,
+      "reach": 3.25,
+      "arc": 2.2,
+      "push": 0.4
+    },
+    "finish": {
+      "clip": "Bash",
+      "frames": 23,
+      "hit": 10,
+      "damage": 28,
+      "reach": 3.45,
+      "arc": 2.1,
+      "push": 0.98
+    },
+    "cast": {
+      "clip": "Slam",
+      "frames": 22,
+      "hit": 9
+    },
+    "ultimate": {
+      "clip": "Burst",
+      "frames": 40,
+      "hit": 16
+    }
+  },
+  "tide_swift": {
+    "name": "简千折",
+    "role": "风 · 逆风邮差",
+    "attack": "三封急件",
+    "skill": "借道一程",
+    "description": "纸燕在折角转向，再掠过附近的敌人。追着燕尾可看清安全落点。",
+    "color": "#70dedb",
+    "cooldown": 6,
+    "scale": 1.42,
+    "walk": "Run",
+    "dance": "Groove",
+    "hp": 99,
+    "attackPower": 108,
+    "defense": 9,
+    "cost": 50,
+    "burstCooldown": 12,
+    "burst": "全城开窗",
+    "light": {
+      "clip": "JabL",
+      "frames": 11,
+      "hit": 4,
+      "damage": 11,
+      "reach": 11,
+      "arc": 1.38,
+      "push": 0
+    },
+    "follow": {
+      "clip": "JabR",
+      "frames": 12,
+      "hit": 5,
+      "damage": 13,
+      "reach": 11.5,
+      "arc": 1.45,
+      "push": 0
+    },
+    "finish": {
+      "clip": "Bash",
+      "frames": 17,
+      "hit": 7,
+      "damage": 18,
+      "reach": 12,
+      "arc": 1.69,
+      "push": 0.12
+    },
+    "cast": {
+      "clip": "Slam",
+      "frames": 17,
+      "hit": 6
+    },
+    "ultimate": {
+      "clip": "Burst",
+      "frames": 32,
+      "hit": 11
+    }
+  },
+  "tide_petal": {
+    "name": "荀照棠",
+    "role": "花 · 倒影街花灯师",
+    "attack": "落瓣三叠",
+    "skill": "隔水花幕",
+    "description": "以花幕接下攻击。花影向外展开，护住伙伴，点亮真实的目标。",
+    "color": "#ffc0d5",
+    "cooldown": 9,
+    "scale": 1.52,
+    "walk": "Run",
+    "dance": "Groove",
+    "hp": 113,
+    "attackPower": 99,
+    "defense": 14,
+    "cost": 60,
+    "burstCooldown": 15,
+    "burst": "一街花各自亮",
+    "light": {
+      "clip": "JabL",
+      "frames": 14,
+      "hit": 6,
+      "damage": 13,
+      "reach": 8.5,
+      "arc": 1.69,
+      "push": 0
+    },
+    "follow": {
+      "clip": "JabR",
+      "frames": 15,
+      "hit": 6,
+      "damage": 15,
+      "reach": 9,
+      "arc": 1.76,
+      "push": 0
+    },
+    "finish": {
+      "clip": "Bash",
+      "frames": 21,
+      "hit": 9,
+      "damage": 20,
+      "reach": 10,
+      "arc": 1.98,
+      "push": 0.12
+    },
+    "cast": {
+      "clip": "Slam",
+      "frames": 22,
+      "hit": 9
+    },
+    "ultimate": {
+      "clip": "Burst",
+      "frames": 40,
+      "hit": 15
+    }
+  },
+  "tide_reel": {
+    "name": "沈绛梨",
+    "role": "水 · 打捞人",
+    "attack": "浮漂三点",
+    "skill": "收一寸",
+    "description": "让金盏尾追着浮漂打水。收紧鱼线牵回轻敌，遇到重桩时把自己拉过去。",
+    "color": "#67c4fa",
+    "cooldown": 7,
+    "scale": 1.51,
+    "walk": "Run",
+    "dance": "Groove",
+    "hp": 106,
+    "attackPower": 110,
+    "defense": 11,
+    "cost": 55,
+    "burstCooldown": 14,
+    "burst": "这一竿，放海",
+    "light": {
+      "clip": "JabL",
+      "frames": 13,
+      "hit": 5,
+      "damage": 12,
+      "reach": 9,
+      "arc": 1.43,
+      "push": 0
+    },
+    "follow": {
+      "clip": "JabR",
+      "frames": 14,
+      "hit": 6,
+      "damage": 15,
+      "reach": 9.5,
+      "arc": 1.43,
+      "push": 0
+    },
+    "finish": {
+      "clip": "Bash",
+      "frames": 20,
+      "hit": 8,
+      "damage": 23,
+      "reach": 10.5,
+      "arc": 1.63,
+      "push": 0.18
+    },
+    "cast": {
+      "clip": "Slam",
+      "frames": 19,
+      "hit": 7
+    },
+    "ultimate": {
+      "clip": "Burst",
+      "frames": 36,
+      "hit": 13
+    }
+  }
+}

@@ -19,7 +19,6 @@ import android.view.ViewGroup;
 import android.view.WindowManager;
 import android.webkit.RenderProcessGoneDetail;
 import android.webkit.WebChromeClient;
-import android.webkit.ConsoleMessage;
 import android.util.Base64;
 import android.util.Log;
 import android.webkit.WebResourceRequest;
@@ -44,12 +43,12 @@ public final class ValleyActivity extends Activity {
     private static final String HOME = "https://" + HOST + "/game/index.html";
     private static final String ADVENTURE = "https://" + HOST + "/game/adventure.html";
     private static final int SAVE_PHOTO = 1;
+    private static final int SAVE_VOYAGE_PHOTO = 2;
+    private int pendingRequest;
     private byte[] pendingPhoto;
     private WebView game;
-    private boolean quitting;
+    private boolean quitting, backPending;
     private int requestedFps = 60;
-    private DisplayProbe probe;
-    private EglProbe eglProbe;
     private boolean clockRunning, clockPending;
     private WebMessagePort framePort;
     private boolean portReady;
@@ -161,7 +160,11 @@ public final class ValleyActivity extends Activity {
     public final class DisplaySettings {
         @JavascriptInterface public void savePhoto(String dataUrl) {
             byte[] photo = albumPhoto(dataUrl);
-            runOnUiThread(() -> choosePhotoFile(photo));
+            runOnUiThread(() -> choosePhotoFile(photo, SAVE_PHOTO));
+        }
+        // The browser cannot pick a filesystem path or read another APK asset.
+        @JavascriptInterface public void saveVoyagePhoto() {
+            runOnUiThread(() -> choosePhotoFile(null, SAVE_VOYAGE_PHOTO));
         }
         @JavascriptInterface public String clockNs() { return Long.toString(System.nanoTime()); }
         @JavascriptInterface public boolean startFrames() {
@@ -171,36 +174,6 @@ public final class ValleyActivity extends Activity {
             return true;
         }
         @JavascriptInterface public void stopFrames(){runOnUiThread(ValleyActivity.this::stopClock);}
-        @JavascriptInterface public void probeSurface() {
-            runOnUiThread(() -> {
-                if (game==null || probe!=null || isFinishing() || game.getUrl()==null) return;
-                Uri uri=Uri.parse(game.getUrl());
-                if (!local(uri) || !"profile".equals(uri.getQueryParameter("trial"))) return;
-                probe=new DisplayProbe(ValleyActivity.this,requestedFps,(frames,elapsed)->{
-                    closeProbe();
-                    if(game!=null)game.evaluateJavascript("window.dispatchEvent(new CustomEvent('echoSurfaceResult',{detail:{frames:"+frames+",ms:"+elapsed+"}}))",null);
-                });
-                addContentView(probe,new ViewGroup.LayoutParams(-1,-1));
-            });
-        }
-        @JavascriptInterface public void stopProbe() { runOnUiThread(ValleyActivity.this::closeProbe); }
-        @JavascriptInterface public void probeEgl() {
-            runOnUiThread(() -> {
-                if (game == null || game.getUrl() == null || eglProbe != null || isFinishing()) return;
-                Uri page = Uri.parse(game.getUrl());
-                if (!local(page) || !"egl".equals(page.getQueryParameter("trial"))) return;
-                eglProbe = new EglProbe(ValleyActivity.this, requestedFps, new EglProbe.Listener() {
-                    @Override public void phase(String name) {
-                        if (game != null) game.evaluateJavascript("document.getElementById('loadmsg').textContent=" + JSONObject.quote(name), null);
-                    }
-                    @Override public void finished(JSONObject result) {
-                        closeProbe();
-                        if (game != null) game.evaluateJavascript("window.dispatchEvent(new CustomEvent('echoEglResult',{detail:" + result + "}))", null);
-                    }
-                });
-                addContentView(eglProbe, new ViewGroup.LayoutParams(-1, -1));
-            });
-        }
         @JavascriptInterface public void setTarget(int fps) {
             if (validRate(fps)) runOnUiThread(() -> { requestedFps = fps; applyDisplayRate(); });
         }
@@ -229,19 +202,23 @@ public final class ValleyActivity extends Activity {
         } catch (IllegalArgumentException malformed) { return null; }
     }
 
-    private void choosePhotoFile(byte[] photo) {
-        if (pendingPhoto != null || game == null || game.getUrl() == null || isFinishing() || isDestroyed()) return;
+    private void choosePhotoFile(byte[] photo, int request) {
+        if (pendingRequest != 0 || game == null || game.getUrl() == null || isFinishing() || isDestroyed()) return;
         Uri page = Uri.parse(game.getUrl());
-        if (!local(page) || !"/game/adventure.html".equals(page.getPath())) return;
-        if (photo == null) {
+        if (!playerPage(page) || !"/game/adventure.html".equals(page.getPath())) return;
+        boolean voyage = request == SAVE_VOYAGE_PHOTO;
+        if (!voyage && photo == null) {
             Toast.makeText(this, "照片无法读取，请重新拍摄。", Toast.LENGTH_SHORT).show();
             return;
         }
         pendingPhoto = photo;
+        pendingRequest = request;
         Intent save = new Intent(Intent.ACTION_CREATE_DOCUMENT).addCategory(Intent.CATEGORY_OPENABLE)
-                .setType("image/jpeg").putExtra(Intent.EXTRA_TITLE, "回响谷-" + System.currentTimeMillis() + ".jpg");
-        try { startActivityForResult(save, SAVE_PHOTO); }
+                .setType(voyage ? "image/webp" : "image/jpeg")
+                .putExtra(Intent.EXTRA_TITLE, voyage ? "风起千屿·天亮以后.webp" : "风起千屿-" + System.currentTimeMillis() + ".jpg");
+        try { startActivityForResult(save, request); }
         catch (ActivityNotFoundException | SecurityException unavailable) {
+            pendingRequest = 0;
             pendingPhoto = null;
             Toast.makeText(this, "无法打开系统文件选择器。", Toast.LENGTH_SHORT).show();
         }
@@ -249,37 +226,34 @@ public final class ValleyActivity extends Activity {
 
     @Override protected void onActivityResult(int request, int result, Intent data) {
         super.onActivityResult(request, result, data);
-        if (request != SAVE_PHOTO) return;
+        if (request != SAVE_PHOTO && request != SAVE_VOYAGE_PHOTO) return;
+        if (pendingRequest != 0 && pendingRequest != request) return;
+        boolean voyage = request == SAVE_VOYAGE_PHOTO;
+        pendingRequest = 0;
         byte[] photo = pendingPhoto;
         pendingPhoto = null;
         if (result != RESULT_OK) return;
         Uri uri = data == null ? null : data.getData();
-        if (photo == null || uri == null || !"content".equals(uri.getScheme())) {
-            Toast.makeText(this, "照片未保存，请在相册重试。", Toast.LENGTH_SHORT).show();
+        if ((!voyage && photo == null) || uri == null || !"content".equals(uri.getScheme())) {
+            Toast.makeText(this, "照片未保存，请回到游戏重试。", Toast.LENGTH_SHORT).show();
             return;
         }
         new Thread(() -> {
             try (OutputStream out = getContentResolver().openOutputStream(uri, "w")) {
                 if (out == null) throw new IOException();
-                out.write(photo);
+                if (voyage) {
+                    try (InputStream src = getAssets().open("game/assets/voyage-family.webp", AssetManager.ACCESS_STREAMING)) {
+                        byte[] buffer = new byte[32768];
+                        int n;
+                        while ((n = src.read(buffer)) != -1) out.write(buffer, 0, n);
+                    }
+                } else out.write(photo);
             } catch (IOException | RuntimeException failure) {
-                runOnUiThread(() -> Toast.makeText(this, "照片未保存，请在相册重试。", Toast.LENGTH_SHORT).show());
+                runOnUiThread(() -> Toast.makeText(this, "照片未保存，请回到游戏重试。", Toast.LENGTH_SHORT).show());
                 return;
             }
             runOnUiThread(() -> Toast.makeText(this, "照片已保存", Toast.LENGTH_SHORT).show());
         }, "EchoPhoto").start();
-    }
-
-    private void closeProbe() {
-        if (eglProbe != null) {
-            eglProbe.cancel();
-            if (eglProbe.getParent() instanceof ViewGroup) ((ViewGroup)eglProbe.getParent()).removeView(eglProbe);
-            eglProbe = null;
-        }
-        if(probe!=null){
-            if(probe.getParent() instanceof ViewGroup)((ViewGroup)probe.getParent()).removeView(probe);
-            probe=null;
-        }
     }
 
     @Override public void onCreate(Bundle state) {
@@ -325,6 +299,21 @@ public final class ValleyActivity extends Activity {
         return "/game/".equals(uri.getPath()) || "/game/index.html".equals(uri.getPath());
     }
 
+    // Only player navigation belongs in the packaged WebView. Asset URLs may have version hashes.
+    private static boolean playerPage(Uri uri) {
+        if (!local(uri) || !(title(uri) || "/game/adventure.html".equals(uri.getPath()))) return false;
+        for (String key : uri.getQueryParameterNames()) {
+            if ("event".equals(key)) {
+                if (title(uri) || uri.getQueryParameters(key).size() != 1) return false;
+                String event = uri.getQueryParameter(key);
+                if (!"voyage".equals(event) && !"rain".equals(event)) return false;
+                continue;
+            }
+            if (!"journey".equals(key) && !"view".equals(key) && !"asset".equals(key)) return false;
+        }
+        return true;
+    }
+
     private static String type(String path) {
         if (path.endsWith(".html")) return "text/html";
         if (path.endsWith(".js")) return "application/javascript";
@@ -333,13 +322,15 @@ public final class ValleyActivity extends Activity {
         if (path.endsWith(".wasm")) return "application/wasm";
         if (path.endsWith(".glb")) return "model/gltf-binary";
         if (path.endsWith(".webp")) return "image/webp";
+        if (path.endsWith(".mp3")) return "audio/mpeg";
         if (path.endsWith(".jpg")) return "image/jpeg";
         if (path.endsWith(".png")) return "image/png";
         return "application/octet-stream";
     }
 
-    private WebResourceResponse bundled(Uri uri) {
-        if (local(uri)) {
+    private WebResourceResponse bundled(WebResourceRequest request) {
+        Uri uri = request.getUrl();
+        if (request.isForMainFrame() ? playerPage(uri) : local(uri)) {
             String name = uri.getPath().substring(1);
             if (name.endsWith("/")) name += "index.html";
             try {
@@ -359,6 +350,7 @@ public final class ValleyActivity extends Activity {
     }
 
     private void openGame() {
+        backPending = false;
         game = new WebView(this);
         game.setBackgroundColor(Color.rgb(46, 74, 62));
         WebSettings settings = game.getSettings();
@@ -368,18 +360,10 @@ public final class ValleyActivity extends Activity {
         settings.setAllowContentAccess(false);
         settings.setSupportMultipleWindows(false);
         game.addJavascriptInterface(new DisplaySettings(), "EchoDisplay");
-        game.setWebChromeClient(new WebChromeClient() {
-            @Override public boolean onConsoleMessage(ConsoleMessage message) {
-                if (message.message().startsWith("ECHO_FRAME_REPORT ") && local(Uri.parse(message.sourceId()))) {
-                    Log.i("EchoBench", message.message());
-                    return true;
-                }
-                return super.onConsoleMessage(message);
-            }
-        });
+        game.setWebChromeClient(new WebChromeClient());
         game.setWebViewClient(new WebViewClient() {
             @Override public WebResourceResponse shouldInterceptRequest(WebView view, WebResourceRequest req) {
-                return bundled(req.getUrl());
+                return bundled(req);
             }
             @Override public void onReceivedHttpError(WebView view, WebResourceRequest req, WebResourceResponse res) {
                 if (local(req.getUrl())) Log.w("EchoAssets", "HTTP " + res.getStatusCode() + " " + req.getUrl().getPath());
@@ -388,12 +372,10 @@ public final class ValleyActivity extends Activity {
                 if (local(req.getUrl())) Log.w("EchoAssets", "WebView " + error.getErrorCode() + " " + error.getDescription() + " " + req.getUrl().getPath());
             }
             @Override public boolean shouldOverrideUrlLoading(WebView view, WebResourceRequest req) {
-                Uri uri = req.getUrl();
-                return !req.isForMainFrame() || !local(uri) || !(title(uri) || "/game/adventure.html".equals(uri.getPath()));
+                return !req.isForMainFrame() || !playerPage(req.getUrl());
             }
             @Override public boolean onRenderProcessGone(WebView view, RenderProcessGoneDetail detail) {
                 stopClock();
-                closeProbe();
                 if (game == view) game = null;
                 ((android.view.ViewGroup)view.getParent()).removeView(view);
                 view.destroy();
@@ -404,18 +386,11 @@ public final class ValleyActivity extends Activity {
             }
         });
         setContentView(game);
-        String area = getIntent().getStringExtra("benchmark");
-        if ("camp".equals(area) || "forest".equals(area) || "boss".equals(area)) {
-            String member = getIntent().getStringExtra("character");
-            if (!"frog".equals(member) && !"mouse".equals(member) && !"egg".equals(member) && !"aban".equals(member)) member = "frog";
-            int fps = getIntent().getIntExtra("fps", 60);
-            game.loadUrl(ADVENTURE + "?trial=frames&seconds=20&quality=high&fps=" + (validRate(fps) ? fps : 60) + "&area=" + area + "&character=" + member + "&show=result");
-        } else {
-            game.loadUrl(HOME);
-        }
+        game.loadUrl(HOME);
     }
 
     @Override public void onBackPressed() {
+        if (quitting || backPending) return;
         if (game == null || game.getUrl() == null) { finish(); return; }
         String url = game.getUrl();
         Uri page = Uri.parse(url);
@@ -426,29 +401,34 @@ public final class ValleyActivity extends Activity {
             });
             return;
         }
-        if (page.getQueryParameter("trial") != null || "nature".equals(page.getQueryParameter("view"))) {
-            closeProbe();
+        if ("nature".equals(page.getQueryParameter("view"))) {
             String id = page.getQueryParameter("journey");
             game.loadUrl(ADVENTURE + ("2".equals(id) || "3".equals(id) ? "?journey=" + id : ""));
             return;
         }
-        game.evaluateJavascript("(function(){"
+        // Gameplay owns the overlay stack and any pending settlement. Older bundles lack this hook.
+        WebView active = game;
+        backPending = true;
+        active.evaluateJavascript("(function(){"
+                + "if(typeof window.valleyBack==='function')return window.valleyBack()===true;"
                 + "if(document.body.matches('.album-active,.song-active')){"
                 + "window.dispatchEvent(new KeyboardEvent('keydown',{key:'Escape',code:'Escape',cancelable:true}));return true}"
                 + "var p=document.getElementById('panel');if(p&&!p.hidden){document.getElementById('closePanel').click();return true}"
                 + "return false})()", handled -> {
-            if ("true".equals(handled) || game == null || !url.equals(game.getUrl()) || quitting || isFinishing()) return;
+            if (active != game) return;
+            backPending = false;
+            if ("true".equals(handled) || !url.equals(active.getUrl()) || quitting || isFinishing()) return;
             quitting = true;
-            AlertDialog dialog = new AlertDialog.Builder(this).setMessage("退出《奶家物语：回响谷》？")
+            AlertDialog dialog = new AlertDialog.Builder(this).setMessage("退出《风起千屿》？")
                 .setPositiveButton("退出", (d,w) -> finish()).setNegativeButton("继续冒险", null).create();
             dialog.setOnDismissListener(d -> quitting=false);dialog.show();
         });
     }
 
-    @Override protected void onPause() { stopClock(); closeProbe(); if (game != null) game.onPause(); super.onPause(); }
+    @Override protected void onPause() { stopClock(); if (game != null) game.onPause(); super.onPause(); }
     @Override protected void onResume() { super.onResume(); if (game != null) game.onResume(); }
     @Override protected void onDestroy() {
-        stopClock();closeProbe();
+        stopClock();
         if (game != null) { ((android.view.ViewGroup)game.getParent()).removeView(game);game.destroy();game=null; }
         super.onDestroy();
     }

@@ -36,6 +36,16 @@ function check(a:string,b:string,bridge=false,rift=false,times?:number[]){
   assert.ok(distance(path.at(-1)!,goal)<=1.321);
   walk(path,bridge,rift);return path;
 }
+test('红顶小屋外贴住摊脚后仍可从原位置向外绕，不能穿过摊子',()=>{
+  const p={x:10.260706873415911,z:-37.55983657641048},goal={x:20,z:-20};
+  const path=findTrail(world,p,goal,{bridge:false,rift:false});
+  assert.deepEqual(path[0],p);
+  assert.deepEqual(path.at(-1),goal);
+  assert.ok(path[1].z<p.z,'先离开屋檐，再折向东北');
+  walk(path,false,false);
+  const inside={x:10.808248787699798,z:-36.69035935649542};
+  assert.deepEqual(findTrail(world,inside,goal,{bridge:false,rift:false}),[]);
+});
 test('断桥靠浅滩过溪，修复后走桥，回到未修存档不沿用旧路线',()=>{
   const detour=check('bridge-e','bridge-w');
   assert.ok(detour.some(p=>Math.abs(p.z-Z(32))<1.25));

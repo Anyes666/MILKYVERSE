@@ -6,6 +6,7 @@ import type {Adventure} from './simulation.ts';
 import type {ValleyView} from './render.ts';
 import {clipName,type CharacterId} from './characters.ts';
 import {rollCall,tableTime} from './homecoming.ts';
+import {GroupPortrait} from './groupPortrait.ts';
 import {clamp,distance,deltaAngle,facing} from './world.ts';
 
 // All four lens pieces are rigid children of Hand.R. The original handle
@@ -30,6 +31,8 @@ export class Acting {
   private name:Gesture='Knock';
   private member:CharacterId='frog';
   private hands=new Map<CharacterId,Hands>();
+  private portraits=new Map<CharacterId,GroupPortrait>();
+  private facingCamera=false;
   private fruit:Mesh;
   private shell:Mesh;
   private lip=new Vector3(0,-.037,.471);
@@ -67,18 +70,35 @@ export class Acting {
     const bowls=[...this.hands].filter(([,h])=>h.dish?.isEnabled()).map(([id,h])=>[id,h.dish!.position.asArray()]);
     return {bowls,fruit:this.fruit?.isEnabled()?this.fruit.position.asArray():null};
   }
-  constructor(v:ValleyView,g:Adventure){
-    this.g=g;this.v=v;
-    for(const [id,a] of v.readyActors){
+  register(id:CharacterId,a:AssetContainer){
+      if(this.hands.has(id))return;
+      const v=this.v;
       const left=a.transformNodes.find(n=>n.name==='Hand.L'),right=a.transformNodes.find(n=>n.name==='Hand.R');
       const head=a.transformNodes.find(n=>n.name==='Head');
       if(id==='egg'?!head:!left||!right)throw Error('缺少动作挂点 '+id);
       this.hands.set(id,{left,right,head,dish:v.clone('LittleBowl','开饭 · '+id)});
-    }
+      // The egg's entire shell is its head, so only adjust its seat direction.
+      if(id!=='egg')this.portraits.set(id,new GroupPortrait(a));
+  }
+  constructor(v:ValleyView,g:Adventure){
+    this.g=g;this.v=v;
+    for(const [id,a] of v.readyActors)this.register(id,a);
     this.fruit=v.clone('HoneyPear','留给你的一口');
     this.shell=v.ring('#ffe799',.084);this.shell.scaling.setAll(.205);this.shell.setEnabled(false);
     // Sample the wrists only after the animation engine has evaluated them.
-    v.scene.onAfterAnimationsObservable.add(()=>this.attach());
+    v.scene.onAfterAnimationsObservable.add(()=>{
+      this.attach();
+      if(!g.festival.feast)return;
+      const mix=clamp((g.now-g.festival.feastStart-tableTime.dance)/.52,0,1);
+      if(!mix)return;
+      this.facingCamera=true;
+      for(const id of g.party.state.unlocked)this.portraits.get(id)?.face(v.camera.position,mix*mix*(3-2*mix));
+    });
+    v.scene.onAfterRenderObservable.add(()=>{
+      if(!this.facingCamera)return;
+      for(const portrait of this.portraits.values())portrait.restore();
+      this.facingCamera=false;
+    });
   }
   private start(name:Gesture){
     const g=this.g;
@@ -145,10 +165,16 @@ export class Acting {
   private attach(){
     const v=this.v,g=this.g;
     this.shell.setEnabled(false);
+    // Dishes and fruit live outside the skeleton so they can be passed
+    // between actors. Respect a hidden player while the shutter is open.
+    if(!g.festival.feast&&!v.hero.isEnabled()){
+      for(const hand of this.hands.values())hand.dish.setEnabled(false);
+      this.fruit.setEnabled(false);return;
+    }
     for(const [id,hand] of this.hands){
       const dish=hand.dish;
 
-      const eating=g.character===id?v.playing==='Taste':g.festival.feast&&g.now-g.festival.feastStart<tableTime.dance;
+      const eating=g.character===id?v.playing==='Taste':g.party.state.unlocked.includes(id)&&g.festival.feast&&g.now-g.festival.feastStart<tableTime.dance;
       const pos=eating?this.palm(id,hand):undefined;
       dish.setEnabled(!!pos);
       if(pos){

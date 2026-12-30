@@ -1,0 +1,72 @@
+{
+  "sha256": "5ce2755c385f3ec1897baa47f5ba2ef5548a9e3686bd72444ce7e73086a3083f",
+  "bytes": 2254384,
+  "fixed_chest_points": 1853,
+  "lid_points": 1492,
+  "lid_max_error_m": 1.566019905016624e-07,
+  "triangles": 59526,
+  "previous": 24325,
+  "delta": 35201,
+  "meshes": {
+    "Chest": {
+      "vertices": 8168,
+      "triangles": 6234,
+      "previous": 92,
+      "delta": 6142
+    },
+    "ChestOpen": {
+      "vertices": 8168,
+      "triangles": 6234,
+      "previous": 60,
+      "delta": 6174
+    },
+    "EchoBowl": {
+      "vertices": 3072,
+      "triangles": 4066,
+      "previous": 3950,
+      "delta": 116
+    },
+    "Fire": {
+      "vertices": 4139,
+      "triangles": 7750,
+      "previous": 3856,
+      "delta": 3894
+    },
+    "Lantern": {
+      "vertices": 3788,
+      "triangles": 4448,
+      "previous": 156,
+      "delta": 4292
+    },
+    "Pennant": {
+      "vertices": 3748,
+      "triangles": 5344,
+      "previous": 53,
+      "delta": 5291
+    },
+    "PostBox": {
+      "vertices": 5530,
+      "triangles": 7504,
+      "previous": 2826,
+      "delta": 4678
+    },
+    "RopePost": {
+      "vertices": 3908,
+      "triangles": 4396,
+      "previous": 1568,
+      "delta": 2828
+    },
+    "Sign": {
+      "vertices": 3986,
+      "triangles": 4328,
+      "previous": 50,
+      "delta": 4278
+    },
+    "SupperTable": {
+      "vertices": 7957,
+      "triangles": 9222,
+      "previous": 11714,
+      "delta": -2492
+    }
+  }
+}

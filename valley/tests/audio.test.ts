@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import type {Adventure, Signal} from '../src/simulation.ts';
+import {readMix} from '../src/mix.ts';
 import {ValleyAudio} from '../src/audio.ts';
 import {arrangementLength, beatSeconds, frequency, listeningNotes, musicNotes, phraseLength, phraseRest} from '../src/music.ts';
 import {dialogueSpeaker, replyNotes, type Speaker} from '../src/milktone.ts';
@@ -249,7 +250,11 @@ test('战斗、解谜、结局叠放的保守幅度上界留有余量', async ()
   audio.event(signal('meal'));
   const river = context.sources.find(source => source.loop)!.buffer!;
   const samplePeak = river.samples.reduce((max, value) => Math.max(max, Math.abs(value)), 0);
-  assert.ok(samplePeak <= .20001);
+  assert.ok(samplePeak > .05 && samplePeak <= .20001);
+  const occupied = river.samples.reduce((count, x) => count + Number(x !== 0), 0);
+  assert.ok(occupied < river.samples.length * .06, '溪流之间应保留静音');
+  assert.equal(river.samples[0], 0);
+  assert.equal(river.samples.at(-1), 0);
   const bound = (source: Source) => {
     let amplitude = source.loop ? samplePeak : 1;
     for (let gain = source.output; gain && gain !== context.destination; gain = gain.output) {
@@ -282,6 +287,27 @@ test('同地连续配乐先经过三十二种乐句，黄昏的音色、密度�
   assert.deepEqual(opening, [62, 66, 69, 71].map(frequency));
   assert.equal(musicNotes('camp', 0, 0, true)[0].timbre, 'sine');
   assert.notDeepEqual(musicNotes('sail', 12, 0), musicNotes('cart', 12, 0));
+});
+
+test('星灯会翻页拟声区分八人，快速连按与静音不叠放', async () => {
+  const {audio, context, frame} = fixture();
+  const cast = ['绯灯','泠汐','逐羽','栗芽','鸣弦','雪绒','砂砾','月眠'];
+  assert.deepEqual(cast.map(name=>dialogueSpeaker(name)), ['ember','brook','gale','moss','volt','frost','dune','luna']);
+  audio.letter('绯灯');
+  assert.equal(context.sources.length, 0);
+  await audio.set(true);
+  frame(.5,true);
+  for(const [i,name] of cast.entries()){
+    frame(1+i*.6,true);
+    const before=context.sources.length;
+    for(let j=0;j<4;j++)audio.letter(name, true);
+    assert.equal(context.sources.length-before,replyNotes(dialogueSpeaker(name)!,0,true).length);
+  }
+  await audio.set(false);
+  const off=context.sources.length;
+  frame(9,true);
+  audio.letter('奶蛙');
+  assert.equal(context.sources.length,off);
 });
 
 test('原创角色拟声各异，重复对话受限，解谜与双人合奏提示优先', async () => {
@@ -359,4 +385,41 @@ test('解谜音仍在播放时先保留点灯反馈，待提示结束以后再�
   assert.equal(context.sources.filter(source => pitch(source) === 1108).length, 1);
   frame(1.1);
   assert.equal(context.sources.filter(source => pitch(source) === 1108).length, 1);
+});
+
+test('a damaged preference cannot mute the cast, and saved channels are independent',()=>{
+  const defaults={speech:100,effects:100,music:100,ambience:100,calls:true};
+  for(const invalid of [undefined,null,'null','{}','false','[1]','{','{"speech":"0","calls":"off"}'])
+    assert.deepEqual(readMix(invalid),defaults);
+  assert.deepEqual(readMix('{"speech":32.5,"effects":108,"music":-20,"ambience":66,"calls":false}'),
+    {speech:33,effects:100,music:0,ambience:66,calls:false});
+});
+
+test('cinematic and field audio remain distinct through pause, global mute and resume',async()=>{
+  const {audio,frame,context}=fixture();
+  audio.adjust({speech:74,effects:0,music:87,ambience:15,calls:false});
+  assert.equal(audio.dialogueBus,undefined);
+  assert.equal(audio.foleyBus,undefined);
+  assert.equal(context.resumes,0);
+  await audio.set(true);
+  const speech=audio.dialogueBus!.output as unknown as Gain;
+  const effects=audio.foleyBus!.output as unknown as Gain;
+  assert.notEqual(speech,effects);
+  assert.equal(speech.gain.value,.74);
+  assert.equal(effects.gain.value,0);
+  const water=context.sources.find(s=>s.loop)!;
+  assert.ok(Math.abs(water.output!.output!.gain.value-.35*.15)<1e-7);
+  frame(1,true);
+  audio.adjust({...audio.mix,effects:61});
+  assert.equal(audio.mix.calls,false);
+  assert.equal(effects.gain.values.at(-1)?.value,.61);
+  assert.equal(speech.gain.values.at(-1)?.value,.74);
+  await audio.set(false);
+  assert.equal(audio.foleyBus,undefined);
+  assert.equal(audio.dialogueBus,undefined);
+  await audio.set(true);
+  assert.equal(audio.mix.speech,74);
+  assert.equal(audio.mix.effects,61);
+  assert.equal(audio.dialogueBus!.output as unknown as Gain,speech);
+  assert.equal(audio.foleyBus!.output as unknown as Gain,effects);
 });

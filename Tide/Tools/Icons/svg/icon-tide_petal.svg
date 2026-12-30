@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="192" height="192" fill="white" fill-rule="evenodd">
+  <title>隔水花幕</title>
+  <path d="M42 60Q13 60 14 25Q34 32 36 44Z M44 73Q5 71 7 45L20 58Z" opacity="0.82"/>
+  <g transform="translate(100 0) scale(-1 1)">
+  <path d="M42 60Q13 60 14 25Q34 32 36 44Z M44 73Q5 71 7 45L20 58Z" opacity="0.82"/>
+  </g>
+  <path d="M50 8Q71 29 50 57Q29 29 50 8Z M15 74Q50 84 85 74Q50 103 15 74Z" opacity="1"/>
+  <g transform="translate(50 66) scale(0.9)">
+  <path d="M0 -11 Q1 -1 10 0 Q1 1 0 11 Q-1 1 -10 0 Q-1 -1 0 -11Z" opacity="1"/>
+  </g>
+</svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="192" height="192" fill="white" fill-rule="evenodd">
+  <title>compass</title>
+  <path d="M81 12 64 61 19 88 36 39ZM65 32 45 42 57 53Z" opacity="1"/>
+  <path d="M54 11Q17 15 15 57Q3 13 54 11ZM46 89Q83 85 85 43Q97 87 46 89Z" opacity="0.75"/>
+</svg>

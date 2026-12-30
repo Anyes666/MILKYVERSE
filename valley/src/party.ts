@@ -54,7 +54,9 @@ export class PartyManager {
   }
   recruit(id:CharacterId){
     if(this.state.unlocked.includes(id))return false;
-    this.state.unlocked.push(id);
+    // The collection keeps its gallery order before and after a reload.
+    // Pull history and the user's four combat slots keep their own order.
+    this.state.unlocked=partyOrder.filter(who=>who===id||this.state.unlocked.includes(who));
     if(this.state.order.length<4)this.state.order.push(id);
     return true;
   }

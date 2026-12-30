@@ -131,8 +131,14 @@ export function contains(p:Threat,h:Point){
   const dx=h.x-p.x,dz=h.z-p.z,t=Math.max(0,Math.min(p.length,dx*p.ux+dz*p.uz));
   return Math.hypot(dx-p.ux*t,dz-p.uz*t)<p.radius;
 }
+// The visible seed is about 0.2 m in radius. Use the same body interval
+// for acquiring a target, the gold reply window and the travelling seed.
+export const seedAtHeight=(y:number,feet:number)=>y>feet-.2&&y<feet+2.2;
 function inHeight(g:Adventure,e:Foe){
-  return e.attack==='seed'?Math.abs(g.hero.y-e.y-.15)<1.55:Math.abs(g.hero.y-e.y)<(e.kind==='boss'?3.4:2.9);
+  const h=g.hero;
+  if(e.kind==='wisp')return seedAtHeight(e.y+1.15,h.y);
+  if(e.kind==='beast'&&h.mode==='climb'&&h.y-e.y>1.4)return false;
+  return Math.abs(h.y-e.y)<(e.kind==='boss'?3.4:2.9);
 }
 export function canReply(g:Adventure,e:Foe){
   return g.echoCooldown<=1e-6&&e.mode==='tell'&&e.clock>0&&e.clock<=replyWindow+1e-8&&g.targetable(e)
@@ -152,6 +158,7 @@ export function answerBeat(g:Adventure){
   target.mode='exposed';target.clock=target.kind==='boss'?2.35:1.6;
   const before=g.party.current.energy;
   g.combat.gain(g.character,12);
+  g.combat.lantern.armCatch();
   g.signals.push({type:'reply',x:target.x,y:target.y,z:target.z,label:'回声招架',
     value:g.party.current.energy-before,source:g.character,target:target.id});
   if(target.kind==='beast')g.cart.invite(target);
@@ -219,20 +226,25 @@ export function updateEnemies(g:Adventure,dt:number){
     if(!g.targetable(e))continue;
     const boss=e.kind==='boss',d=distance(e,h);
     e.flash=Math.max(0,e.flash-dt);
-    const outside=distance(h,e.origin)>(boss?19:16);
-    if(boss)e.awayTime=outside?e.awayTime+dt:0;
-    if(outside||(!boss&&Math.abs(h.y-e.y)>7)){
+    const outside=distance(h,e.origin)>(boss?19:16)||(!boss&&Math.abs(h.y-e.y)>7);
+    e.awayTime=outside&&(boss||e.health<e.max)?e.awayTime+dt:0;
+    if(outside){
       if(boss&&e.health<e.max&&e.awayTime<4)g.inBattle=true;
       e.mode='idle';
       if(distance(e,e.origin)>.03)approach(g,e,e.origin,2*dt);
-      if(boss&&e.awayTime>=4&&(e.health<e.max||g.drum.encore)){
-        e.health=e.max;e.phase=1;e.count=0;g.drum.reset();
+      if(e.awayTime>=4-1e-8&&(e.health<e.max||boss&&g.drum.encore)){
+        e.health=e.max;e.phase=1;e.count=0;e.clock=0;
+        e.wetUntil=e.markUntil=e.spreadAfter=e.refractAfter=0;
+        if(boss)g.drum.reset();
       }
       continue;
     }
     e.y=g.world.floor(e.x,e.z,e.y,g.save.groveBridge);
-    const height=Math.abs(h.y-e.y)<(boss?3.4:2.9);
-    if(e.mode==='idle'&&(d>(boss?10:7.4)||!height)){
+    const height=inHeight(g,e);
+    // A real hit reveals the attacker beyond the passive detection radius.
+    // Let interrupted attacks, freezes and knockback finish on their own.
+    // Briefly passing the leash must not erase the injured enemy's alert.
+    if(e.mode==='idle'&&e.health>=e.max&&(d>(boss?10:7.4)||!height)){
       if(distance(e,e.origin)>.03)approach(g,e,e.origin,2*dt);
       continue;
     }

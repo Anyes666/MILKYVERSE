@@ -25,7 +25,7 @@ ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / 'verification' / 'valley'
 PERFORMANCE = OUT / 'echo-3' / 'performance'
 AREAS = ('camp', 'forest', 'boss')
-CHARACTERS = ('frog', 'mouse', 'egg', 'aban')
+CHARACTERS = tuple(json.loads((ROOT / 'valley/art/party-moves.json').read_text(encoding='utf8')))
 FPS = (30, 60, 90, 120, 144, 210)
 GAME = 'http://127.0.0.1:8765/game/'
 
@@ -56,7 +56,7 @@ def arguments(argv=None):
     parser.add_argument('--areas', default=','.join(AREAS), metavar='camp,forest,boss')
     actor = parser.add_mutually_exclusive_group()
     actor.add_argument('--character', choices=CHARACTERS)
-    actor.add_argument('--party', action='store_true', help='measure the four current characters')
+    actor.add_argument('--party', action='store_true', help='measure all currently playable characters')
     parser.add_argument('--ab', action='store_true', help=argparse.SUPPRESS)
     args = parser.parse_args(argv)
     if args.ab:
@@ -172,7 +172,8 @@ def run(argv=None):
     args = arguments(argv)
     args.game = os.environ.get('ECHO_GAME_URL', GAME).rstrip('/') + '/'
     now = datetime.now(timezone.utc)
-    directory = PERFORMANCE / args.tag / now.strftime('%Y%m%dT%H%M%S.%fZ')
+    base = OUT / 'lantern' / 'performance' if args.tag.startswith('lantern-') else PERFORMANCE
+    directory = base / args.tag / now.strftime('%Y%m%dT%H%M%S.%fZ')
     directory.mkdir(parents=True)
     path = directory / 'frames.json'
     report = {

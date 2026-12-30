@@ -10,7 +10,8 @@ import {MemoryJournal,initial,maxStamina} from '../src/save.ts';
 import {findTrail} from '../src/trail.ts';
 import {canAnswerBeat,replyTarget} from '../src/enemy.ts';
 import {X,Z,bounds} from '../src/space.ts';
-import {characters,isCharacter,partyOrder,type CharacterId} from '../src/characters.ts';
+import {characters,isCharacter,founders as partyOrder,lanternOrder,type CharacterId} from '../src/characters.ts';
+import {chapters,pool,tickets} from '../src/lantern.ts';
 import {fishKinds} from '../src/fishing.ts';
 import {diners,flights,otters} from '../src/picnic.ts';
 import {tracks} from '../src/echoPlay.ts';
@@ -43,8 +44,11 @@ const full=process.argv.includes('--all');
 const explore=full||process.argv.includes('--explore');
 const preferred=process.argv.find(a=>a.startsWith('--character='))?.split('=')[1];
 if(preferred&&!isCharacter(preferred))throw Error('未知角色 '+preferred);
+const guestPath=process.argv.find(a=>a.startsWith('--guests='))?.split('=')[1];
+if(guestPath&&(!['story','draw'].includes(guestPath)||preferred||explore))throw Error('单独使用 --guests=story 或 --guests=draw');
+const guests:CharacterId[]|undefined=guestPath==='story'?chapters.map(c=>c.id):guestPath==='draw'?[...pool]:undefined;
 const bossActions=new Map<CharacterId,Set<string>>();const bossDamage:Partial<Record<CharacterId,number>>={};
-const evidence=new URL('../../verification/valley/echo-3/playthrough/',import.meta.url);mkdirSync(evidence,{recursive:true});
+const evidence=new URL('../../verification/valley/starfall/playthrough/',import.meta.url);mkdirSync(evidence,{recursive:true});
 const milestones:{name:string,seconds:number,hp:number}[]=[];
 const results:{activity:string;startSeconds:number;durationSeconds:number;result:Record<string,unknown>}[]=[];
 const drumTrials:{name:string;waves:{raisedAt:number;lit:string[];extinguished:string[]}[]}[]=[];
@@ -114,7 +118,7 @@ async function fight(e:Foe){
  while(e.mode!=='down'&&tick<limit){
    const d=distance(h,e),dir=vec(e),keys:Key[]=[];
    if(boss&&process.argv.includes('--trace')&&tick%600===0)console.log('钟庭',Math.round(s.now),e.mode,Math.round(e.health),s.character,Math.round(h.hp),[h.x,h.y,h.z,e.x,e.y,e.z].map(Math.round),s.save.fruit);
-   const lineup=s.party.state.order,rotation:CharacterId[]=['frog','aban','mouse','egg'];
+   const lineup=s.party.state.order,rotation:CharacterId[]=guests??['frog','aban','mouse','egg'];
    const desired=preferred&&isCharacter(preferred)&&lineup.includes(preferred)?preferred:boss?rotation[Math.floor((tick-start)/140)%4]:lineup[(encounters-1)%lineup.length];
    if(s.character!==desired&&s.party.state.members[desired].hp>0)s.switchCharacter(desired);
    const actor=s.character,member=s.party.current;
@@ -145,7 +149,11 @@ async function nearbyFight(){const e=s.foes.filter(e=>e.mode!=='down'&&e.mode!==
 async function walk(end:Point,range=1.6){
  for(let retry=0;retry<12&&distance(h,end)>range+.15;retry++){
    const way=findTrail(w,h,end,{bridge:s.save.groveBridge,rift:s.save.rift});
-   const path=way.length>1&&retry<3?way.slice(1):route(end,Math.max(.95,range-.08));let interrupt=false;
+   // The player trail intentionally stops 1.30 m from solid interactables.
+   // Take the final step with ordinary controls. A 1 m fallback grid has
+   // no open cell inside the 1.12 m target around a rune (clearance 1.17).
+   const footstep=range>=1&&distance(h,end)<1.61&&!clear(end.x,end.z);
+   const path=footstep?[end]:way.length>1&&retry<3?way.slice(1):route(end,Math.max(.95,range-.08));let interrupt=false;
    for(const p of path){let count=0;while(distance(h,end)>range&&distance(h,p)>.15&&count++<12000){if(await nearbyFight()){interrupt=true;break;}
        const [x,z]=vec(p),before={x:h.x,z:h.z};await frame(x,z);
        if(count>40&&distance(h,before)<.0005&&h.mode==='ground'&&!s.busy){interrupt=true;break;}}
@@ -164,6 +172,13 @@ async function ready(){while(s.busy)await frame();}
 async function use(id:string,range=1.65,key:Key='use'){
  await at(id,range);await ready();if(await nearbyFight())await at(id,range);await frame();
  if(s.near?.id!==id){await at(id,1.22);await frame();}
+ // Two prompts can still overlap after a different battle exit. Approach
+ // the intended one until the game's own prompt selects it before using it.
+ if(s.near?.id!==id){
+   const place=w.places.get(id)??s.places.find(p=>p.id===id)!;
+   for(let i=0;i<22&&s.near?.id!==id&&distance(place,h)>.3;i++)await frame(...vec(place));
+   await frame();
+ }
  assert.equal(s.near?.id,id,'交互项不符 '+JSON.stringify({id,player:[h.x,h.z],near:s.near?.id}));
  if(process.argv.includes('--trace')&&key==='bowl')console.log('试音',id,s.echoCooldown,s.inBattle,s.save.supper.song);
  await frame(0,0,[key]);mark('交互 '+id);
@@ -638,9 +653,26 @@ await frame(0,0,['use']);assert.ok(s.save.stones.includes('wind'));mark('滑翔�
 assert.ok(s.save.supper.wind&&s.festival.ringIndex===2,'实际穿过两道风环');
 for(let i=0;i<120;i++)await frame(.8,.6);while(h.mode!=='ground')await frame();
 await use('fruit6');await use('chest4');if(explore){await use('cache5');await use('shelter6');await use('shelter2');await use('cache7');await use('shelter4');await use('cache6');await use('chest3');for(const e of s.foes.filter(e=>e.kind!=='boss'&&e.mode!=='down')){await walk(e.origin,3);if(e.mode!=='down')await fight(e);}}
+if(guests){
+ await ready();
+ if(s.inBattle)await nearbyFight();
+ for(const q of chapters)assert.equal(await s.joinFamily({id:q.id}),q.id);
+ // Spend only tickets earned during this route. The deterministic quantiles exercise a
+ // different order from the gallery with the same no-duplicates rule.
+ if(guestPath==='draw'){
+   assert.equal(tickets(s.save),12);
+   for(const roll of [.66,.95,.12,.5])assert.ok(await s.joinFamily({roll}));
+   assert.equal(tickets(s.save),0);
+   assert.deepEqual(new Set(s.save.lantern.draws),new Set(pool));
+   assert.ok(lanternOrder.every(id=>s.party.state.unlocked.includes(id)));
+ }
+ assert.equal(await s.joinFamily({order:guests,active:guests[0]}),guests[0]);
+ assert.deepEqual((await j.read()).party.order,guests);
+ mark('星灯编队 '+guests.join('/'));
+}
 await use('fruit7');await walk({x:X(6),z:Z(51)},1.5);const boss=s.foes.find(e=>e.kind==='boss')!;
 if(boss.mode!=='down')await fight(boss);
-if(!preferred){assert.deepEqual(new Set(bossActions.keys()),new Set(partyOrder));for(const id of partyOrder)assert.ok((bossDamage[id]??0)>0,'首领战实际伤害来源 '+id);}
+if(!preferred){assert.deepEqual(new Set(bossActions.keys()),new Set(guests??partyOrder));for(const id of guests??partyOrder)assert.ok((bossDamage[id]??0)>0,'首领战实际伤害来源 '+id);}
 else if(isCharacter(preferred))assert.deepEqual(Object.keys(bossDamage),[preferred],'指定伙伴承担首领伤害');
 assert.ok(s.save.won);await use('chest5');await use('bell');assert.ok(s.festival.ringing);
 const homeSounds:number[]=[];
@@ -678,7 +710,7 @@ assert.deepEqual(await j.read(),s.save,'独立内存存档中实际写入的完�
 assert.equal(sourceFingerprint(),version.sourceTsSha256,'回放期间规则源码有改动，请重跑');
 const result={
  version,
- character:preferred??'四人轮换',
+ character:preferred??(guests?guests.map(id=>characters[id].name).join('、'):'四人轮换'),
  bossActions:Object.fromEntries([...bossActions].map(([id,acts])=>[id,[...acts]])),
  bossDamageBySource:bossDamage,reactions:s.combat.log,
  method:'已知路线，固定 60 Hz，从空白内存档提交标准玩家输入及地图回访。模拟时长，含探索移动与等待。钓鱼采用游戏原有随机数。',
@@ -686,7 +718,7 @@ const result={
  encounters,progress:s.save,milestones,
  ...(full?{activities:results,drumTrials}:{}),
 };
-const filename=(full?'full':explore?'completionist':'journey')+(preferred?'-'+preferred:'');
+const filename=(full?'full':explore?'completionist':'journey')+(preferred?'-'+preferred:guestPath?'-'+guestPath:'');
 const output=new URL(filename+'.json',evidence),temporary=new URL(`.${filename}-${randomUUID()}.tmp`,evidence);
 try{
  writeFileSync(temporary,JSON.stringify(result,null,2));

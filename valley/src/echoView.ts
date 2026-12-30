@@ -1,4 +1,4 @@
-import type {InstantiatedEntries} from '@babylonjs/core/assetContainer';
+import {copyEcho,type EchoActor} from './echoActor.ts';
 import {TransformNode} from '@babylonjs/core/Meshes/transformNode';
 import {Mesh} from '@babylonjs/core/Meshes/mesh';
 import {StandardMaterial} from '@babylonjs/core/Materials/standardMaterial';
@@ -13,7 +13,7 @@ interface StepLamp {p:StepMark;ring:Mesh;token:Mesh;stage:number;index:number;go
 export class EchoView {
   private v:ValleyView;
   private root:TransformNode;
-  private actor?:InstantiatedEntries;
+  private actor?:EchoActor;
   private skin:StandardMaterial;
   private playing='';
   private token:Mesh;
@@ -43,16 +43,8 @@ export class EchoView {
   }
   private spawn(g:Adventure){
     const v=this.v,source=v.readyActors.get(g.character)!;
-    // Rebuild one independent skeleton for playback. An attached character
-    // normally has the external player root, which is not part of its asset.
     v.pack.detach();
-    const parents=source.rootNodes.map(n=>n.parent);
-    try{
-      for(const n of source.rootNodes)n.parent=null;
-      this.actor=source.instantiateModelsToScene(name=>'影/'+name,false,{doNotInstantiate:true});
-    }finally{
-      source.rootNodes.forEach((n,i)=>{n.parent=parents[i];});
-    }
+    this.actor=copyEcho(source);
     for(const n of this.actor.rootNodes){
       n.parent=this.root;n.setEnabled(true);
       for(const body of n.getChildMeshes()){

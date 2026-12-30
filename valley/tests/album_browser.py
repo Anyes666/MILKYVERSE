@@ -122,7 +122,9 @@ class AlbumCheck:
             self.hit('[data-photo="download"]')
         download.value.save_as(path)
         with Image.open(path) as photo:
-            assert photo.format == 'JPEG' and max(photo.size) <= 960
+            assert photo.format == 'JPEG' and max(photo.size) <= 1920
+            if self.width >= 1280:
+                assert 960 < max(photo.size) <= self.width, photo.size
             assert min(photo.size) > 140 and min(ImageStat.Stat(photo).stddev) > 14
             self.result['savedPhotos'][name] = {'file': path.name, 'pixels': photo.size, 'bytes': path.stat().st_size,
                                                 'sha256': hashlib.sha256(path.read_bytes()).hexdigest()}

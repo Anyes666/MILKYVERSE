@@ -1,0 +1,132 @@
+{
+  "blender": "5.2.0 LTS",
+  "glb_bytes": 1131108,
+  "triangles": 35802,
+  "models": {
+    "Angler": {
+      "triangles": 10952,
+      "size_xyz_blender": [
+        1.123,
+        0.918,
+        1.489
+      ],
+      "bounds_gltf": [
+        [
+          -0.5613,
+          0,
+          -0.459
+        ],
+        [
+          0.5613,
+          1.489,
+          0.459
+        ]
+      ],
+      "axis_mount_blender": [
+        0,
+        0,
+        0
+      ]
+    },
+    "FordStone": {
+      "triangles": 2996,
+      "size_xyz_blender": [
+        1.58,
+        2.3,
+        0.48
+      ],
+      "bounds_gltf": [
+        [
+          -0.79,
+          -0.48,
+          -1.15
+        ],
+        [
+          0.79,
+          0,
+          1.15
+        ]
+      ],
+      "axis_mount_blender": [
+        0,
+        0,
+        0
+      ]
+    },
+    "LeafTile": {
+      "triangles": 956,
+      "size_xyz_blender": [
+        1.78,
+        1.78,
+        0.12
+      ],
+      "bounds_gltf": [
+        [
+          -0.89,
+          -0.12,
+          -0.89
+        ],
+        [
+          0.89,
+          0,
+          0.89
+        ]
+      ],
+      "axis_mount_blender": [
+        0,
+        0,
+        0
+      ]
+    },
+    "MossLamp": {
+      "triangles": 11002,
+      "size_xyz_blender": [
+        0.45,
+        0.45,
+        1.9
+      ],
+      "bounds_gltf": [
+        [
+          -0.225,
+          0,
+          -0.225
+        ],
+        [
+          0.225,
+          1.9,
+          0.225
+        ]
+      ],
+      "axis_mount_blender": [
+        0,
+        0,
+        0
+      ]
+    },
+    "Nest": {
+      "triangles": 9896,
+      "size_xyz_blender": [
+        1.473,
+        1.431,
+        0.697
+      ],
+      "bounds_gltf": [
+        [
+          -0.7049,
+          0,
+          -0.6919
+        ],
+        [
+          0.7679,
+          0.6969,
+          0.7389
+        ]
+      ],
+      "axis_mount_blender": [
+        0,
+        0,
+        0
+      ]
+    }
+  }
+}

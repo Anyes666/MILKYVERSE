@@ -1,0 +1,63 @@
+{
+  "sha256": "894a735b13d95b642b63d8d36139d7e86555879aeb4a9b752619dde927050638",
+  "bytes": 4581820,
+  "triangles": 123720,
+  "previous": 28844,
+  "delta": 94876,
+  "meshes": {
+    "Bell": {
+      "vertices": 6832,
+      "triangles": 10828,
+      "previous": 1756,
+      "delta": 9072
+    },
+    "BellFrame": {
+      "vertices": 18970,
+      "triangles": 21904,
+      "previous": 360,
+      "delta": 21544
+    },
+    "BridgeDeck": {
+      "vertices": 14126,
+      "triangles": 13224,
+      "previous": 372,
+      "delta": 12852
+    },
+    "BridgeFrame": {
+      "vertices": 13758,
+      "triangles": 14004,
+      "previous": 1088,
+      "delta": 12916
+    },
+    "CourtPillar": {
+      "vertices": 5267,
+      "triangles": 5742,
+      "previous": 108,
+      "delta": 5634
+    },
+    "FloralGate": {
+      "vertices": 12720,
+      "triangles": 17640,
+      "previous": 9982,
+      "delta": 7658
+    },
+    "MemoryArch": {
+      "vertices": 15448,
+      "triangles": 16968,
+      "previous": 11534,
+      "delta": 5434
+    },
+    "RiftArch": {
+      "vertices": 9436,
+      "triangles": 12480,
+      "previous": 332,
+      "delta": 12148
+    },
+    "WindMast": {
+      "vertices": 9881,
+      "triangles": 10930,
+      "previous": 3312,
+      "delta": 7618
+    }
+  }
+}

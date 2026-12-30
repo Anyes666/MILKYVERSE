@@ -1,0 +1,210 @@
+{
+  "base_sha256": "99b96cada7041ccb5d72318bdd97e28f2b181e3aee855d6ccb071917c4d81547",
+  "glb_sha256": "34cb6271c267c10126c3b0c53c06ded0610b929420820ed6ab2b865d4be7c0b8",
+  "glb_bytes": 5610608,
+  "triangles": 88319,
+  "bones": 39,
+  "unmodified_clips": [
+    "Idle",
+    "Walk",
+    "Wave",
+    "BubbleSpit",
+    "BellyChorus",
+    "Jump",
+    "Glide",
+    "Climb",
+    "Evade",
+    "Hurt",
+    "ReedDance",
+    "Drive",
+    "Greet",
+    "Knock",
+    "Offer",
+    "Taste"
+  ],
+  "changed_rotation_tracks": {
+    "BellyLeft": [
+      "ShoulderFlex.L",
+      "UpperArm.L",
+      "ElbowFlex.L",
+      "Forearm.L",
+      "Hand.L",
+      "ShoulderFlex.R",
+      "UpperArm.R",
+      "ElbowFlex.R",
+      "Forearm.R",
+      "Hand.R"
+    ],
+    "BellyRight": [
+      "ShoulderFlex.L",
+      "UpperArm.L",
+      "ElbowFlex.L",
+      "Forearm.L",
+      "Hand.L",
+      "ShoulderFlex.R",
+      "UpperArm.R",
+      "ElbowFlex.R",
+      "Forearm.R",
+      "Hand.R"
+    ],
+    "BellyDrum": [
+      "ShoulderFlex.L",
+      "UpperArm.L",
+      "ElbowFlex.L",
+      "Forearm.L",
+      "Hand.L",
+      "ShoulderFlex.R",
+      "UpperArm.R",
+      "ElbowFlex.R",
+      "Forearm.R",
+      "Hand.R"
+    ]
+  },
+  "all_key_times_unchanged": true,
+  "estimates_left_right": {
+    "BellyLeft": {
+      "original": {
+        "samples": 13,
+        "minimum_estimated_gap_mm": [
+          -105.87,
+          -52.36
+        ],
+        "peak_hand_vertex_fraction_below_minus_10mm": [
+          0.4226,
+          0.1598
+        ],
+        "fingers_minimum_estimated_gap_mm": [
+          -28.79,
+          -6.76
+        ],
+        "impact_estimated_gap_mm": [
+          -105.87,
+          -27.3
+        ],
+        "impact_finger_estimated_gap_mm": [
+          -21.89,
+          9.19
+        ]
+      },
+      "refined": {
+        "samples": 13,
+        "minimum_estimated_gap_mm": [
+          -45.99,
+          -46.02
+        ],
+        "peak_hand_vertex_fraction_below_minus_10mm": [
+          0.1349,
+          0.1359
+        ],
+        "fingers_minimum_estimated_gap_mm": [
+          -2.72,
+          -2.79
+        ],
+        "impact_estimated_gap_mm": [
+          -6.65,
+          -7.59
+        ],
+        "impact_finger_estimated_gap_mm": [
+          1.28,
+          52.5
+        ]
+      }
+    },
+    "BellyRight": {
+      "original": {
+        "samples": 14,
+        "minimum_estimated_gap_mm": [
+          -52.24,
+          -105.98
+        ],
+        "peak_hand_vertex_fraction_below_minus_10mm": [
+          0.1642,
+          0.4086
+        ],
+        "fingers_minimum_estimated_gap_mm": [
+          -6.76,
+          -27.19
+        ],
+        "impact_estimated_gap_mm": [
+          -27.53,
+          -105.98
+        ],
+        "impact_finger_estimated_gap_mm": [
+          8.96,
+          -20.54
+        ]
+      },
+      "refined": {
+        "samples": 14,
+        "minimum_estimated_gap_mm": [
+          -45.99,
+          -46.02
+        ],
+        "peak_hand_vertex_fraction_below_minus_10mm": [
+          0.1349,
+          0.1359
+        ],
+        "fingers_minimum_estimated_gap_mm": [
+          -2.72,
+          -2.79
+        ],
+        "impact_estimated_gap_mm": [
+          -7.62,
+          -6.5
+        ],
+        "impact_finger_estimated_gap_mm": [
+          52.26,
+          1.23
+        ]
+      }
+    },
+    "BellyDrum": {
+      "original": {
+        "samples": 21,
+        "minimum_estimated_gap_mm": [
+          -105.87,
+          -105.98
+        ],
+        "peak_hand_vertex_fraction_below_minus_10mm": [
+          0.4208,
+          0.4096
+        ],
+        "fingers_minimum_estimated_gap_mm": [
+          -29.01,
+          -27.71
+        ],
+        "impact_estimated_gap_mm": [
+          -105.87,
+          -105.98
+        ],
+        "impact_finger_estimated_gap_mm": [
+          -21.89,
+          -20.54
+        ]
+      },
+      "refined": {
+        "samples": 21,
+        "minimum_estimated_gap_mm": [
+          -45.99,
+          -46.02
+        ],
+        "peak_hand_vertex_fraction_below_minus_10mm": [
+          0.1349,
+          0.1359
+        ],
+        "fingers_minimum_estimated_gap_mm": [
+          -2.72,
+          -2.79
+        ],
+        "impact_estimated_gap_mm": [
+          -6.67,
+          -6.52
+        ],
+        "impact_finger_estimated_gap_mm": [
+          1.22,
+          1.17
+        ]
+      }
+    }
+  }
+}

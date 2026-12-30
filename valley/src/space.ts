@@ -9,6 +9,11 @@ const zMin=-72,zMax=Z(100),lookup:number[]=[];
 for(let i=zMin;i<=Math.ceil(zMax)+1;i++){let a=-80,b=108;for(let j=0;j<18;j++){const m=(a+b)/2;if(Z(m)<i)a=m;else b=m;}lookup.push((a+b)/2);}
 export function originalZ(z:number){const u=Math.max(0,Math.min(lookup.length-1.0001,z-zMin)),i=Math.floor(u);return lookup[i]+(lookup[i+1]-lookup[i])*(u-i);}
 export const bounds={x0:X(-78),x1:X(78),z0:Z(-58),z1:Z(84)};
+// Map extent only. The actual edge follows the outer crags and inlets.
+export const traversableBounds={x0:-430,x1:424,z0:-254,z1:648};
+export const nearGroveRadius=35;
+export const groveLevel=3; // three-dimensional counterpart of a ridge canopy
+export const updraftRadius=6.5;
 export const updraft={x:X(35),z:Z(22)};
 export const maxCameraZoom=12;
 /** Keep a decorative peak's entire footprint beyond the playable ground and camera travel. */

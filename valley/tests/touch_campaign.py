@@ -12,7 +12,7 @@ from urllib.parse import parse_qs, urlsplit
 from urllib.request import urlopen
 
 from playwright.sync_api import sync_playwright
-from adventure_browser import CHROME, ROOT, Expedition, PROFILES, dist, require
+from adventure_browser import CHROME, FOUNDERS, PROFILES, ROOT, Expedition, dist, require
 
 OUT = ROOT / 'verification/valley/echo-3/touch-campaign'
 ORIGIN = 'http://127.0.0.1:8768/game/'
@@ -67,7 +67,7 @@ class TouchCampaign(Expedition):
         drivers = {name: hashlib.sha256(Path(__file__).with_name(name).read_bytes()).hexdigest()
                    for name in ('touch_campaign.py', 'adventure_browser.py', 'browser_route.ts')}
         self.report = dict(started=stamp.isoformat(), chrome=browser.version, platform=platform, device=device,
-                           url=ORIGIN + '?trial=play&quality=low&fps=30&slot=' + self.slot, loads=[],
+                           url=ORIGIN + 'adventure.html?trial=play&quality=low&fps=30&slot=' + self.slot, loads=[],
                            events=self.events, errors=self.errors, passed=False, driverSha256=drivers,
                            method='Chrome CDP Input.dispatchTouchEvent，空白试验档，读取 #playState，地图寻路 findTrail')
         self.inputs = (self.directory / 'inputs.jsonl').open('w', encoding='utf8')
@@ -228,7 +228,7 @@ class TouchCampaign(Expedition):
 
     def finale(self):
         require(set(self.s['stones']) == {'crag', 'grove', 'wind'} and
-                set(self.s['party']['unlocked']) == set(PROFILES), '三石四人不齐')
+                set(self.s['party']['unlocked']) == FOUNDERS, '三石四人不齐')
         if not self.s['won']:
             # From the eastern orchard the court is off to the left. Drag to frame the guardian.
             self.look(-175, 86)
@@ -250,7 +250,7 @@ class TouchCampaign(Expedition):
             self.mark('dinner-' + str(i), True, line=self.page.locator('#speech').inner_text())
         self.wait(lambda s: not s['meal'] and self.panel, '结局面板', 15)
         require(self.s['supper']['dinner'], '结局未写入存档')
-        require(self.panel == '第五只碗' and primary.inner_text() == '继续逛逛山谷', '没有进入结局')
+        self.verify_credits(primary)
         self.reveal_action('credits')
         self.mark('credits', True, panel=self.page.locator('#panel').inner_text(), supper=self.s['supper'])
         old = self.s
@@ -258,6 +258,9 @@ class TouchCampaign(Expedition):
         require(self.report['loads'][0]['sha256'] == self.report['loads'][1]['sha256'], '刷新时构建变化')
         require(self.stick is None, '退出时仍有摇杆触点')
         self.verify_reload(old)
+
+    def play(self):
+        super().play(family=False)
 
 
 def main():

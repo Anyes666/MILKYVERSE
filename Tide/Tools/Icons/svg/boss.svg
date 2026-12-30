@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="192" height="192" fill="white" fill-rule="evenodd">
+  <title>boss</title>
+  <path d="M10 11Q22 33 38 28L47 42V90L20 69 19 47Q10 39 10 11Z M27 46 31 57 43 62 40 53Z" opacity="1"/>
+  <g transform="translate(100 0) scale(-1 1)">
+  <path d="M10 11Q22 33 38 28L47 42V90L20 69 19 47Q10 39 10 11Z M27 46 31 57 43 62 40 53Z" opacity="1"/>
+  </g>
+  <path d="M50 9l10 13 -10 13 -10 -13Z" opacity="1"/>
+</svg>

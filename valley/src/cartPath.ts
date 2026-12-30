@@ -1,6 +1,6 @@
 import type {Adventure} from './simulation.ts';
 import {deckEnd,solidAt,waterY} from './world.ts';
-import {bounds} from './space.ts';
+import {traversableBounds as bounds} from './space.ts';
 
 // Samples along the harness, from rear corners through the wheels, shoulders
 // and snout. A driver is never moved until the whole turn has been accepted.
@@ -12,6 +12,7 @@ export function cartFits(g:Adventure,x:number,z:number,heading:number){
   let last=y;
   for(const [ahead,r] of sections){
     const u=x+dx*ahead,v=z+dz*ahead;
+    if(!w.canTraverse(u,v)||!w.canTraverse(u-r,v)||!w.canTraverse(u+r,v)||!w.canTraverse(u,v-r)||!w.canTraverse(u,v+r))return false;
     if(u<bounds.x0+r||u>bounds.x1-r||v<bounds.z0+r||v>bounds.z1-r)return false;
     const floor=w.floor(u,v,y,s.groveBridge);
     if(Math.abs(floor-last)>.41||Math.abs(floor-y)>.94)return false;

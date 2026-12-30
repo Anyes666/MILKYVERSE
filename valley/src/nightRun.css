@@ -1,0 +1,63 @@
+.night-running #hud :is(.location,#quest,#mapBtn,#callCart,#lanternBtn,#keyhelp,#speech,#context,#airSong,#snack,#audioBtn) {display:none!important}
+.night-running #hud .nav {right:max(126px,calc(env(safe-area-inset-right) + 126px))}
+#nightRun {
+  position:absolute;inset:0;pointer-events:none;user-select:none;
+  --nr-pad:max(22px,env(safe-area-inset-top));--nr-side:max(26px,env(safe-area-inset-left));
+  color:#fff7df;font-variant-numeric:tabular-nums;
+  background:radial-gradient(ellipse at center,transparent 43%,#15123644 90%,#12103277);
+}
+#nightRun .nr-score,#nightRun .nr-guide,#nightRun button {
+  position:absolute;top:var(--nr-pad);background:linear-gradient(105deg,#1a243fde,#25304cd9);
+  box-shadow:0 3px 11px #1c193733;border:1px solid #ffe7a35c;
+}
+#nightRun .nr-score {
+  left:var(--nr-side);min-width:232px;padding:10px 15px 11px;
+  border-left:3px solid #ffcb74;border-radius:3px 18px 3px 12px;
+}
+#nightRun header,#nightRun .nr-line {display:flex;align-items:center;justify-content:space-between;gap:18px}
+#nightRun header {font-size:16px;letter-spacing:.045em}
+#nightRun time {font-size:13px;color:#ffdb88;font-weight:650}
+#nightRun .nr-line {font-size:12px;font-weight:500}
+#nightRun strong {color:#91f5e2}
+#nightRun .nr-meter {height:6px;background:#090e25;border-radius:4px;overflow:hidden;margin:8px 0 7px}
+#nightRun .nr-meter i {display:block;height:100%;transform-origin:left;background:linear-gradient(90deg,#fa805c,#ffec9f);transition:transform .16s}
+#nightRun .nr-guide {
+  display:flex;align-items:center;gap:8px;left:50%;transform:translateX(-50%);
+  width:max-content;max-width:43vw;min-height:44px;font-size:14px;font-weight:600;
+  line-height:1.42;padding:6px 18px 6px 10px;border-radius:24px;
+}
+#nightRun .nr-guide svg {flex:none;width:26px;height:26px;stroke:#ffe5ad;fill:#ffb65a}
+#nightRun button {
+  right:max(26px,env(safe-area-inset-right));pointer-events:auto;min-width:60px;
+  min-height:44px;padding:6px 15px;border-radius:23px;font-size:14px;touch-action:manipulation;
+}
+.night-ready #nightRun .nr-guide,.night-ready .ability.bowl {
+  color:#4e3316;background:#ffda7b;border-color:#fffaca;box-shadow:0 0 15px #f7c656a8;
+}
+.night-ready #nightRun .nr-guide svg {fill:#855113;stroke:#855113}
+#nightRun.nr-hurt {box-shadow:inset 0 0 6vw #d337486e}
+#nightRun.nr-result {background:none;box-shadow:none}
+#nightRun.nr-result .nr-score {left:50%;transform:translateX(-50%);min-width:260px}
+#nightRun.nr-result :is(.nr-guide,.nr-meter,button){display:none}
+#nightRun.nr-result .nr-line {margin-top:8px}
+#stage:has(#panel:not([hidden])) #nightRun {visibility:hidden}
+@media(max-height:600px),(max-width:900px){
+  #nightRun {--nr-pad:max(7px,env(safe-area-inset-top));--nr-side:max(10px,env(safe-area-inset-left))}
+  #nightRun .nr-score {min-width:164px;padding:6px 10px;border-radius:3px 12px 3px 8px}
+  #nightRun header,#nightRun .nr-line {gap:8px}
+  #nightRun header {font-size:13px}
+  #nightRun .nr-line,#nightRun time {font-size:10px}
+  #nightRun .nr-meter {height:4px;margin:4px 0}
+  #nightRun .nr-guide {left:54%;font-size:12px;padding:4px 11px 4px 7px;gap:5px;min-height:35px}
+  #nightRun .nr-guide svg {width:20px;height:20px}
+  #nightRun button {right:max(12px,env(safe-area-inset-right));min-height:40px;padding:4px 10px;font-size:12px}
+  .night-running #hud .nav {right:max(95px,calc(env(safe-area-inset-right) + 95px))}
+}
+@media(max-width:630px){
+  #nightRun .nr-guide {left:56%;max-width:37vw;font-size:11px}
+  #nightRun .nr-score {min-width:144px}
+  #nightRun .nr-line {font-size:9px}
+}
+@media(max-width:475px){
+  #nightRun .nr-guide {left:50%;top:73px;max-width:90vw}
+}

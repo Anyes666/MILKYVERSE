@@ -15,14 +15,14 @@ const ink=(n:number):Color=>[(n>>16)/255,(n>>8&255)/255,(n&255)/255];
 const blend=(a:Color,b:Color,w:number):Color=>[mix(a[0],b[0],w),mix(a[1],b[1],w),mix(a[2],b[2],w)];
 const shade=(a:Color,m:number):Color=>[a[0]*m,a[1]*m,a[2]*m];
 
-const wetStone=ink(0x536a64),recess=ink(0x645242),calcite=ink(0xd3b88f);
-const mossBase=ink(0x597546),mossTip=ink(0x8a9852);
-const ivyShade=ink(0x395438),ivyYoung=ink(0x9bb156),bark=ink(0x59503a);
+const wetStone=ink(0x406662),recess=ink(0x403e49),calcite=ink(0xe7c894);
+const mossBase=ink(0x397152),mossTip=ink(0xa4ba54);
+const ivyShade=ink(0x235440),ivyYoung=ink(0xbbd960),bark=ink(0x59503a);
 const deposits=[
-  [ink(0x84705d),ink(0xc2ab8a),ink(0x9fa484)], // Mill tufa
-  [ink(0x826b5e),ink(0xb7a48e),ink(0x7f907a)], // Post passage sandstone
-  [ink(0x757468),ink(0xb2ac91),ink(0x799386)], // North headwater siltstone
-  [ink(0x766c61),ink(0xad9e82),ink(0x849477)], // Wind and lookout
+  [ink(0x715447),ink(0xdeb585),ink(0x9fa484)], // Mill tufa
+  [ink(0x554d51),ink(0xc8aa8e),ink(0x7f907a)], // Post passage sandstone
+  [ink(0x465365),ink(0xb4b6a2),ink(0x799386)], // North headwater siltstone
+  [ink(0x575060),ink(0xc6a175),ink(0x849477)], // Wind and lookout
 ];
 
 function buffers():CliffMeshData {
@@ -51,51 +51,68 @@ function cliffFace(p:Pillar,phase:number,platform:Plateau|undefined,fall:Fall|un
   const [rx,h,rz]=p.s;
   const random=randomFor(Math.round(p.x*6143+p.z*9173+p.y*2753));
   const [dark,light,green]=deposits[palette];
-  const sectors=24, step=tau/sectors, start=phase*step;
+  const basin=fall?.pool.y??0;
+  const crownRock=!!fall&&p.y>basin+4;
+  const sectors=platform?36:crownRock?17:22, step=tau/sectors, start=phase*step;
   const beds:Bed[]=[{u:0,radius:1,color:.27,seam:0}];
   if(fall&&p.y<fall.pool.y+3){
     beds.push({u:.047,radius:1.022,color:.36,seam:.043});
   }
   const count=Math.max(3,Math.min(9,Math.round(h/(fall?3.1:1.75))));
-  const spread=platform ? .37 : 1;
   for(let n=0;n<count;n++){
     const thickness=mix(.060,.225,random())/count;
-    const center=n===0 ? mix(.107,.143,random()) : (n+mix(.26,.72,random()))/count;
-    const lip=mix(.977,1.035,random()), pocket=mix(.895,.977,random());
+    // Reserve room for the next bed and the crown even on nine-layer
+    // headwater rocks. Overlapping rows would turn a whole strip inside out.
+    const center=n===0 ? Math.min(.75/count,mix(.111,.143,random()))
+      : Math.min(.969-thickness,(n+mix(.26,.72,random()))/count);
+    const lip=mix(1.006,1.057,random()), pocket=mix(.846,.949,random());
     const warm=mix(.18,.88,random()), split=mix(.32,.87,random());
     beds.push(
       {u:center-thickness*.80,radius:lip,color:warm,seam:0},
-      {u:center,radius:lip-.009,color:warm+.095,seam:.21*split},
-      {u:center+thickness*.28,radius:pocket,color:warm*.67,seam:.62*split},
-      {u:center+thickness,radius:pocket+.016,color:warm*.79,seam:.07},
+      {u:center,radius:lip-.009,color:warm+.115,seam:.08*split},
+      {u:center+thickness*.28,radius:pocket,color:warm*.60,seam:split},
+      {u:center+thickness,radius:pocket+.030,color:warm*.82,seam:.07},
     );
   }
-  const topWidth=platform ? .975 : mix(.84,.92,random());
-  beds.push({u:.979,radius:topWidth+.055,color:.74,seam:.02},{u:1,radius:topWidth,color:.81,seam:0});
+  const topWidth=platform ? 1 : mix(.75,.88,random());
+  beds.push({u:.979,radius:topWidth+.066,color:.74,seam:.02},{u:1,radius:topWidth,color:.81,seam:0});
 
   const cosine=Math.cos(p.a),sine=Math.sin(p.a);
-  const basin=fall?.pool.y??0;
-  const crownRock=!!fall&&p.y>basin+4;
   const passage=fall?.x===-29&&p.c>0&&p.x>-27;
   const lintel=fall?.x===-29&&p.c===0&&p.y-fall.base>6&&p.y-fall.base<8;
+  // A joint wanders across successive beds. Its shadow follows the same
+  // profile as the cut, including where it dies out along the cliff.
+  function joint(a:number,u:number){
+    const split=Math.cos((platform?8:5)*a+phase*7+1.1*Math.sin(6*u+phase));
+    return smooth((split-.40)/.59)*(.58+.42*Math.sin(8*u+2*a));
+  }
   function ring(row:Bed,a:number):XYZ {
     const u=row.u;
     const plane=((a+phase*.62+tau)%(tau/7))-Math.PI/7;
     const facets=Math.cos(Math.PI/7)/Math.cos(plane);
     const ridge=.031*Math.sin(a*3+phase*6+u*.8)+.023*Math.cos(a*5+phase*2-u*2.9);
-    const taper=crownRock ? -.027*smooth((u-.67)/.33) : 0;
+    const taper=crownRock ? -.093*smooth((u-.46)/.54) : 0;
     const flank=(Math.cos(a*2-phase*2)*.042+Math.sin(a*3+phase*7)*.026)*Math.sin(Math.PI*u);
-    const fault=(.62+.38*Math.sin(a*2+phase*8+u*13));
-    const weathered=(row.radius-1)*fault+(facets-.962)*.82+ridge+taper+flank;
-    let r=Math.max(.855,Math.min(passage?1.01:1.036,(platform ? .987 : .969)+spread*weathered));
-    if(platform?.climb){
-      const holds=smooth((-Math.sin(a)-.82)/.16);
-      r=mix(r,Math.max(r,.985+.009*Math.sin(u*27+phase)),holds);
+    const fault=.55+.45*Math.sin(a*2+phase*8+u*13);
+    const weathered=(row.radius-1)*fault+(facets-.962)*1.19+ridge+taper+flank-.077*joint(a,u);
+    let r=Math.max(crownRock?.64:.85,Math.min(passage?1.01:1.036,.987+weathered));
+    if(platform){
+      const edge=platform.r+.14; // Valley.floor accepts feet up to this radius.
+      const holds=platform.climb?smooth((-Math.sin(a)-.86)/.10):0;
+      const depth=Math.max(-.22,Math.min(.109,weathered*2.54));
+      r=1+mix(depth,.025*Math.sin(u*27+phase),holds)/rx;
+      // Circumscribe the playable disk. Without this, feet on the edge
+      // can stand in the air half way between neighbouring rim vertices.
+      if(u===1){
+        const radius=edge/Math.cos(step*.5);
+        return [platform.x+radius*Math.cos(a-p.a),platform.top,platform.z+radius*Math.sin(a-p.a)];
+      }
     }
     const summit=crownRock?smooth((u-.65)/.35):0;
     const dx=rx*r*Math.cos(a)+summit*.32*Math.sin(phase*tau);
     const dz=rz*r*Math.sin(a)+summit*.23*Math.cos(phase*tau);
-    const pitch=(.23*Math.cos(a+.49)+.08*Math.sin(3*a+phase*4)+.113*Math.sin(2*a-phase*2))*Math.sin(Math.PI*u)*(fall?1.48:.84);
+    const pitch=(.23*Math.cos(a+.49)+.08*Math.sin(3*a+phase*4)+.113*Math.sin(2*a-phase*2)
+      +.092*Math.sin(a*5+phase*7+u*3))*Math.sin(Math.PI*u)*(fall?1.89:1.14);
     const rim=platform ? 0 : (.68*summit+.12)*(.73*Math.cos(a*2+phase*5)+.32*Math.sin(a*5-phase*3))*smooth((u-.88)/.12);
     const soffit=lintel?.54*(.5+.5*Math.sin(a*2+phase))*smooth(1-u/.09):0;
     return [p.x+dx*cosine+dz*sine,p.y+h*u+pitch+rim+soffit,p.z+dz*cosine-dx*sine];
@@ -105,18 +122,20 @@ function cliffFace(p:Pillar,phase:number,platform:Plateau|undefined,fall:Fall|un
     const u=row.u;
     const sunStain=.5+.5*Math.sin(a*3+u*7.5+phase*7);
     const grains=.5+.5*Math.cos(a*7-u*17.4+phase*8);
-    const seam=row.seam*(.53+.47*Math.cos(a*3+phase));
-    let c=blend(dark,light,unit(row.color*.65+sunStain*.25+grains*.17));
-    c=blend(c,recess,seam*.68);
+    const seam=row.seam*(.61+.39*Math.sin(a*2+phase*8+u*13));
+    const cut=joint(a,u);
+    let c=blend(dark,light,unit(row.color*.68+sunStain*.28+grains*.18));
+    c=blend(c,recess,unit(seam*1.12+cut*.35));
     c=blend(c,calcite,unit((row.color-.69)*1.25)*grains*.63);
     const splash=fall&&p.y<basin+4 ?
       Math.exp(-Math.max(0,y-basin)*.44)*smooth(1-Math.abs(p.x-fall.x)/(fall.width*1.48)) : 0;
     c=blend(c,wetStone,splash*(1-Math.abs(Math.sin(a))*.24)*.75);
     const tintVein=smooth((.5+.5*Math.sin(a*3+phase*7+u*8.25)-.57)*3);
     const bank=fall&&p.y<basin+3 ? .82*Math.exp(-Math.max(0,y-basin)*.63)*(.34+.66*tintVein) : 0;
-    const herbs=unit(smooth((u-.86)/.14)*.85+(u<.35?.24:0)*tintVein+tintVein*splash*.45+bank);
+    const herbs=unit(smooth((u-.91)/.09)*.90+(u<.35?.29:0)*tintVein+tintVein*splash*.45+bank
+      +tintVein*smooth((row.radius-1)*20)*.66);
     const moss=blend(green,blend(mossBase,mossTip,.15+.43*grains+.27*u),herbs);
-    return [blend(c,moss,herbs*.92),Math.max(splash*.67,herbs*.82)] as const;
+    return [shade(blend(c,moss,herbs*.92),1-.19*cut-.16*seam),Math.max(splash*.67,herbs*.82)] as const;
   }
 
   const points=beds.map(row=>Array.from({length:sectors},(_,j)=>ring(row,start+j*step)));
@@ -143,8 +162,16 @@ function cliffFace(p:Pillar,phase:number,platform:Plateau|undefined,fall:Fall|un
       const a=first+(i-1)*sectors+j,b=first+(i-1)*sectors+(j+1)%sectors,c=a+sectors,d=b+sectors;
       out.indices.push(a,b,d,a,d,c);
     }));
-    const last=first+(beds.length-1)*sectors;
-    const crown=push(out,[p.x,p.y+h,p.z],blend(tint(beds.at(-1)!,phase,p.y+h)[0],mossTip,.38));
+    let last=first+(beds.length-1)*sectors;
+    if(platform){
+      // The landing is flat. Split its normals from the vertical wall.
+      last=out.positions.length/3;
+      for(const [j,pos] of points.at(-1)!.entries())
+        push(out,pos,blend(mossBase,mossTip,.61+.22*Math.sin(j*step*3+phase)),.66);
+    }
+    const crown=platform
+      ? push(out,[platform.x,platform.top,platform.z],blend(light,calcite,.34))
+      : push(out,[p.x,p.y+h,p.z],blend(mossBase,mossTip,.62));
     const bottom=push(out,[p.x,p.y,p.z],dark);
     for(let j=0;j<sectors;j++){
       const next=(j+1)%sectors;
@@ -195,6 +222,26 @@ function sprouts(out:CliffMeshData,base:XYZ,face:Face,scale:number,count:number)
     const a=phase+i*2.4,length=mix(.17,.43,r())*scale;
     leaf(out,base,[Math.cos(a)*length,mix(.12,.42,r())*scale,Math.sin(a)*length],
          mix(.033,.087,r())*scale,blend(mossBase,ivyYoung,mix(.32,.80,r())));
+  }
+}
+
+// Let a few paired trails spill over a projecting shelf. The tiny rosette
+// leaves face outward and the stem roots sit inside the sampled triangle.
+function hangingGarden(out:CliffMeshData,face:Face,a:number,u:number,length:number,angle:number){
+  const r=face.random;
+  const root=face.sample(u,a,-.012);
+  sprouts(out,root,face,1.13,7);
+  for(let i=0;i<2;i++){
+    const azimuth=a+(i?1:-1)*.046;
+    vine(out,face,azimuth,u,Math.min(length*(i?.67:1),(u-.04)*face.h),false);
+  }
+  const front=a-angle;
+  for(let j=0;j<4;j++){
+    const phi=front+(j-1.5)*.62;
+    const dy=mix(.14,.34,r()),span=mix(.20,.37,r());
+    const color=blend(ivyShade,ivyYoung,mix(.45,.94,r()));
+    leaf(out,root,[Math.cos(phi)*span,dy,Math.sin(phi)*span],.11,color);
+    leaf(out,root,[Math.cos(phi)*span,-dy*.72,Math.sin(phi)*span],.086,shade(color,.84));
   }
 }
 
@@ -268,6 +315,18 @@ export function cliffGroups(data:WorldData,ground:(x:number,z:number)=>number):C
         const a=mix(-.48,3.60,(i+.26*r())/5);
         sprouts(group.plants,face.sample(.968,a,.012),face,mix(.55,.86,r()),4);
       }
+      const front=1.5*Math.PI;
+      const trails=platform.climb ? [[-.64,.98,2.24],[.82,.98,1.38],[-1.34,.98,1.37],[2.26,.98,1.84]]
+        : [[-.49,.98,2.52],[.83,.98,1.57],[2.21,.98,1.30]];
+      for(const [angle,u,length] of trails)
+        hangingGarden(group.plants,face,front+angle,u,length,p.a);
+      for(let i=2;i<face.beds.length-2;i+=4){
+        // Frame the two lines of holds. Leave the painted wings clear.
+        const bed=face.beds[i],side=(i-2)%8?1:-1;
+        const azimuth=front+side*mix(.62,1.37,r());
+        if(platform.id==='wall'&&side<0&&bed.u>.19&&bed.u<.54)continue;
+        sprouts(group.plants,face.sample(bed.u,azimuth,-.015),face,1.15,6);
+      }
       continue;
     }
     if(!fall)continue;
@@ -280,6 +339,11 @@ export function cliffGroups(data:WorldData,ground:(x:number,z:number)=>number):C
     }
     const front=1.5*Math.PI+p.a;
     const side=p.x<fall.x?-1:1;
+    if(lower){
+      // Ferns and runners gather on the lower, spray-fed shelves.
+      const shelf=face.beds.find(b=>b.u>.18&&b.radius>1)??face.beds[3];
+      hangingGarden(group.plants,face,front+side*mix(.12,.63,r()),shelf.u,mix(1.47,2.6,r()),p.a);
+    }
     const vines=face.passage?3:lower?2:1;
     for(let i=0;i<vines;i++){
       const a=front+(i===0?side*.51:i===1?-side*1.08:side*1.21)+mix(-.28,.27,r());

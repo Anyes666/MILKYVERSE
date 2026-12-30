@@ -173,6 +173,11 @@ test('旅程编号兼容旧档，测试地址不可写入正式旅程，手选�
   assert.equal(journalName(q('journey=2')),'milkwa.echo-valley.v1.journey2');
   assert.equal(journeySlot(q('journey=unknown')),1);
   assert.equal(journalName(q('trial=play&journey=3&slot=..@@')),'milkwa.echo-valley.qa.play');
+  for(const trial of ['frames','profile','egl','other','..@@','']){
+    const key=journalName(q('trial='+trial+'&journey=3&slot=xx'));
+    assert.match(key,/^milkwa\.echo-valley\.qa\.[a-z]+\.xx$/);
+    assert.notEqual(key,journalName(q('trial=play&slot=xx')));
+  }
   assert.equal(returnToGame('/game/',q('trial=play&slot=x&journey=3')),'/game/?journey=3');
   const map=new Valley(data).places;
   assert.equal(markerFor('camp',map),'camp');assert.equal(markerFor('bridge',map),'bridge');

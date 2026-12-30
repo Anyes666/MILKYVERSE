@@ -219,5 +219,940 @@
       "frames": 25,
       "hit": 8
     }
+  },
+  "ember": {
+    "name": "绯灯",
+    "role": "火 · 红狐灯笼师",
+    "attack": "灯芯连弹",
+    "skill": "点灯花",
+    "description": "末击炸开灯花。战技引燃一片，大招在落点连爆三轮。",
+    "color": "#ff7353",
+    "cooldown": 6,
+    "scale": 1.66,
+    "walk": "Walk",
+    "dance": "ReedDance",
+    "light": {
+      "clip": "BellyLeft",
+      "frames": 12,
+      "hit": 5,
+      "damage": 10,
+      "reach": 8,
+      "arc": 1.3,
+      "push": 0
+    },
+    "follow": {
+      "clip": "BellyRight",
+      "frames": 13,
+      "hit": 5,
+      "damage": 12,
+      "reach": 8,
+      "arc": 1.3,
+      "push": 0
+    },
+    "finish": {
+      "clip": "BellyDrum",
+      "frames": 20,
+      "hit": 9,
+      "damage": 18,
+      "reach": 9,
+      "arc": 1.3,
+      "push": 0.2
+    },
+    "cast": {
+      "clip": "BubbleSpit",
+      "frames": 17,
+      "hit": 3
+    },
+    "burst": "万家灯火",
+    "hp": 94,
+    "attackPower": 109,
+    "defense": 6,
+    "cost": 50,
+    "burstCooldown": 12,
+    "ultimate": {
+      "clip": "BellyChorus",
+      "frames": 38,
+      "hit": 13
+    }
+  },
+  "brook": {
+    "name": "泠汐",
+    "role": "水 · 水獭水手",
+    "attack": "船桨横扫",
+    "skill": "回头浪",
+    "description": "末击泼湿对手。战技卷回前方敌人，大招在身边涌出四波水，随前台移动。",
+    "color": "#52bbff",
+    "cooldown": 6,
+    "scale": 1.66,
+    "walk": "Walk",
+    "dance": "ReedDance",
+    "light": {
+      "clip": "BellyLeft",
+      "frames": 12,
+      "hit": 5,
+      "damage": 11,
+      "reach": 3,
+      "arc": 1.6,
+      "push": 0.08
+    },
+    "follow": {
+      "clip": "BellyRight",
+      "frames": 13,
+      "hit": 5,
+      "damage": 13,
+      "reach": 3.2,
+      "arc": 1.8,
+      "push": 0.1
+    },
+    "finish": {
+      "clip": "BellyDrum",
+      "frames": 20,
+      "hit": 9,
+      "damage": 19,
+      "reach": 3.6,
+      "arc": 2.5,
+      "push": 0.18
+    },
+    "cast": {
+      "clip": "BubbleSpit",
+      "frames": 17,
+      "hit": 3
+    },
+    "burst": "满潮归港",
+    "hp": 112,
+    "attackPower": 98,
+    "defense": 12,
+    "cost": 45,
+    "burstCooldown": 12,
+    "ultimate": {
+      "clip": "BellyChorus",
+      "frames": 38,
+      "hit": 13
+    }
+  },
+  "gale": {
+    "name": "逐羽",
+    "role": "风 · 隼信使",
+    "attack": "穿云翎",
+    "skill": "收风袋",
+    "description": "羽箭穿透一线。战技将敌人卷到一起，大招从空中连投六羽，遇水扩散。",
+    "color": "#4fe6b3",
+    "cooldown": 5.5,
+    "scale": 1.66,
+    "walk": "Walk",
+    "dance": "ReedDance",
+    "light": {
+      "clip": "BellyLeft",
+      "frames": 12,
+      "hit": 5,
+      "damage": 9,
+      "reach": 9,
+      "arc": 1.3,
+      "push": 0
+    },
+    "follow": {
+      "clip": "BellyRight",
+      "frames": 13,
+      "hit": 5,
+      "damage": 11,
+      "reach": 10,
+      "arc": 1.3,
+      "push": 0
+    },
+    "finish": {
+      "clip": "BellyDrum",
+      "frames": 20,
+      "hit": 9,
+      "damage": 18,
+      "reach": 11,
+      "arc": 1.3,
+      "push": 0.2
+    },
+    "cast": {
+      "clip": "BubbleSpit",
+      "frames": 17,
+      "hit": 3
+    },
+    "burst": "千羽递书",
+    "hp": 90,
+    "attackPower": 103,
+    "defense": 6,
+    "cost": 45,
+    "burstCooldown": 11,
+    "ultimate": {
+      "clip": "BellyChorus",
+      "frames": 38,
+      "hit": 13
+    }
+  },
+  "moss": {
+    "name": "栗芽",
+    "role": "叶 · 松鼠园丁",
+    "attack": "松果跳跳",
+    "skill": "发芽啦",
+    "description": "末击弹向第二个敌人。战技命中为伤势最重的队友疗伤，大招在脚下种出治愈花田。",
+    "color": "#a5df58",
+    "cooldown": 7,
+    "scale": 1.66,
+    "walk": "Walk",
+    "dance": "ReedDance",
+    "light": {
+      "clip": "BellyLeft",
+      "frames": 12,
+      "hit": 5,
+      "damage": 10,
+      "reach": 7,
+      "arc": 1.2,
+      "push": 0
+    },
+    "follow": {
+      "clip": "BellyRight",
+      "frames": 13,
+      "hit": 5,
+      "damage": 12,
+      "reach": 7,
+      "arc": 1.2,
+      "push": 0
+    },
+    "finish": {
+      "clip": "BellyDrum",
+      "frames": 20,
+      "hit": 9,
+      "damage": 19,
+      "reach": 8,
+      "arc": 1.3,
+      "push": 0.09
+    },
+    "cast": {
+      "clip": "BubbleSpit",
+      "frames": 17,
+      "hit": 3
+    },
+    "burst": "小小丰收季",
+    "hp": 104,
+    "attackPower": 95,
+    "defense": 9,
+    "cost": 45,
+    "burstCooldown": 14,
+    "ultimate": {
+      "clip": "BellyChorus",
+      "frames": 38,
+      "hit": 13
+    }
+  },
+  "volt": {
+    "name": "鸣弦",
+    "role": "雷 · 猫琴师",
+    "attack": "拨弦三音",
+    "skill": "跳弦",
+    "description": "末击跳电，潮湿时多跳一人。战技连锁放电，大招五次追雷，优先追击湿透的目标。",
+    "color": "#c28aff",
+    "cooldown": 6.5,
+    "scale": 1.66,
+    "walk": "Walk",
+    "dance": "ReedDance",
+    "light": {
+      "clip": "BellyLeft",
+      "frames": 12,
+      "hit": 5,
+      "damage": 10,
+      "reach": 8,
+      "arc": 1.4,
+      "push": 0
+    },
+    "follow": {
+      "clip": "BellyRight",
+      "frames": 13,
+      "hit": 5,
+      "damage": 12,
+      "reach": 8.5,
+      "arc": 1.4,
+      "push": 0
+    },
+    "finish": {
+      "clip": "BellyDrum",
+      "frames": 20,
+      "hit": 9,
+      "damage": 17,
+      "reach": 9,
+      "arc": 1.4,
+      "push": 0.15
+    },
+    "cast": {
+      "clip": "BubbleSpit",
+      "frames": 17,
+      "hit": 3
+    },
+    "burst": "雷声合奏",
+    "hp": 92,
+    "attackPower": 105,
+    "defense": 6,
+    "cost": 50,
+    "burstCooldown": 12,
+    "ultimate": {
+      "clip": "BellyChorus",
+      "frames": 38,
+      "hit": 13
+    }
+  },
+  "frost": {
+    "name": "雪绒",
+    "role": "冰 · 白兔雪术师",
+    "attack": "飞雪扇",
+    "skill": "凝霜结",
+    "description": "末击扇形散射。战技冻住小兽，潮湿时更久，大招冰封一片，随后碎冰追击。",
+    "color": "#98ebff",
+    "cooldown": 6.5,
+    "scale": 1.66,
+    "walk": "Walk",
+    "dance": "ReedDance",
+    "light": {
+      "clip": "BellyLeft",
+      "frames": 12,
+      "hit": 5,
+      "damage": 11,
+      "reach": 6,
+      "arc": 1.2,
+      "push": 0
+    },
+    "follow": {
+      "clip": "BellyRight",
+      "frames": 13,
+      "hit": 5,
+      "damage": 13,
+      "reach": 6,
+      "arc": 1.2,
+      "push": 0
+    },
+    "finish": {
+      "clip": "BellyDrum",
+      "frames": 20,
+      "hit": 9,
+      "damage": 17,
+      "reach": 6.5,
+      "arc": 0.72,
+      "push": 0.1
+    },
+    "cast": {
+      "clip": "BubbleSpit",
+      "frames": 17,
+      "hit": 3
+    },
+    "burst": "六角雪阵",
+    "hp": 100,
+    "attackPower": 98,
+    "defense": 10,
+    "cost": 45,
+    "burstCooldown": 13,
+    "ultimate": {
+      "clip": "BellyChorus",
+      "frames": 38,
+      "hit": 13
+    }
+  },
+  "dune": {
+    "name": "砂砾",
+    "role": "岩 · 穿山甲石匠",
+    "attack": "凿石三锤",
+    "skill": "护心砧",
+    "description": "第三锤震向四周。战技击退并护盾，大招重击地面、打断冲锋，再掀两次余震。",
+    "color": "#ffca47",
+    "cooldown": 7.5,
+    "scale": 1.66,
+    "walk": "Walk",
+    "dance": "ReedDance",
+    "light": {
+      "clip": "BellyLeft",
+      "frames": 12,
+      "hit": 5,
+      "damage": 12,
+      "reach": 2.65,
+      "arc": 1.45,
+      "push": 0.13
+    },
+    "follow": {
+      "clip": "BellyRight",
+      "frames": 13,
+      "hit": 5,
+      "damage": 14,
+      "reach": 2.8,
+      "arc": 1.55,
+      "push": 0.22
+    },
+    "finish": {
+      "clip": "BellyDrum",
+      "frames": 20,
+      "hit": 9,
+      "damage": 23,
+      "reach": 3.4,
+      "arc": 3.15,
+      "push": 0.8
+    },
+    "cast": {
+      "clip": "BubbleSpit",
+      "frames": 17,
+      "hit": 3
+    },
+    "burst": "群山擂鼓",
+    "hp": 130,
+    "attackPower": 96,
+    "defense": 18,
+    "cost": 50,
+    "burstCooldown": 13,
+    "ultimate": {
+      "clip": "BellyChorus",
+      "frames": 38,
+      "hit": 13
+    }
+  },
+  "luna": {
+    "name": "月眠",
+    "role": "月 · 月蛾占星师",
+    "attack": "新月双影",
+    "skill": "问星",
+    "description": "末击追向另一位对手。战技标记弱点，大招召来随身月光，追击并为前台伙伴充能。",
+    "color": "#928fff",
+    "cooldown": 6,
+    "scale": 1.66,
+    "walk": "Walk",
+    "dance": "ReedDance",
+    "light": {
+      "clip": "BellyLeft",
+      "frames": 12,
+      "hit": 5,
+      "damage": 10,
+      "reach": 10,
+      "arc": 1.4,
+      "push": 0
+    },
+    "follow": {
+      "clip": "BellyRight",
+      "frames": 13,
+      "hit": 5,
+      "damage": 12,
+      "reach": 10,
+      "arc": 1.4,
+      "push": 0
+    },
+    "finish": {
+      "clip": "BellyDrum",
+      "frames": 20,
+      "hit": 9,
+      "damage": 18,
+      "reach": 11,
+      "arc": 1.4,
+      "push": 0.05
+    },
+    "cast": {
+      "clip": "BubbleSpit",
+      "frames": 17,
+      "hit": 3
+    },
+    "burst": "满月巡游",
+    "hp": 95,
+    "attackPower": 101,
+    "defense": 8,
+    "cost": 50,
+    "burstCooldown": 13,
+    "ultimate": {
+      "clip": "BellyChorus",
+      "frames": 38,
+      "hit": 13
+    }
+  },
+  "sunny": {
+    "name": "晴铃",
+    "role": "雨 · 晴雨使",
+    "attack": "雨靴踏拍",
+    "skill": "跳跳雨",
+    "description": "末击沾水。雨滴在敌人间跳两次，沿途打湿。晴虹跟随出场伙伴落下四阵雨，命中时恢复体力。",
+    "color": "#52bbf3",
+    "cooldown": 6.5,
+    "scale": 1.38,
+    "walk": "Run",
+    "dance": "Groove",
+    "light": {
+      "clip": "JabL",
+      "frames": 11,
+      "hit": 4,
+      "damage": 9,
+      "reach": 10,
+      "arc": 1.45,
+      "push": 0
+    },
+    "follow": {
+      "clip": "JabR",
+      "frames": 13,
+      "hit": 5,
+      "damage": 11,
+      "reach": 10,
+      "arc": 1.45,
+      "push": 0
+    },
+    "finish": {
+      "clip": "Bash",
+      "frames": 18,
+      "hit": 8,
+      "damage": 17,
+      "reach": 11,
+      "arc": 1.45,
+      "push": 0.08
+    },
+    "cast": {
+      "clip": "Slam",
+      "frames": 16,
+      "hit": 5
+    },
+    "burst": "天晴借你一半",
+    "hp": 99,
+    "attackPower": 98,
+    "defense": 9,
+    "cost": 50,
+    "burstCooldown": 13,
+    "ultimate": {
+      "clip": "Burst",
+      "frames": 34,
+      "hit": 11
+    }
+  },
+  "eve": {
+    "name": "伊芙琳",
+    "role": "星 · 花钟司仪",
+    "attack": "花钟指针",
+    "skill": "照花星盘",
+    "description": "末击与星盘留下星印。星印遇水折光，为出场伙伴疗伤。爆发让四圈花瓣跟随伙伴，反复标记敌人。",
+    "color": "#f1ba65",
+    "cooldown": 7,
+    "scale": 1.65,
+    "walk": "Run",
+    "dance": "Groove",
+    "light": {
+      "clip": "JabL",
+      "frames": 13,
+      "hit": 5,
+      "damage": 11,
+      "reach": 11,
+      "arc": 1.45,
+      "push": 0
+    },
+    "follow": {
+      "clip": "JabR",
+      "frames": 14,
+      "hit": 6,
+      "damage": 13,
+      "reach": 11,
+      "arc": 1.45,
+      "push": 0
+    },
+    "finish": {
+      "clip": "Bash",
+      "frames": 20,
+      "hit": 9,
+      "damage": 19,
+      "reach": 12,
+      "arc": 1.45,
+      "push": 0
+    },
+    "cast": {
+      "clip": "Slam",
+      "frames": 19,
+      "hit": 6
+    },
+    "burst": "繁花循轨",
+    "hp": 100,
+    "attackPower": 99,
+    "defense": 10,
+    "cost": 55,
+    "burstCooldown": 14,
+    "ultimate": {
+      "clip": "Burst",
+      "frames": 38,
+      "hit": 14
+    }
+  },
+  "verna": {
+    "name": "薇尔娜",
+    "role": "影 · 紫夜女王",
+    "attack": "夜幕三裁",
+    "skill": "镜中锋",
+    "description": "刺中敌人后，六秒内全队普攻可唤出三次影剑，追击潮湿或带印的敌人更痛。爆发连斩三次，换人也能带走剑阵。",
+    "color": "#ae80fa",
+    "cooldown": 7,
+    "scale": 1.75,
+    "walk": "Run",
+    "dance": "Groove",
+    "light": {
+      "clip": "JabL",
+      "frames": 10,
+      "hit": 4,
+      "damage": 10,
+      "reach": 2.85,
+      "arc": 1.55,
+      "push": 0.1
+    },
+    "follow": {
+      "clip": "JabR",
+      "frames": 12,
+      "hit": 5,
+      "damage": 12,
+      "reach": 3,
+      "arc": 1.65,
+      "push": 0.12
+    },
+    "finish": {
+      "clip": "Bash",
+      "frames": 19,
+      "hit": 8,
+      "damage": 21,
+      "reach": 3.5,
+      "arc": 2.25,
+      "push": 0.46
+    },
+    "cast": {
+      "clip": "Slam",
+      "frames": 15,
+      "hit": 5
+    },
+    "burst": "今夜，群星俯首",
+    "hp": 108,
+    "attackPower": 109,
+    "defense": 11,
+    "cost": 60,
+    "burstCooldown": 14,
+    "ultimate": {
+      "clip": "Burst",
+      "frames": 35,
+      "hit": 12
+    }
+  },
+  "peach": {
+    "name": "桃绒",
+    "role": "丝 · 护心织手",
+    "attack": "绕指飞花",
+    "skill": "系个平安结",
+    "description": "丝线缚住小怪，织盾跟随伙伴六秒，挡下攻击时反击近敌。爆发铺开三层花网，每层命中都能补盾。",
+    "color": "#ef89ac",
+    "cooldown": 8,
+    "scale": 1.34,
+    "walk": "Run",
+    "dance": "Groove",
+    "light": {
+      "clip": "JabL",
+      "frames": 12,
+      "hit": 5,
+      "damage": 9,
+      "reach": 10,
+      "arc": 1.45,
+      "push": 0
+    },
+    "follow": {
+      "clip": "JabR",
+      "frames": 13,
+      "hit": 5,
+      "damage": 12,
+      "reach": 10,
+      "arc": 1.45,
+      "push": 0
+    },
+    "finish": {
+      "clip": "Bash",
+      "frames": 19,
+      "hit": 8,
+      "damage": 19,
+      "reach": 11,
+      "arc": 1.45,
+      "push": 0.05
+    },
+    "cast": {
+      "clip": "Slam",
+      "frames": 17,
+      "hit": 6
+    },
+    "burst": "一针一朵春",
+    "hp": 112,
+    "attackPower": 96,
+    "defense": 15,
+    "cost": 55,
+    "burstCooldown": 14,
+    "ultimate": {
+      "clip": "Burst",
+      "frames": 36,
+      "hit": 12
+    }
+  },
+  "aster": {
+    "name": "星柚",
+    "role": "星 · 追猎指挥官",
+    "attack": "截击三式",
+    "skill": "小满，封路",
+    "description": "锁定目标，指挥小满追击三次，换人后指令依然有效。爆发发起五次扑击，优先打击锁定目标，波及近敌。",
+    "color": "#747fff",
+    "cooldown": 7,
+    "scale": 1.33,
+    "walk": "Run",
+    "dance": "Groove",
+    "light": {
+      "clip": "JabL",
+      "frames": 10,
+      "hit": 4,
+      "damage": 9,
+      "reach": 2.8,
+      "arc": 1.6,
+      "push": 0.08
+    },
+    "follow": {
+      "clip": "JabR",
+      "frames": 11,
+      "hit": 4,
+      "damage": 11,
+      "reach": 3,
+      "arc": 1.7,
+      "push": 0.1
+    },
+    "finish": {
+      "clip": "Bash",
+      "frames": 17,
+      "hit": 7,
+      "damage": 19,
+      "reach": 3.3,
+      "arc": 2,
+      "push": 0.35
+    },
+    "cast": {
+      "clip": "Slam",
+      "frames": 16,
+      "hit": 5
+    },
+    "burst": "清场指令",
+    "hp": 102,
+    "attackPower": 106,
+    "defense": 10,
+    "cost": 55,
+    "burstCooldown": 13,
+    "ultimate": {
+      "clip": "Burst",
+      "frames": 32,
+      "hit": 10
+    }
+  },
+  "shiori": {
+    "name": "雾岛栞",
+    "role": "笺 · 橙墨寄信人",
+    "attack": "折纸三叠",
+    "skill": "请勿代笔",
+    "description": "把敌人封进回信。换人再击中时拆信，引爆橙墨并回能。爆发连寄三轮纸鸢。",
+    "color": "#ff995e",
+    "cooldown": 7,
+    "scale": 1.36,
+    "walk": "Run",
+    "dance": "Groove",
+    "light": {
+      "clip": "JabL",
+      "frames": 11,
+      "hit": 4,
+      "damage": 10,
+      "reach": 9,
+      "arc": 1.51,
+      "push": 0
+    },
+    "follow": {
+      "clip": "JabR",
+      "frames": 13,
+      "hit": 5,
+      "damage": 13,
+      "reach": 10,
+      "arc": 1.51,
+      "push": 0
+    },
+    "finish": {
+      "clip": "Bash",
+      "frames": 18,
+      "hit": 7,
+      "damage": 21,
+      "reach": 11,
+      "arc": 1.51,
+      "push": 0
+    },
+    "cast": {
+      "clip": "Slam",
+      "frames": 17,
+      "hit": 6
+    },
+    "burst": "亲启，别偷看",
+    "hp": 98,
+    "attackPower": 107,
+    "defense": 9,
+    "cost": 55,
+    "burstCooldown": 13,
+    "ultimate": {
+      "clip": "Burst",
+      "frames": 32,
+      "hit": 12
+    }
+  },
+  "mio": {
+    "name": "月见里澪",
+    "role": "轨 · 星轨调度员",
+    "attack": "伞尖报点",
+    "skill": "转线通行",
+    "description": "以伞划下通行线，击退前方敌人并加快队友的战技恢复。爆发让三班星轨依次驶过。",
+    "color": "#52cbb0",
+    "cooldown": 8,
+    "scale": 1.508,
+    "walk": "Run",
+    "dance": "Groove",
+    "light": {
+      "clip": "JabL",
+      "frames": 12,
+      "hit": 5,
+      "damage": 11,
+      "reach": 3.2,
+      "arc": 1.64,
+      "push": 0.14
+    },
+    "follow": {
+      "clip": "JabR",
+      "frames": 14,
+      "hit": 6,
+      "damage": 14,
+      "reach": 3.4,
+      "arc": 1.64,
+      "push": 0.14
+    },
+    "finish": {
+      "clip": "Bash",
+      "frames": 19,
+      "hit": 8,
+      "damage": 20,
+      "reach": 3.8,
+      "arc": 2.19,
+      "push": 0.48
+    },
+    "cast": {
+      "clip": "Slam",
+      "frames": 20,
+      "hit": 7
+    },
+    "burst": "末班向你而来",
+    "hp": 112,
+    "attackPower": 100,
+    "defense": 12,
+    "cost": 60,
+    "burstCooldown": 14,
+    "ultimate": {
+      "clip": "Burst",
+      "frames": 36,
+      "hit": 13
+    }
+  },
+  "milu": {
+    "name": "米露",
+    "role": "灯 · 星灯守护者",
+    "attack": "橡果轻摇",
+    "skill": "借我躲一下",
+    "description": "为队伍撑盾并治疗前台。胆小鬼的奇迹让近处敌人越多、受伤越重时护盾越强。爆发用星灯保护全队。",
+    "color": "#a7d575",
+    "cooldown": 8,
+    "scale": 1.108,
+    "walk": "Run",
+    "dance": "Groove",
+    "light": {
+      "clip": "JabL",
+      "frames": 13,
+      "hit": 5,
+      "damage": 10,
+      "reach": 9,
+      "arc": 1.51,
+      "push": 0
+    },
+    "follow": {
+      "clip": "JabR",
+      "frames": 14,
+      "hit": 6,
+      "damage": 11,
+      "reach": 9.5,
+      "arc": 1.51,
+      "push": 0
+    },
+    "finish": {
+      "clip": "Bash",
+      "frames": 20,
+      "hit": 8,
+      "damage": 18,
+      "reach": 10.5,
+      "arc": 1.51,
+      "push": 0
+    },
+    "cast": {
+      "clip": "Slam",
+      "frames": 18,
+      "hit": 6
+    },
+    "burst": "不许伤害我的朋友",
+    "hp": 98,
+    "attackPower": 94,
+    "defense": 11,
+    "cost": 50,
+    "burstCooldown": 14,
+    "ultimate": {
+      "clip": "Burst",
+      "frames": 34,
+      "hit": 12
+    }
+  },
+  "serenna": {
+    "name": "瑟琳娜",
+    "role": "霜 · 永冬守望者",
+    "attack": "飞燕霜华",
+    "skill": "王庭止雪",
+    "description": "以霜华权杖封住前方敌人，潮湿时延长冰封。爆发张开羽翼抵御伤害，霜雪迎击近敌。",
+    "color": "#9ad8ed",
+    "cooldown": 9,
+    "scale": 1.593,
+    "walk": "Run",
+    "dance": "Groove",
+    "light": {
+      "clip": "JabL",
+      "frames": 14,
+      "hit": 6,
+      "damage": 13,
+      "reach": 10,
+      "arc": 1.51,
+      "push": 0
+    },
+    "follow": {
+      "clip": "JabR",
+      "frames": 15,
+      "hit": 6,
+      "damage": 15,
+      "reach": 10.5,
+      "arc": 1.51,
+      "push": 0
+    },
+    "finish": {
+      "clip": "Bash",
+      "frames": 21,
+      "hit": 9,
+      "damage": 22,
+      "reach": 11.5,
+      "arc": 1.51,
+      "push": 0
+    },
+    "cast": {
+      "clip": "Slam",
+      "frames": 22,
+      "hit": 9
+    },
+    "burst": "风雪止于此处",
+    "hp": 121,
+    "attackPower": 102,
+    "defense": 13,
+    "cost": 65,
+    "burstCooldown": 15,
+    "ultimate": {
+      "clip": "Burst",
+      "frames": 40,
+      "hit": 16
+    }
   }
 }

@@ -39,6 +39,27 @@ test('战技绘制复用单个网格，限制上传范围并在下一帧自动�
   }finally{scene.dispose();engine.dispose();}
 });
 
+test('风种带有指示来向的双尾，三个方向共用原批次，退场不留残影',()=>{
+  const engine=new NullEngine(),scene=new Scene(engine);
+  try{
+    const raw=readFileSync(new URL('../../game/assets/valley.json',import.meta.url),'utf8');
+    const journal=new MemoryJournal();
+    const sim=new Adventure(new Valley(JSON.parse(raw)),journal.state,journal);
+    const visuals=new SpellVisuals(scene),eye=new Vector3(1,5,45),h=sim.hero;
+    const batch=scene.getMeshByName('战技 · 绘制批次')!;
+    sim.seeds=[-1,0,1].map(dx=>({x:h.x,y:h.y+1.15,z:h.z,dx,dz:6,life:2.3}));
+    const old=structuredClone(sim.seeds);
+    for(const low of [true,false]){
+      visuals.update(sim,h,eye,1/60,low);
+      assert.equal(batch.subMeshes[0].indexCount,3*((low?4:9)*2+1)*6);
+      assert.deepEqual(sim.seeds,old);
+    }
+    sim.seeds.length=0;
+    visuals.update(sim,h,eye,1/60,false);
+    assert.equal(batch.isEnabled(),false);
+  }finally{scene.dispose();engine.dispose();}
+});
+
 test('低档保留水泡和共鸣主体，渲染更新不推进规则状态',()=>{
   const engine=new NullEngine(),scene=new Scene(engine);
   try{

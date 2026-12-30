@@ -12,6 +12,11 @@ export const tones=[
 ] as const;
 export const maxNotes=24,limitMs=8000;
 export type Partner=CharacterId|'moomoo';
+const replyIntervals:Record<Partner,number>={
+  moomoo:-2,egg:1,frog:-1,mouse:2,aban:3,ember:1,brook:-2,gale:3,moss:-1,
+  volt:2,frost:-3,dune:-2,luna:1,sunny:3,eve:1,verna:-3,peach:2,aster:-1,
+  shiori:-2,mio:2,milu:1,serenna:-3
+};
 export type Tap={key:number,ms:number};
 export type Tune={tone:number,notes:Tap[]};
 export type Bell=Tune&{selected:boolean};
@@ -63,7 +68,7 @@ export function arrange(notes:Tap[],partner:Partner,onlyReply=false):Beat[]{
   if(!tail.length)return beats;
   const last=tail.at(-1)!;
   let ms=onlyReply?0:last.ms+525;
-  const direction={moomoo:-2,egg:1,frog:-1,mouse:2,aban:3}[partner];
+  const direction=replyIntervals[partner];
   for(const [i,note] of tail.entries()){
     if(i)ms+=Math.min(460,Math.max(140,note.ms-tail[i-1].ms));
     const key=i===tail.length-1&&tail.length>1?(last.key<3?0:5):(note.key+direction+6)%6;

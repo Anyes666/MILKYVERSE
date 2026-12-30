@@ -23,3 +23,7 @@ local.properties
 # Selected, reviewed evidence remains tracked under the same directory.
 /verification/valley/echo-3/
 /交付/奶家物语-回响谷-3.0-电脑浏览器版.zip
+
+# Local Unity build payloads are available in the desktop release.
+/game/tide/Build/*/
+/Tide/Assets/Resources/Actors/.tide-cache.json

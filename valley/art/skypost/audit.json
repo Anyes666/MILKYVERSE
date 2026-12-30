@@ -1,0 +1,50 @@
+{
+  "blender": "5.2.0 LTS",
+  "glb_bytes": 527548,
+  "triangles": 16248,
+  "models": {
+    "MailKite": {
+      "triangles": 16248,
+      "size_xyz_blender": [
+        3.7,
+        2.357,
+        1.359
+      ],
+      "bounds_gltf": [
+        [
+          -1.85,
+          -0.6688,
+          -1.0576
+        ],
+        [
+          1.85,
+          0.69,
+          1.2991
+        ]
+      ],
+      "axis_mount_blender": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "sha256": "444859bdb67604c226a45a1f5cbf2d69755f3c2e1cd5ab0abfe2e4ee4559a325",
+  "vertices": 11912,
+  "min_triangle_area_m2": 1.8639139715000516e-06,
+  "double_sided": true,
+  "opaque": true,
+  "color_type": "VEC3",
+  "ribbon_anchors_gltf": [
+    [
+      -0.62,
+      -0.6,
+      1.24
+    ],
+    [
+      0.62,
+      -0.6,
+      1.24
+    ]
+  ]
+}

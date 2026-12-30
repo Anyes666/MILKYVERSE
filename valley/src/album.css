@@ -15,6 +15,11 @@
   display:flex;align-items:center;justify-content:space-between;gap:12px;
 }
 .album-finder header {top:max(8px,env(safe-area-inset-top))}
+.album-finder [data-photo="sky"] {margin-left:auto;min-width:120px;font-size:13px;font-weight:600}
+.album-finder [data-photo="sky"]::before {content:"✦";margin-right:6px;color:#ffda84}
+@media(max-width:730px){
+  #valleyAlbum .album-finder [data-photo="sky"] {padding:5px 8px;min-width:106px;font-size:12px}
+}
 .album-finder footer {bottom:max(8px,env(safe-area-inset-bottom))}
 .album-finder button {background:#24443ce8;border:1px solid #ffefc38c;padding:7px 14px;box-shadow:0 2px 8px #1528214a}
 .album-finder button:hover,.album-finder button[aria-pressed="true"] {background:#4b6b53;border-color:#f2cd8c}
@@ -61,7 +66,21 @@
 .album-book button:hover {background:#ffeec8}
 .album-pages {min-height:0;display:grid;grid-template-columns:38% minmax(0,1fr)}
 .album-pages > aside {min-width:0;min-height:0;display:grid;grid-template-rows:auto minmax(0,1fr);padding:14px 12px 9px 16px}
-.album-tabs {display:grid;grid-template-columns:1fr 1fr;gap:5px;margin-bottom:6px}
+.album-tabs {display:grid;grid-template-columns:1fr 1fr .8fr;gap:5px;margin-bottom:6px}
+.album-tabs button {white-space:nowrap}
+#valleyAlbum .album-tabs button{padding-inline:3px;min-width:0}
+.album-wish {display:flex;align-items:center;gap:10px;color:#805023;font-size:14px;margin-bottom:9px}
+.album-page .album-wish img {width:47px;height:47px;border-radius:50%;object-fit:cover;padding:0;background:#f8cc8f}
+.album-page .album-wish span {font:600 14px/1.55 var(--album-serif)}
+.album-page footer{flex-wrap:wrap}
+@media(max-width:780px){
+  #valleyAlbum .album-tabs button{font-size:12px;letter-spacing:0;padding:6px 1px}
+  .album-tabs{gap:3px}
+  .album-page .album-wish img{height:30px;width:30px}
+  .album-page .album-wish span{font-size:12px}
+  .album-wish{gap:6px;margin-bottom:3px}
+}
+@media(max-width:550px){.album-tabs{grid-template-columns:1fr 1fr}.album-tabs button:last-child{grid-column:1/3}}
 .album-tabs button[aria-pressed="true"] {background:#36584b;color:#fff5db;border-color:#43685a}
 .album-list {overflow:auto;touch-action:pan-y;overscroll-behavior:contain;scrollbar-width:thin;min-width:0;padding:1px 5px 1px 1px}
 .album-list button {display:grid;grid-template-columns:20px 1fr;grid-template-rows:auto auto;align-items:center;gap:2px 7px;width:100%;text-align:left;border:1px solid transparent;background:transparent;border-bottom-color:#b8986c58;border-radius:0!important}
@@ -101,4 +120,35 @@
   .album-exposure {font-size:14px;padding-left:3px}
   .album-finder footer strong {font-size:13px}
   .album-feedback {top:57px;left:calc((100% - 108px)/2 + 2%);font-size:12px;padding:5px 10px}
+}
+.album-finder .star-operation,.stargazing .album-operation,.stargazing .album-frame small {display:none}
+.album-finder.stargazing {cursor:default;--album-sky:#b9e1ff}
+.stargazing .star-operation {display:block;margin-top:3px;color:var(--album-sky);font-size:12px}
+.touch .star-operation span {display:none}
+#valleyAlbum .stargazing button:not([data-photo="snap"],[data-photo="star"],[data-photo="chart"]) {border-color:#b5dbff94;background:#1b3557de}
+#valleyAlbum .stargazing [data-photo="chart"][aria-pressed=true] {color:#172b4c;background:#cfe3ff}
+#valleyAlbum .stargazing .album-frame {box-shadow:0 0 0 150vmax #04103188;--album-mark:#bae2f9}
+#valleyAlbum .album-finder [data-photo="star"] {transform:translate(-50%,-50%);position:absolute;width:44px;height:44px;box-shadow:none;border:none;background:transparent;cursor:pointer;border-radius:50%;outline-offset:-3px}
+#valleyAlbum .album-finder [data-photo="star"]::after {position:absolute;content:"";inset:9px;border:1px solid transparent;transform:rotate(45deg);transition:transform .2s,border-color .15s}
+#valleyAlbum .album-finder [data-photo="star"]:focus-visible::after,
+#valleyAlbum .album-finder [data-photo="star"][aria-pressed=true]::after {border-color:#ffe294;transform:rotate(135deg);box-shadow:0 0 12px #f2bb5a55}
+@media(max-width:750px),(max-height:365px){
+  .album-finder header {gap:6px}
+  #valleyAlbum .album-finder header button {padding:5px 9px;font-size:12px}
+  .album-exposure {font-size:13px;letter-spacing:0}
+  #albumActive {overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+  .album-finder header .album-exposure {min-width:0}
+  .album-finder header button,.album-finder footer button {flex-shrink:0}
+  #valleyAlbum .album-finder [data-photo="star"]::after {inset:12px}
+  .stargazing .star-operation {display:none}
+}
+@media(max-width:510px){.album-finder header .album-exposure {display:none}}
+.album-pair {position:absolute;left:max(18px,env(safe-area-inset-left));top:50%;transform:translateY(-50%);display:grid;gap:9px;z-index:2}
+.album-pair[hidden],.album-pair button[hidden] {display:none}
+.album-pair button {background:#173c38e8;font-family:var(--album-serif);font-weight:700;color:#fff4d4;min-width:106px}
+#valleyAlbum .album-pair [data-photo="friend"]::before {content:"✧ ";color:#ffdb88}
+@media(max-width:750px),(max-height:420px) {
+  .album-pair {left:max(8px,env(safe-area-inset-left))}
+  #valleyAlbum .album-pair button {min-width:84px;padding:6px 8px;font-size:12px}
+  #valleyAlbum .album-pair [data-photo="friend"]::before {content:none}
 }

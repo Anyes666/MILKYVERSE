@@ -1,0 +1,182 @@
+:root {
+  color-scheme: dark;
+  font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif;
+  color: #fff5d8;
+  background: #102830;
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+#tide-map-text::placeholder { color: #cce0d8; opacity: 1; }
+body { margin: 0; }
+
+.viewport, #unity-canvas, .loading {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+#unity-canvas {
+  display: block;
+  outline: none;
+  background: #102830;
+  touch-action: none;
+}
+
+.loading {
+  display: grid;
+  align-items: center;
+  isolation: isolate;
+  overflow-y: auto;
+  padding: max(2rem, env(safe-area-inset-top)) max(2rem, env(safe-area-inset-right))
+           max(2rem, env(safe-area-inset-bottom)) max(clamp(2rem, 8vw, 11rem), env(safe-area-inset-left));
+  background:
+    linear-gradient(90deg, #0b222c 0%, #0b222cf2 20%, #0b222cce 37%, #0b222c45 61%, #0b222c0a 88%),
+    linear-gradient(0deg, #15232bc4, transparent 40%),
+    url("pier.jpg") 58% center / cover no-repeat,
+    #213c3f;
+}
+
+.loading::before {
+  content: "";
+  position: fixed;
+  z-index: -1;
+  inset: clamp(.6rem, 1.5vw, 1.5rem);
+  border: 1px solid #ffdf9a6e;
+  pointer-events: none;
+  mask-image: linear-gradient(96deg, #000, #0002);
+}
+
+.loading-content {
+  width: min(28rem, 100%);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-shadow: 0 .1rem .8rem #061d25d9;
+}
+
+.crest {
+  width: clamp(8rem, 25vh, 16rem);
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 .6rem .9rem #03131baf);
+}
+
+h1 {
+  margin: .3em 0 0;
+  font: 800 clamp(3rem, 6.25vw, 6.3rem)/1.06 "Songti SC", "SimSun", serif;
+  letter-spacing: .06em;
+  text-indent: .06em;
+  white-space: nowrap;
+}
+
+.divider {
+  width: min(25rem, 94%);
+  height: auto;
+  margin: .7rem 0 .5rem;
+}
+
+.launch-progress {
+  width: min(20.5rem, 87%);
+  margin-top: .9rem;
+}
+
+.meter-label {
+  display: flex;
+  justify-content: space-between;
+  gap: .9rem;
+  color: #fbebc4;
+  font-size: .9rem;
+  margin-bottom: .55rem;
+}
+
+.meter-label p { margin: 0; }
+#percentage { font-variant-numeric: tabular-nums; }
+
+.progressbar {
+  height: .48rem;
+  padding: 1px;
+  overflow: hidden;
+  border: 1px solid #efd6a089;
+  border-radius: 100px;
+  background: #031922bf;
+}
+
+#progress-fill {
+  width: 0;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #78d8d5, #bbe5ca 55%, #ffe2a0);
+  transition: width 140ms linear;
+}
+
+.launch-error {
+  width: min(25rem, 100%);
+  padding: .95rem 1.15rem;
+  border: 1px solid #e8cb8d73;
+  border-radius: .6rem;
+  background: #0b242de8;
+  text-align: left;
+  text-shadow: none;
+}
+
+.launch-error p {
+  margin: 0 0 .45rem;
+  line-height: 1.55;
+}
+
+.error-heading { font-weight: 700; }
+
+#error-detail {
+  margin: .6rem 0;
+  max-height: 6rem;
+  overflow: auto;
+  color: #d2e1dd;
+  font-size: .82rem;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
+#retry {
+  min-height: 2.75rem;
+  margin-top: .35rem;
+  padding: .5rem 1rem;
+  border: 1px solid #ffe7a8;
+  border-radius: .3rem;
+  background: #ffdfa3;
+  color: #292111;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 700;
+}
+
+#retry:hover { background: #fff0c0; }
+#retry:focus-visible { outline: 2px solid #8de9e0; outline-offset: 3px; }
+
+@media (max-width: 720px) {
+  .loading {
+    justify-items: center;
+    padding-inline: max(1.3rem, env(safe-area-inset-left)) max(1.3rem, env(safe-area-inset-right));
+    background:
+      linear-gradient(0deg, #0b222cf2 10%, #0b222cc2 56%, #0b222c25),
+      url("pier.jpg") 63% center / cover no-repeat,
+      #213c3f;
+  }
+  .loading-content { width: min(24rem, 100%); }
+  .loading::before { mask-image: none; }
+}
+
+@media (max-height: 480px) {
+  .loading { padding-block: max(.95rem, env(safe-area-inset-top)) max(.95rem, env(safe-area-inset-bottom)); }
+  .crest { width: clamp(4rem, 22vh, 6.5rem); }
+  h1 { font-size: clamp(2.1rem, 11vh, 3.1rem); }
+  .divider { width: min(19rem, 85%); margin: .35rem 0; }
+  .launch-progress { margin-top: .3rem; }
+  .loading:has(.launch-error:not([hidden])) .crest { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #progress-fill { transition: none; }
+}

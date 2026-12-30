@@ -105,7 +105,7 @@ def draw(p):
 
 
 posts = {'Fire':(.94,.76), 'Crate':(.58,.79), 'Lantern':(.2,2.2), 'Pennant':(.15,2.85),
-         'WindMast':(1.07,7.4), 'CourtPillar':(.63,2.8), 'PostBox':(.4,1.88),
+         'SnowLight':(.64,4.5), 'WindMast':(1.07,7.4), 'CourtPillar':(.63,2.8), 'PostBox':(.4,1.88),
          'Stove':(.73,1.13), 'EchoBowl':(.65,.98), 'MusicStand':(.33,1.42),
          'RopePost':(.17,1.6), 'FordStone':(.75,.2), 'Angler':(.34,1.1), 'Nest':(.63,.39),
          'chest':(.58,.82), 'chime':(.31,2.4), 'stone':(.55,1.86)}

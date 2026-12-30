@@ -1,42 +1,58 @@
-import {Valley,clamp,distance,deltaAngle,facing,ZONES,waterY,solidAt} from './world.ts';
+import {Valley,clamp,climbingRadius,distance,deltaAngle,facing,ZONES,waterY,solidAt} from './world.ts';
 import type {Plateau,Place,Point,Spawn} from './world.ts';
+import {numbers} from './voyage/book.ts';
 import {maxStamina} from './save.ts';
-import {bounds,updraft} from './space.ts';
+import {traversableBounds as bounds,updraft,updraftRadius} from './space.ts';
 import type {Change,Journal,Outcome,Progress} from './save.ts';
 import {PartyManager} from './party.ts';
 import {CombatManager} from './combat.ts';
-import {moveFoe,updateEnemies,answerBeat,separateActors,contactGap} from './enemy.ts';
+import {moveFoe,updateEnemies,answerBeat,separateActors,contactGap,seedAtHeight} from './enemy.ts';
 import {NutCart} from './nutCart.ts';
 import {Fishing} from './fishing.ts';
 import {Kitchen} from './kitchen.ts';
 import {Wildlife} from './wildlife.ts';
 import {Springs} from './springs.ts';
 import {Duet} from './duet.ts';
-import {deckHalf,railLimit,deckEnd} from './world.ts';
+import {deckHalf,railLimit,deckEnd,deckPull,deckMouth} from './world.ts';
 import {Relay,newCharm,healFriends,canWear} from './charms.ts';
 import {Fireflies} from './fireflies.ts';
 import {Regatta,ports} from './regatta.ts';
 import {EchoPlay} from './echoPlay.ts';
 import {PostOffice} from './postOffice.ts';
 import {DrumTrial} from './drum.ts';
+import {drawCandidate} from './lantern.ts';
+import type {LanternId} from './characters.ts';
+import {NightRun} from './nightRun.ts';
+import {RainStage} from './rainStage.ts';
+import {Sleeve} from './knot/sleeve.ts';
+import {StarJourney} from './starJourney.ts';
 import {Festival} from './festival.ts';
+import {footprints,shaft} from './pedestrians.ts';
 import {bellWait,dinnerHost} from './homecoming.ts';
 import {stoneVoices} from './supper.ts';
+import {inspectBowl,tableStop} from './voyage/pocket/table.ts';
 import {chapterPlaces,recruitQuests,recruitReady,type RecruitId} from './story.ts';
-import {characters,comboSlot,isStrike,partyOrder,type CharacterId} from './characters.ts';
+import {characters,comboSlot,isStar,isStrike,founders,partyOrder,type CharacterId} from './characters.ts';
 
 export type Key='attack'|'charged'|'wave'|'burst'|'jump'|'dodge'|'use'|'eat'|'bowl'|'cart';
 export interface Controls {x:number;z:number;sprint:boolean;press:Set<Key>;held?:Set<Key>;nudge?:number}
 export const neutral=():Controls=>({x:0,z:0,sprint:false,press:new Set()});
 export type Clip='Idle'|'Run'|'Jump'|'Glide'|'Climb'|'JabL'|'JabR'|'Bash'|'Slam'|'Evade'|'Hurt'|'Burst'|'Charged'|'Cheer'|'Groove';
 type Act='JabL'|'JabR'|'Bash'|'Slam'|'Burst'|'Charged'|'Evade'|'Hurt';
-export interface Signal {type:string;x:number;y:number;z:number;label:string;value:number;source?:CharacterId;target?:string}
+export interface Signal {type:string;x:number;y:number;z:number;label:string;value:number;source?:CharacterId;target?:string;yaw?:number}
 export interface Foe extends Spawn {y:number;yaw:number;health:number;max:number;mode:'idle'|'pursue'|'tell'|'lunge'|'recover'|'exposed'|'down';clock:number;attack:string;phase:number;count:number;struck:boolean;flash:number;origin:Point;wetUntil:number;markUntil:number;spreadAfter:number;refractAfter:number;awayTime:number}
 export interface Pulse extends Point {y:number;radius:number;elapsed:number;hits:Set<string>;source:CharacterId;reach:number;speed:number;damage:number;push:number}
 export interface Seed extends Point {y:number;dx:number;dz:number;life:number}
 const levelHP={beast:116,wisp:82,boss:1120};
 function makeHero(party:PartyManager){return {x:0,y:0,z:0,yaw:Math.PI-.38,get hp(){return party.current.hp;},set hp(value:number){party.current.hp=clamp(value,0,characters[party.id].hp);},stamina:100,vy:0,mode:'ground' as 'ground'|'air'|'glide'|'climb',clip:'Idle' as Clip,speed:0};}
 export class Adventure {
+  // The currently occupied stretch of the public path. Nothing is written
+  // to the world map, so a changing keepsake can't invalidate an old route.
+  readonly visitors:(Point&{y:number})[]=[];
+  night=new NightRun(this);
+  rainStage=new RainStage(this);
+  stars=new StarJourney(this);
+  readonly sleeve=new Sleeve(this);
   world:Valley;save:Progress;journal:Journal;
   party:PartyManager;combat:CombatManager;hero:ReturnType<typeof makeHero>; places:Place[];
   private partyWork:Promise<void>|null=null;private partyDirty=false;private checkpointAgain=false;
@@ -55,11 +71,17 @@ export class Adventure {
   onTrack:(id:string|null)=>void=()=>{};
   get target(){return this.pin;}
   set target(id:string|null){if(id!==this.pin){this.pin=id;this.onTrack(id);}}
+  // A single nearby field interaction competes with ordinary props for F.
+  // Keep the rule engine independent of the 3D and browser controllers.
+  field?:{goal:()=>Place|undefined;near:(current:Place|undefined)=>Place|undefined;use:(p:Place)=>void;label:(p:Place)=>string};
   area='camp';near:Place|undefined;inBattle=false;uptime=0;combatTime=0;
   pending=new Map<string,Promise<Outcome|undefined>>(); clock:()=>number; onSave:(s:Progress)=>void=()=>{};
   constructor(world:Valley,state:Progress,journal:Journal,clock=()=>Date.now()){
     this.world=world;this.save=state;this.journal=journal;this.clock=clock;
     this.party=new PartyManager(state.party);this.hero=makeHero(this.party);this.combat=new CombatManager(this);
+    this.night.onReward=(score,rounds)=>{
+      if(rounds>0)this.commit('nightReward',{type:'nightReward',score,rounds,storm:this.night.storm,crew:[...this.night.crew]});
+    };
     this.fishing=new Fishing(this);this.kitchen=new Kitchen(this);this.springs=new Springs(this);
     this.cart=new NutCart(this);
     const story=chapterPlaces(world);
@@ -72,21 +94,22 @@ export class Adventure {
     for(let i=0;i<3;i++)this.move(0,0);
     this.hero.y=this.world.floor(this.hero.x,this.hero.z,this.hero.y,state.groveBridge);
   }
-  teleport(p:Point){this.cart.leave(true);Object.assign(this.hero,{x:p.x,z:p.z,y:this.world.floor(p.x,p.z,Infinity,this.save.groveBridge),vy:0,mode:'ground'});this.cliff=null;}
+  teleport(p:Point){this.sleeve.clear();this.cart.leave(true);Object.assign(this.hero,{x:p.x,z:p.z,y:this.world.floor(p.x,p.z,Infinity,this.save.groveBridge),vy:0,mode:'ground'});this.cliff=null;}
   get profile(){return characters[this.character];}
   get ability(){return this.party.current.skillCd;}
   set ability(seconds:number){this.party.current.skillCd=seconds;}
-  get bossReady(){return this.drum.encore||this.save.stones.length===3&&this.party.state.unlocked.length===4&&!this.save.won;}
+  get bossReady(){return this.drum.encore||this.save.stones.length===3&&founders.every(id=>this.party.state.unlocked.includes(id))&&!this.save.won;}
   targetable(e:Foe){return e.mode!=='down'&&(e.kind!=='boss'||this.bossReady);}
   private changeView(){
+    this.sleeve.clear();
     this.busy=null;this.combo=0;this.comboUntil=0;this.waitingAttack=false;this.dancing=false;this.combat.leaveField();
     const h=this.hero;h.clip=h.mode==='ground'?(h.speed>.08?'Run':'Idle'):h.mode==='climb'?'Climb':h.mode==='glide'?'Glide':'Jump';
     this.sound('swap',h,this.profile.name);this.saveParty();
   }
   switchCharacter(id:CharacterId){
-    if(this.activity)return false;
+    if(this.activity||this.rainStage.active&&!this.rainStage.lesson)return false;
     const previous=this.character;if(!this.party.select(id))return false;
-    if(previous!==id){this.changeView();this.relay.begin(previous);}return true;
+    if(previous!==id){this.changeView();if(!this.rainStage.active)this.relay.begin(previous);this.combat.pass(previous);}return true;
   }
   wear(id:number){
     if(this.activity||this.busy||this.inBattle||this.hero.mode!=='ground'||!canWear(this.save.picnic,id)||this.pending.has('wear'))return false;
@@ -100,7 +123,40 @@ export class Adventure {
     if(this.character!==previous)this.changeView();else this.saveParty();
     return true;
   }
+  ensureActors: (ids:readonly CharacterId[])=>Promise<void>=async()=>{};
+  actorsReady: (ids:readonly CharacterId[])=>boolean=()=>true;
+  deskBusy=false;
+  // The scene clock can wait for a recorded line. The text-only version and
+  // deterministic headless simulation use the ordinary pacing.
+  dialogueActive=()=>false;
+  async joinFamily(request:{id:LanternId}|{roll:number}|{order:CharacterId[],active:CharacterId}){
+    if(this.deskBusy||this.inBattle||this.activity||this.cart.active||this.busy)return null;
+    this.deskBusy=true;
+    try{
+      await this.settle();
+      const {revision:expected,members}=this.party.state;
+      let change:Change;
+      if('order' in request){
+        const team=new PartyManager(this.party.state);
+        if(!team.configure(request.order)||!team.select(request.active,true))return null;
+        change={type:'party',party:team.state,expected};
+      }else change='id' in request?{type:'inviteHome',id:request.id,expected,members}:{type:'lanternDraw',roll:request.roll,expected,members};
+      // Load the model first. A failed resource request must never spend a ticket.
+      const joining='roll' in request?drawCandidate(this.save,request.roll):'id' in request?request.id:null;
+      if(joining)await this.ensureActors([joining]);
+      const result=await this.journal.change(change);
+      if(!result.ok)await this.ensureActors(result.state.party.unlocked);
+      this.accept(result.state,true);
+      if(!result.ok)return null;
+      const id='roll' in request?result.state.lantern.draws.at(-1):'id' in request?request.id:request.active;
+      if(id)this.sound('chime',this.hero);
+      return id??null;
+    }catch{return null;}
+    finally{this.deskBusy=false;}
+  }
+  partySaveFailed=false;
   saveParty(){
+    if(this.rainStage.active)return;
     this.partyDirty=true;
     if(!this.partyWork)this.partyWork=this.flushParty().finally(()=>{this.partyWork=null;if(this.partyDirty)this.saveParty();});
   }
@@ -111,10 +167,18 @@ export class Adventure {
       try{
         const o=await this.journal.change({type:'party',expected:snapshot.revision,party:snapshot});
         if(o.ok)this.party.state.revision=o.state.party.revision;
-        else {this.party.state=structuredClone(o.state.party);this.partyDirty=false;this.resetExternalCharacter();}
-        this.accept(o.state);
-      }catch{this.sound('note',this.hero,'队伍进度写入失败，下一次自动保存会重试');return;}
+        else {await this.ensureActors(o.state.party.unlocked);this.syncFamily(o.state);this.partyDirty=false;}
+        this.accept(o.state);this.partySaveFailed=false;
+      }catch{this.partySaveFailed=true;this.sound('note',this.hero,'这次没能保存队伍，稍后会自动重试');return;}
     }
+  }
+  private syncFamily(s:Progress){
+    const prev=this.character;
+    const left=this.party.state.order.some(id=>!s.party.order.includes(id));
+    this.party.state=structuredClone(s.party);
+    // A checkpoint from a second window can carry a newer party revision without switching heroes.
+    if(this.character!==prev||this.party.current.hp<=0)this.resetExternalCharacter();
+    else if(left)this.combat.clear();
   }
   private resetExternalCharacter(){
     this.busy=null;this.waitingAttack=false;this.combo=0;this.combat.clear();this.hero.clip='Idle';
@@ -131,7 +195,7 @@ export class Adventure {
     const unlock=newCharm(this.save.picnic,s.picnic);
     if(unlock&&!external)this.sound('keepsake',this.hero,unlock.name);
     this.save=s;
-    if(external&&!this.partyWork&&s.party.revision>this.party.state.revision){this.party.state=structuredClone(s.party);this.resetExternalCharacter();}
+    if(external&&!this.rainStage.active&&!this.partyWork&&s.party.revision>this.party.state.revision&&this.actorsReady(s.party.unlocked))this.syncFamily(s);
     for(const f of this.foes)if(s.fallen.includes(f.id)&&!(f.kind==='boss'&&this.drum.encore))f.mode='down';this.onSave(s);}
   commit(key:string,c:Change,done?:(o:Outcome)=>void){
     if(this.pending.has(key))return;
@@ -139,7 +203,7 @@ export class Adventure {
     if(!c.position&&c.type!=='checkpoint'&&h.mode==='ground'&&!this.world.deep(h.x,h.z)&&(!this.inBattle||c.type==='foe'||c.type==='win'||c.type==='share'))c={...c,position:{x:h.x,z:h.z}};
     const work=this.journal.change(c).then(o=>{this.accept(o.state);if(o.note)this.sound('note',this.hero,o.note);done?.(o);return o;})
       .catch(()=>{
-        this.sound('note',this.hero,'进度写入失败，请再次交互');
+        this.sound('note',this.hero,'这次没能保存，请再试一次');
         done?.({ok:false,note:'写入失败',state:this.save});return undefined;
       }).finally(()=>this.pending.delete(key));
     this.pending.set(key,work);
@@ -147,25 +211,41 @@ export class Adventure {
   async settle(){while(this.pending.size||this.partyWork)await Promise.all([...this.pending.values(),this.partyWork]);}
   checkpointNumber=0;
   private savingSeconds=0;
-  get playedSeconds(){return this.save.seconds+this.uptime+this.savingSeconds;}
+  // Field trials freeze the exploration clock. Count each first crossing
+  // exactly once without rewriting the time column of a legacy journal.
+  get playedSeconds(){
+    const v=this.save.voyage;
+    return this.save.seconds+this.uptime+this.savingSeconds+(numbers(v).frames+(v.pendingDoor?.mark.frames??0))/60;
+  }
   checkpoint(force=false){
+    if(this.rainStage.active)return;
     if(this.pending.has('time')){
       if(force&&!this.checkpointAgain){this.checkpointAgain=true;void this.pending.get('time')!.then(()=>{this.checkpointAgain=false;this.checkpoint(true);});}
       return;
     }
     if(!force&&this.uptime<14)return;
-    this.saveParty();const h=this.hero;const safe=h.mode==='ground'&&!this.inBattle&&!this.world.deep(h.x,h.z);
+    this.saveParty();const h=this.hero;const safe=!this.night.active&&h.mode==='ground'&&!this.inBattle&&!this.world.deep(h.x,h.z);
     const pos=safe&&!this.office.active?{x:h.x,z:h.z}:this.save.checkpoint;
     const elapsed=this.uptime,combat=this.combatTime;this.savingSeconds=elapsed;this.uptime=0;this.combatTime=0;
     this.commit('time',{type:'checkpoint',...pos,elapsed,combat},o=>{this.savingSeconds=0;if(o.ok)this.checkpointNumber++;else{this.uptime+=elapsed;this.combatTime+=combat;}});
   }
   start(a:Act){
+    this.night.aim(a);
+    this.rainStage.aim(a);
     this.busy=a;this.actionAge=0;this.impactDone=false;this.hero.clip=a;
     if(isStrike(a)){
-      const target=this.foes.filter(e=>e.mode!=='down'&&this.targetable(e)&&distance(e,this.hero)<(this.character==='aban'?12:3.35)&&Math.abs(deltaAngle(this.hero.yaw,facing(e.x-this.hero.x,e.z-this.hero.z)))<1.75).sort((a,b)=>distance(a,this.hero)-distance(b,this.hero))[0];
+      const target=this.combat.opponents.filter(e=>e.mode!=='down'&&this.targetable(e)&&distance(e,this.hero)<Math.max(3.35,this.profile[comboSlot[a]].reach)&&Math.abs(deltaAngle(this.hero.yaw,facing(e.x-this.hero.x,e.z-this.hero.z)))<1.75).sort((a,b)=>distance(a,this.hero)-distance(b,this.hero))[0];
       if(target)this.hero.yaw=facing(target.x-this.hero.x,target.z-this.hero.z);
     }
-    if(a==='Slam'){this.ability=this.profile.cooldown;this.combat.skill();if(this.character==='frog'){this.festival.hose();this.cart.water();}this.saveParty();}
+    if(!isStar(this.character))this.cast(a);
+  }
+  private cast(a:Act){
+    // A second window may have spent this energy during the wind-up.
+    if(isStar(this.character)){
+      if(a==='Slam'&&this.ability>0)return;
+      if(a==='Burst'&&(this.party.current.burstCd>0||this.party.current.energy<this.profile.cost))return;
+    }
+    if(a==='Slam'){this.ability=this.profile.cooldown;this.combat.skill();if(!this.night.active&&this.character==='frog'){this.festival.hose();this.cart.water();}this.saveParty();}
     if(a==='Burst'){this.party.current.energy-=this.profile.cost;this.party.current.burstCd=this.profile.burstCooldown;this.combat.burst();this.saveParty();}
   }
   attack(){
@@ -175,6 +255,8 @@ export class Adventure {
     const a=(['JabL','JabR','Bash'] as Act[])[this.combo];this.combo=(this.combo+1)%3;this.start(a);
   }
   harm(e:Foe,amount:number,knock:number,breaking=false,origin:Point=this.hero,owner:CharacterId=this.character){
+    if(this.rainStage.damage(e,amount,owner,knock,origin))return;
+    if(this.night.damage(e,amount,owner,knock,origin))return;
     if(!this.targetable(e))return;
     this.cart.interrupt(e);
     if(this.save.picnic.meal===2&&e.mode==='exposed')amount*=1.4;
@@ -202,7 +284,7 @@ export class Adventure {
   }
   hitPlayer(amount:number){
     if(this.invincible>0)return;const h=this.hero;
-    const damage=this.combat.absorb(Math.max(1,Math.round(amount*(100/(100+this.profile.defense)))));
+    const damage=this.sleeve.absorb(this.combat.absorb(Math.max(1,Math.round(amount*(100/(100+this.profile.defense))))));
     if(!damage)return;
     h.hp-=damage;this.invincible=.65;this.sound('hurt',h,this.character,damage);
     if(h.hp>0){if(!this.busy&&h.mode==='ground')this.start('Hurt');this.saveParty();return;}
@@ -231,12 +313,14 @@ export class Adventure {
     const a=this.busy,[duration,contact]=this.timing(a);this.actionAge+=dt;
     if(!this.impactDone&&this.actionAge+1e-8>=contact){
       this.impactDone=true;
+      if(isStar(this.character))this.cast(a);
       if(isStrike(a))this.combat.normal(comboSlot[a],false);
       if(a==='Charged')this.combat.normal('finish',true);
     }
     if(this.actionAge+1e-8>=duration){this.busy=null;this.comboUntil=this.now+.52;if(this.waitingAttack){this.waitingAttack=false;this.attack();}}
   }
   resonate(x:number,y:number,z:number,radius:number,hits:Set<string>){
+    if(this.night.active||this.rainStage.active)return;
     for(const p of this.world.data.items){
       if((p.kind!=='seal'&&p.kind!=='chime')||hits.has(p.id)||Math.abs(p.y-y)>=2.7||Math.hypot(p.x-x,p.z-z)>radius+(p.kind==='seal'?.55:.3))continue;
       hits.add(p.id);
@@ -252,15 +336,19 @@ export class Adventure {
     }
     this.pulses=this.pulses.filter(w=>w.elapsed<w.reach/w.speed+.17);
     for(const s of this.seeds){s.x+=s.dx*dt;s.z+=s.dz*dt;s.life-=dt;
-      if(distance(s,this.hero)<.78&&Math.abs(this.hero.y+1-s.y)<1.55){this.hitPlayer(10);s.life=0;}
+      if(distance(s,this.hero)<.78&&seedAtHeight(s.y,this.hero.y)){this.hitPlayer(10);s.life=0;}
       else if(s.y<this.world.ground(s.x,s.z)+.15||this.world.nearby(s.x,s.z).some(p=>distance(s,p)<p.c))s.life=0;
     }
     this.seeds=this.seeds.filter(p=>p.life>0);
   }
   context(p:Place){
+    if(p.kind==='field'||p.kind==='shop')return this.field?.label(p)??'';
+    if(p.kind==='porcelain')return '细看碗底小车站';
     const s=this.save;
     if(p.kind==='orchard'){const stage=this.cart.tree(p);return stage===3?'摘两颗蜜果':stage===1?'看看'+p.title:'';}
     if(p.kind==='share'||p.kind==='stable')return this.cart.context(p);
+    if(p.kind==='wish')return p.id==='snow'?'到望雪台拍全家福':p.id==='mother'?'看看树下的家人心愿':'看南湾的归帆邮船';
+    if(p.kind==='workshop')return '到'+p.title+'染纸鸢';
     if(p.kind==='instrument')return '弹六色碗琴 · 写一支饭铃曲';
     if(p.kind==='office')return s.mail.word===-1?'盖邮戳，寄回信':'重玩水帘邮局';
     if(p.kind==='mailing')return this.office.folded?'把回信放进水里':'';
@@ -292,8 +380,19 @@ export class Adventure {
   }
   interact(){
     const p=this.near;if(!p)return;
+    if(p.kind==='field'||p.kind==='shop'){this.field?.use(p);return;}
+    if(p.kind==='porcelain'){
+      if(inspectBowl(this,undefined))this.sound('porcelain',p);
+      return;
+    }
     if(!this.busy&&!this.inBattle&&['guide','recruit','stable','table'].includes(p.kind)){
       this.hero.yaw=facing(p.x-this.hero.x,p.z-this.hero.z);
+    }
+    if(p.kind==='workshop'||p.kind==='wish'){
+      if(this.activity||this.drum.encore||this.festival.race||this.hero.mode!=='ground'||this.busy||this.inBattle||this.wildlife.guiding>=0)
+        this.sound('note',p,p.kind==='wish'?'忙完手里的事再翻相册。':'等手头的事忙完，站稳了再挑颜色。');
+      else this.sound(p.kind,p,p.id);
+      return;
     }
     if(p.kind==='instrument'){
       if(this.activity||this.festival.race||this.hero.mode!=='ground'||this.busy||this.inBattle||this.wildlife.guiding>=0)
@@ -364,18 +463,32 @@ export class Adventure {
   }
   move(dx:number,dz:number,h:Pick<ReturnType<typeof makeHero>,'x'|'y'|'z'|'mode'>=this.hero){
     let x=clamp(h.x+dx,bounds.x0,bounds.x1),z=clamp(h.z+dz,bounds.z0,bounds.z1);
-    const avoid=(p:Point,r:number)=>{let ax=x-p.x,az=z-p.z;const d=Math.hypot(ax,az);if(d<r){if(d<.0001){ax=0;az=-1;}x=p.x+ax/(d||1)*r;z=p.z+az/(d||1)*r;}};
+    const avoid=(p:Point,r:number)=>{
+      const ax=x-p.x,az=z-p.z,d=Math.hypot(ax,az);
+      if(d>=r)return;
+      // A saved checkpoint can coincide with the centre of a new prop.
+      if(d<.0001){x=p.x;z=p.z-r;return;}
+      x=p.x+ax/d*r;z=p.z+az/d*r;
+    };
+    // Let the player walk out of a checkpoint inside a newly arrived prop.
+    // Resolve these soft obstacles before houses, bridge rails and slopes.
+    if(h===this.hero&&h.mode==='ground'&&!this.inBattle&&!this.activity&&!this.festival.race&&!this.cart.active){
+      for(const p of this.visitors)if(Math.abs(p.y-h.y)<1.32){
+        const span=distance(p,h);
+        if(span>.0001)avoid(p,Math.min(span,footprints.guest));
+      }
+    }
     for(const p of this.world.data.platforms)if(h.y<p.top-.48)avoid(p,p.r+.28);
     for(const p of this.world.nearby(x,z))if(solidAt(p,h.y))avoid(p,p.c+.28);
     if(h===this.hero&&h.mode==='ground'){
       if(!this.cart.active&&this.cart.visitor&&Math.abs(x-this.cart.parked.x)<3&&Math.abs(z-this.cart.parked.z)<4){
-        avoid(this.cart.parked,1.33);avoid({x:6.83,z:-50.45},1.21);
+        avoid(this.cart.parked,footprints.parked);avoid(shaft,footprints.shaft);
       }
-      if(this.festival.stillAtBell&&Math.abs(h.z-bellWait.z)<3)avoid(bellWait,1.59);
-      if(this.save.supper.invited&&Math.abs(h.x-dinnerHost.x)<3&&Math.abs(h.z-dinnerHost.z)<3)avoid(dinnerHost,1.58);
-      for(const n of this.festival.inhabitants)if(Math.abs(n.p.y-h.y)<1.85)avoid(n.p,1.03);
+      if(this.festival.stillAtBell&&Math.abs(h.z-bellWait.z)<3)avoid(bellWait,footprints.bell);
+      if(this.save.supper.invited&&Math.abs(h.x-dinnerHost.x)<3&&Math.abs(h.z-dinnerHost.z)<3)avoid(dinnerHost,footprints.dinner);
+      for(const n of this.festival.inhabitants)if(Math.abs(n.p.y-h.y)<1.85)avoid(n.p,footprints.resident);
       for(const id of ['mouse','egg','aban'] as const)if(!this.party.state.unlocked.includes(id)){
-        const p=this.world.places.get(id)!;if(Math.abs(p.y-h.y)<1.85)avoid(p,1.12);
+        const p=this.world.places.get(id)!;if(Math.abs(p.y-h.y)<1.85)avoid(p,footprints.friend);
       }
     }
     if(!this.save.rift)avoid(this.world.places.get('rift')!,1.22);
@@ -383,17 +496,18 @@ export class Adventure {
       const b=this.world.data.bridge,along=Math.abs(x-b.x);
       // Funnel a diagonal entry gently between the rope posts. A deliberate
       // jump can clear the rail, and the rider can always retreat to the bank.
-      const entering=along<8.86&&along>=deckEnd-.2&&dx*(h.x-b.x)<0&&Math.abs(dx)>Math.abs(dz)*.68;
-      if(entering&&h.mode==='ground'&&h.y>b.y-.84&&Math.abs(h.z-b.z)<deckHalf+.57){
+      const entering=along<deckMouth&&along>=deckEnd-.2&&dx*(h.x-b.x)<0&&Math.abs(dx)>Math.abs(dz)*.68;
+      if(entering&&h.mode==='ground'&&h.y>b.y-.84&&Math.abs(h.z-b.z)<deckPull){
         const edge=deckHalf-.05+.63*clamp((along-deckEnd)/1.3,0,1);
         z=b.z+clamp(z-b.z,-edge,edge);
       }
-      if(along<deckEnd&&Math.abs(h.z-b.z)<deckHalf+.57&&
+      if(along<deckEnd&&Math.abs(h.z-b.z)<deckPull&&
          (h.mode==='ground'&&h.y>b.y-.58||h.mode==='air'&&this.hero.vy<=0&&h.y>=b.y-.23&&h.y<b.y+.34)){
         const span=railLimit+clamp((along-6.72)/.84,0,1)*.29;
         z=b.z+clamp(z-b.z,-span,span);
       }
     }
+    if(!this.world.canTraverse(x,z))return;
     const ground=this.world.floor(x,z,h.y,this.save.groveBridge);
     if(h.mode==='ground'&&this.world.deep(x,z)&&ground<waterY(z)-.38){return;}
     h.x=x;h.z=z;
@@ -406,7 +520,7 @@ export class Adventure {
       const cliff=this.cliff;
       if(input.press.has('jump')||h.stamina<=0){h.mode='air';h.vy=.6;this.cliff=null;this.move(Math.sin(this.climbYaw)*.35,Math.cos(this.climbYaw)*.35);return;}
       h.y+=input.z*2.9*dt;this.climbYaw+=input.x*dt*.48;
-      h.x=cliff.x+Math.sin(this.climbYaw)*(cliff.r+.13);h.z=cliff.z+Math.cos(this.climbYaw)*(cliff.r+.13);
+      h.x=cliff.x+Math.sin(this.climbYaw)*climbingRadius(cliff);h.z=cliff.z+Math.cos(this.climbYaw)*climbingRadius(cliff);
       h.yaw=this.climbYaw+Math.PI;h.stamina=Math.max(0,h.stamina-(2.5+7*magnitude)*dt*(this.save.picnic.charm===2?.7:1));h.clip='Climb';h.speed=magnitude;
       if(h.y>=cliff.top-.14){h.x=cliff.x+Math.sin(this.climbYaw)*(cliff.r-.5);h.z=cliff.z+Math.cos(this.climbYaw)*(cliff.r-.5);h.y=cliff.top;h.mode='ground';this.cliff=null;}
       else if(h.y<this.world.ground(h.x,h.z)+.1&&input.z<0){h.mode='ground';this.cliff=null;}
@@ -414,7 +528,7 @@ export class Adventure {
     }
     if(input.press.has('jump')&&!this.busy){
       const cliff=this.world.data.platforms.find(p=>p.climb&&Math.abs(distance(p,h)-p.r)<1.55&&h.y<p.top-.5);
-      if(cliff&&h.stamina>8){this.cliff=cliff;this.climbYaw=facing(h.x-cliff.x,h.z-cliff.z);h.mode='climb';h.vy=0;h.clip='Climb';this.sound('note',h,'沿岩壁向上 · 跳跃可松手');return;}
+      if(cliff&&h.stamina>8){this.cliff=cliff;this.climbYaw=facing(h.x-cliff.x,h.z-cliff.z);h.mode='climb';h.vy=0;h.clip='Climb';h.yaw=this.climbYaw+Math.PI;this.sound('note',h,'沿岩壁向上 · 跳跃可松手');return;}
       if(h.mode==='ground'){h.mode='air';h.vy=7.4;this.sound('jump');}
       else if(h.mode==='air'&&h.stamina>5){h.mode='glide';h.vy=Math.min(0,h.vy);this.sound('glide');}
       else if(h.mode==='glide'){h.mode='air';}
@@ -441,7 +555,7 @@ export class Adventure {
       h.stamina=clamp(h.stamina+(input.sprint&&magnitude>.15?(light?-4.9:-7):16)*dt,0,maxStamina(this.save));
     }else{
       if(h.mode==='glide'){
-        const rising=distance(h,updraft)<6.5;h.vy=this.festival.lift>0?3.55:rising&&h.y<Math.max(...this.world.data.platforms.map(p=>p.top))+3?2.15:-1.25;
+        const rising=distance(h,updraft)<updraftRadius;h.vy=this.festival.lift>0?3.55:rising&&h.y<this.world.updraftTop?2.15:-1.25;
         h.stamina=Math.max(0,h.stamina-(this.save.picnic.charm===2?3.4:6.8)*dt);if(h.stamina<=0)h.mode='air';
       }else h.vy=Math.max(-17,h.vy-18.7*dt);
       h.y+=h.vy*dt;
@@ -453,8 +567,13 @@ export class Adventure {
   }
   enemies(dt:number){updateEnemies(this,dt);separateActors(this,dt);}
   step(dt:number,input:Controls){
-    if(!(dt>0))return;this.now+=dt;this.uptime+=dt;
-    this.party.tick(dt);this.cart.visit(dt);
+    if(!(dt>0))return;
+    // The last rehearsal tick returns the original party, so sample before
+    // advancing the stage. Its combat runs on the same fixed clock.
+    const rehearsal=!!(this.rainStage.lesson||this.rainStage.fish);
+    this.now+=dt;
+    if(!rehearsal){this.uptime+=dt;this.cart.visit(dt);}
+    this.party.tick(dt);
     if(this.festival.ringing){this.festival.ringTick(input.press.has('use')||input.press.has('bowl'));return;}
     if(this.festival.feast){this.festival.feastTick(input.press.has('use')||input.press.has('bowl'));return;}
     this.echoCooldown=Math.max(0,this.echoCooldown-dt);
@@ -470,17 +589,17 @@ export class Adventure {
       this.wildlife.tick(dt);
       this.checkpoint();return;
     }
-    const riding=this.cart.active;
-    if(riding||input.press.has('cart')&&this.cart.start()){
+    const riding=this.cart.active,inField=!this.night.active&&!this.rainStage.active;
+    if(riding||inField&&input.press.has('cart')&&this.cart.start()){
       if(riding)this.cart.drive(dt,input);
       this.dodging=Math.max(0,this.dodging-dt);this.invincible=Math.max(0,this.invincible-dt);
       this.tickField(dt,input,true);
       return;
     }
     const playingMusic=!this.inBattle&&(this.near?.kind==='voice'||this.near?.kind==='score');
-    if(input.press.has('bowl')&&(playingMusic||this.echoCooldown<=1e-6)){
+    if(inField&&input.press.has('bowl')&&(playingMusic||this.echoCooldown<=1e-6)){
       const answered=answerBeat(this);
-      if(answered)healFriends(this);
+      if(answered){this.sleeve.parry();healFriends(this);}
       if(answered&&this.save.picnic.meal===1){this.hero.hp+=12;this.saveParty();this.sound('block',this.hero);}
       if(!answered){
         if(this.inBattle)this.sound('bowl');
@@ -491,7 +610,7 @@ export class Adventure {
     if(this.heard&&(this.now>=this.heardUntil||!this.context(this.heard)))this.heard=null;
     this.dodging=Math.max(0,this.dodging-dt);this.invincible=Math.max(0,this.invincible-dt);
     const eater=this.character;
-    if(input.press.has('eat')&&(this.hero.hp<this.profile.hp||this.hero.stamina<maxStamina(this.save)))this.commit('eat',{type:'eat'},o=>{
+    if(inField&&input.press.has('eat')&&(this.hero.hp<this.profile.hp||this.hero.stamina<maxStamina(this.save)))this.commit('eat',{type:'eat'},o=>{
       if(!o.ok)return;
       this.hero.stamina=Math.min(maxStamina(this.save),this.hero.stamina+45);
       const member=this.party.state.members[eater];if(member.hp>0)member.hp=Math.min(characters[eater].hp,member.hp+25);this.saveParty();
@@ -499,7 +618,7 @@ export class Adventure {
     const tide=this.save.picnic.charm===1,rollCost=tide?7:12;
     if(input.press.has('dodge')&&this.dodging<=0&&this.hero.mode==='ground'&&this.hero.stamina>=rollCost&&(!this.busy||this.busy==='Hurt')){
       const angle=this.cameraYaw+(Math.hypot(input.x,input.z)>.15?facing(input.x,input.z):Math.PI/2);
-      this.dodgeVector={x:Math.sin(angle),z:Math.cos(angle)};this.dodging=tide?.62:.8;this.invincible=.25;this.hero.stamina-=rollCost;this.start('Evade');this.sound('dodge');
+      this.dodgeVector={x:Math.sin(angle),z:Math.cos(angle)};this.dodging=tide?.62:.8;this.invincible=.25;this.hero.stamina-=rollCost;this.start('Evade');this.sleeve.evade();this.sound('dodge');
     }
     if(input.press.has('wave')&&this.ability<=0&&!this.busy&&this.hero.mode==='ground'){
       if(this.character==='mouse'&&Math.hypot(input.x,input.z)>.15)this.hero.yaw=this.cameraYaw+facing(input.x,input.z);
@@ -514,16 +633,36 @@ export class Adventure {
     else if(input.press.has('attack'))this.attack();
     const lastX=this.hero.x,lastZ=this.hero.z;
     this.locomotion(dt,input);
+    if(this.rainStage.active){
+      this.rainStage.lesson?.before(input);
+      this.advanceAction(dt);this.combat.tick(dt);this.sleeve.tick();this.rainStage.tick(dt,input);
+      if(!rehearsal)this.combatTime+=dt;
+      return;
+    }
+    if(this.night.active){
+      this.advanceAction(dt);this.combat.tick(dt);this.relay.tick(dt);this.night.tick(dt,input);
+      this.combatTime+=dt;this.checkpoint();return;
+    }
     this.festival.moving(dt,lastX,lastZ,Math.hypot(input.x,input.z));this.tickField(dt,input,false);
   }
   private tickField(dt:number,input:Controls,driving:boolean){
-    this.advanceAction(dt);this.combat.tick(dt);this.relay.tick(dt);this.rings(dt);this.enemies(dt);if(this.inBattle)this.combatTime+=dt;
+    this.advanceAction(dt);this.combat.tick(dt);this.relay.tick(dt);this.rings(dt);this.enemies(dt);this.sleeve.tick();if(this.inBattle)this.combatTime+=dt;
     if(this.cart.active&&this.inBattle){this.cart.leave(true);this.sound('note',this.hero,'前面有动静，守护兽停下了');}
     this.festival.tick(dt);this.wildlife.tick(dt);if(!driving)this.fireflies.tick(dt,input);
     const h=this.hero;
-    const priority=(p:Place)=>distance(h,p)+(p.kind==='table'&&this.save.supper.invited&&!this.save.supper.dinner?-3:this.wildlife.guiding>=0&&p.id==='nest'+this.wildlife.guiding?-3:
-      p.kind==='camp'&&p.id==='camp'?1.15:p.kind==='guide'?.24:0);
-    this.near=this.cart.active?undefined:this.drum.ready??this.cart.gift??this.places.filter(p=>(!this.inBattle||p.kind==='voice'||p.kind==='chime'||p.kind==='seal')&&Math.abs(p.y-h.y)<2.8&&distance(h,p)<(p.kind==='bell'?5:2.8)&&this.context(p)).sort((a,b)=>priority(a)-priority(b))[0];
+    const priority=(p:Place)=>{
+      const d=distance(h,p);
+      if(p.kind==='table'&&this.save.supper.invited&&!this.save.supper.dinner)return d-3;
+      if(this.wildlife.guiding>=0&&p.id==='nest'+this.wildlife.guiding)return d-3;
+      if(p.kind==='camp'&&p.id==='camp')return d+1.15;
+      // People stop 1.03 m from the player. At arm's length, looking at
+      // them should beat a nearby pickup. Turning away restores the pickup.
+      if(p.kind==='guide')return d+(d<=1.52&&Math.abs(deltaAngle(h.yaw,facing(p.x-h.x,p.z-h.z)))<.64?-.21:.24);
+      return d;
+    };
+    this.near=this.cart.active?undefined:this.drum.ready??this.cart.gift??this.places.filter(p=>(!this.inBattle||p.kind==='voice'||p.kind==='chime'||p.kind==='seal')&&Math.abs(p.y-h.y)<2.8&&distance(h,p)<(p.kind==='bell'?5:p.id==='snow'?5.42:2.8)&&this.context(p)).sort((a,b)=>priority(a)-priority(b))[0];
+    if(inspectBowl(this,this.near))this.near=tableStop;
+    if(this.field&&!driving&&!this.cart.active&&!this.inBattle&&!this.busy&&!this.activity&&h.mode==='ground')this.near=this.field.near(this.near);
     if(!driving&&input.press.has('use')){
       if(this.near)this.interact();
       else if(this.inBattle&&this.world.data.items.some(p=>p.kind==='stone'&&!this.save.stones.includes(p.id)&&distance(p,h)<3.3&&Math.abs(p.y-h.y)<2.8)){

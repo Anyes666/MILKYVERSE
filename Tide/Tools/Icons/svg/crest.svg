@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 384" width="512" height="384">
+  <title>归潮 · 给鲸一张单程票</title>
+  <defs>
+    <linearGradient id="brass" x1="0" x2="0" y2="1">
+      <stop stop-color="#fffbe8"/><stop offset=".26" stop-color="#ffefba"/>
+      <stop offset=".52" stop-color="#e5ad5f"/><stop offset=".72" stop-color="#fff1ae"/>
+      <stop offset="1" stop-color="#b97c3c"/>
+    </linearGradient>
+    <linearGradient id="jade" x1=".1" y1="0" x2=".78" y2="1">
+      <stop stop-color="#eafff4"/><stop offset=".27" stop-color="#85efe0"/>
+      <stop offset=".51" stop-color="#229daa"/><stop offset=".8" stop-color="#135a78"/>
+      <stop offset="1" stop-color="#0d3459"/>
+    </linearGradient>
+    <linearGradient id="pearl" x1=".6" y1=".15" x2=".2" y2=".9">
+      <stop stop-color="#fffdf2"/><stop offset=".62" stop-color="#faefd2"/>
+      <stop offset="1" stop-color="#6ac2c5"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#cbfff4"/><stop offset=".42" stop-color="#3dcece"/>
+      <stop offset="1" stop-color="#0b516c"/>
+    </linearGradient>
+    <radialGradient id="mist">
+      <stop stop-color="#b9fff4" stop-opacity=".52"/><stop offset=".72" stop-color="#6de1e0" stop-opacity=".21"/>
+      <stop offset="1" stop-color="#74ebfc" stop-opacity="0"/>
+    </radialGradient>
+    <path id="light" d="M0-21Q2-2 15 0Q2 2 0 21Q-2 2-15 0Q-2-2 0-21" fill="url(#brass)"/>
+    <g id="wing" stroke-linejoin="round">
+      <path fill="#144863" stroke="#b28448" stroke-width="4" d="M253 341Q213 299 137 282C74 268 53 251 13 215Q35 262 87 279L55 276Q91 311 154 310L120 319Q178 317 253 341Z"/>
+      <path fill="url(#brass)" d="M253 341Q213 299 137 282C74 268 53 251 13 215Q35 262 87 279L55 276Q91 311 154 310L120 319Q178 317 253 341Z"/>
+      <path fill="#167383" d="M215 324Q165 299 126 294T40 246Q79 281 129 286T215 324Z M198 322Q134 312 82 288Q112 296 150 300Z"/>
+      <path fill="#ffe9a7" d="M224 337Q174 318 106 331Q163 312 224 337"/>
+      <path fill="none" stroke="url(#brass)" stroke-width="3" d="M205 342C173 332 143 334 140 348C137 362 161 358 154 347"/>
+      <path fill="url(#brass)" d="M188 353 207 349 188 345 177 349Z"/>
+      <use href="#light" transform="translate(104 331) scale(.65)"/>
+      <use href="#light" transform="translate(32 296) scale(.85)"/>
+    </g>
+  </defs>
+  <ellipse cx="258" cy="182" rx="211" ry="173" fill="url(#mist)"/>
+  <g fill="none" stroke="url(#brass)">
+    <path stroke-width="4" d="M109 214A149 149 0 0 1 403 165M403 209A149 149 0 0 1 345 302"/>
+    <path stroke-width="1.8" d="M135 84A161 161 0 0 1 378 85M97 167A161 161 0 0 0 170 315M416 175A161 161 0 0 1 380 278"/>
+    <path stroke-width="1.3" stroke-dasharray="1 8" stroke-linecap="round" d="M85 204A172 172 0 0 1 424 144"/>
+    <path stroke-width="1.5" d="M133 204Q208 225 372 59 M138 190Q255 184 353 46"/>
+  </g>
+  <g fill="url(#brass)">
+    <path d="M256 3 262 25 276 32 262 38 256 61 250 38 236 32 250 25Z"/>
+    <circle cx="208" cy="41" r="5"/><circle cx="305" cy="41" r="5"/>
+    <circle cx="379" cy="86" r="5"/><circle cx="216" cy="172" r="5"/>
+    <circle cx="106" cy="176" r="5"/><circle cx="163" cy="215" r="3"/>
+  </g>
+  <use href="#light" transform="translate(325 70) scale(.72)"/>
+  <use href="#light" transform="translate(108 72)"/>
+  <use href="#light" transform="translate(421 81) scale(.74)"/>
+  <use href="#light" transform="translate(452 168)"/>
+  <use href="#light" transform="translate(82 194) scale(.65)"/>
+  <!-- Folded paper swallow, moving against the returning tide -->
+  <g stroke-linejoin="round" stroke="#a57139" stroke-width="2">
+    <path fill="url(#pearl)" d="M51 90 188 105 215 124 179 137Z"/>
+    <path fill="#46b9c2" d="M51 90 179 137 160 146Z"/>
+    <path fill="#fff8d3" d="M179 137 218 117 228 94 259 93 239 102 223 136 186 144 124 173 151 146 118 146Z"/>
+    <path fill="url(#brass)" d="M186 144 223 136 251 169 199 160Z"/>
+    <path fill="#fffcdf" d="M188 105 191 70 210 119Z"/>
+    <path fill="#59c4cd" d="M186 144 251 169 199 160Z"/>
+  </g>
+  <path fill="#12637b" d="M226 99 237 98 228 103Z"/>
+  <!-- The whale's back, ivory throat and near flipper -->
+  <path fill="url(#jade)" stroke="#b88645" stroke-width="7" stroke-linejoin="round" d="M146 245C184 270 243 169 278 141C320 105 400 80 412 119C431 175 358 251 279 270C221 285 174 284 137 258C118 264 89 251 69 216Q93 225 123 231C106 209 132 188 130 166C170 191 154 224 146 245Z"/>
+  <path fill="none" stroke="#fff7cc" stroke-width="3" stroke-linejoin="round" d="M146 245C184 270 243 169 278 141C320 105 400 80 412 119C431 175 358 251 279 270C221 285 174 284 137 258C118 264 89 251 69 216Q93 225 123 231C106 209 132 188 130 166C170 191 154 224 146 245Z"/>
+  <path fill="url(#pearl)" d="M175 266C302 263 329 179 366 175Q392 172 410 134C409 199 294 293 175 266Z"/>
+  <path fill="none" stroke="#4398aa" stroke-width="2" d="M305 235Q395 186 406 150M296 251Q373 215 402 166"/>
+  <path fill="#0d3655" d="M351 177Q391 181 411 132Q398 176 360 182Z"/>
+  <path fill="#fffde2" d="M224 213Q311 96 389 105Q314 113 224 213ZM131 178Q132 201 144 218Q126 210 131 178ZM93 230 131 241 138 252Q112 247 93 230Z"/>
+  <path fill="#9bfff0" d="M249 207C278 163 324 165 365 131Q323 182 249 207Z"/>
+  <path fill="url(#jade)" stroke="#fff1bd" stroke-width="3" d="M300 192Q262 213 229 204C242 184 262 162 284 164L265 183Z"/>
+  <path fill="url(#jade)" stroke="#ffe8a5" stroke-width="3" d="M311 193C266 221 291 257 250 286C295 284 353 227 332 198"/>
+  <path fill="#cef9e5" d="M274 273Q315 243 310 213Q332 244 274 273"/>
+  <path fill="#184561" d="M326 180Q344 171 350 173Q339 194 326 180"/>
+  <circle fill="#fffac4" cx="340" cy="179" r="4"/>
+  <use href="#light" transform="translate(315 155) scale(.66)"/>
+  <use href="#light" transform="translate(374 125) scale(.5)"/>
+  <use href="#light" transform="translate(212 242) scale(.52)"/>
+  <!-- Rising spray -->
+  <g fill="url(#water)" stroke="#ffe8ab" stroke-width="2">
+    <path d="M111 265Q188 284 210 244Q203 275 174 280Q290 296 331 251Q366 241 394 199Q396 227 379 239Q419 211 443 228Q388 231 381 264Q403 249 444 251C368 326 218 351 111 265Z"/>
+    <path d="M367 257Q416 236 423 201Q447 222 402 244Z"/>
+    <path d="M407 201Q417 177 432 188Q437 201 407 201ZM153 255Q152 213 169 220Q183 230 153 255Z"/>
+  </g>
+  <path fill="#fff8df" d="M139 273Q214 296 259 284Q347 270 392 216Q348 289 251 292Q190 300 139 273ZM303 302Q370 287 422 255Q357 303 303 302Z"/>
+  <use href="#wing"/><use href="#wing" transform="translate(512 0) scale(-1 1)"/>
+  <g stroke-linejoin="round">
+    <path fill="url(#jade)" stroke="#b98945" stroke-width="6" d="M256 289 271 313 309 311 277 333 256 372 235 333 203 311 241 313Z"/>
+    <path fill="none" stroke="#fff0b3" stroke-width="3" d="M256 289 271 313 309 311 277 333 256 372 235 333 203 311 241 313Z"/>
+    <use href="#light" transform="translate(256 328) scale(1.2 1.36)"/>
+  </g>
+</svg>

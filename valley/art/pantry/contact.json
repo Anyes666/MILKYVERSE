@@ -1,0 +1,20 @@
+{
+  "connected_groups": {
+    "Stove": 1,
+    "StoveSoup": 1,
+    "DryingRack": 1,
+    "FruitBucket": 1,
+    "RestTrough": 1
+  },
+  "pot": {
+    "rays": 96,
+    "heights_m": [
+      0.895,
+      0.921,
+      0.947
+    ],
+    "min_seal_m": 0.0009847059845924377,
+    "min_copper_m": 0.020267170092463482
+  },
+  "sha256": "93465531e25c017c57362d2c7ee4ea45bf1c373a4f7fd248a613ca3e58931ef1"
+}

@@ -23,20 +23,29 @@ export class AlbumStore {
     });
   }
 
-  put(photo:AlbumPhoto){
-    return new Promise<void>((resolve,reject)=>{
+  // Compare inside the write transaction. Another tab may have printed
+  // the same card after this viewfinder opened. Keep both photographs.
+  put(photo:AlbumPhoto,fallback:AlbumPhoto,expectedStamp?:number){
+    return new Promise<AlbumPhoto|undefined>((resolve,reject)=>{
       const tx=this.db.transaction('photos','readwrite'),store=tx.objectStore('photos');
-      tx.oncomplete=()=>resolve();
+      let current:AlbumPhoto|undefined;
+      tx.oncomplete=()=>resolve(current);
       tx.onabort=()=>reject(tx.error);
-      store.put(photo);
-      if(!photo.card){
+      const check=store.get(photo.id);
+      check.onsuccess=()=>{
+        const old=check.result as AlbumPhoto|undefined;
+        if(old&&old.stamp!==expectedStamp)current=old;
+        const saved=current?fallback:photo;
+        if(current||!old)store.add(saved);
+        else store.put(saved);
+        if(saved.card)return;
         const request=store.getAll();
         request.onsuccess=()=>{
           const sorted=(request.result as AlbumPhoto[]).filter(p=>!p.card)
             .sort((a,b)=>b.stamp-a.stamp||b.id.localeCompare(a.id));
           for(const old of sorted.slice(freePhotoLimit))store.delete(old.id);
         };
-      }
+      };
     });
   }
 }

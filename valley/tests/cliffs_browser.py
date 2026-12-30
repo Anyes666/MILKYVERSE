@@ -110,8 +110,7 @@ class Views:
         print(label, q.get('x'), q.get('y'), q.get('z'), q.get('near'), flush=True)
 
     def benchmark(self):
-        self.page.locator('#settingsBtn').tap() if self.touch else self.page.keyboard.press('Escape')
-        self.page.get_by_role('button', name='测试当前帧率').click()
+        self.page.evaluate("window.dispatchEvent(new Event('measureValley'))")
         self.page.wait_for_function("document.querySelector('#frameResult')?.dataset.ready==='true'",timeout=20000)
         self.results['benchmark'] = json.loads(self.page.locator('#frameResult').text_content())
 

@@ -1,0 +1,39 @@
+{
+  "blender": "5.2.0 LTS",
+  "glb_bytes": 1234640,
+  "triangles": 50220,
+  "models": {
+    "CloudWhale": {
+      "triangles": 50220,
+      "size_xyz_blender": [
+        20.6,
+        24.583,
+        9.362
+      ],
+      "bounds_gltf": [
+        [
+          -10.3,
+          -5.3662,
+          -11.5828
+        ],
+        [
+          10.3,
+          3.9955,
+          13
+        ]
+      ],
+      "axis_mount_blender": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "contact_islands": 1,
+  "vertices": 25892,
+  "sha256": "661389cfbb4723c5092a6c02a67064ec9e9e19d2ac175b4f03a09743e04593c4",
+  "minimum_triangle_m2": 1.5375150042018504e-09,
+  "color": "linear FLOAT VEC3",
+  "groups": 19,
+  "primitives": 1
+}

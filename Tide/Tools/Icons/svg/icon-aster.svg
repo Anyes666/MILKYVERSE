@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="192" height="192" fill="white" fill-rule="evenodd">
+  <title>小满，封路</title>
+  <circle cx="38" cy="25" r="9" opacity="1"/>
+  <circle cx="17" cy="43" r="8" opacity="0.8"/>
+  <g transform="translate(100 0) scale(-1 1)">
+  <circle cx="38" cy="25" r="9" opacity="1"/>
+  <circle cx="17" cy="43" r="8" opacity="0.8"/>
+  </g>
+  <path d="M49 40C30 40 0 89 32 84Q50 78 68 84C100 89 70 40 49 40ZM50 47Q49 60 36 62Q49 64 50 76Q51 64 64 62Q51 60 50 47Z" opacity="1"/>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -3 100 100" width="192" height="192" fill="white" fill-rule="evenodd">
+  <title>请勿代笔</title>
+  <path d="M11 35 49 11 89 35 57 53H43Z M11 43 34 57 11 75Z M89 43 66 57 89 75Z M16 82 36 64Q50 82 64 64L84 82Z" opacity="1"/>
+  <circle cx="50" cy="58" r="10" opacity="1"/>
+  <g transform="translate(80 17) scale(0.8)">
+  <path d="M0 -11 Q1 -1 10 0 Q1 1 0 11 Q-1 1 -10 0 Q-1 -1 0 -11Z" opacity="1"/>
+  </g>
+</svg>

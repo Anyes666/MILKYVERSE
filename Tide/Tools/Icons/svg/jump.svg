@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="192" height="192" fill="white" fill-rule="evenodd">
+  <title>jump</title>
+  <path d="M50 9 86 49 59 39 50 77 41 39 14 49Z" opacity="1"/>
+  <path d="M24 55 37 52 41 70ZM76 55 63 52 59 70Z" opacity="0.65"/>
+  <path d="M9 75Q50 89 91 75Q51 104 9 75Z" opacity="1"/>
+</svg>

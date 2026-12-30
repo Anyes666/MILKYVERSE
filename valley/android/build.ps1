@@ -54,7 +54,7 @@ else{
     $dist=Join-Path $projectDir '交付'
     $null=New-Item -ItemType Directory -Force -Path $dist
     $version=Get-Content -Raw -LiteralPath (Join-Path $androidProject 'version.properties') | ConvertFrom-StringData
-    $Output=Join-Path $dist "奶家物语-回响谷-$($version.versionName).apk"
+    $Output=Join-Path $dist "风起千屿-$($version.versionName).apk"
     Copy-Item -LiteralPath $apk -Destination $Output -Force
 }
 Get-Item -LiteralPath $Output | Select-Object FullName,Length

@@ -1,0 +1,95 @@
+.rain-running #hud :is(.location,#quest,#keyhelp,#speech,#context,#airSong,#snack,#partyStatus,#mapBtn,.nav-buttons>button:not(#settingsBtn)){display:none!important}
+.rain-running:not(.catch-running) #hud :is(#quickParty,.ability.bowl){display:none!important}
+.rain-running #hud .nav{right:calc(max(18px,env(safe-area-inset-right)) + 118px);gap:0;top:max(23px,env(safe-area-inset-top))}
+.rain-running #hud .nav-buttons{display:flex}
+.rain-running #hud #settingsBtn{width:41px;height:41px;background:#193957df;border:1px solid #91eaff88}
+#rainStage{
+  position:absolute;inset:0;pointer-events:none;user-select:none;
+  --pad:max(20px,env(safe-area-inset-top));--left:max(24px,env(safe-area-inset-left));--right:max(18px,env(safe-area-inset-right));
+  --edge:#95f2ff;--ink:#102d4aed;--shine:#ffdf8b;
+  font-variant-numeric:tabular-nums;color:#f3feff;
+  background:radial-gradient(ellipse at 50% 52%,transparent 47%,#155daa22 84%,#13326b61);
+}
+#rainStage.rain-home{--edge:#ffe588;background:radial-gradient(ellipse at 50% 52%,transparent 42%,#ffd18a34 100%)}
+#rainStage .rain-tally,#rainStage .rain-guide,#rainStage button{
+  position:absolute;top:var(--pad);background:linear-gradient(112deg,var(--ink),#143b5acc);
+  border:1px solid #91eaff69;box-shadow:0 4px 11px #132b532b;border-radius:24px;
+}
+#rainStage .rain-tally{left:var(--left);width:233px;padding:10px 15px 12px;border-radius:7px 22px 7px 18px;border-left:3px solid var(--edge)}
+#rainStage header,#rainStage footer,#rainStage .rain-guide{display:flex;align-items:center;gap:8px}
+#rainStage header{font-weight:700;letter-spacing:.05em;font-size:16px}
+#rainStage header svg{width:22px;height:22px;color:var(--edge);fill:#3bcffe8a}
+#rainStage time{margin-left:auto;font-size:14px;letter-spacing:0;color:var(--shine)}
+#rainStage.rain-late time{color:#ff9b9a}
+#rainStage .rain-beads{display:flex;gap:3px;transform:skewX(-14deg);margin:9px 0 8px}
+#rainStage i{height:6px;flex:1;border-radius:1px;background:#b0d8ff46}
+#rainStage i:is(:nth-child(4),:nth-child(8)){margin-right:5px}
+#rainStage i.lit{background:var(--edge);box-shadow:0 0 6px #89e9ff7a}
+#rainStage footer{font-size:13px;justify-content:space-between;color:#dffbff}
+#rainStage footer strong{color:var(--shine)}
+#rainStage .rain-guide{left:50%;transform:translateX(-50%);padding:8px 19px 8px 11px;min-height:45px;width:max-content;max-width:43vw;font-size:15px}
+#rainStage .rain-guide svg{width:26px;height:26px;flex:none;fill:var(--edge);stroke:white}
+#rainStage .rain-guide small{color:var(--edge);white-space:nowrap}
+#rainStage.rain-alert .rain-guide{background:#a33351ed;border-color:#ffe3b8}
+#rainStage button{
+  right:var(--right);pointer-events:auto;min-height:44px;padding:4px 15px;
+  font-size:14px;font-weight:600;touch-action:manipulation;
+}
+#stage:has(#panel:not([hidden])) #rainStage{visibility:hidden}
+@media(max-height:600px),(max-width:930px){
+  #rainStage{--pad:max(7px,env(safe-area-inset-top));--left:max(11px,env(safe-area-inset-left));--right:max(11px,env(safe-area-inset-right))}
+  #rainStage .rain-tally{width:162px;padding:6px 10px;border-radius:5px 15px 5px 10px}
+  #rainStage header{font-size:12px;gap:4px}
+  #rainStage header svg{width:16px;height:16px}
+  #rainStage time,#rainStage footer{font-size:11px}
+  #rainStage .rain-beads{margin:5px 0;gap:2px}
+  #rainStage i{height:4px}
+  #rainStage .rain-guide{left:52%;min-height:37px;gap:5px;padding:5px 10px 5px 7px;font-size:12px;max-width:42vw}
+  #rainStage .rain-guide svg{width:21px;height:21px}
+  #rainStage button{font-size:12px;min-height:40px;padding:4px 10px}
+  .rain-running #hud .nav{right:calc(max(11px,env(safe-area-inset-right)) + 81px);top:max(7px,env(safe-area-inset-top))}
+  .rain-running #hud #settingsBtn{width:39px;height:39px}
+  body.touch.rain-running #hud #vitals{top:max(77px,calc(env(safe-area-inset-top) + 70px))}
+}
+@media(max-width:620px){
+  #rainStage .rain-tally{width:142px;padding:6px}
+  #rainStage footer{font-size:10px}
+  #rainStage .rain-guide{left:53%;font-size:11px;max-width:39vw}
+}
+@media(max-width:505px){
+  #rainStage .rain-guide{top:calc(var(--pad) + 65px);left:50%;max-width:82vw}
+  body.touch.rain-running #hud #vitals{top:calc(max(7px,env(safe-area-inset-top)) + 104px)}
+}
+body[data-rain-action="dodge"] #hud button[data-act="dodge"],
+body[data-rain-action="wave"] #hud button[data-act="wave"],
+body[data-rain-action="burst"] #hud button[data-act="burst"],
+body[data-rain-action="attack"] #hud button[data-act="attack"]{
+  outline:2px solid #fff4ae;outline-offset:3px;
+  box-shadow:0 0 17px 3px #ffd06fb5,inset 0 0 10px #ffdf8a7d;
+}
+
+.catch-running #rainStage.catch-gold .rain-guide{
+  color:#ffefb7;border-color:#ffdc93;background:#59361cf5;--edge:#fff0b2;box-shadow:0 0 22px #ffdf6f66
+}
+body.catch-running[data-rain-action=bowl] #hud .ability.bowl,
+body.catch-running[data-catch-spot="0"] #quickParty button:nth-child(1),
+body.catch-running[data-catch-spot="1"] #quickParty button:nth-child(2){
+  background:#fff1ac;color:#543626;box-shadow:0 0 0 3px #ffeba3,0 0 22px #ffcf55;outline:1px solid #986d2c
+}
+.catch-running #rainStage .rain-tally footer span{min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.catch-running #rainStage .rain-tally header b{white-space:nowrap}
+.catch-running #rainStage .rain-tally footer strong{white-space:nowrap}
+#rainStage .pair-subtitle{
+  position:absolute;left:50%;transform:translateX(-50%);top:calc(var(--pad) + 54px);max-width:58%;
+  background:linear-gradient(90deg,transparent,#10254bef 10%,#10254bef 90%,transparent);
+  width:max-content;font-weight:650;text-shadow:0 2px 3px #18264b;text-align:center;
+  color:#fff3c8;font-size:clamp(12px,1.52vw,18px);padding:.42em 2.52em;border-radius:4px
+}
+@media(max-height:600px),(max-width:930px){
+  #rainStage .pair-subtitle{top:calc(var(--pad) + 43px);max-width:53%;padding:.34em 1.8em}
+}
+@media(max-width:705px){
+  .catch-running #rainStage .rain-guide{left:52.8%;max-width:41vw;line-height:1.28;padding-right:6px}
+  .catch-running #rainStage .rain-guide small:empty{display:none}
+  #rainStage .pair-subtitle{max-width:48%;padding:.35em 1em}
+}

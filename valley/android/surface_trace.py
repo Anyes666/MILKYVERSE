@@ -1,4 +1,4 @@
-"""Sample the foreground Echo Valley window and the host compositor over USB (hdc)."""
+"""Sample the foreground game window and the host compositor over USB (hdc)."""
 import argparse
 import datetime
 import json
@@ -99,7 +99,7 @@ def main():
     trace = SurfaceTrace(args.hdc)
     trace.find_layers()
     if not trace.layers:
-        parser.error("Keep the Echo Valley game in the foreground during capture.")
+        parser.error("采集时请将《风起千屿》保留在前台。")
     start = time.monotonic()
     samples = []
     while time.monotonic() - start <= args.seconds:

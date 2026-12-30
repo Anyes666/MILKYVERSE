@@ -388,3 +388,108 @@
   .folio-tab .folio-icon { width: 16px; height: 16px; }
   .atlas-leaf .folio-legend { column-gap: 7px; }
 }
+
+/* Foldout map. The navigation tools share the title bar, leaving the
+   entire chart available for gestures and the edge pins uncovered. */
+#panel[data-which="map"] .sheet {
+  position: relative;
+  width: min(1392px, calc(100vw - 28px), 148dvh);
+  overflow-x: hidden;
+}
+.atlas-layout .chart canvas {
+  display: block;
+  transform-origin: 0 0;
+  touch-action: none;
+  user-select: none;
+}
+.atlas-layout .chart.enlarged canvas { cursor: grab; }
+.atlas-layout .chart.moving canvas { cursor: grabbing; }
+.atlas-layout .chart:has(canvas:focus-visible) { outline: 3px solid #396f60; outline-offset: 2px; }
+.atlas-tools {
+  display: flex;
+  align-items: center;
+  position: absolute;
+  top: 7px;
+  right: 80px;
+  gap: 6px;
+  line-height: 1;
+}
+.atlas-tools button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  color: #244e44;
+  height: 39px;
+  min-width: 42px;
+  padding: 0 10px;
+  font-weight: 650;
+  font-size: 14px;
+  border-radius: 7px;
+  background: #fffaea;
+  border: 1px solid #a192687d;
+  touch-action: manipulation;
+}
+.atlas-tools button:hover:not(:disabled),.atlas-tools button:focus-visible { background: #e0ead5; border-color: #487965; }
+.atlas-tools button:disabled { opacity: .45; cursor: default; }
+.atlas-tools [data-lens="out"],.atlas-tools [data-lens="in"] { font-size: 21px; font-weight: 500; }
+.atlas-tools [data-lens="all"] { min-width: 64px; font-variant-numeric: tabular-nums; }
+.atlas-tools [data-lens="goal"] { color:#885329; }
+.atlas-tools svg {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.85;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+  width: 19px;
+  height: 19px;
+}
+.atlas-hint { margin-right: 9px; color: var(--folio-muted); font-size: 13px; }
+body.touch .atlas-hint { display: none; }
+#entries .atlas-distance {
+  margin-left: auto;
+  color: #617261;
+  font-size: 12px;
+  font-weight: 500;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+#entries .waymarks .atlas-distance + svg { margin-left: 0; }
+#entries .waymarks .active { background:#295e53; color:#fff5db; }
+#entries .waymarks .active :is(.atlas-distance,.folio-icon) { color:#fff0ba; }
+#entries .waymarks .active:hover,#entries .waymarks .active:focus-visible { background: #1f4e45; color: #ffffff; }
+@media (min-height:601px) and (min-width:750px) {
+  .sheet main.atlas-layout {
+    --atlas-height: min(686px, calc(92dvh - 82px), calc(50vw - 12px));
+    grid-template-columns: minmax(0,1.18fr) minmax(0,1fr);
+    padding: 12px 19px;
+  }
+  .waymarks button.folio-row { font-size: clamp(13px,.98vw,16px); }
+  .folio-legend { font-size: 13px; }
+  #entries .folio-route-step h3 { font-size: 21px; }
+  #entries .folio-route-step p { font-size: 14px; }
+}
+@media (max-width:1000px),(max-height:650px) {
+  #entries .waymarks .atlas-distance { display: none; }
+  #entries .waymarks .atlas-distance + svg { margin-left: auto; }
+  .atlas-hint { display: none; }
+  .atlas-tools { top: 6px; right: 63px; gap: 4px; }
+  .atlas-tools button { padding: 0 7px; }
+}
+@media (max-height:600px) {
+  #panel[data-which="map"] .sheet { width: min(1016px,calc(100vw - 16px)); }
+  .atlas-tools { top: 3px; }
+  .atlas-tools button { height: 38px; }
+}
+@media (max-width:600px) {
+  .atlas-tools button span { display: none; }
+  .atlas-tools [data-lens="all"] { min-width: 46px; font-size: 12px; }
+  .atlas-tools { gap: 2px; right: 55px; }
+  .atlas-tools button { min-width: 35px; padding: 0 4px; }
+  #panel[data-which="map"] h2 { font-size: 18px; }
+}
+@media (max-width:424px) {
+  #panel[data-which="map"] header > div { visibility: hidden; }
+  .atlas-tools { left:10px; right:auto; }
+  .atlas-tools button { min-width: min(41px,11vw); }
+}

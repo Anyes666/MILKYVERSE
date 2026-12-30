@@ -6,11 +6,11 @@ import {Adventure,neutral,type Key} from '../src/simulation.ts';
 import {initial,MemoryJournal,LocalJournal,applyChange} from '../src/save.ts';
 import {normalizeParty,skillLevel} from '../src/party.ts';
 import {Valley,distance} from '../src/world.ts';
-import {partyOrder,characters,clipName,type CharacterId} from '../src/characters.ts';
+import {partyOrder,founders,characters,clipName,isStar,type CharacterId} from '../src/characters.ts';
 
 const world=new Valley(JSON.parse(readFileSync(new URL('../../game/assets/valley.json',import.meta.url),'utf8')));
 function arena(id:CharacterId='frog'){
-  const j=new MemoryJournal();j.state.party=normalizeParty({unlocked:[...partyOrder],order:[...partyOrder],active:id});
+  const j=new MemoryJournal();j.state.party=normalizeParty({unlocked:[...partyOrder],order:[id,...founders.filter(other=>other!==id)].slice(0,4),active:id});
   const g=new Adventure(world,structuredClone(j.state),j);g.hero.yaw=0;
   const target=(index:number,x:number,z:number)=>{
     const e=g.foes[index];Object.assign(e,{x,z,y:world.ground(x,z),origin:{x,z},health:400,max:400,mode:'recover',clock:30});
@@ -87,7 +87,9 @@ for(const id of partyOrder){
   test(characters[id].burst+'独立能量与爆发冷却，效果可以结算',()=>{
     const {g,target}=arena(id),e=target(0,3,-42.4),other=target(1,4,-42.5);
     run(g,1,'burst');assert.equal(e.health,e.max);assert.equal(g.party.current.burstCd,0);
-    g.party.current.energy=g.profile.cost;run(g,1,'burst');assert.equal(g.party.current.energy,0);assert.ok(g.party.current.burstCd>0);
+    g.party.current.energy=g.profile.cost;
+    run(g,isStar(id)?Math.ceil(g.profile.ultimate.hit*60/24):1,'burst');
+    assert.equal(g.party.current.energy,0);assert.ok(g.party.current.burstCd>0);
     const hpAfterFirst=e.health+other.health;
     if(id==='mouse'||id==='aban'){assert.ok(g.switchCharacter('frog'));run(g,135);assert.ok(e.health+other.health<hpAfterFirst);}
     else run(g,54);
@@ -97,7 +99,7 @@ for(const id of partyOrder){
 }
 test('死亡自动接替、拒绝切回倒下角色，全灭回营且清除敌方攻击与持续效果',async()=>{
   const {g}=arena();g.teleport({x:7,z:-39});const held=g.hero;
-  for(const [i,id] of partyOrder.entries()){
+  for(const [i,id] of founders.entries()){
     assert.equal(g.character,id);g.invincible=0;g.hitPlayer(9999);
     if(i<3){assert.equal(g.party.state.members[id].hp,0);assert.equal(g.switchCharacter(id),false);}
   }
@@ -117,7 +119,7 @@ test('损坏、未解锁、重复成员与旧版通关档迁移，跨页面旧�
   const bad=normalizeParty({active:'aban',unlocked:['frog','mouse'],order:['aban','mouse','mouse','ghost'] as CharacterId[]});
   assert.deepEqual(bad.order,['mouse']);assert.equal(bad.active,'mouse');
   const legacy=initial();Reflect.deleteProperty(legacy,'party');legacy.won=true;
-  assert.deepEqual(applyChange(legacy,{type:'checkpoint',x:3,z:-44,elapsed:0,combat:0}).state.party.unlocked,[...partyOrder]);
+  assert.deepEqual(applyChange(legacy,{type:'checkpoint',x:3,z:-44,elapsed:0,combat:0}).state.party.unlocked,[...founders]);
   const a=await LocalJournal.open('party-stale'),b=await LocalJournal.open('party-stale');
   try{const first=(await a.read()).party,stale=structuredClone(first);first.members.frog.hp=31;
     assert.ok((await a.change({type:'party',expected:0,party:first})).ok);
@@ -132,7 +134,7 @@ test('新档只有奶蛙，招募按剧情与地图条件推进，三石齐仍�
     if(id==='mouse')g.save.opened.push('chest0');else g.save.stones.push(id==='egg'?'crag':'grove');
     g.interact();await g.settle();assert.ok(g.party.state.unlocked.includes(id));
   }
-  assert.deepEqual(g.party.state.order,[...partyOrder]);assert.equal(g.signals.filter(s=>s.type==='join').length,3);
+  assert.deepEqual(g.party.state.order,[...founders]);assert.equal(g.signals.filter(s=>s.type==='join').length,3);
   const closed=initial();closed.stones=['crag','grove','wind'];assert.equal(applyChange(closed,{type:'win'}).ok,false);
 });
 test('钟庭斜坡短暂高差或冲过边缘不会让首领瞬间回满，持续撤离才重置',()=>{

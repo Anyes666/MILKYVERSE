@@ -1,0 +1,83 @@
+{
+  "sha256": "3ac691c49eed5128faa34cef2f5671ee6a395a6715e40625a5582663bdb0f858",
+  "bytes": 1131108,
+  "meshes": {
+    "Angler": {
+      "triangles": 10952,
+      "previous": 5772,
+      "vertices": 6470,
+      "max_bounds_error_m": 1.1920928955078125e-07,
+      "min_triangle_area_m2": 9.363366984964373e-08,
+      "duplicate_faces": 0,
+      "centre_grid_y_m": []
+    },
+    "FordStone": {
+      "triangles": 2996,
+      "previous": 1466,
+      "vertices": 3026,
+      "max_bounds_error_m": 0.0,
+      "min_triangle_area_m2": 1.930467241570005e-07,
+      "duplicate_faces": 0,
+      "centre_grid_y_m": [
+        -0.001702,
+        -0.006,
+        -0.006,
+        -0.006,
+        -0.006,
+        -0.006,
+        -0.006,
+        -0.006,
+        -0.006
+      ]
+    },
+    "LeafTile": {
+      "triangles": 956,
+      "previous": 92,
+      "vertices": 1328,
+      "max_bounds_error_m": 2.6822091214739885e-09,
+      "min_triangle_area_m2": 1.000001063106118e-06,
+      "duplicate_faces": 0,
+      "centre_grid_y_m": [
+        -0.009,
+        -0.009,
+        -0.009,
+        -0.009,
+        -0.009,
+        -0.009,
+        -0.009,
+        -0.009,
+        -0.009
+      ]
+    },
+    "MossLamp": {
+      "triangles": 11002,
+      "previous": 2874,
+      "vertices": 7209,
+      "max_bounds_error_m": 0.0,
+      "min_triangle_area_m2": 1.361572198253802e-07,
+      "duplicate_faces": 0,
+      "centre_grid_y_m": []
+    },
+    "Nest": {
+      "triangles": 9896,
+      "previous": 6590,
+      "vertices": 5665,
+      "max_bounds_error_m": 5.960464477539063e-08,
+      "min_triangle_area_m2": 1.7422093956017529e-07,
+      "duplicate_faces": 0,
+      "centre_grid_y_m": [
+        0.106208,
+        0.108282,
+        0.106377,
+        0.107972,
+        0.109,
+        0.108189,
+        0.106395,
+        0.108575,
+        0.106564
+      ]
+    }
+  },
+  "triangles": 35802,
+  "previous": 16794
+}

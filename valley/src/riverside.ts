@@ -1,5 +1,6 @@
 import {clamp,riverX,waterY,type Valley} from './world.ts';
 import {Z} from './space.ts';
+import {riverLedges} from './riverLedges.ts';
 
 const {sin,cos,PI,max,min}=Math;
 const end=Z(32)+2; // surface is already fully buried below the upper ford
@@ -25,6 +26,30 @@ export function riverLevel(x:number,z:number,ground:number){
   const side=x-riverX(z);
   return ground+surface(waterY(z)-ground,Math.abs(side),bank(z,Math.sign(side)));
 }
+/** Minimum visible level for a camera at this XZ. Never use the water
+ * surface for the actor's collision floor. The side streams use the same
+ * upper limit of 18 cm above the bed as the geometry in waterfalls.ts. */
+export function lensFloor(w:Valley,x:number,z:number,bed:number){
+  if(!w.data)return bed;
+  let level=max(bed,w.frontierWater?.(x,z)??-Infinity);
+  if(z>=-66&&z<=end&&x>-27&&x<12)level=max(level,riverLevel(x,z,bed));
+  for(const fall of w.data.falls){
+    const {pool,outlet}=fall;
+    if(level>pool.y+.08)continue;
+    const d=((x-pool.x)/pool.rx)**2+((z-pool.z)/pool.rz)**2;
+    if(d<1.11){
+      level=max(level,min(pool.y,d<.71**2?pool.y:bed+.36));
+    }
+    for(let i=1;i<outlet.length;i++){
+      const a=outlet[i-1],b=outlet[i],dx=b.x-a.x,dz=b.z-a.z;
+      const t=clamp(((x-a.x)*dx+(z-a.z)*dz)/max(.0001,dx*dx+dz*dz),0,1);
+      const half=1.19*(a.halfWidth+t*(b.halfWidth-a.halfWidth));
+      if((x-a.x-t*dx)**2+(z-a.z-t*dz)**2<half*half)
+        level=max(level,min(bed+.18,a.y+t*(b.y-a.y)+.012));
+    }
+  }
+  return level;
+}
 export function riverSurface(w:Valley){
   const points:number[]=[],colors:number[]=[],indices:number[]=[];
   // Spend most of the cross sections on the narrow shelves, especially
@@ -39,7 +64,10 @@ export function riverSurface(w:Valley){
       const side=d*Math.sign(j),x=x0+side,ground=w.ground(x,z);
       const depth=surface(y-ground,d,width),a=points.length/3;
       points.push(x,ground+depth,-z);
-      colors.push(depth,side,d,1);
+      // A mirror tangent for open water doesn't describe the shelf as
+      // it rolls into a lower bank. Record the actual drop at each sample.
+      const shelf=Math.max(0,y-(ground+depth));
+      colors.push(depth,side,d,1-Math.min(.89,2.86*shelf));
       if(i&&j>-half)indices.push(a-2*half-2,a-2*half-1,a-1,a-2*half-1,a,a-1);
     }
   }
@@ -290,5 +318,6 @@ export function riverGarden(w:Valley){
       }
     }
   }
-  return {batches,shadow};
+  const ledges=riverLedges(w,batches,blob);
+  return {batches,shadow,ledges};
 }

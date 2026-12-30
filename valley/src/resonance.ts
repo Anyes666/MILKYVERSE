@@ -8,6 +8,7 @@ import type {Adventure} from './simulation.ts';
 import {clamp,distance,type Place,type Point} from './world.ts';
 import {skyRings} from './guidance.ts';
 import {padRadius,sealColors} from './drum.ts';
+import {WindGates} from './windGates.ts';
 import {MillView} from './millView.ts';
 
 const amber='#ffde7d',pale='#fffae3',aqua='#82f5ee',dark='#245d68';
@@ -19,8 +20,9 @@ export class Resonance {
   marker:TransformNode;
   guide:Mesh[]=[];
   rings:Mesh[]=[];
-  air:TransformNode[]=[];
-  race:TransformNode[]=[];
+  readonly gates:WindGates;
+  air:Mesh[]=[];
+  race:Mesh[]=[];
   wells:Shrine[]=[];
   covers:Mesh[]=[];
   seals:Mesh[]=[];
@@ -36,6 +38,7 @@ export class Resonance {
     this.v=v;
     const {world:w,scene}=v;
     this.mill=new MillView(v);
+    this.gates=new WindGates(scene);
     this.terrace=v.ring('#fff1ad',.043);
     this.touchdown=v.ring('#65f4f1',.11);
     this.marker=new TransformNode('饭铃上的金线',scene);
@@ -91,23 +94,15 @@ export class Resonance {
     m.material=this.v.flat(color);m.parent=parent;m.isPickable=false;return m;
   }
   private portal(p:Point&{y:number},radius:number,angle:number,air:boolean){
-    const v=this.v,node=new TransformNode(air?'回家风环':'飞信门',v.scene);
+    const node=this.gates.make(air?'回家风环':'飞信门',radius);
     node.position=v3(p.x,p.y,p.z);node.rotation.y=-angle;
-    const rim=v.ring(air?aqua:amber,air?.05:.068);
-    rim.scaling.setAll(radius);rim.rotation.x=Math.PI/2;rim.parent=node;
-    const beads=new TransformNode('风声',v.scene);beads.parent=node;
-    for(let j=0;j<8;j++){
-      const a=j*Math.PI/4;
-      const dot=this.charm(beads,j%2===0?amber:pale,j%2===0?.17:.083);
-      dot.position.set(radius*Math.cos(a),radius*Math.sin(a),0);dot.rotation.z=a;
-    }
     return node;
   }
   private wreath(g:Adventure){
     const f=g.festival,t=g.now,v=this.v;
     const p=g.objective(),h=g.hero;
     const d=distance(h,p);
-    this.marker.setEnabled(!g.activity&&!g.inBattle&&d<68&&d>(p.kind==='spout'?12:1.8)&&p.kind!=='voice'&&p.kind!=='waypoint');
+    this.marker.setEnabled(!g.activity&&!g.inBattle&&g.near?.id!==p.id&&d<68&&d>(p.kind==='spout'?12:p.id==='snow'?6:3.4)&&p.kind!=='voice'&&p.kind!=='waypoint');
     if(this.marker.isEnabled()){
       const y=p.kind==='stone'?3.05:p.kind==='chime'?3.4:p.kind==='table'?2:p.kind==='post'||p.kind==='score'||p.kind==='rest'?3.21:2.25;
       this.marker.position.set(p.x,p.y+y+.11*Math.sin(3.8*t),-p.z);
@@ -129,19 +124,16 @@ export class Resonance {
       const show=distance(h,skyRings[i])<73&&!(approach>.27&&f.ringIndex>i&&distance(h,plaza)<distance(skyRings[i],plaza)-1.38);
       node.setEnabled(show);
       if(!show)return;
-      node.getChildren()[1] && ((node.getChildren()[1] as TransformNode).rotation.z=t*(i===0?.6:-.73));
-      const rim=node.getChildren()[0] as Mesh;
-      rim.material=v.flat(f.a.wind||f.ringIndex>i?'#a9dead':i===f.ringIndex?aqua:'#e7c375');
-      node.scaling.setAll(1+.025*Math.sin(t*3.7+i));
+      this.gates.tint(node,f.a.wind||f.ringIndex>i?'past':i===f.ringIndex?'jade':'ahead');
+      node.rotation.z=.055*Math.sin(t*.76+i);
     });
     const next=f.race?.index??-1;
     this.race.forEach((node,i)=>{
       const show=next>=0&&i>=next&&i<=next+2;
       node.setEnabled(show);
       if(!show)return;
-      (node.getChildren()[1] as TransformNode).rotation.z=t*.6;
-      node.scaling.setAll(i===next?1.03+.04*Math.sin(t*5):.86);
-      (node.getChildren()[0] as Mesh).material=v.flat(i===next?amber:'#cbdcd3');
+      node.scaling.setAll(1.84*(i===next?1.03+.04*Math.sin(t*5):.86));
+      this.gates.tint(node,i===next?'gold':'mist');
     });
     // The player already knows the three forest glyphs. Reuse their actual
     // meshes (including the raised gold outlines) when stone drum calls back.

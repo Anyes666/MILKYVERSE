@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="192" height="192" fill="white" fill-rule="evenodd">
+  <title>点灯花</title>
+  <path d="M39 7Q68 20 62 50Q74 44 73 30C101 65 72 89 54 91C76 69 49 64 51 46Q27 66 44 90C10 85 4 55 31 35Q26 46 34 55Q51 31 39 7Z" opacity="1"/>
+  <g transform="translate(49 77) scale(1.1)">
+  <path d="M0 -11 Q1 -1 10 0 Q1 1 0 11 Q-1 1 -10 0 Q-1 -1 0 -11Z" opacity="1"/>
+  </g>
+  <path d="M23 15.2l6 7.800000000000001 -6 7.800000000000001 -6 -7.800000000000001Z" opacity="1"/>
+</svg>

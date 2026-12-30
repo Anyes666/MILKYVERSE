@@ -3,6 +3,7 @@ import {MeshBuilder} from '@babylonjs/core/Meshes/meshBuilder';
 import type {Mesh} from '@babylonjs/core/Meshes/mesh';
 import type {Material} from '@babylonjs/core/Materials/material';
 import type {Scene} from '@babylonjs/core/scene';
+import {bindThinBuffers} from './thinRecovery.ts';
 
 type Particle={x:number;y:number;z:number;vx:number;vy:number;vz:number;age:number;life:number;size:number};
 type Batch={mesh:Mesh;matrices:Float32Array;particles:Particle[];count:number};
@@ -22,8 +23,9 @@ export class ValleyParticles {
        mesh.makeGeometryUnique();
        const matrices=new Float32Array(32*16);
        mesh.material=material(color);mesh.isPickable=false;mesh.doNotSyncBoundingInfo=true;mesh.alwaysSelectAsActiveMesh=true;
-       mesh.freezeWorldMatrix();mesh.thinInstanceSetBuffer('matrix',matrices,16,false);mesh.thinInstanceCount=0;mesh.setEnabled(false);
-       this.batches.set(shape+color,{mesh,matrices,particles:[],count:0});
+       const batch:Batch={mesh,matrices,particles:[],count:0};
+       mesh.freezeWorldMatrix();bindThinBuffers(mesh,()=>batch.matrices);mesh.thinInstanceCount=0;mesh.setEnabled(false);
+       this.batches.set(shape+color,batch);
      }
    }
    for(const source of shapes)source.dispose();

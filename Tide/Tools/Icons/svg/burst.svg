@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="192" height="192" fill="white" fill-rule="evenodd">
+  <title>burst</title>
+  <g transform="rotate(0 50 50)">
+  <path d="M50 8 58 29 50 36 42 29ZM64 21 81 19 79 36 72 28Z" opacity="0.85"/>
+  </g>
+  <g transform="rotate(90 50 50)">
+  <path d="M50 8 58 29 50 36 42 29ZM64 21 81 19 79 36 72 28Z" opacity="0.85"/>
+  </g>
+  <g transform="rotate(180 50 50)">
+  <path d="M50 8 58 29 50 36 42 29ZM64 21 81 19 79 36 72 28Z" opacity="0.85"/>
+  </g>
+  <g transform="rotate(270 50 50)">
+  <path d="M50 8 58 29 50 36 42 29ZM64 21 81 19 79 36 72 28Z" opacity="0.85"/>
+  </g>
+  <path d="M50 32Q54 46 69 50Q54 54 50 68Q46 54 31 50Q46 46 50 32Z" opacity="1"/>
+</svg>

@@ -1,0 +1,81 @@
+{
+  "sha256": "ad5e83dc178f57bd8f881698832570b997a939f50c11b3c97ba340024afce41b",
+  "bytes": 3502728,
+  "nearWithPair": 95416,
+  "farWithPair": 14768,
+  "lightLocalXYZ": [
+    0,
+    3.36,
+    0
+  ],
+  "meshes": {
+    "SnowLight": {
+      "vertices": 20544,
+      "triangles": 27248,
+      "colors": 14328,
+      "minTriangleArea": 1.1076653409306112e-06,
+      "maxRadius": 1.2222900390625,
+      "minXYZ": [
+        -1.22229,
+        0.012,
+        -0.95125
+      ],
+      "maxXYZ": [
+        1.22229,
+        4.839,
+        0.95125
+      ]
+    },
+    "SnowLightLod": {
+      "vertices": 2842,
+      "triangles": 3200,
+      "colors": 1672,
+      "minTriangleArea": 2.5000199644481436e-05,
+      "maxRadius": 1.1619700193405151,
+      "minXYZ": [
+        -1.16197,
+        0.012,
+        -0.887
+      ],
+      "maxXYZ": [
+        1.16197,
+        4.839,
+        0.887
+      ]
+    },
+    "SnowLook": {
+      "vertices": 51200,
+      "triangles": 40920,
+      "colors": 21816,
+      "minTriangleArea": 2.400635864319156e-05,
+      "maxRadius": 5.600000381469727,
+      "minXYZ": [
+        -5.6,
+        -1.8,
+        -5.6
+      ],
+      "maxXYZ": [
+        5.6,
+        0.7498,
+        5.6
+      ]
+    },
+    "SnowLookLod": {
+      "vertices": 9320,
+      "triangles": 8368,
+      "colors": 4408,
+      "minTriangleArea": 0.00042999846120448683,
+      "maxRadius": 5.600000381469727,
+      "minXYZ": [
+        -5.6,
+        -1.8,
+        -5.6
+      ],
+      "maxXYZ": [
+        5.6,
+        0.724,
+        5.6
+      ]
+    }
+  }
+}

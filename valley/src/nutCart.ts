@@ -154,7 +154,7 @@ export class NutCart {
       this.stride=0;this.spot=undefined;
       if(g.target==='stable'||g.target==='beasts')g.target=null;
       g.sound('shareFruit',p,herd[id]);g.sound('collect',p);
-      g.festival.say(herd[id],first?'咔嚓。它给你留了半颗，还拉来一辆栗壳车！点小地图旁的车轮，或按 X 上车。':
+      g.festival.say(herd[id],first?'咔嚓。它给你留了半颗，还拉来一辆栗壳车！点小地图旁的车轮就能上车。':
         '它把果核埋在自己的老地方。奶蛙，朝嫩芽喷颗水泡试试！');
       if(!first)g.sound('note',p,'守护兽朋友 '+this.friends.length+' 位 · 加速恢复更快');
     });

@@ -1,0 +1,18 @@
+{
+  "units": "metres, local vertex bounds before world transforms",
+  "bell_swing_radians": [
+    -0.247,
+    0.247
+  ],
+  "bell_samples": 101,
+  "max_swing_half_width": 1.9343,
+  "post_inner_x_at_bell": 1.984,
+  "door_width_at_z_0_to_1.85": {
+    "RiftArch": 2.202,
+    "MemoryArch": 3.714,
+    "FloralGate": 4.172,
+    "BellFrame": 3.498
+  },
+  "rail_min_abs_y": 1.223,
+  "rotor_to_mast_outside_hub": 0.0362
+}

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="192" height="192" fill="white" fill-rule="evenodd">
+  <title>蛋壳护盾</title>
+  <path d="M50 7C35 7 16 37 18 59A32 32 0 0 0 82 59C84 37 65 7 50 7ZM50 17Q37 18 26 51L39 44 50 56 61 44 74 51Q63 18 50 17ZM50 65 44 73 50 81 56 73Z" opacity="1"/>
+  <g transform="translate(50 35) scale(1.2)">
+  <path d="M0 -11 Q1 -1 10 0 Q1 1 0 11 Q-1 1 -10 0 Q-1 -1 0 -11Z" opacity="1"/>
+  </g>
+  <g transform="translate(83 26) scale(0.8)">
+  <path d="M0 -11 Q1 -1 10 0 Q1 1 0 11 Q-1 1 -10 0 Q-1 -1 0 -11Z" opacity="1"/>
+  </g>
+</svg>

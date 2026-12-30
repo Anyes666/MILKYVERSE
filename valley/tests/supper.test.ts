@@ -70,6 +70,18 @@ test('钟庭按林间的四声报平安，石鼓敲第五声。中断再读不�
   assert.equal(g.signals.filter(e=>e.type==='credits').length,2);
   assert.equal(g.save.fruit,fruit);assert.equal(g.activity,false);
 });
+test('十二人再次开席有独立的归灯对白，原有结局奖励不重领',async()=>{
+  const {g,frame}=setup(true);
+  const before=g.save.fruit;
+  g.festival.startFeast();
+  assert.equal(g.festival.reunion,true);
+  for(let i=0;i<1410;i++)frame();
+  await g.settle();
+  const words=g.signals.filter(e=>e.type==='dialogue').map(e=>e.label);
+  assert.deepEqual(words.map(w=>w.split('｜')[0]),['栗芽','石鼓','砂砾','石鼓','绯灯','奶蛙']);
+  assert.match(words[5],/找不到家/);
+  assert.equal(g.save.fruit,before);assert.ok(g.save.supper.dinner&&!g.festival.reunion);
+});
 test('点跳过敲钟依旧进晚饭，反复输入不写两次邀请',async()=>{
   const {g,j,frame}=setup();
   g.teleport(g.world.places.get('bell')!);

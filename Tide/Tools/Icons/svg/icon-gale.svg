@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="192" height="192" fill="white" fill-rule="evenodd">
+  <title>收风袋</title>
+  <path d="M8 36C60 44 55 4 80 14C98 23 82 45 68 34C81 36 84 23 75 23C63 22 52 62 8 36Z M8 52C40 66 71 32 86 48Q97 63 77 70Q89 55 75 55C60 56 28 78 8 52Z M19 72C48 79 55 56 68 71Q78 90 50 90Q67 84 57 79Q29 90 19 72Z" opacity="1"/>
+  <g transform="translate(30 20) scale(1)">
+  <path d="M0 -11 Q1 -1 10 0 Q1 1 0 11 Q-1 1 -10 0 Q-1 -1 0 -11Z" opacity="1"/>
+  </g>
+</svg>

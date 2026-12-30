@@ -65,7 +65,7 @@ export class Outdoors {
       const a=route[i],b=route[i+1],mid=arc({...a,y:a.y+1.3},{...b,y:b.y+(i<2?1.3:0)},.5);
       const root=new TransformNode('琴菇的风铃',v.scene);
       root.position.set(mid.x,mid.y+1,-mid.z);root.rotation.y=-Math.atan2(b.x-a.x,b.z-a.z);
-      const halo=v.ring('#ffdc81',.05);halo.parent=root;halo.rotation.x=Math.PI/2;halo.scaling.setAll(2.32);
+      const halo=v.instrument.gates.make('琴菇 · 八叶钟',2.32);halo.parent=root;
       const gong=v.clone('Bell','高空小钟',root);
       gong.scaling.setAll(.31);gong.position.y=2.37;
       this.bells.push({root,halo});
@@ -127,7 +127,7 @@ export class Outdoors {
       b.root.setEnabled(show);
       if(!show)continue;
       const target=i===g.springs.lastPad;
-      b.halo.material=v.flat(target&&g.springs.hit?'#76edd8':target&&g.springs.ready?'#fff7b5':'#eab35e');
+      v.instrument.gates.tint(b.halo,target&&g.springs.hit?'jade':target&&g.springs.ready?'chime':'ahead');
       b.halo.scaling.setAll(2.38+.082*Math.sin(t*5));
     }
     document.body.classList.toggle('in-air-song',bouncing);

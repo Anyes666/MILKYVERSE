@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-3 -3 106 106" width="192" height="192" fill="white" fill-rule="evenodd">
+  <title>eye</title>
+  <path d="M6 50Q50 -6 94 50Q50 106 6 50ZM30 50A20 20 0 1 0 70 50A20 20 0 1 0 30 50Z" opacity="1"/>
+  <g transform="translate(50 50) scale(1.4)">
+  <path d="M0 -11 Q1 -1 10 0 Q1 1 0 11 Q-1 1 -10 0 Q-1 -1 0 -11Z" opacity="1"/>
+  </g>
+</svg>

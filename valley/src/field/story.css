@@ -1,0 +1,72 @@
+/* Captions live in two shallow bands of the existing view. */
+.field-story {
+  --paper:#fff9e9;--gold:#ffdc97;--ink:#10263b;
+  --serif:"Noto Serif SC","Songti SC","STSong","SimSun",serif;
+  --edge:max(3.5vw,env(safe-area-inset-left),env(safe-area-inset-right));
+  position:absolute;inset:0;outline:0;pointer-events:none;color:var(--paper);
+  font:500 clamp(15px,1.28vw,23px)/1.55 system-ui,sans-serif;
+  text-shadow:0 1px 3px #001326,0 1px 7px #0009;
+  background:linear-gradient(#081e3587,transparent 18%,transparent 53%,#081c3345 63%,#081c33d9 91%,#07182be8);
+}
+.field-story :is(header,header span,footer,.fs-speaker,button,.vd-icon) {
+  display:flex;align-items:center;gap:.45em;
+}
+.field-story header {
+  position:absolute;left:var(--edge);right:var(--edge);top:max(3vh,env(safe-area-inset-top));
+  justify-content:flex-end;font-size:max(13px,.82em);pointer-events:auto;
+}
+.field-story header span {
+  margin-right:auto;font:700 1.18em/1.3 var(--serif);color:var(--gold);letter-spacing:.08em;
+}
+.field-story :is(button,kbd) {
+  flex:none;background:#0c253dc7;border:1px solid #ffe8ba73;border-radius:2em;
+  box-shadow:0 1px 4px #05172744;color:var(--paper);font:600 1em/1.3 system-ui,sans-serif;
+}
+.field-story button {
+  min-height:max(40px,2.6em);min-width:max(40px,2.6em);padding:.42em .95em;
+  justify-content:center;white-space:normal;max-width:100%;touch-action:manipulation;
+  pointer-events:auto;cursor:pointer;text-shadow:none;
+}
+.field-story kbd {
+  border-radius:.25em;min-width:1.5em;color:inherit;font-size:.8em;
+  background:#ffffff18;border-color:currentColor;box-shadow:none;
+}
+.field-story .vd-icon {font-style:normal;width:1.25em;height:1.25em;flex:none}
+.field-story svg {width:100%;height:100%;stroke:currentColor;stroke-width:1.8;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.field-story article {
+  position:absolute;bottom:max(3vh,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);
+  width:min(53em,calc(100% - 2 * var(--edge)));max-height:52%;overflow:auto;
+  padding:.4em .25em;pointer-events:auto;overscroll-behavior:contain;touch-action:pan-y;
+  scrollbar-width:thin;
+}
+.field-story .fs-speaker {color:var(--gold);font:700 1.15em/1.3 var(--serif);letter-spacing:.06em}
+.field-story .fs-speaker::after {content:"";height:1px;flex:1;background:linear-gradient(90deg,#ffda9299,transparent)}
+.field-story [data-story=repeat],.field-story [data-story=sound] {padding:0;width:2.5em;min-width:36px}
+.field-story [data-story=repeat] {min-height:36px;border:none;background:none;box-shadow:none;color:var(--gold);font-size:.8em}
+.field-story p {margin:.15em 0;font-size:1.06em;line-height:1.55;letter-spacing:.035em;font-weight:600;cursor:pointer}
+.field-story small {display:block;color:#f9e6c8;font-size:max(13px,.84em);line-height:1.45}
+.field-story footer {margin-top:.55em;justify-content:flex-end;flex-wrap:wrap;font-size:max(14px,.88em)}
+.field-story [data-story=next],.field-story[data-phase=choice] footer button:nth-child(-n+2) {
+  background:#ffe2ab;color:var(--ink);border-color:#ffefcf;
+}
+.field-story :is(button:hover,button:focus-visible) {outline:2px solid #fff3d5;outline-offset:1px;filter:brightness(1.12)}
+.field-story [data-story=next] {padding-left:1.1em}
+.field-story[data-phase=replay] footer button {min-width:8em}
+@media (max-height:490px),(max-width:580px) {
+  .field-story {--edge:max(2.6vw,env(safe-area-inset-left),env(safe-area-inset-right));font-size:14px}
+  .field-story header {top:max(6px,env(safe-area-inset-top));gap:.32em}
+  .field-story header span {letter-spacing:0;font-size:1.08em}
+  .field-story article {bottom:max(5px,env(safe-area-inset-bottom));max-height:54%;padding:.2em .25em}
+  .field-story button {padding:.3em .68em;min-height:36px}
+  .field-story p {line-height:1.36;margin:0}
+  .field-story footer {margin-top:.23em}
+  .field-story .fs-speaker {font-size:1.07em}
+  .field-story [data-story=repeat] {min-height:31px}
+}
+@media (max-width:540px) {
+  .field-story header span {display:none}
+  .field-story header {justify-content:space-between}
+  .field-story article {max-height:57%}
+  .field-story[data-phase=choice] footer button {width:100%}
+  .field-story {background:linear-gradient(#0b263d66,transparent 21%,transparent 36%,#081c33ad 53%,#081c33eb)}
+}

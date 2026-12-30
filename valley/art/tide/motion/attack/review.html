@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>回响谷 · 双画面动作复核</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.55 "Microsoft YaHei",sans-serif;background:#0e1d2b;color:#d9eaf0}
+main{max-width:1392px;margin:auto;padding:16px clamp(10px,2vw,28px)}
+h1{margin:0;font-size:clamp(20px,3vw,32px);color:#ffe4b6}
+p{margin:6px 0;color:#b7d7dd}nav{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:14px 0}
+button,select{font:inherit;cursor:pointer;color:#effcff;background:#1b3649;border:1px solid #53768a;border-radius:5px;min-height:48px;padding:6px 12px}
+button:hover,select:hover{background:#205061}:focus-visible{outline:3px solid #ffc982}
+section{position:relative;background:#344d62}
+section::after{content:"";position:absolute;inset:0 auto 0 50%;width:1px;background:#102133}
+canvas{display:block;width:100%;height:auto}
+section strong{position:absolute;top:9px;left:12px;color:#d4ebf1;font-weight:500}
+section strong+strong{left:calc(50% + 12px);color:#fff0bd}
+input{width:100%;height:36px;margin:0;accent-color:#86d9c5}
+output{font-variant-numeric:tabular-nums}#state{color:#9be5d8}
+@media(max-width:660px){body{font-size:14px}nav{gap:7px}button,select{padding:5px 8px}}
+</style>
+<main>
+<h1>回响谷 · 双画面动作复核</h1>
+<p>两侧共用同一招式时长和摄像机。前十二人的原版蓄力按第三击播放，技能主姿可晚于施放时刻。</p>
+<nav>
+<select aria-label="角色" id="actor"></select>
+<select aria-label="动作" id="action">
+<option value="light">第一击</option><option value="follow">第二击</option><option value="finish">第三击</option>
+<option value="charged" selected>蓄力</option><option value="cast">战技</option><option value="ultimate">爆发</option>
+</select>
+<select aria-label="角度" id="yaw">
+<option value="0">正面</option><option value="45" selected>左前 45°</option><option value="-45">右前 45°</option>
+<option value="-90">右侧</option><option value="90">左侧</option><option value="180">背面</option>
+</select>
+<select aria-label="光照" id="light"><option value=".09">日光</option><option value=".86">暮色</option></select>
+<select aria-label="速度" id="rate"><option value="1">原速</option><option value=".25">四分之一速</option></select>
+<select aria-label="动作采样" id="hz">
+<option value="30">30 Hz 采样</option><option value="60" selected>60 Hz 采样</option><option value="120">120 Hz 采样</option>
+</select>
+</nav>
+<section id="stage"><strong>原版</strong><strong>精修版</strong></section>
+<input aria-label="播放位置" id="position" type="range" min="0" max="1" value="0" step="any">
+<nav>
+<button id="play">暂停</button><button id="prev">前一步</button><button id="next">后一步</button>
+<button id="fire">到施放</button><button id="pose">到主姿</button>
+<output id="time"></output><output id="state" aria-live="polite"></output>
+</nav>
+<p>方向键按 60 Hz 规则步进，空格播放或暂停。拖动进度条检查任意帧。采样频率只决定动作的时间间隔，屏幕实际刷新率取决于设备。</p>
+</main>
+<script type="module" src="/plates.js"></script>
+</html>

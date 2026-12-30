@@ -1,0 +1,94 @@
+/* A small dialogue strip over the valley. Only its controls and glass catch taps. */
+.vd.field-friends{
+  --tap:clamp(36px,5.2vh,48px);
+  --in:clamp(12px,3vw,62px);
+  --roof:max(2.8vh,calc(7px + env(safe-area-inset-top)));
+  --foot:max(3.6vh,calc(8px + env(safe-area-inset-bottom)));
+  --edge:1px solid #ffeac357;
+  background:transparent;pointer-events:none;color:#fff8e2;
+}
+.field-friends :is(button,.vd-meeting-field,.wp-glass,.friend-line,.friend-steps){pointer-events:auto}
+.field-friends .vd-icon svg{fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round}
+.field-friends .friend-heading{
+  position:absolute;left:var(--left);right:var(--right);top:var(--roof);
+  display:flex;gap:.62em;align-items:center
+}
+.field-friends .friend-heading b,.field-friends .wp-location,.field-friends .wp-nav{
+  padding:.42em .9em;background:linear-gradient(105deg,#0c273aed,#1d4158ba);
+  box-shadow:0 2px 8px #061a3138;border:var(--edge);border-radius:1.6em
+}
+.field-friends .friend-heading b{margin-right:auto;letter-spacing:.055em;text-wrap:balance}
+.field-friends .friend-detail{
+  position:absolute;top:calc(var(--roof) + var(--tap) + 1em);left:var(--left);width:min(30vw,23em);
+  background:linear-gradient(95deg,#0d233de8,#203b4bc4);color:#ffefcc;letter-spacing:.025em;
+  padding:.65em 1em;border-left:3px solid #ffdb8e;line-height:1.65;border-radius:2px 12px 12px 2px
+}
+.field-friends .friend-line{
+  position:absolute;left:50%;bottom:var(--foot);transform:translateX(-50%);
+  width:min(90vw,49em);max-height:48%;overflow:auto;touch-action:pan-y;
+  background:linear-gradient(107deg,#0b2639f7,#173e52ee 60%,#0f2b43ed);
+  box-shadow:0 8px 30px #06142e52,inset 0 2px #fff4d244;
+  border:var(--edge);border-radius:clamp(16px,2vh,32px);padding:.65em 1.48em .8em
+}
+.field-friends .friend-line header,.field-friends .friend-line footer,
+.field-friends .friend-steps{display:flex;align-items:center;flex-wrap:wrap;gap:.58em}
+.field-friends .friend-line header{color:var(--gold);font-size:1.2em;letter-spacing:.065em}
+.field-friends .friend-line header button{--tap:34px;font-size:15px}
+.field-friends .friend-line footer{justify-content:flex-end;margin-top:.45em}
+.field-friends .friend-line p{line-height:1.6;letter-spacing:.035em;font-size:1.085em}
+.field-friends .friend-line .vd-btn{white-space:normal}
+.field-friends .friend-pause{bottom:50%;transform:translate(-50%,50%);max-height:88%;padding:1.35em}
+.field-friends .friend-pause p{margin:.6em 0}
+.field-friends .friend-steps{margin:.6em 0}
+.field-friends>.friend-steps{
+  position:absolute;right:var(--right);top:calc(var(--roof) + var(--tap) + .39em);
+  flex-direction:column;align-items:stretch
+}
+.field-friends .friend-steps .vd-btn{padding-inline:1em;font-size:.91em}
+.field-friends .friend-steps .vd-btn.vd-gold:disabled{opacity:1}
+.field-friends .friend-steps .vd-btn.vd-soft:disabled{opacity:.76;background:#15294beb}
+.field-friends[aria-busy=true] .friend-line footer{opacity:.55;pointer-events:none}
+.field-friends .friend-line .friend-issue{font-size:.9em;color:#ffd290;text-align:right}
+.field-friends .friend-fault{position:absolute;top:45%;left:50%;transform:translate(-50%,-50%)}
+.field-friends .vd-load{display:none}
+.field-friends .vd-wp,.field-friends .vd-wp:after{background:transparent}
+.field-friends .wp-frame{
+  background:linear-gradient(140deg,#133d53ab,#122845a3);border:0;border-radius:0;box-shadow:none
+}
+.field-friends .wp-frame:after{border-radius:0}
+.field-friends .wp-voice,.field-friends .wp-help{
+  background:#0c2742d9;padding:.68em 1em;border:var(--edge);border-radius:1em
+}
+.field-friends .wp-voice p{min-height:0}
+.field-friends .wp-help{padding:.42em .9em}
+.field-friends .wp-nav b{min-width:0}
+@media (orientation:portrait){
+ .field-friends .friend-detail{top:calc(var(--roof) + var(--tap) + 1.45em);width:auto;right:var(--right);font-size:.95em}
+ .field-friends>.friend-steps{
+   top:auto;bottom:calc(var(--foot) + 12.75em);left:var(--left);flex-direction:row;justify-content:center;gap:.3em
+ }
+ .field-friends .friend-steps .vd-btn{padding-inline:.56em;white-space:normal;flex:1}
+ .field-friends .friend-line{width:94vw;max-height:12.3em;padding:.6em .8em}
+ .field-friends .friend-line [data-vdo^="choose:"]{flex:1;padding:.42em .5em;gap:.28em}
+ .field-friends .friend-line [data-vdo^="choose:"] .vd-icon{display:none}
+ .field-friends .friend-pause{max-height:84%}
+ .field-friends .friend-heading .vd-btn{padding:.32em .64em}
+ .field-friends .friend-heading b{padding:.38em .62em;font-size:.92em}
+ .field-friends .wp-voice{padding:.52em .72em}
+ .field-friends .wp-location{padding:.22em .55em}
+ .field-friends .wp-nav{visibility:hidden;min-width:0;padding:0;width:0}
+ .field-friends .vd-wp .wp-location small{display:block;padding-left:.52em;font-size:12px}
+}
+@media (orientation:landscape) and (max-height:520px){
+ .vd.field-friends{--roof:max(6px,env(safe-area-inset-top));--foot:max(6px,env(safe-area-inset-bottom));--tap:34px}
+ .field-friends .friend-detail{top:calc(var(--roof) + 40px);line-height:1.45;font-size:12px;padding:.45em .67em}
+ .field-friends .friend-line{padding:.4em .86em;max-height:40%}
+ .field-friends .friend-pause{max-height:92%}
+ .field-friends .friend-line header{font-size:15px}
+ .field-friends .friend-line header button{--tap:28px}
+ .field-friends .friend-line p{font-size:13px;line-height:1.44}
+ .field-friends .friend-line footer,.field-friends .friend-steps{margin-top:.19em;gap:.36em}
+ .field-friends .friend-line .vd-btn{padding:.22em .73em}
+ .field-friends .wp-help{padding:.15em .68em}
+ .field-friends .wp-voice,.field-friends .wp-location{padding:.31em .7em}
+}

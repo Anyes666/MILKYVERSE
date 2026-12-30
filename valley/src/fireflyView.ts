@@ -80,8 +80,11 @@ export class FireflyView {
       if(feast){
         // Dance above the guests, leaving the table and the fifth seat clear.
         const phase=(t-g.festival.feastStart)*.72+i*2*Math.PI/3;
-        bug.position.set(6.1+3.23*Math.cos(phase),4.37+.33*bob,38.64+1.21*Math.sin(phase));
-        scale=1.12;
+        const group=g.party.state.unlocked.length>4;
+        // Move the fireflies above the back row before the lanterns lift.
+        bug.position.set(6.1+(group?4.12:3.23)*Math.cos(phase),(group?5.78:4.37)+.33*bob,
+          (group?37.25:38.64)+(group?.69:1.21)*Math.sin(phase));
+        scale=group?.96:1.12;
       }else if(home){
         // A lap around the player's shoulder, then a high arc to the stream.
         const u=approach*approach*(3-2*approach),arc=4*u*(1-u);

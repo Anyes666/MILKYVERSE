@@ -1,19 +1,23 @@
 import type {Interface} from './ui.ts';
+import {bellInvitation} from './familyVoice.ts';
 import {by} from './input.ts';
 import {flow,keepsakes,score,voices,tableSetting,stoneVoices} from './supper.ts';
+import {headline,nextClue} from './field/route.ts';
 import {actionClue,goalTitle} from './guidance.ts';
 import {folioIcon,type FolioIcon} from './folioIcons.ts';
 import {folioActivities,nearbyPlay,type Activity,type PlayLink} from './folioPlay.ts';
-import {findTrail} from './trail.ts';
+import {walkingTrail} from './pedestrians.ts';
 import {distance} from './world.ts';
 
 const waymarks = [
   ['mouse','邮差的信','office'], ['crag','水车磨坊','gem'], ['grove','苔林双铃','music'], ['wind','风口悬台','leaf'],
   ['bell','山顶钟庭','encore'], ['bridge','苔林断桥','footprint'], ['market','暖汤埠','bowl'], ['startRun','飞信接力','postal'],
-  ['lookout','高台收据','notes'], ['secrets','留声石环','echo'], ['camp','溪边营地','recall'], ['table','第五只碗','bowl']
+  ['lookout','高台收据','notes'], ['secrets','留声石环','echo'], ['camp','溪边营地','recall'], ['table','第五只碗','bowl'],
+  ['bakery','花火面包房','bowl'], ['kiln','蓝瓷窑','gem'], ['windmill','风琴驿','music'], ['stargazer','月相台','encore'],
+  ['mother','奶花母树','leaf'], ['inlet','南湾望帆处','postal'], ['snow','望雪台','encore']
 ] as const satisfies readonly (readonly [string,string,FolioIcon])[];
 const pages = [
-  ['map','路线','map'], ['play','野趣','play'], ['stamps','手记','notes'], ['recall','回访','recall']
+  ['map','地标','map'], ['play','野趣','play'], ['stamps','手记','notes'], ['recall','回访','recall']
 ] as const;
 type Page = typeof pages[number][0];
 type Notes = 'agreements'|'keepsakes';
@@ -44,19 +48,10 @@ function button(parent: HTMLElement, label: string, action: (event: MouseEvent) 
 
 const meters = (value: number) => value < 3 ? '就在身边' : Math.round(value) + ' 米';
 
-export function fieldbook(ui: Interface, tab: Page = 'map') {
+export function fieldbook(ui: Interface, body:HTMLElement, tab: Page, spotlight:(ids:string[])=>void) {
   const s = ui.sim, a = s.save.supper, f = s.festival, picnic = s.save.picnic;
-  const body = by('panelBody');
-  body.innerHTML = `<main class="atlas-layout">
-    <div class="atlas-leaf">
-      <div class="chart"><canvas id="bigMap" width="660" height="600" aria-label="山谷地形与地标。可点图上的地标，或选路线中的地点，开始追踪。"></canvas></div>
-      <div class="folio-legend"></div>
-    </div>
-    <section class="ledger"><nav aria-label="手记分类"></nav><div id="entries"></div></section>
-  </main>`;
-  const side = body.querySelector<HTMLElement>('#entries')!, tabs = body.querySelector('nav')!;
-  const chart = by<HTMLCanvasElement>('bigMap');
-  const legend = body.querySelector<HTMLElement>('.folio-legend')!;
+  body.innerHTML = '<div class="atlas-layout"><section class="ledger"><nav aria-label="手记分类"></nav><div id="entries"></div></section></div>';
+  const side = body.querySelector<HTMLElement>('#entries')!,tabs = body.querySelector('nav')!;
   const stopName = (id: string) => {
     if (id === 'beasts') return '山路守护兽';
     if (id === 'bridge' && s.save.groveBridge) return '苔林吊桥';
@@ -75,16 +70,12 @@ export function fieldbook(ui: Interface, tab: Page = 'map') {
     }
     ui.update(0,true);
   };
-  chart.onclick = (event) => {
-    const id = ui.atlas.nominate(chart,event.clientX,event.clientY);
-    if (id) pick(id);
-  };
+  const objective = s.objective();
   const activities = folioActivities(s);
   const near = nearbyPlay(s,activities);
-  const objective = s.objective();
   const nextPlace = objective.id === 'lookout' ? {x: objective.x,z: objective.z-4.64} : objective;
   const trail = s.hero.mode === 'ground' && !s.inBattle && !s.activity && !s.cart.active
-    ? findTrail(s.world,s.hero,nextPlace,{bridge:s.save.groveBridge,rift:s.save.rift}) : [];
+    ? walkingTrail(s,nextPlace) : [];
   const navigatingActivity = f.race || s.wildlife.guiding >= 0;
   let selectedActivity: Activity | undefined;
   let notes: Notes = 'agreements';
@@ -100,17 +91,6 @@ export function fieldbook(ui: Interface, tab: Page = 'map') {
     b.setAttribute('aria-controls','entries');
     return b;
   });
-
-  function draw(destinations: string[]) {
-    const showsActivity = ui.atlas.draw(chart,s,false,trail,destinations);
-    legend.replaceChildren();
-    for (const [cls,label] of [['here','你在这'],['next','下一步'], ...(trail.length > 1 ? [['trail','引路']] : []),
-      ...(showsActivity ? [['activity','野趣']] : [])]) {
-      const mark = el('span');
-      mark.append(el('i','marker-'+cls),document.createTextNode(label));
-      legend.append(mark);
-    }
-  }
 
   function readHere(type: string, value: string, glyph: FolioIcon, to: HTMLElement) {
     const cell = el('div','folio-tally');
@@ -128,9 +108,9 @@ export function fieldbook(ui: Interface, tab: Page = 'map') {
     const step = el('div','folio-route-step');
     const journey = s.target ? '追踪 · '+stopName(s.target) : '行程指路';
     if (!s.target || objective.id !== 'ford' && objective.id !== 'crossing') step.append(el('span','folio-kicker',journey));
-    step.append(el('h3','',goalTitle(s,objective)),
+    step.append(el('h3','',headline(s,objective)||goalTitle(s,objective)),
       el('p','folio-step-place',objective.title+' · '+meters(distance(s.hero,objective))),
-      el('p','folio-step-clue',actionClue(s,objective,ui.input.touch)));
+      el('p','folio-step-clue',nextClue(s,objective,ui.input.touch)||actionClue(s,objective,ui.input.touch)));
     card.append(artwork,step);
     side.append(card);
     const tools = el('div','folio-route-tools');
@@ -142,14 +122,21 @@ export function fieldbook(ui: Interface, tab: Page = 'map') {
       else pick(navigatingActivity ? '' : target ?? '');
     },'folio-route-action','arrow');
     if (target && !navigatingActivity) button(tools,'恢复自动指路',() => pick(''),'folio-auto','compass');
-    else tools.append(el('span','folio-map-help','也可以点地图上的地标'));
+    else tools.append(el('span','folio-map-help',ui.input.touch?'双指缩放 · 点图标追踪':'点地标追踪 · 直线距离'));
     side.append(tools);
     const list = el('div','waymarks folio-rows');
     for (const [id,,glyph] of waymarks) {
       const done = s.save.stones.includes(id) || id === 'mouse' && s.party.state.unlocked.includes('mouse') ||
         id === 'market' && a.parcel === 'served' || id === 'lookout' && a.lookout || id === 'secrets' && a.memories.length === 8 ||
         id === 'bridge' && s.save.groveBridge || id === 'startRun' && a.best > 0 || id === 'bell' && s.save.won || id === 'table' && a.dinner;
+      const site=s.world.places.get(id);
       const b = button(list,stopName(id),() => pick(id),'folio-row',glyph);
+      b.dataset.place=id;b.setAttribute('aria-label',stopName(id));
+      if(site){
+        const dist=el('span','atlas-distance',meters(distance(s.hero,site)));
+        dist.setAttribute('aria-hidden','true');b.append(dist);
+        b.title=stopName(id)+' · '+dist.textContent;
+      }
       if (s.target === id) b.classList.add('active');
       if (done) {
         b.classList.add('visited');
@@ -239,7 +226,7 @@ export function fieldbook(ui: Interface, tab: Page = 'map') {
     const top = el('div','folio-return-top');
     icon(top,'recall');
     const words = el('div','folio-story');
-    const feedback = el('p','',warning || '回营地、去唤醒过的回响石附近，或回喝过汤的摊位。');
+    const feedback = el('p','',warning || '营地、回响石和喝过汤的摊位都能回访。在工坊给纸鸢染一次色，也能回到它门前。');
     feedback.setAttribute('role','status');
     words.append(el('h3','','循着饭铃回去'),feedback);
     top.append(words);
@@ -253,8 +240,8 @@ export function fieldbook(ui: Interface, tab: Page = 'map') {
           return;
         }
         ui.panel('');
-        ui.view.yaw = 0;
-        ui.view.pitch = .28;
+        // The first input sample can precede delivery of the travel signal.
+        ui.view.yaw = s.hero.yaw;
         ui.note('回到了'+title);
         ui.update(0,true);
       },'folio-row',glyph);
@@ -332,7 +319,7 @@ export function fieldbook(ui: Interface, tab: Page = 'map') {
     side.scrollTop = 0;
     const shown = selectedActivity?.links.filter(link => link.pet === undefined) ??
       (tab === 'play' && !navigatingActivity && near ? [near.link] : []);
-    draw(shown.filter(link => s.world.places.has(link.id)).map(link => link.id));
+    spotlight(shown.filter(link => s.world.places.has(link.id)).map(link => link.id));
   }
   render();
 }
@@ -343,15 +330,38 @@ export function finishPanel(ui:Interface,meal:boolean){
   const seconds=Math.floor(s.playedSeconds);
   by('panelTitle').textContent=meal?'第五只碗':'警钟停下的那一刻';
   body.innerHTML='<main class="win outro"><span></span><h3></h3><p></p><strong></strong><p></p><button class="primary"></button></main>';
-  body.querySelector('span')!.textContent=meal?'奶家物语 · 饭铃节':'石鼓守卫';
-  body.querySelector('h3')!.textContent=meal?'五只碗，都洗好啦。':'“还有一只空碗吗？”';
+  body.querySelector('span')!.textContent=meal?'风起千屿 · 饭铃节':'石鼓守卫';
+  body.querySelector('h3')!.textContent=meal?'五只碗，都洗好啦。':'“'+bellInvitation+'”';
+  if(!meal)ui.voices.valley('石鼓',bellInvitation);
   const paragraphs=body.querySelectorAll('p');
   paragraphs[0].textContent=meal?
     a.memories.length===8?'石鼓把八样旧物排在桌上。原来大家都记得那晚的事。他把最大的碗端起来，轻轻碰了碰四只小碗。':'第二天清早，饭桌长了一截。桌边多了一张好大的凳子。往后再响饭铃，山里总会多答一声。':
     '最后一道鼓印散去，石鼓终于听清了四个孩子的声音。那晚，他用大碗把你们送上岸。碗磕碎了，他一直没敢下山。';
   body.querySelector('strong')!.textContent=meal?'木匣 '+s.save.opened.length+' / 6　留声石环 '+a.memories.length+' / 8　汤摊 '+a.rest.length+' / 8':'走到古钟下，敲一声饭铃，请他一起回家。';
   paragraphs[1].textContent='行旅 '+Math.floor(seconds/60)+' 分 '+seconds%60+' 秒'+(meal?'　路上的故事 '+tableSetting(a)+' / 11':'');
+  if(meal&&s.festival.lastReunion){
+    by('panelTitle').textContent='还留着一个空位';
+    body.querySelector('span')!.textContent='星灯会 · 一家人的夜路';
+    body.querySelector('h3')!.textContent='灯亮到了河的另一边。';
+    paragraphs[0].textContent='第二天，蓝碗洗得干干净净，里面多了一朵沾着露水的小花。石鼓蹲在门口笑了半天。那天起，奶家人每晚都多煮一勺米。';
+    body.querySelector('strong')!.textContent='家人 12 / 12　家信 '+s.save.lantern.letters.length+' / 8　·　相册的「随手拍」能翻看聚餐合影';
+  }else if(meal){
+    paragraphs[0].textContent+=' 等十二位家人到齐，再开一席，看看谁会回来。';
+  }
   const done=body.querySelector('button')!;
-  done.textContent=meal?'继续逛逛山谷':'去敲饭铃';
-  done.onclick=()=>{ui.panel('');if(!meal)s.target='bell';};
+  const next=meal?ui.field.mainGoal():undefined;
+  if(next){
+    const title=headline(s,next)||goalTitle(s,next);
+    const clue=next.id==='story-2'?'哞哞　「哎，先别收碗。阿鼠刚跑去泥脚印巷了，你看，脚印怎么是倒着的？」':'饭桌上留了一道新碗印。';
+    if(next.id==='story-2')ui.voices.valley('哞哞','哎，先别收碗。阿鼠刚跑去泥脚印巷了，你看，脚印怎么是倒着的？');
+    const route=el('p','next-stop',clue+'沿着灯光去'+next.title+'，继续「'+title+'」。');
+    done.before(route);
+    if(!s.festival.lastReunion)body.querySelector('span')!.textContent='饭铃节　·　下一站';
+  }
+  done.textContent=!meal?'去敲饭铃':next?'沿灯光继续':'继续逛逛山谷';
+  done.onclick=()=>{
+    ui.panel('');
+    if(!meal)s.target='bell';
+    else if(next)ui.field.track('');
+  };
 }

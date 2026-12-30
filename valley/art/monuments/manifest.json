@@ -1,0 +1,200 @@
+{
+  "blender": "5.2.0 LTS",
+  "glb_bytes": 4581820,
+  "triangles": 123720,
+  "models": {
+    "Bell": {
+      "triangles": 10828,
+      "size_xyz_blender": [
+        2.848,
+        2.85,
+        3.132
+      ],
+      "bounds_gltf": [
+        [
+          -1.425,
+          -2.809,
+          -1.4243
+        ],
+        [
+          1.4235,
+          0.323,
+          1.4254
+        ]
+      ],
+      "axis_mount_blender": [
+        0,
+        0,
+        5.1
+      ]
+    },
+    "BellFrame": {
+      "triangles": 21904,
+      "size_xyz_blender": [
+        7.591,
+        1.893,
+        7.757
+      ],
+      "bounds_gltf": [
+        [
+          -3.7954,
+          0,
+          -0.9464
+        ],
+        [
+          3.7954,
+          7.7573,
+          0.9464
+        ]
+      ],
+      "axis_mount_blender": null
+    },
+    "BridgeDeck": {
+      "triangles": 13224,
+      "size_xyz_blender": [
+        14.868,
+        2.796,
+        0.317
+      ],
+      "bounds_gltf": [
+        [
+          -7.4565,
+          -0.302,
+          -1.3996
+        ],
+        [
+          7.412,
+          0.0153,
+          1.3965
+        ]
+      ],
+      "axis_mount_blender": null
+    },
+    "BridgeFrame": {
+      "triangles": 14004,
+      "size_xyz_blender": [
+        14.75,
+        3.329,
+        2.53
+      ],
+      "bounds_gltf": [
+        [
+          -7.3769,
+          -1.03,
+          -1.6646
+        ],
+        [
+          7.3727,
+          1.5,
+          1.6646
+        ]
+      ],
+      "axis_mount_blender": null
+    },
+    "CourtPillar": {
+      "triangles": 5742,
+      "size_xyz_blender": [
+        1.358,
+        1.379,
+        2.817
+      ],
+      "bounds_gltf": [
+        [
+          -0.679,
+          0,
+          -0.679
+        ],
+        [
+          0.679,
+          2.817,
+          0.6997
+        ]
+      ],
+      "axis_mount_blender": null
+    },
+    "FloralGate": {
+      "triangles": 17640,
+      "size_xyz_blender": [
+        6.196,
+        0.851,
+        4.871
+      ],
+      "bounds_gltf": [
+        [
+          -3.0981,
+          0,
+          -0.4218
+        ],
+        [
+          3.0981,
+          4.8707,
+          0.4291
+        ]
+      ],
+      "axis_mount_blender": null
+    },
+    "MemoryArch": {
+      "triangles": 16968,
+      "size_xyz_blender": [
+        6.034,
+        1.467,
+        4.806
+      ],
+      "bounds_gltf": [
+        [
+          -3.017,
+          0,
+          -0.7296
+        ],
+        [
+          3.017,
+          4.806,
+          0.7374
+        ]
+      ],
+      "axis_mount_blender": null
+    },
+    "RiftArch": {
+      "triangles": 12480,
+      "size_xyz_blender": [
+        5.558,
+        1.996,
+        3.777
+      ],
+      "bounds_gltf": [
+        [
+          -2.765,
+          0,
+          -0.9982
+        ],
+        [
+          2.7932,
+          3.7766,
+          0.9979
+        ]
+      ],
+      "axis_mount_blender": null
+    },
+    "WindMast": {
+      "triangles": 10930,
+      "size_xyz_blender": [
+        4.158,
+        2.728,
+        9.618
+      ],
+      "bounds_gltf": [
+        [
+          -1.364,
+          0,
+          -1.364
+        ],
+        [
+          2.7938,
+          9.6178,
+          1.364
+        ]
+      ],
+      "axis_mount_blender": null
+    }
+  }
+}

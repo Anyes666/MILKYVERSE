@@ -54,6 +54,7 @@ body.touch #context button { min-height:44px; }
 .editing-keys #panel { padding:0; background:#102c2a66; backdrop-filter:none; }
 .editing-keys #panel > .sheet { display:none; }
 .editing-keys #hud { opacity:.35; }
+#hud.has-burst-window #quest { visibility:hidden }
 .editing-keys #touchDeck { visibility:hidden; }
 .layout-toolbar {
   position:absolute; z-index:2; top:max(4px,env(safe-area-inset-top)); left:50%; transform:translateX(-50%);
@@ -121,6 +122,7 @@ body.wind-landing [data-act="jump"]{color:#393019;border-color:#fffcdf;backgroun
 body.touch .companion,body.touch .party-controls button {min-height:44px;}
 body.touch #quickParty {right:max(6px,env(safe-area-inset-right));gap:3px;top:53%;}
 body.touch .quick-member {width:46px;height:46px;}
+body.touch .slot-number, #quickParty[hidden], .quick-member[hidden] {display:none!important}
 body.touch #touchDeck,#layoutField {right:max(65px,calc(env(safe-area-inset-right) + 58px));}
 @media(max-height:430px) {
   body.touch .sheet:has(.party-layout) header {padding:4px 15px;}
@@ -175,7 +177,10 @@ body:not(.touch) #speech:not([hidden])~#touchDeck #context{bottom:28%}
 .quest{max-width:min(385px,45vw);line-height:1.38;background:linear-gradient(100deg,#163834df,#203f37bb 75%,#253f3977);border-radius:2px 9px 9px 2px}
 .quest small{font-size:12px}
 #skipMeal{position:absolute;right:20px;bottom:23px;background:#142e32c9;color:#fff1c7;border-radius:26px;border:1px solid #fae6a8a6;padding:10px 18px;cursor:pointer;pointer-events:auto}
-.meal-time #hud>*:not(#speech):not(#skipMeal){display:none!important}
+#mealPhoto{position:absolute;left:max(20px,env(safe-area-inset-left));bottom:23px;min-height:44px;min-width:105px;pointer-events:auto;color:#fff1c7;background:#142e32c9;border:1px solid #fae6a8a6;padding:8px 14px;border-radius:26px;cursor:pointer;font:inherit}
+#mealPhoto[hidden]{display:none}
+#mealPhoto:hover,#mealPhoto:focus-visible{background:#245955}
+.meal-time #hud>*:not(#speech):not(#skipMeal):not(#mealPhoto){display:none!important}
 .meal-time #speech{bottom:6%;font-size:17px;max-width:61vw}
 body.meal-time #speech{line-height:1.56}
 body.meal-time #skipMeal{min-height:42px}
@@ -198,6 +203,7 @@ body.meal-time #skipMeal{min-height:42px}
   .meal-time #speech,body.touch.meal-time #speech{top:auto;bottom:6%;max-width:60vw;font-size:14px}
   body:not(.touch) #speech:not([hidden])~#touchDeck #context{bottom:17%}
   #skipMeal{bottom:12px;right:10px;font-size:11px;padding:9px}
+  #mealPhoto{bottom:12px;left:max(10px,env(safe-area-inset-left));min-width:0;font-size:11px;padding:7px}
   #toast{font-size:12px;max-width:55vw}
   #impact i{font-size:17px}
 }
@@ -316,3 +322,17 @@ body.in-cart #keyhelp{visibility:hidden}
   .win.outro span{display:none}
 }
 .layout-tools button{touch-action:manipulation}
+
+
+/* The landscape also loads after leaving a ticket desk. */
+#loading:not([hidden]) ~ #panel[inert] { visibility:hidden }
+#loading.valley-interrupted { z-index:999; text-align:center; padding:0 9vw }
+#loading.valley-interrupted p { white-space:normal; line-height:1.65; max-width:35em; margin:0 }
+
+
+
+.desk-storage-alert{display:none;position:absolute;bottom:max(2px,env(safe-area-inset-bottom));left:50%;z-index:115;
+ transform:translateX(-50%);border-radius:8px;padding:2px .85em;white-space:nowrap;pointer-events:none;
+ color:#fff6d6;background:#7a2e27f5;border:1px solid #ffebaa85;font:600 clamp(11px,1.8vh,15px)/1.4 system-ui}
+#starMenu:not([hidden])~.desk-storage-alert,#lanternMenu:not([hidden])~.desk-storage-alert{display:block}
+

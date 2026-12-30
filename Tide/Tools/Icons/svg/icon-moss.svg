@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 -5 105 105" width="192" height="192" fill="white" fill-rule="evenodd">
+  <title>发芽啦</title>
+  <path d="M49 56C35 53 16 66 10 27Q44 24 49 56Z M55 54Q50 12 91 12Q89 51 59 54L80 24Z M45 62Q49 44 56 61L56 72H73V82H56V91H44V82H27V72H45Z" opacity="1"/>
+  <g transform="translate(33 15) scale(0.9)">
+  <path d="M0 -11 Q1 -1 10 0 Q1 1 0 11 Q-1 1 -10 0 Q-1 -1 0 -11Z" opacity="1"/>
+  </g>
+  <g transform="translate(76 61) scale(0.8)">
+  <path d="M0 -11 Q1 -1 10 0 Q1 1 0 11 Q-1 1 -10 0 Q-1 -1 0 -11Z" opacity="1"/>
+  </g>
+</svg>

@@ -1,0 +1,42 @@
+[
+  {
+    "filename": "ford.blend",
+    "cleared_directory_fields": 1,
+    "source_sha256": "95dc466c5733019a045964551069310b067904c1bf104a7bef36796fc1d3c244",
+    "sanitized_sha256": "c4e1e20f8cb48cdbec295e9ff27c6ed1fba4dd4590c2b6c2f4fbbab9f980f5c4",
+    "sanitized_bytes": 816627,
+    "decoded_sha256": "a46f12cf021a0b718336d846bc6a6b26cdffbcc70ffd193712e0953880637cd0",
+    "verified_unchanged_outside_fields": true,
+    "blender_reopen": {
+      "version": [
+        5,
+        2,
+        44
+      ],
+      "objects": 5,
+      "object_types": {
+        "MESH": 5
+      },
+      "meshes": 5,
+      "vertices": 19021,
+      "polygons": 16906,
+      "materials": 3,
+      "actions": 0,
+      "scenes": 1,
+      "libraries": 0,
+      "images": [
+        [
+          "FILE",
+          1,
+          2,
+          1
+        ]
+      ],
+      "missing_data_ids": 0,
+      "dependency_kinds": {
+        "unpacked": 0,
+        "all": 0
+      }
+    }
+  }
+]

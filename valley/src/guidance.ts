@@ -25,7 +25,7 @@ function bridgeTasks(g:Adventure){
   return g.world.places.get(side)!;
 }
 /** Select an action before routing. A pinned chapter may have unfinished steps. */
-export function destination(g:Adventure):Place{
+export function destination(g:Adventure,original=false):Place{
   const s=g.save,a=s.supper,h=g.hero,f=g.festival;
   const get=(id:string)=>g.world.places.get(id)!;
   if(g.sail.active)return get('dock'+(1-g.sail.port));
@@ -36,11 +36,15 @@ export function destination(g:Adventure):Place{
   if(drum.shielded)return drum.nearest!;
   if(drum.encore)return position('spar','石鼓守卫',drum.boss);
   const recruits=g.party.state.unlocked;
-  let pick=g.target;
+  let pick=original?null:g.target;
+  if(!original&&!pick&&g.field){const p=g.field.goal();if(p)return p;}
   if(!pick){
     if(s.won&&!a.dinner)pick=a.invited?'table':'bell';
     else if(a.parcel==='carrying')pick='bridge';
-    else if(!a.intro&&!s.opened.includes('chest0')&&distance(h,get('camp'))<10)pick='table';
+    // Going exploring before the first meal must not silently skip its clue.
+    // Keep the old nearby prompt for saves with valley progress of their own.
+    else if(!a.intro&&!s.opened.includes('chest0')&&(
+      (original||g.field)&&!s.voyage.pages[1]&&!s.stones.length||distance(h,get('camp'))<10))pick='table';
     else if(s.won){
       const unvisited=g.places.filter(p=>['cache','chest','memory','errand','post'].includes(p.kind)&&g.context(p)&&!(p.kind==='post'&&a.best));
       if(unvisited.length)return closest(g,unvisited);
@@ -173,6 +177,9 @@ export function goalTitle(g:Adventure,p:Place){
   if(p.kind==='chime')return '用战技敲铃 · '+g.save.chimes.length+'/2';
   if(p.id==='launch'||p.id.startsWith('sky'))return '风口的回信';
   if(p.id==='startRun')return '飞信接力';
+  if(p.id==='snow')return '望雪台 · 全家福';
+  if(p.kind==='wish')return '家人心愿 · '+p.title;
+  if(p.kind==='workshop')return '奶家手作 · '+p.title;
   if(p.kind==='instrument')return p.title;
   if(p.id==='bell')return a.dinner?'饭后切磋':a.invited?'他在桌边等你':g.save.won?'敲钟请他下山':g.bossReady?'接住石鼓的问候':'山顶的钟声';
   if(p.kind==='stone')return g.inBattle?'让守护者退去，再唤醒回响石':'唤醒回响石';
@@ -195,6 +202,9 @@ export function actionClue(g:Adventure,p:Place,touch=false):string{
   if(p.kind==='orchard')return g.cart.tree(p)===1?'走近，用奶蛙的战技浇水':'来收下守护兽的礼物';
   if(g.duo.active)return g.duo.prompt;
   if(p.kind==='replay')return '留下脚步，再和刚才的自己合拍';
+  if(p.id==='snow')return (touch?'点交互':'按 F')+'邀请已相识的家人，在雪湖前合照';
+  if(p.kind==='wish')return (touch?'点交互':'按 F')+(p.id==='mother'?'翻看奶家人的心愿':'取景，帮泠汐拍下邮船');
+  if(p.kind==='workshop')return touch?'正门点交互染纸鸢 · 点相机，再点找景拍照':'正门按 F 染纸鸢 · 按 P 取景，按 H 找景';
   if(p.kind==='instrument')return '到琴台旁，'+(touch?'点「弹六色碗琴」':'按 F 弹琴')+'。敲彩碗，等伙伴接唱';
   if(g.wildlife.guiding>=0)return g.wildlife.status;
   if(p.kind==='dock')return '到水边找果果，八盏花灯换两颗蜜果';

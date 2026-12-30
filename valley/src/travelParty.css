@@ -1,0 +1,126 @@
+/* Adventure party. Show the whole roster and keep the satchel in thumb reach. */
+#panel[data-which=party] {
+  padding: max(7px,env(safe-area-inset-top)) max(12px,env(safe-area-inset-right)) max(7px,env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left));
+  background:linear-gradient(125deg,#122e36a8,#253d3055)
+}
+#panel[data-which=party] .sheet {
+  display:grid;grid-template-rows:auto minmax(0,1fr);width:min(100%,1020px);height:min(100%,630px);max-height:none;
+  overflow:hidden;border-radius:20px;border:1px solid #ffefc8;box-shadow:0 18px 52px #0b25295e;background:#faf6e8
+}
+#panel[data-which=party] .sheet header {
+  padding:6px 14px 6px 24px;background:linear-gradient(100deg,#174447,#2d5d55);color:#ffedc8;border-bottom:1px solid #d7bc7e
+}
+#panel[data-which=party] .sheet header small {display:none}
+#panel[data-which=party] .sheet h2 {font-size:23px;letter-spacing:.08em}
+#panel[data-which=party] h2::before {content:'✦';color:#e5c073;margin-right:.55em}
+#panel[data-which=party] #closePanel {display:grid;place-items:center;height:44px;width:44px;color:inherit;padding:10px;background:#ffffff10;border-radius:50%}
+#panel[data-which=party] #panelBody {padding:0;min-height:0}
+#panel[data-which=party] .party-layout {
+  grid-template-columns:minmax(230px,.83fr) minmax(285px,1.27fr);grid-template-rows:minmax(0,1fr) auto;
+  padding:0;gap:0;height:100%;width:100%
+}
+.party-layout aside {display:grid;grid-template-rows:auto minmax(0,1fr);gap:10px;min-width:0;min-height:0;padding:20px;background:linear-gradient(155deg,#f6efd5,#e9e8cd)}
+.party-heading {display:flex;justify-content:space-between;align-items:center;gap:7px;color:#294e47;font-size:17px}
+.party-heading span {font:600 14px system-ui;color:#577269;font-variant-numeric:tabular-nums}
+.party-layout .party-roster {
+  display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:repeat(3,minmax(44px,1fr));
+  gap:8px;min-height:0;min-width:0;overflow-y:auto;touch-action:pan-y;scrollbar-width:thin
+}
+.party-roster .companion {
+  position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;
+  min-width:0;min-height:44px;overflow:hidden;color:#2c5148;background:#fffbee;border-color:#b2b88f80;
+  border-radius:14px;padding:5px 3px;line-height:1.15
+}
+.party-roster .companion img {
+  height:min(70%,76px);width:auto;min-height:0;max-width:100%;aspect-ratio:1;
+  border:1px solid #74513515;background:linear-gradient(35deg,#ffffffaa,var(--dye));object-fit:cover
+}
+.party-roster .unmet img {opacity:.71;filter:grayscale(.64)}
+.party-roster .unmet span {opacity:.78}
+.party-roster .companion[aria-pressed=true] {background:#1c524f;color:#fff0c2;border-color:#174140;box-shadow:inset 0 0 0 2px #1a4945,inset 0 0 0 3px #ffd384}
+.party-roster .companion kbd {
+  position:absolute;display:grid;place-items:center;right:4px;top:4px;width:18px;height:18px;
+  background:#234844eb;color:#fff2bf;font:700 12px/1 system-ui;border-radius:50%;opacity:1
+}
+.party-roster .companion kbd:empty {display:none}
+.party-roster .companion kbd svg {height:82%;width:82%}
+.party-roster .unmet kbd {background:transparent;color:#436560}
+.party-layout .party-detail {align-self:stretch;min-width:0;min-height:0;overflow-y:auto;touch-action:pan-y;scrollbar-width:thin}
+.party-banner {
+  position:relative;isolation:isolate;display:flex;gap:20px;align-items:center;
+  padding:22px 24px 27px;color:#fff6dc;background:#164242;overflow:hidden;min-height:40%
+}
+.party-land,.party-banner::after {position:absolute;inset:0;z-index:-2;background-size:cover;background-position:center}
+.party-banner::after {content:'';background:linear-gradient(100deg,#0f2c33b5,#0e3338d9 42%,#162a3880),linear-gradient(#0000 60%,#1428227f);z-index:-1}
+.party-banner .party-art {flex-shrink:0;float:none;margin:0;width:clamp(75px,10vw,116px);background:#faecc7;box-shadow:0 3px 9px #1629255c;padding:2px;border:2px solid #e6c275}
+.party-banner .party-art img {display:block}
+.party-title {display:grid;gap:6px;text-shadow:0 1px 5px #112c36}
+.party-title .party-role {color:#ffe9ad;font-size:14px;letter-spacing:.05em}
+.party-title h3 {font:700 30px/1.16 "STKaiti","KaiTi",serif;letter-spacing:.08em}
+.party-title .party-bond {font:500 14px/1.4 system-ui;font-variant-numeric:tabular-nums;color:#fffbe9}
+.party-strand {position:absolute;top:9px;right:10px;background:#203936c9;color:#ffedb4;padding:4px 11px;border-radius:15px;border:1px solid #efd29160;font-size:12px}
+.party-strand:empty {display:none}
+.party-layout .party-copy {padding:24px 22px}
+.party-layout .party-copy dl {display:grid;grid-auto-flow:column;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:auto auto;gap:3px 8px;text-align:center}
+.party-layout .party-copy dt {color:#837355;font-size:13px;font-weight:600;letter-spacing:.1em}
+.party-layout .party-copy dd {margin:0;color:#24514b;font-size:14px}
+.party-layout .party-copy p {font-size:15px;line-height:1.7;margin:18px 0 0;border-top:1px solid #9984553b;padding-top:14px;color:#445f54}
+.party-layout .party-copy p.party-echo {color:#467678;font-size:13px}
+.party-copy .party-echo:empty {display:none}
+#panel[data-which=party] .party-controls {
+  grid-column:1 / -1;display:flex;flex-wrap:wrap;justify-content:flex-start;align-items:stretch;
+  gap:7px;padding:13px 16px;border-top:1px solid #e4ddc0;background:#f6eed8
+}
+.party-controls button.primary {
+  display:grid;place-items:center;padding:9px 15px;min-height:46px;min-width:48px;font-size:14px;
+  border-radius:11px;border:1px solid #c8c4a6;background:#fffaf0;color:#30564d;cursor:pointer;touch-action:manipulation
+}
+.party-controls .open-notes {margin-left:auto}
+.party-controls button:first-child:not(.open-notes) {color:#fff0c8;background:#245751;border-color:#20564a;box-shadow:inset 0 0 0 2px #245751,inset 0 0 0 3px #afbc87}
+.party-roster .companion:active,.party-controls button:active {filter:brightness(.89)}
+@media (max-height:540px),(max-width:860px) {
+  .party-layout aside {padding:11px;gap:6px}
+  .party-heading {font-size:14px}.party-heading span {font-size:12px}
+  .party-roster .companion {font-size:12px;border-radius:10px;gap:2px;padding:3px 1px}
+  .party-layout .party-roster {gap:5px}
+  .party-banner {padding:12px 16px;gap:12px}
+  .party-title {gap:2px}.party-title h3 {font-size:25px}.party-title .party-role,.party-title .party-bond {font-size:12px}
+  .party-layout .party-copy {padding:12px}
+  .party-layout .party-copy dd {font-size:13px}.party-layout .party-copy dt {font-size:11px}
+  .party-layout .party-copy p {font-size:13px;line-height:1.47;margin-top:8px;padding-top:8px}
+  .party-controls button.primary {font-size:13px;padding:7px 13px;min-height:44px}
+  #panel[data-which=party] .party-controls {padding:6px 10px;gap:5px}
+}
+@media (max-height:374px),(max-width:725px) {
+  #panel[data-which=party] .sheet header {padding:0 5px 0 13px}
+  #panel[data-which=party] .sheet h2 {font-size:19px}
+  .party-layout aside {padding:7px;gap:4px}
+  .party-roster .companion {font-size:11px;gap:1px}
+  .party-roster .companion kbd {width:15px;height:15px;top:2px;right:2px;font-size:10px}
+  .party-banner {min-height:0;padding:7px 10px;gap:10px}
+  .party-banner .party-art {width:64px}
+  .party-title h3 {font-size:22px}.party-title .party-role,.party-title .party-bond {font-size:11px}
+  .party-strand {top:5px;right:6px;padding:2px 7px;font-size:11px}
+  .party-layout .party-copy {padding:8px 10px}
+  .party-layout .party-copy dd {font-size:12px;letter-spacing:-.02em}
+  .party-layout .party-copy p {font-size:12px;line-height:1.42;margin-top:6px;padding-top:6px}
+  .party-controls button.primary {font-size:12px;padding:5px 7px}
+}
+@media (max-width:740px) {
+  #panel[data-which=party] .party-layout {grid-template-columns:minmax(200px,.73fr) minmax(280px,1.27fr)}
+  .party-layout .party-controls button.primary {font-size:11px;padding:4px 5px}
+  .party-strand {display:none}
+  .party-banner .party-art {width:56px}
+}
+@media (max-height:299px) {
+  .party-layout aside {grid-template-rows:minmax(0,1fr);padding:5px}
+  .party-heading {display:none}
+  .party-layout .party-roster {gap:3px}
+  #panel[data-which=party] .party-controls {padding:3px 6px;gap:4px}
+}
+@media (max-width:541px) {
+  #panel[data-which=party] .sheet {overflow-y:auto;display:block}
+  #panel[data-which=party] .party-layout {display:block}
+  .party-layout .party-roster {grid-template-rows:repeat(3,64px)}
+  #panel[data-which=party] .party-controls {position:sticky;bottom:0}
+}

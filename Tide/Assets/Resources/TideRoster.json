@@ -1,0 +1,2042 @@
+{
+ "cards": [
+  {
+   "name": "奶蛙",
+   "role": "水与回响 · 均衡输出",
+   "attack": "三段肚皮拍击",
+   "skill": "水滴冲击",
+   "description": "水泡命中后使敌人潮湿。狂笑震晕周围敌人，壳光护身时还会震开守卫的鼓心。",
+   "color": "#88eedb",
+   "cooldown": 7,
+   "scale": 1.66,
+   "walk": "Walk",
+   "dance": "ReedDance",
+   "light": {
+    "clip": "BellyLeft",
+    "frames": 12,
+    "hit": 5,
+    "damage": 10,
+    "reach": 2.4,
+    "arc": 1.55,
+    "push": 0.18
+   },
+   "follow": {
+    "clip": "BellyRight",
+    "frames": 13,
+    "hit": 5,
+    "damage": 12,
+    "reach": 2.55,
+    "arc": 1.6,
+    "push": 0.26
+   },
+   "finish": {
+    "clip": "BellyDrum",
+    "frames": 20,
+    "hit": 9,
+    "damage": 20,
+    "reach": 3,
+    "arc": 1.2,
+    "push": 1.35
+   },
+   "cast": {
+    "clip": "BubbleSpit",
+    "frames": 17,
+    "hit": 3
+   },
+   "burst": "雷霆狂笑",
+   "hp": 110,
+   "attackPower": 100,
+   "defense": 10,
+   "cost": 50,
+   "burstCooldown": 12,
+   "ultimate": {
+    "clip": "BellyChorus",
+    "frames": 38,
+    "hit": 13
+   },
+   "id": "frog",
+   "display": "池咚咚",
+   "colorRgb": 8974043,
+   "early": true,
+   "height": 1.6598299157619476,
+   "faceX": 0,
+   "faceY": 1.1120860435605049
+  },
+  {
+   "name": "奶鼠·阿鼠",
+   "role": "风与疾速 · 机动输出",
+   "attack": "双爪连拍",
+   "skill": "极速投递",
+   "description": "沿朝向疾冲，风压遇水会扩散。快递风暴留下连续穿梭的风影，换人后仍会追击。",
+   "color": "#bce6a1",
+   "cooldown": 6.5,
+   "scale": 1.57,
+   "walk": "Walk",
+   "dance": "Earstep",
+   "light": {
+    "clip": "QuickPawLeft",
+    "frames": 8,
+    "hit": 3,
+    "damage": 8,
+    "reach": 2.1,
+    "arc": 1.1,
+    "push": 0.08
+   },
+   "follow": {
+    "clip": "QuickPawRight",
+    "frames": 9,
+    "hit": 4,
+    "damage": 10,
+    "reach": 2.15,
+    "arc": 1.2,
+    "push": 0.1
+   },
+   "finish": {
+    "clip": "TailSweep",
+    "frames": 16,
+    "hit": 8,
+    "damage": 17,
+    "reach": 2.7,
+    "arc": 2.75,
+    "push": 0.68
+   },
+   "cast": {
+    "clip": "WhiskerDash",
+    "frames": 26,
+    "hit": 7,
+    "second": 17
+   },
+   "burst": "奶鼠快递风暴",
+   "hp": 90,
+   "attackPower": 108,
+   "defense": 5,
+   "cost": 45,
+   "burstCooldown": 11,
+   "ultimate": {
+    "clip": "CourierCyclone",
+    "frames": 21,
+    "hit": 6
+   },
+   "id": "mouse",
+   "display": "巷尾阿鼠",
+   "colorRgb": 12379809,
+   "early": true,
+   "height": 1.5712560212612152,
+   "faceX": 0,
+   "faceY": 1.0527415342450142
+  },
+  {
+   "name": "奶蛋",
+   "role": "岩与护盾 · 防御辅助",
+   "attack": "弹跳撞击",
+   "skill": "蛋壳护盾",
+   "description": "壳光随前台伙伴移动，吸收伤害。爆发时沿地面滚动，撞开沿途的敌人。",
+   "color": "#ffc383",
+   "cooldown": 8,
+   "scale": 1.46,
+   "walk": "Waddle",
+   "dance": "ShellSwing",
+   "light": {
+    "clip": "BumpLeft",
+    "frames": 12,
+    "hit": 5,
+    "damage": 12,
+    "reach": 2.15,
+    "arc": 1.5,
+    "push": 0.24
+   },
+   "follow": {
+    "clip": "BumpRight",
+    "frames": 15,
+    "hit": 7,
+    "damage": 15,
+    "reach": 2.3,
+    "arc": 1.6,
+    "push": 0.35
+   },
+   "finish": {
+    "clip": "ShellRoll",
+    "frames": 22,
+    "hit": 12,
+    "damage": 24,
+    "reach": 2.55,
+    "arc": 1.55,
+    "push": 1
+   },
+   "cast": {
+    "clip": "ShellDrop",
+    "frames": 32,
+    "hit": 19
+   },
+   "burst": "滚滚蛋冲",
+   "hp": 140,
+   "attackPower": 92,
+   "defense": 23,
+   "cost": 45,
+   "burstCooldown": 12,
+   "ultimate": {
+    "clip": "BoulderRoll",
+    "frames": 22,
+    "hit": 4
+   },
+   "id": "egg",
+   "display": "壳团团",
+   "colorRgb": 16761731,
+   "early": true,
+   "height": 1.46,
+   "faceX": 0,
+   "faceY": 0.9782000000000001
+  },
+  {
+   "name": "阿斑",
+   "role": "光与棱镜 · 远程辅助",
+   "attack": "棱镜光束",
+   "skill": "棱镜标记",
+   "burst": "万花筒折射",
+   "description": "用手镜照出弱点。水遇棱镜会折射，万花筒的光束能在敌人间接连弹射。",
+   "color": "#d3bcff",
+   "hp": 95,
+   "attackPower": 103,
+   "defense": 7,
+   "cost": 50,
+   "burstCooldown": 13,
+   "cooldown": 6,
+   "scale": 0.6,
+   "walk": "Run",
+   "dance": "Groove",
+   "light": {
+    "clip": "LensAim",
+    "frames": 12,
+    "hit": 4,
+    "damage": 11,
+    "reach": 10,
+    "arc": 1.05,
+    "push": 0
+   },
+   "follow": {
+    "clip": "LensSweep",
+    "frames": 14,
+    "hit": 5,
+    "damage": 13,
+    "reach": 11,
+    "arc": 1.1,
+    "push": 0
+   },
+   "finish": {
+    "clip": "LensFocus",
+    "frames": 19,
+    "hit": 8,
+    "damage": 18,
+    "reach": 12,
+    "arc": 1.15,
+    "push": 0.1
+   },
+   "cast": {
+    "clip": "PrismSign",
+    "frames": 16,
+    "hit": 4
+   },
+   "ultimate": {
+    "clip": "Kaleidoscope",
+    "frames": 25,
+    "hit": 8
+   },
+   "id": "aban",
+   "display": "斑小棱",
+   "colorRgb": 13876479,
+   "early": true,
+   "height": 1.7006225109100341,
+   "faceX": 0,
+   "faceY": 1.139417082309723
+  },
+  {
+   "name": "绯灯",
+   "role": "火 · 红狐灯笼师",
+   "attack": "灯芯连弹",
+   "skill": "点灯花",
+   "description": "末击炸开灯花。战技引燃一片，大招在落点连爆三轮。",
+   "color": "#ff7353",
+   "cooldown": 6,
+   "scale": 1.66,
+   "walk": "Walk",
+   "dance": "ReedDance",
+   "light": {
+    "clip": "BellyLeft",
+    "frames": 12,
+    "hit": 5,
+    "damage": 10,
+    "reach": 8,
+    "arc": 1.3,
+    "push": 0
+   },
+   "follow": {
+    "clip": "BellyRight",
+    "frames": 13,
+    "hit": 5,
+    "damage": 12,
+    "reach": 8,
+    "arc": 1.3,
+    "push": 0
+   },
+   "finish": {
+    "clip": "BellyDrum",
+    "frames": 20,
+    "hit": 9,
+    "damage": 18,
+    "reach": 9,
+    "arc": 1.3,
+    "push": 0.2
+   },
+   "cast": {
+    "clip": "BubbleSpit",
+    "frames": 17,
+    "hit": 3
+   },
+   "burst": "万家灯火",
+   "hp": 94,
+   "attackPower": 109,
+   "defense": 6,
+   "cost": 50,
+   "burstCooldown": 12,
+   "ultimate": {
+    "clip": "BellyChorus",
+    "frames": 38,
+    "hit": 13
+   },
+   "id": "ember",
+   "display": "绯灯",
+   "colorRgb": 16741203,
+   "early": true,
+   "height": 1.9455200839042663,
+   "faceX": 0,
+   "faceY": 1.3034984562158585
+  },
+  {
+   "name": "泠汐",
+   "role": "水 · 水獭水手",
+   "attack": "船桨横扫",
+   "skill": "回头浪",
+   "description": "末击泼湿对手。战技卷回前方敌人，大招在身边涌出四波水，随前台移动。",
+   "color": "#52bbff",
+   "cooldown": 6,
+   "scale": 1.66,
+   "walk": "Walk",
+   "dance": "ReedDance",
+   "light": {
+    "clip": "BellyLeft",
+    "frames": 12,
+    "hit": 5,
+    "damage": 11,
+    "reach": 3,
+    "arc": 1.6,
+    "push": 0.08
+   },
+   "follow": {
+    "clip": "BellyRight",
+    "frames": 13,
+    "hit": 5,
+    "damage": 13,
+    "reach": 3.2,
+    "arc": 1.8,
+    "push": 0.1
+   },
+   "finish": {
+    "clip": "BellyDrum",
+    "frames": 20,
+    "hit": 9,
+    "damage": 19,
+    "reach": 3.6,
+    "arc": 2.5,
+    "push": 0.18
+   },
+   "cast": {
+    "clip": "BubbleSpit",
+    "frames": 17,
+    "hit": 3
+   },
+   "burst": "满潮归港",
+   "hp": 112,
+   "attackPower": 98,
+   "defense": 12,
+   "cost": 45,
+   "burstCooldown": 12,
+   "ultimate": {
+    "clip": "BellyChorus",
+    "frames": 38,
+    "hit": 13
+   },
+   "id": "brook",
+   "display": "泠汐",
+   "colorRgb": 5422079,
+   "early": true,
+   "height": 1.817700047492981,
+   "faceX": 0,
+   "faceY": 1.2178590318202973
+  },
+  {
+   "name": "逐羽",
+   "role": "风 · 隼信使",
+   "attack": "穿云翎",
+   "skill": "收风袋",
+   "description": "羽箭穿透一线。战技将敌人卷到一起，大招从空中连投六羽，遇水扩散。",
+   "color": "#4fe6b3",
+   "cooldown": 5.5,
+   "scale": 1.66,
+   "walk": "Walk",
+   "dance": "ReedDance",
+   "light": {
+    "clip": "BellyLeft",
+    "frames": 12,
+    "hit": 5,
+    "damage": 9,
+    "reach": 9,
+    "arc": 1.3,
+    "push": 0
+   },
+   "follow": {
+    "clip": "BellyRight",
+    "frames": 13,
+    "hit": 5,
+    "damage": 11,
+    "reach": 10,
+    "arc": 1.3,
+    "push": 0
+   },
+   "finish": {
+    "clip": "BellyDrum",
+    "frames": 20,
+    "hit": 9,
+    "damage": 18,
+    "reach": 11,
+    "arc": 1.3,
+    "push": 0.2
+   },
+   "cast": {
+    "clip": "BubbleSpit",
+    "frames": 17,
+    "hit": 3
+   },
+   "burst": "千羽递书",
+   "hp": 90,
+   "attackPower": 103,
+   "defense": 6,
+   "cost": 45,
+   "burstCooldown": 11,
+   "ultimate": {
+    "clip": "BellyChorus",
+    "frames": 38,
+    "hit": 13
+   },
+   "id": "gale",
+   "display": "逐羽",
+   "colorRgb": 5236403,
+   "early": true,
+   "height": 1.9189600300788878,
+   "faceX": 0,
+   "faceY": 1.2857032201528549
+  },
+  {
+   "name": "栗芽",
+   "role": "叶 · 松鼠园丁",
+   "attack": "松果跳跳",
+   "skill": "发芽啦",
+   "description": "末击弹向第二个敌人。战技命中为伤势最重的队友疗伤，大招在脚下种出治愈花田。",
+   "color": "#a5df58",
+   "cooldown": 7,
+   "scale": 1.66,
+   "walk": "Walk",
+   "dance": "ReedDance",
+   "light": {
+    "clip": "BellyLeft",
+    "frames": 12,
+    "hit": 5,
+    "damage": 10,
+    "reach": 7,
+    "arc": 1.2,
+    "push": 0
+   },
+   "follow": {
+    "clip": "BellyRight",
+    "frames": 13,
+    "hit": 5,
+    "damage": 12,
+    "reach": 7,
+    "arc": 1.2,
+    "push": 0
+   },
+   "finish": {
+    "clip": "BellyDrum",
+    "frames": 20,
+    "hit": 9,
+    "damage": 19,
+    "reach": 8,
+    "arc": 1.3,
+    "push": 0.09
+   },
+   "cast": {
+    "clip": "BubbleSpit",
+    "frames": 17,
+    "hit": 3
+   },
+   "burst": "小小丰收季",
+   "hp": 104,
+   "attackPower": 95,
+   "defense": 9,
+   "cost": 45,
+   "burstCooldown": 14,
+   "ultimate": {
+    "clip": "BellyChorus",
+    "frames": 38,
+    "hit": 13
+   },
+   "id": "moss",
+   "display": "栗芽枝",
+   "colorRgb": 10870616,
+   "early": true,
+   "height": 1.8917174625396727,
+   "faceX": 0,
+   "faceY": 1.2674506999015807
+  },
+  {
+   "name": "鸣弦",
+   "role": "雷 · 猫琴师",
+   "attack": "拨弦三音",
+   "skill": "跳弦",
+   "description": "末击跳电，潮湿时多跳一人。战技连锁放电，大招五次追雷，优先追击湿透的目标。",
+   "color": "#c28aff",
+   "cooldown": 6.5,
+   "scale": 1.66,
+   "walk": "Walk",
+   "dance": "ReedDance",
+   "light": {
+    "clip": "BellyLeft",
+    "frames": 12,
+    "hit": 5,
+    "damage": 10,
+    "reach": 8,
+    "arc": 1.4,
+    "push": 0
+   },
+   "follow": {
+    "clip": "BellyRight",
+    "frames": 13,
+    "hit": 5,
+    "damage": 12,
+    "reach": 8.5,
+    "arc": 1.4,
+    "push": 0
+   },
+   "finish": {
+    "clip": "BellyDrum",
+    "frames": 20,
+    "hit": 9,
+    "damage": 17,
+    "reach": 9,
+    "arc": 1.4,
+    "push": 0.15
+   },
+   "cast": {
+    "clip": "BubbleSpit",
+    "frames": 17,
+    "hit": 3
+   },
+   "burst": "雷声合奏",
+   "hp": 92,
+   "attackPower": 105,
+   "defense": 6,
+   "cost": 50,
+   "burstCooldown": 12,
+   "ultimate": {
+    "clip": "BellyChorus",
+    "frames": 38,
+    "hit": 13
+   },
+   "id": "volt",
+   "display": "汀半弦",
+   "colorRgb": 12749567,
+   "early": true,
+   "height": 1.8447750043869018,
+   "faceX": 0,
+   "faceY": 1.2359992529392243
+  },
+  {
+   "name": "雪绒",
+   "role": "冰 · 白兔雪术师",
+   "attack": "飞雪扇",
+   "skill": "凝霜结",
+   "description": "末击扇形散射。战技冻住小兽，潮湿时更久，大招冰封一片，随后碎冰追击。",
+   "color": "#98ebff",
+   "cooldown": 6.5,
+   "scale": 1.66,
+   "walk": "Walk",
+   "dance": "ReedDance",
+   "light": {
+    "clip": "BellyLeft",
+    "frames": 12,
+    "hit": 5,
+    "damage": 11,
+    "reach": 6,
+    "arc": 1.2,
+    "push": 0
+   },
+   "follow": {
+    "clip": "BellyRight",
+    "frames": 13,
+    "hit": 5,
+    "damage": 13,
+    "reach": 6,
+    "arc": 1.2,
+    "push": 0
+   },
+   "finish": {
+    "clip": "BellyDrum",
+    "frames": 20,
+    "hit": 9,
+    "damage": 17,
+    "reach": 6.5,
+    "arc": 0.72,
+    "push": 0.1
+   },
+   "cast": {
+    "clip": "BubbleSpit",
+    "frames": 17,
+    "hit": 3
+   },
+   "burst": "六角雪阵",
+   "hp": 100,
+   "attackPower": 98,
+   "defense": 10,
+   "cost": 45,
+   "burstCooldown": 13,
+   "ultimate": {
+    "clip": "BellyChorus",
+    "frames": 38,
+    "hit": 13
+   },
+   "id": "frost",
+   "display": "霜绒扣",
+   "colorRgb": 10021887,
+   "early": true,
+   "height": 1.7436086225509644,
+   "faceX": 0,
+   "faceY": 1.1682177771091462
+  },
+  {
+   "name": "砂砾",
+   "role": "岩 · 穿山甲石匠",
+   "attack": "凿石三锤",
+   "skill": "护心砧",
+   "description": "第三锤震向四周。战技击退并护盾，大招重击地面、打断冲锋，再掀两次余震。",
+   "color": "#ffca47",
+   "cooldown": 7.5,
+   "scale": 1.66,
+   "walk": "Walk",
+   "dance": "ReedDance",
+   "light": {
+    "clip": "BellyLeft",
+    "frames": 12,
+    "hit": 5,
+    "damage": 12,
+    "reach": 2.65,
+    "arc": 1.45,
+    "push": 0.13
+   },
+   "follow": {
+    "clip": "BellyRight",
+    "frames": 13,
+    "hit": 5,
+    "damage": 14,
+    "reach": 2.8,
+    "arc": 1.55,
+    "push": 0.22
+   },
+   "finish": {
+    "clip": "BellyDrum",
+    "frames": 20,
+    "hit": 9,
+    "damage": 23,
+    "reach": 3.4,
+    "arc": 3.15,
+    "push": 0.8
+   },
+   "cast": {
+    "clip": "BubbleSpit",
+    "frames": 17,
+    "hit": 3
+   },
+   "burst": "群山擂鼓",
+   "hp": 130,
+   "attackPower": 96,
+   "defense": 18,
+   "cost": 50,
+   "burstCooldown": 13,
+   "ultimate": {
+    "clip": "BellyChorus",
+    "frames": 38,
+    "hit": 13
+   },
+   "id": "dune",
+   "display": "砂砾",
+   "colorRgb": 16763463,
+   "early": true,
+   "height": 1.7654100775718689,
+   "faceX": 0,
+   "faceY": 1.1828247519731523
+  },
+  {
+   "name": "月眠",
+   "role": "月 · 月蛾占星师",
+   "attack": "新月双影",
+   "skill": "问星",
+   "description": "末击追向另一位对手。战技标记弱点，大招召来随身月光，追击并为前台伙伴充能。",
+   "color": "#928fff",
+   "cooldown": 6,
+   "scale": 1.66,
+   "walk": "Walk",
+   "dance": "ReedDance",
+   "light": {
+    "clip": "BellyLeft",
+    "frames": 12,
+    "hit": 5,
+    "damage": 10,
+    "reach": 10,
+    "arc": 1.4,
+    "push": 0
+   },
+   "follow": {
+    "clip": "BellyRight",
+    "frames": 13,
+    "hit": 5,
+    "damage": 12,
+    "reach": 10,
+    "arc": 1.4,
+    "push": 0
+   },
+   "finish": {
+    "clip": "BellyDrum",
+    "frames": 20,
+    "hit": 9,
+    "damage": 18,
+    "reach": 11,
+    "arc": 1.4,
+    "push": 0.05
+   },
+   "cast": {
+    "clip": "BubbleSpit",
+    "frames": 17,
+    "hit": 3
+   },
+   "burst": "满月巡游",
+   "hp": 95,
+   "attackPower": 101,
+   "defense": 8,
+   "cost": 50,
+   "burstCooldown": 13,
+   "ultimate": {
+    "clip": "BellyChorus",
+    "frames": 38,
+    "hit": 13
+   },
+   "id": "luna",
+   "display": "月眠",
+   "colorRgb": 9605119,
+   "early": true,
+   "height": 1.9345494031906127,
+   "faceX": 0,
+   "faceY": 1.2961481001377106
+  },
+  {
+   "name": "晴铃",
+   "role": "雨 · 晴雨使",
+   "attack": "雨靴踏拍",
+   "skill": "跳跳雨",
+   "description": "末击沾水。雨滴在敌人间跳两次，沿途打湿。晴虹跟随出场伙伴落下四阵雨，命中时恢复体力。",
+   "color": "#52bbf3",
+   "cooldown": 6.5,
+   "scale": 1.38,
+   "walk": "Run",
+   "dance": "Groove",
+   "light": {
+    "clip": "JabL",
+    "frames": 11,
+    "hit": 4,
+    "damage": 9,
+    "reach": 10,
+    "arc": 1.45,
+    "push": 0
+   },
+   "follow": {
+    "clip": "JabR",
+    "frames": 13,
+    "hit": 5,
+    "damage": 11,
+    "reach": 10,
+    "arc": 1.45,
+    "push": 0
+   },
+   "finish": {
+    "clip": "Bash",
+    "frames": 18,
+    "hit": 8,
+    "damage": 17,
+    "reach": 11,
+    "arc": 1.45,
+    "push": 0.08
+   },
+   "cast": {
+    "clip": "Slam",
+    "frames": 16,
+    "hit": 5
+   },
+   "burst": "天晴借你一半",
+   "hp": 99,
+   "attackPower": 98,
+   "defense": 9,
+   "cost": 50,
+   "burstCooldown": 13,
+   "ultimate": {
+    "clip": "Burst",
+    "frames": 34,
+    "hit": 11
+   },
+   "id": "sunny",
+   "display": "晴铃",
+   "colorRgb": 5422067,
+   "early": false,
+   "height": 1.5902735280990599,
+   "faceX": 0.0,
+   "faceY": 1.1937
+  },
+  {
+   "name": "伊芙琳",
+   "role": "星 · 花钟司仪",
+   "attack": "花钟指针",
+   "skill": "照花星盘",
+   "description": "末击与星盘留下星印。星印遇水折光，为出场伙伴疗伤。爆发让四圈花瓣跟随伙伴，反复标记敌人。",
+   "color": "#f1ba65",
+   "cooldown": 7,
+   "scale": 1.65,
+   "walk": "Run",
+   "dance": "Groove",
+   "light": {
+    "clip": "JabL",
+    "frames": 13,
+    "hit": 5,
+    "damage": 11,
+    "reach": 11,
+    "arc": 1.45,
+    "push": 0
+   },
+   "follow": {
+    "clip": "JabR",
+    "frames": 14,
+    "hit": 6,
+    "damage": 13,
+    "reach": 11,
+    "arc": 1.45,
+    "push": 0
+   },
+   "finish": {
+    "clip": "Bash",
+    "frames": 20,
+    "hit": 9,
+    "damage": 19,
+    "reach": 12,
+    "arc": 1.45,
+    "push": 0
+   },
+   "cast": {
+    "clip": "Slam",
+    "frames": 19,
+    "hit": 6
+   },
+   "burst": "繁花循轨",
+   "hp": 100,
+   "attackPower": 99,
+   "defense": 10,
+   "cost": 55,
+   "burstCooldown": 14,
+   "ultimate": {
+    "clip": "Burst",
+    "frames": 38,
+    "hit": 14
+   },
+   "id": "eve",
+   "display": "岑时苒",
+   "colorRgb": 15841893,
+   "early": false,
+   "height": 1.8518454015254973,
+   "faceX": -0.0165,
+   "faceY": 1.6570125
+  },
+  {
+   "name": "薇尔娜",
+   "role": "影 · 紫夜女王",
+   "attack": "夜幕三裁",
+   "skill": "镜中锋",
+   "description": "刺中敌人后，六秒内全队普攻可唤出三次影剑，追击潮湿或带印的敌人更痛。爆发连斩三次，换人也能带走剑阵。",
+   "color": "#ae80fa",
+   "cooldown": 7,
+   "scale": 1.75,
+   "walk": "Run",
+   "dance": "Groove",
+   "light": {
+    "clip": "JabL",
+    "frames": 10,
+    "hit": 4,
+    "damage": 10,
+    "reach": 2.85,
+    "arc": 1.55,
+    "push": 0.1
+   },
+   "follow": {
+    "clip": "JabR",
+    "frames": 12,
+    "hit": 5,
+    "damage": 12,
+    "reach": 3,
+    "arc": 1.65,
+    "push": 0.12
+   },
+   "finish": {
+    "clip": "Bash",
+    "frames": 19,
+    "hit": 8,
+    "damage": 21,
+    "reach": 3.5,
+    "arc": 2.25,
+    "push": 0.46
+   },
+   "cast": {
+    "clip": "Slam",
+    "frames": 15,
+    "hit": 5
+   },
+   "burst": "今夜，群星俯首",
+   "hp": 108,
+   "attackPower": 109,
+   "defense": 11,
+   "cost": 60,
+   "burstCooldown": 14,
+   "ultimate": {
+    "clip": "Burst",
+    "frames": 35,
+    "hit": 12
+   },
+   "id": "verna",
+   "display": "薇尔娜",
+   "colorRgb": 11436282,
+   "early": false,
+   "height": 1.957050383090973,
+   "faceX": -0.0058625,
+   "faceY": 1.7593625
+  },
+  {
+   "name": "桃绒",
+   "role": "丝 · 护心织手",
+   "attack": "绕指飞花",
+   "skill": "系个平安结",
+   "description": "丝线缚住小怪，织盾跟随伙伴六秒，挡下攻击时反击近敌。爆发铺开三层花网，每层命中都能补盾。",
+   "color": "#ef89ac",
+   "cooldown": 8,
+   "scale": 1.34,
+   "walk": "Run",
+   "dance": "Groove",
+   "light": {
+    "clip": "JabL",
+    "frames": 12,
+    "hit": 5,
+    "damage": 9,
+    "reach": 10,
+    "arc": 1.45,
+    "push": 0
+   },
+   "follow": {
+    "clip": "JabR",
+    "frames": 13,
+    "hit": 5,
+    "damage": 12,
+    "reach": 10,
+    "arc": 1.45,
+    "push": 0
+   },
+   "finish": {
+    "clip": "Bash",
+    "frames": 19,
+    "hit": 8,
+    "damage": 19,
+    "reach": 11,
+    "arc": 1.45,
+    "push": 0.05
+   },
+   "cast": {
+    "clip": "Slam",
+    "frames": 17,
+    "hit": 6
+   },
+   "burst": "一针一朵春",
+   "hp": 112,
+   "attackPower": 96,
+   "defense": 15,
+   "cost": 55,
+   "burstCooldown": 14,
+   "ultimate": {
+    "clip": "Burst",
+    "frames": 36,
+    "hit": 12
+   },
+   "id": "peach",
+   "display": "桃绒",
+   "colorRgb": 15698348,
+   "early": false,
+   "height": 1.5453639173507692,
+   "faceX": 0.001675,
+   "faceY": 1.04185
+  },
+  {
+   "name": "星柚",
+   "role": "星 · 追猎指挥官",
+   "attack": "截击三式",
+   "skill": "小满，封路",
+   "description": "锁定目标，指挥小满追击三次，换人后指令依然有效。爆发发起五次扑击，优先打击锁定目标，波及近敌。",
+   "color": "#747fff",
+   "cooldown": 7,
+   "scale": 1.33,
+   "walk": "Run",
+   "dance": "Groove",
+   "light": {
+    "clip": "JabL",
+    "frames": 10,
+    "hit": 4,
+    "damage": 9,
+    "reach": 2.8,
+    "arc": 1.6,
+    "push": 0.08
+   },
+   "follow": {
+    "clip": "JabR",
+    "frames": 11,
+    "hit": 4,
+    "damage": 11,
+    "reach": 3,
+    "arc": 1.7,
+    "push": 0.1
+   },
+   "finish": {
+    "clip": "Bash",
+    "frames": 17,
+    "hit": 7,
+    "damage": 19,
+    "reach": 3.3,
+    "arc": 2,
+    "push": 0.35
+   },
+   "cast": {
+    "clip": "Slam",
+    "frames": 16,
+    "hit": 5
+   },
+   "burst": "清场指令",
+   "hp": 102,
+   "attackPower": 106,
+   "defense": 10,
+   "cost": 55,
+   "burstCooldown": 13,
+   "ultimate": {
+    "clip": "Burst",
+    "frames": 32,
+    "hit": 10
+   },
+   "id": "aster",
+   "display": "星柚",
+   "colorRgb": 7634943,
+   "early": false,
+   "height": 1.5207403302192688,
+   "faceX": 0.0,
+   "faceY": 0.96691
+  },
+  {
+   "name": "雾岛栞",
+   "role": "笺 · 橙墨寄信人",
+   "attack": "折纸三叠",
+   "skill": "请勿代笔",
+   "description": "把敌人封进回信。换人再击中时拆信，引爆橙墨并回能。爆发连寄三轮纸鸢。",
+   "color": "#ff995e",
+   "cooldown": 7,
+   "scale": 1.36,
+   "walk": "Run",
+   "dance": "Groove",
+   "light": {
+    "clip": "JabL",
+    "frames": 11,
+    "hit": 4,
+    "damage": 10,
+    "reach": 9,
+    "arc": 1.51,
+    "push": 0
+   },
+   "follow": {
+    "clip": "JabR",
+    "frames": 13,
+    "hit": 5,
+    "damage": 13,
+    "reach": 10,
+    "arc": 1.51,
+    "push": 0
+   },
+   "finish": {
+    "clip": "Bash",
+    "frames": 18,
+    "hit": 7,
+    "damage": 21,
+    "reach": 11,
+    "arc": 1.51,
+    "push": 0
+   },
+   "cast": {
+    "clip": "Slam",
+    "frames": 17,
+    "hit": 6
+   },
+   "burst": "亲启，别偷看",
+   "hp": 98,
+   "attackPower": 107,
+   "defense": 9,
+   "cost": 55,
+   "burstCooldown": 13,
+   "ultimate": {
+    "clip": "Burst",
+    "frames": 32,
+    "hit": 12
+   },
+   "id": "shiori",
+   "display": "雾岛栞",
+   "colorRgb": 16750942,
+   "early": false,
+   "height": 1.6002242851257324,
+   "faceX": -0.001224000000000003,
+   "faceY": 1.4284759999999999
+  },
+  {
+   "name": "月见里澪",
+   "role": "轨 · 星轨调度员",
+   "attack": "伞尖报点",
+   "skill": "转线通行",
+   "description": "以伞划下通行线，击退前方敌人并加快队友的战技恢复。爆发让三班星轨依次驶过。",
+   "color": "#52cbb0",
+   "cooldown": 8,
+   "scale": 1.508,
+   "walk": "Run",
+   "dance": "Groove",
+   "light": {
+    "clip": "JabL",
+    "frames": 12,
+    "hit": 5,
+    "damage": 11,
+    "reach": 3.2,
+    "arc": 1.64,
+    "push": 0.14
+   },
+   "follow": {
+    "clip": "JabR",
+    "frames": 14,
+    "hit": 6,
+    "damage": 14,
+    "reach": 3.4,
+    "arc": 1.64,
+    "push": 0.14
+   },
+   "finish": {
+    "clip": "Bash",
+    "frames": 19,
+    "hit": 8,
+    "damage": 20,
+    "reach": 3.8,
+    "arc": 2.19,
+    "push": 0.48
+   },
+   "cast": {
+    "clip": "Slam",
+    "frames": 20,
+    "hit": 7
+   },
+   "burst": "末班向你而来",
+   "hp": 112,
+   "attackPower": 100,
+   "defense": 12,
+   "cost": 60,
+   "burstCooldown": 14,
+   "ultimate": {
+    "clip": "Burst",
+    "frames": 36,
+    "hit": 13
+   },
+   "id": "mio",
+   "display": "汐原澪",
+   "colorRgb": 5426096,
+   "early": false,
+   "height": 1.7197103352546692,
+   "faceX": 0.015834,
+   "faceY": 1.580384
+  },
+  {
+   "name": "米露",
+   "role": "灯 · 星灯守护者",
+   "attack": "橡果轻摇",
+   "skill": "借我躲一下",
+   "description": "为队伍撑盾并治疗前台。胆小鬼的奇迹让近处敌人越多、受伤越重时护盾越强。爆发用星灯保护全队。",
+   "color": "#a7d575",
+   "cooldown": 8,
+   "scale": 1.108,
+   "walk": "Run",
+   "dance": "Groove",
+   "light": {
+    "clip": "JabL",
+    "frames": 13,
+    "hit": 5,
+    "damage": 10,
+    "reach": 9,
+    "arc": 1.51,
+    "push": 0
+   },
+   "follow": {
+    "clip": "JabR",
+    "frames": 14,
+    "hit": 6,
+    "damage": 11,
+    "reach": 9.5,
+    "arc": 1.51,
+    "push": 0
+   },
+   "finish": {
+    "clip": "Bash",
+    "frames": 20,
+    "hit": 8,
+    "damage": 18,
+    "reach": 10.5,
+    "arc": 1.51,
+    "push": 0
+   },
+   "cast": {
+    "clip": "Slam",
+    "frames": 18,
+    "hit": 6
+   },
+   "burst": "不许伤害我的朋友",
+   "hp": 98,
+   "attackPower": 94,
+   "defense": 11,
+   "cost": 50,
+   "burstCooldown": 14,
+   "ultimate": {
+    "clip": "Burst",
+    "frames": 34,
+    "hit": 12
+   },
+   "id": "milu",
+   "display": "米露",
+   "colorRgb": 10999157,
+   "early": false,
+   "height": 1.2798775997161866,
+   "faceX": 0.013074400000000003,
+   "faceY": 1.0164792
+  },
+  {
+   "name": "瑟琳娜",
+   "role": "霜 · 永冬守望者",
+   "attack": "飞燕霜华",
+   "skill": "王庭止雪",
+   "description": "以霜华权杖封住前方敌人，潮湿时延长冰封。爆发张开羽翼抵御伤害，霜雪迎击近敌。",
+   "color": "#9ad8ed",
+   "cooldown": 9,
+   "scale": 1.593,
+   "walk": "Run",
+   "dance": "Groove",
+   "light": {
+    "clip": "JabL",
+    "frames": 14,
+    "hit": 6,
+    "damage": 13,
+    "reach": 10,
+    "arc": 1.51,
+    "push": 0
+   },
+   "follow": {
+    "clip": "JabR",
+    "frames": 15,
+    "hit": 6,
+    "damage": 15,
+    "reach": 10.5,
+    "arc": 1.51,
+    "push": 0
+   },
+   "finish": {
+    "clip": "Bash",
+    "frames": 21,
+    "hit": 9,
+    "damage": 22,
+    "reach": 11.5,
+    "arc": 1.51,
+    "push": 0
+   },
+   "cast": {
+    "clip": "Slam",
+    "frames": 22,
+    "hit": 9
+   },
+   "burst": "风雪止于此处",
+   "hp": 121,
+   "attackPower": 102,
+   "defense": 13,
+   "cost": 65,
+   "burstCooldown": 15,
+   "ultimate": {
+    "clip": "Burst",
+    "frames": 40,
+    "hit": 16
+   },
+   "id": "serenna",
+   "display": "凛栖枝",
+   "colorRgb": 10148077,
+   "early": false,
+   "height": 1.7603128852844239,
+   "faceX": -0.0055755,
+   "faceY": 1.6006463999999998
+  },
+  {
+   "name": "陶绯跳",
+   "role": "锤 · 星钉匠",
+   "attack": "小心脚趾",
+   "skill": "钉一颗星",
+   "description": "把冲击存在星钉里。再击中时，星钉带动周围的敌人一同震颤。",
+   "color": "#ff9268",
+   "cooldown": 8,
+   "scale": 1.46,
+   "walk": "Run",
+   "dance": "Groove",
+   "hp": 126,
+   "attackPower": 118,
+   "defense": 13,
+   "cost": 55,
+   "burstCooldown": 14,
+   "burst": "整条街都听见",
+   "light": {
+    "clip": "JabL",
+    "frames": 15,
+    "hit": 6,
+    "damage": 17,
+    "reach": 2.65,
+    "arc": 1.62,
+    "push": 0.28
+   },
+   "follow": {
+    "clip": "JabR",
+    "frames": 17,
+    "hit": 7,
+    "damage": 20,
+    "reach": 3.25,
+    "arc": 2.2,
+    "push": 0.4
+   },
+   "finish": {
+    "clip": "Bash",
+    "frames": 23,
+    "hit": 10,
+    "damage": 28,
+    "reach": 3.45,
+    "arc": 2.1,
+    "push": 0.98
+   },
+   "cast": {
+    "clip": "Slam",
+    "frames": 22,
+    "hit": 9
+   },
+   "ultimate": {
+    "clip": "Burst",
+    "frames": 40,
+    "hit": 16
+   },
+   "id": "tide_hammer",
+   "display": "陶绯跳",
+   "colorRgb": 16749160,
+   "early": false,
+   "height": 1.6145430612564087,
+   "faceX": -0.004598999999999998,
+   "faceY": 1.321227
+  },
+  {
+   "name": "简千折",
+   "role": "风 · 逆风邮差",
+   "attack": "三封急件",
+   "skill": "借道一程",
+   "description": "纸燕在折角转向，再掠过附近的敌人。追着燕尾可看清安全落点。",
+   "color": "#70dedb",
+   "cooldown": 6,
+   "scale": 1.42,
+   "walk": "Run",
+   "dance": "Groove",
+   "hp": 99,
+   "attackPower": 108,
+   "defense": 9,
+   "cost": 50,
+   "burstCooldown": 12,
+   "burst": "全城开窗",
+   "light": {
+    "clip": "JabL",
+    "frames": 11,
+    "hit": 4,
+    "damage": 11,
+    "reach": 11,
+    "arc": 1.38,
+    "push": 0
+   },
+   "follow": {
+    "clip": "JabR",
+    "frames": 12,
+    "hit": 5,
+    "damage": 13,
+    "reach": 11.5,
+    "arc": 1.45,
+    "push": 0
+   },
+   "finish": {
+    "clip": "Bash",
+    "frames": 17,
+    "hit": 7,
+    "damage": 18,
+    "reach": 12,
+    "arc": 1.69,
+    "push": 0.12
+   },
+   "cast": {
+    "clip": "Slam",
+    "frames": 17,
+    "hit": 6
+   },
+   "ultimate": {
+    "clip": "Burst",
+    "frames": 32,
+    "hit": 11
+   },
+   "id": "tide_swift",
+   "display": "简千折",
+   "colorRgb": 7397083,
+   "early": false,
+   "height": 1.5461829423904419,
+   "faceX": 0.028541999999999998,
+   "faceY": 1.3250730000000002
+  },
+  {
+   "name": "荀照棠",
+   "role": "花 · 倒影街花灯师",
+   "attack": "落瓣三叠",
+   "skill": "隔水花幕",
+   "description": "以花幕接下攻击。花影向外展开，护住伙伴，点亮真实的目标。",
+   "color": "#ffc0d5",
+   "cooldown": 9,
+   "scale": 1.52,
+   "walk": "Run",
+   "dance": "Groove",
+   "hp": 113,
+   "attackPower": 99,
+   "defense": 14,
+   "cost": 60,
+   "burstCooldown": 15,
+   "burst": "一街花各自亮",
+   "light": {
+    "clip": "JabL",
+    "frames": 14,
+    "hit": 6,
+    "damage": 13,
+    "reach": 8.5,
+    "arc": 1.69,
+    "push": 0
+   },
+   "follow": {
+    "clip": "JabR",
+    "frames": 15,
+    "hit": 6,
+    "damage": 15,
+    "reach": 9,
+    "arc": 1.76,
+    "push": 0
+   },
+   "finish": {
+    "clip": "Bash",
+    "frames": 21,
+    "hit": 9,
+    "damage": 20,
+    "reach": 10,
+    "arc": 1.98,
+    "push": 0.12
+   },
+   "cast": {
+    "clip": "Slam",
+    "frames": 22,
+    "hit": 9
+   },
+   "ultimate": {
+    "clip": "Burst",
+    "frames": 40,
+    "hit": 15
+   },
+   "id": "tide_petal",
+   "display": "荀照棠",
+   "colorRgb": 16761045,
+   "early": false,
+   "height": 1.783202772140503,
+   "faceX": 0.0043320000000000025,
+   "faceY": 1.5072320000000001
+  },
+  {
+   "name": "沈绛梨",
+   "role": "水 · 打捞人",
+   "attack": "浮漂三点",
+   "skill": "收一寸",
+   "description": "让金盏尾追着浮漂打水。收紧鱼线牵回轻敌，遇到重桩时把自己拉过去。",
+   "color": "#67c4fa",
+   "cooldown": 7,
+   "scale": 1.51,
+   "walk": "Run",
+   "dance": "Groove",
+   "hp": 106,
+   "attackPower": 110,
+   "defense": 11,
+   "cost": 55,
+   "burstCooldown": 14,
+   "burst": "这一竿，放海",
+   "light": {
+    "clip": "JabL",
+    "frames": 13,
+    "hit": 5,
+    "damage": 12,
+    "reach": 9,
+    "arc": 1.43,
+    "push": 0
+   },
+   "follow": {
+    "clip": "JabR",
+    "frames": 14,
+    "hit": 6,
+    "damage": 15,
+    "reach": 9.5,
+    "arc": 1.43,
+    "push": 0
+   },
+   "finish": {
+    "clip": "Bash",
+    "frames": 20,
+    "hit": 8,
+    "damage": 23,
+    "reach": 10.5,
+    "arc": 1.63,
+    "push": 0.18
+   },
+   "cast": {
+    "clip": "Slam",
+    "frames": 19,
+    "hit": 7
+   },
+   "ultimate": {
+    "clip": "Burst",
+    "frames": 36,
+    "hit": 13
+   },
+   "id": "tide_reel",
+   "display": "沈绛梨",
+   "colorRgb": 6800634,
+   "early": false,
+   "height": 1.6798952686786652,
+   "faceX": -0.017969,
+   "faceY": 1.3877655
+  }
+ ],
+ "views": [
+  {
+   "id": 5,
+   "title": "风车溪村",
+   "zone": 0
+  },
+  {
+   "id": 33,
+   "title": "急溪花径",
+   "zone": 0
+  },
+  {
+   "id": 2,
+   "title": "林荫石道",
+   "zone": 0
+  },
+  {
+   "id": 6,
+   "title": "帷帐石窟",
+   "zone": 0
+  },
+  {
+   "id": 7,
+   "title": "巨木下的路",
+   "zone": 0
+  },
+  {
+   "id": 8,
+   "title": "梁下小屋",
+   "zone": 0
+  },
+  {
+   "id": 9,
+   "title": "红木厅堂",
+   "zone": 0
+  },
+  {
+   "id": 12,
+   "title": "白墙小院",
+   "zone": 0
+  },
+  {
+   "id": 13,
+   "title": "苔石小路",
+   "zone": 0
+  },
+  {
+   "id": 16,
+   "title": "藤蔓温室",
+   "zone": 0
+  },
+  {
+   "id": 19,
+   "title": "花坡窄路",
+   "zone": 0
+  },
+  {
+   "id": 20,
+   "title": "暖木书房",
+   "zone": 0
+  },
+  {
+   "id": 21,
+   "title": "雪夜灯树",
+   "zone": 0
+  },
+  {
+   "id": 24,
+   "title": "石墙一角",
+   "zone": 0
+  },
+  {
+   "id": 28,
+   "title": "叠水小庭",
+   "zone": 0
+  },
+  {
+   "id": 31,
+   "title": "斜顶阁楼",
+   "zone": 0
+  },
+  {
+   "id": 35,
+   "title": "高窗书屋",
+   "zone": 0
+  },
+  {
+   "id": 37,
+   "title": "树后草坪",
+   "zone": 0
+  },
+  {
+   "id": 38,
+   "title": "暖炉面包店",
+   "zone": 0
+  },
+  {
+   "id": 40,
+   "title": "格窗画室",
+   "zone": 0
+  },
+  {
+   "id": 43,
+   "title": "童画小屋",
+   "zone": 0
+  },
+  {
+   "id": 44,
+   "title": "深巷烤房",
+   "zone": 0
+  },
+  {
+   "id": 45,
+   "title": "沿墙货架",
+   "zone": 0
+  },
+  {
+   "id": 49,
+   "title": "窗边小灶",
+   "zone": 0
+  },
+  {
+   "id": 50,
+   "title": "木梁内室",
+   "zone": 0
+  },
+  {
+   "id": 53,
+   "title": "灰瓦门架",
+   "zone": 0
+  },
+  {
+   "id": 57,
+   "title": "斜树浅潭",
+   "zone": 0
+  },
+  {
+   "id": 62,
+   "title": "迎光石坪",
+   "zone": 0
+  },
+  {
+   "id": 64,
+   "title": "晨光床角",
+   "zone": 0
+  },
+  {
+   "id": 65,
+   "title": "围坐长厅",
+   "zone": 0
+  },
+  {
+   "id": 66,
+   "title": "隔台小铺",
+   "zone": 0
+  },
+  {
+   "id": 68,
+   "title": "瓶罐木架",
+   "zone": 0
+  },
+  {
+   "id": 71,
+   "title": "密叶拱廊",
+   "zone": 0
+  },
+  {
+   "id": 73,
+   "title": "曲顶暖屋",
+   "zone": 0
+  },
+  {
+   "id": 74,
+   "title": "垂灯圆门",
+   "zone": 0
+  },
+  {
+   "id": 77,
+   "title": "通窗客堂",
+   "zone": 0
+  },
+  {
+   "id": 79,
+   "title": "长线停靠台",
+   "zone": 0
+  },
+  {
+   "id": 82,
+   "title": "榻席书房",
+   "zone": 0
+  },
+  {
+   "id": 86,
+   "title": "盘根石路",
+   "zone": 0
+  },
+  {
+   "id": 87,
+   "title": "红棕书墙",
+   "zone": 0
+  },
+  {
+   "id": 89,
+   "title": "绿植长窗",
+   "zone": 0
+  },
+  {
+   "id": 97,
+   "title": "炉边起居室",
+   "zone": 0
+  },
+  {
+   "id": 84,
+   "title": "云上岛链",
+   "zone": 1
+  },
+  {
+   "id": 10,
+   "title": "花坡缓道",
+   "zone": 1
+  },
+  {
+   "id": 11,
+   "title": "拱木内舱",
+   "zone": 1
+  },
+  {
+   "id": 25,
+   "title": "俯瞰群山",
+   "zone": 1
+  },
+  {
+   "id": 26,
+   "title": "帷幕石龛",
+   "zone": 1
+  },
+  {
+   "id": 29,
+   "title": "花枝雾峰",
+   "zone": 1
+  },
+  {
+   "id": 30,
+   "title": "松崖草台",
+   "zone": 1
+  },
+  {
+   "id": 39,
+   "title": "藏书暗室",
+   "zone": 1
+  },
+  {
+   "id": 55,
+   "title": "橙草坡",
+   "zone": 1
+  },
+  {
+   "id": 61,
+   "title": "松林石径",
+   "zone": 1
+  },
+  {
+   "id": 70,
+   "title": "层叠书塔",
+   "zone": 1
+  },
+  {
+   "id": 88,
+   "title": "采光长廊",
+   "zone": 1
+  },
+  {
+   "id": 17,
+   "title": "白墙花街",
+   "zone": 2
+  },
+  {
+   "id": 83,
+   "title": "双层环廊",
+   "zone": 2
+  },
+  {
+   "id": 1,
+   "title": "尖拱石厅",
+   "zone": 2
+  },
+  {
+   "id": 3,
+   "title": "花瀑小广场",
+   "zone": 2
+  },
+  {
+   "id": 4,
+   "title": "蓝墙橘砖",
+   "zone": 2
+  },
+  {
+   "id": 14,
+   "title": "清峡水桥",
+   "zone": 2
+  },
+  {
+   "id": 22,
+   "title": "天井回廊",
+   "zone": 2
+  },
+  {
+   "id": 23,
+   "title": "弧窗客堂",
+   "zone": 2
+  },
+  {
+   "id": 27,
+   "title": "绿藤长窗",
+   "zone": 2
+  },
+  {
+   "id": 32,
+   "title": "木框小院",
+   "zone": 2
+  },
+  {
+   "id": 34,
+   "title": "沉水环亭",
+   "zone": 2
+  },
+  {
+   "id": 41,
+   "title": "墨色街巷",
+   "zone": 2
+  },
+  {
+   "id": 42,
+   "title": "双灯起居室",
+   "zone": 2
+  },
+  {
+   "id": 47,
+   "title": "高拱古廊",
+   "zone": 2
+  },
+  {
+   "id": 48,
+   "title": "落日石巷",
+   "zone": 2
+  },
+  {
+   "id": 51,
+   "title": "攀花小铺",
+   "zone": 2
+  },
+  {
+   "id": 52,
+   "title": "砖拱地道",
+   "zone": 2
+  },
+  {
+   "id": 54,
+   "title": "花拱街景",
+   "zone": 2
+  },
+  {
+   "id": 56,
+   "title": "花树直道",
+   "zone": 2
+  },
+  {
+   "id": 58,
+   "title": "石桥小池",
+   "zone": 2
+  },
+  {
+   "id": 59,
+   "title": "双墙花巷",
+   "zone": 2
+  },
+  {
+   "id": 63,
+   "title": "露天拱殿",
+   "zone": 2
+  },
+  {
+   "id": 67,
+   "title": "双拱踏石",
+   "zone": 2
+  },
+  {
+   "id": 69,
+   "title": "挂灯长廊",
+   "zone": 2
+  },
+  {
+   "id": 75,
+   "title": "暮色尖顶",
+   "zone": 2
+  },
+  {
+   "id": 81,
+   "title": "花藤眺台",
+   "zone": 2
+  },
+  {
+   "id": 90,
+   "title": "绿意旧室",
+   "zone": 2
+  },
+  {
+   "id": 91,
+   "title": "浅水夜灯",
+   "zone": 2
+  },
+  {
+   "id": 92,
+   "title": "玻璃花廊",
+   "zone": 2
+  },
+  {
+   "id": 93,
+   "title": "尖拱书厅",
+   "zone": 2
+  },
+  {
+   "id": 94,
+   "title": "灯下长台",
+   "zone": 2
+  },
+  {
+   "id": 72,
+   "title": "逆光岩岸",
+   "zone": 3
+  },
+  {
+   "id": 78,
+   "title": "临水石路",
+   "zone": 3
+  },
+  {
+   "id": 15,
+   "title": "暗舱",
+   "zone": 3
+  },
+  {
+   "id": 18,
+   "title": "圆舷窗",
+   "zone": 3
+  },
+  {
+   "id": 36,
+   "title": "检修暗室",
+   "zone": 3
+  },
+  {
+   "id": 46,
+   "title": "橘峡蓝水",
+   "zone": 3
+  },
+  {
+   "id": 60,
+   "title": "流动青墙",
+   "zone": 3
+  },
+  {
+   "id": 76,
+   "title": "晴日花崖",
+   "zone": 3
+  },
+  {
+   "id": 80,
+   "title": "黄铜工坊",
+   "zone": 3
+  },
+  {
+   "id": 85,
+   "title": "舱边走道",
+   "zone": 3
+  },
+  {
+   "id": 95,
+   "title": "低云海面",
+   "zone": 3
+  },
+  {
+   "id": 96,
+   "title": "圆窗眠舱",
+   "zone": 3
+  }
+ ]
+}

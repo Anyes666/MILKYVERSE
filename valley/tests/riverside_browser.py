@@ -65,8 +65,7 @@ class River(field.Field):
 
     def bench(self):
         self.dock()
-        self.tap('#settingsBtn')
-        self.tap('#other button:has-text("测试当前帧率")')
+        self.page.evaluate("window.dispatchEvent(new Event('measureValley'))")
         self.use()
         self.wait('q.sail.port===0')
         self.page.locator('#frameResult[data-ready="true"]').wait_for(state='attached', timeout=22000)

@@ -15,3 +15,6 @@ valley/tests/apk_campaign/CampaignRunner.java -text whitespace=cr-at-eol
 *.apk binary
 # Generated bundle includes literal shader strings from Babylon.js.
 game/runtime/valley.js -diff -whitespace linguist-generated=true
+
+Tide/Assets/Resources/** -text
+Tide/Assets/Plugins/Android/*.aar binary

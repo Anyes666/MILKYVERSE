@@ -145,7 +145,7 @@ export function folioActivities(s: Adventure): Activity[] {
     {
       icon: 'cart', label: '栗壳车', title: '栗壳车', stamp: cart.unlocked ? cart.friends.length + '/' + cart.garden.length + ' 位' : '分颗蜜果',
       started: cart.unlocked,
-      clue: cart.unlocked ? '点小地图旁的车轮，或按 X 叫车。敲碗加速，路过果树会自动采摘。每位新朋友都能让车铃更快恢复。' :
+      clue: cart.unlocked ? '点小地图旁的车轮叫车。敲碗加速，路过果树会自动采摘。每位新朋友都能让车铃更快恢复。' :
         '金圈时敲碗接住扑击，再分一颗蜜果，它就肯带你坐车。击退过的守护兽也会到营地后坡歇脚。',
       links: [
         ...(visitor ? [{id: 'stable', title: '去营地后坡喂守护兽'}] :

@@ -9,15 +9,18 @@ import time
 import uuid
 from datetime import datetime
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.parse import parse_qs, urlsplit
 
 from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parents[2]
-OUT = ROOT / 'verification/valley/echo-3/expedition'
+OUT = ROOT / 'verification/valley/starfall/expedition'
 CHROME = os.environ.get('ECHO_CHROME', r'C:\Program Files\Google\Chrome\Application\chrome.exe')
 PROFILES = json.loads((ROOT / 'valley/art/party-moves.json').read_text('utf8'))
 ORIGIN = 'http://127.0.0.1:8765/game/'
+FOUNDERS = {'frog', 'mouse', 'egg', 'aban'}
+LAMP_STORIES = (('ember', 6), ('brook', 6), ('gale', 7), ('moss', 7))
+LAMP_POOL = {'volt', 'frost', 'dune', 'luna'}
 READ_STATE = """() => {
   const q = JSON.parse(document.querySelector('#playState')?.textContent || '{}')
   return [q, document.querySelector('#echoMeter')?.textContent,
@@ -51,7 +54,7 @@ class Expedition:
         self.responses = {}
         self.effect_time = -1
         self.report = dict(started=stamp.isoformat(), chrome=browser.version, viewport=self.page.viewport_size,
-                           url=ORIGIN + '?trial=play&quality=high&slot=' + self.slot, loads=[],
+                           url=ORIGIN + 'adventure.html?trial=play&quality=high&slot=' + self.slot, loads=[],
                            events=self.events, errors=self.errors, passed=False,
                            method='独立 Chrome 新档，键鼠操作，读取 #playState 和正常界面，地图规划使用 findTrail',
                            driverSha256=hashlib.sha256(Path(__file__).read_bytes()).hexdigest())
@@ -68,6 +71,16 @@ class Expedition:
             self.responses[path.split('/')[-1]] = r
 
     def open(self, reload=False):
+        def test_entry(url, allow_apk_redirect=False):
+            entry = urlsplit(url)
+            query = parse_qs(entry.query)
+            apk_entry = (allow_apk_redirect and entry.scheme == 'https' and
+                         entry.netloc == 'appassets.androidplatform.net' and entry.path == '/game/' and
+                         self.slot.startswith('apk-'))
+            return ((entry.path == '/game/adventure.html' or apk_entry) and
+                    query.get('trial') == ['play'] and query.get('slot') == [self.slot])
+
+        require(test_entry(self.report['url'], allow_apk_redirect=True), '仅可进入指定的独立测试档')
         self.responses.clear()
         self.effect_time = -1
         if reload:
@@ -75,11 +88,14 @@ class Expedition:
         else:
             self.page.goto(self.report['url'], timeout=90000)
         self.page.locator('#hud').wait_for(timeout=100000)
+        require(test_entry(self.page.url), '浏览器没有停留在独立测试档')
         self.wait(lambda q: q.get('model') and len(q['visibleActors']) == 1, '角色加载', 50)
         bodies = self.record_load(reload)
         if not reload:
-            self.router = subprocess.Popen(['node', str(Path(__file__).with_name('browser_route.ts'))],
-                                           stdin=subprocess.PIPE, stdout=subprocess.PIPE)
+            args = ['node', str(Path(__file__).with_name('browser_route.ts'))]
+            if self.s.get('worldVersion') == '1.0':
+                args.append('--world-1.0')
+            self.router = subprocess.Popen(args, stdin=subprocess.PIPE, stdout=subprocess.PIPE)
             data = self.route_query(bodies['valley.json'].replace(b'\n', b''))
             self.places = data['places']
             self.platforms = data['platforms']
@@ -137,9 +153,10 @@ class Expedition:
     def summary(self):
         q = self.s
         keys = ('character', 'mode', 'hp', 'near', 'fruit', 'stones', 'fallen', 'won', 'meal', 'revision',
-                'bridge', 'rift', 'chimes', 'vines', 'gates')
+                'bridge', 'rift', 'chimes', 'vines', 'gates', 'worldVersion')
         return dict(game=round(q.get('time', 0), 2), pos=[round(q.get(k, 0), 2) for k in 'xyz'],
-                    party=q.get('party', {}).get('unlocked'), **{k: q.get(k) for k in keys})
+                    party=q.get('party', {}).get('unlocked'), fieldGoal=q.get('field', {}).get('goal'),
+                    fieldLocation=q.get('field', {}).get('location'), **{k: q.get(k) for k in keys})
 
     def mark(self, name, photo=False, **details):
         event = dict(name=name, wall=self.elapsed(), **self.summary(), **details)
@@ -465,7 +482,7 @@ class Expedition:
 
     def finale(self):
         require(set(self.s['stones']) == {'crag', 'grove', 'wind'} and
-                set(self.s['party']['unlocked']) == set(PROFILES), '三石四人不齐')
+                set(self.s['party']['unlocked']) == FOUNDERS, '三石与原四人不齐')
         if not self.s['won']:
             # From the eastern orchard the court is off to the left. Drag to frame the guardian.
             self.look(-175, 86)
@@ -487,11 +504,21 @@ class Expedition:
             self.mark('dinner-' + str(i), True, line=self.page.locator('#speech').inner_text())
         self.wait(lambda s: not s['meal'] and self.panel, '结局面板', 15)
         require(self.s['supper']['dinner'], '结局未写入存档')
-        require(self.panel == '第五只碗' and primary.inner_text() == '继续逛逛山谷', '没有进入结局')
+        self.verify_credits(primary)
         self.mark('credits', True, panel=self.page.locator('#panel').inner_text(), supper=self.s['supper'])
         old = self.s
         self.open(reload=True)
         self.verify_reload(old)
+
+    def verify_credits(self, primary, title='第五只碗'):
+        require(self.panel == title, '没有进入聚餐结局 ' + title)
+        if self.s.get('worldVersion') == '1.0':
+            require(primary.inner_text() == '沿灯光继续', '未继续引导当前主线')
+            require(self.s['field']['goal'] == 'story-1', '聚餐后主线没有接回第一站')
+            clue = self.page.locator('#panelBody .outro .next-stop').inner_text()
+            require('沿着灯光去溪边营地，继续「门里门外」' in clue, '缺少下一站提示')
+        else:
+            require(primary.inner_text() == '继续逛逛山谷', '结局缺少返回按钮')
 
     def verify_reload(self, old):
         for field in ('stones', 'fallen', 'won', 'opened', 'bridge', 'rift', 'chimes', 'supper'):
@@ -510,18 +537,141 @@ class Expedition:
                     seconds = int(clock[1]) * 60 + int(clock[2])
                     require(abs(event['game'] - seconds) <= 1.1, '面板时长与游戏时钟不符 ' + event['name'])
         require(not self.errors, '浏览器报错 ' + repr(self.errors))
-        self.report['passed'] = True
+        require(self.report['sameBuild'], '运行期间构建已变化')
         self.mark('verified', supper=self.s['supper'], order=self.s['party']['order'])
 
-    def play(self):
+    def click(self, button, label):
+        button.click(timeout=15000)
+        self.log_input('click', label)
+
+    def reach_lamp(self, site):
+        p = self.page
+        place = self.places[site]
+        if site == 'lamp5':
+            self.press('l')
+        else:
+            self.press('m')
+            atlas = p.locator('#valleyAtlas')
+            self.click(atlas.locator('[data-map=search]'), 'map-search')
+            atlas.get_by_role('searchbox').fill(place['title'])
+            self.log_input('search', place['title'])
+            self.click(atlas.locator(f'[data-pin={site}]'), site)
+            self.click(atlas.locator('[data-map=track]'), 'track-' + site)
+            atlas.wait_for(state='hidden')
+        self.wait(lambda s: s['target'] == site, '追踪灯位 ' + site)
+        require(not self.s['field'].get('location') and not p.locator('#lanternMenu').is_visible(),
+                '追踪提前进入场地 ' + site)
+        self.walk(site, near=site)
+        self.wait(lambda s: s.get('near') == site and not s['busy'] and s['mode'] == 'ground',
+                  '到达灯位 ' + site)
+        return dict(x=self.s['x'], z=self.s['z'])
+
+    def verify_world(self, point):
+        require(self.page.url == self.report['url'] and self.s['worldVersion'] == '1.0', '活动切换了主世界')
+        require(dist(self.s, point) < .5, '活动离开了现场坐标')
+
+    def full_family(self):
+        p = self.page
+        order = list(self.s['party']['order'])
+        for i, (who, count) in enumerate(LAMP_STORIES):
+            site = f'lamp{i}'
+            approach = self.reach_lamp(site)
+            self.press('f')
+            self.wait(lambda s: s['field'].get('location') == site, '打开现场对话 ' + site)
+            dialogue = p.locator(f'.field-session[data-site={site}] .lamp-field')
+            self.verify_world(approach)
+            require(not self.s['field']['activity']['locked'], '灯位尚未解锁 ' + site)
+            lines = []
+            for line in range(count):
+                self.wait(lambda s: s['field']['activity']['line'] == line, '对话翻页 ' + site)
+                lines.append(dialogue.locator('article p').inner_text().strip())
+                if line < count - 1:
+                    self.click(dialogue.locator('[data-action=next]'), site + '-next')
+            require(all(lines) and len(set(lines)) == count, '现场对白缺失 ' + site)
+            self.click(dialogue.locator('[data-action=invite]'), site + '-invite')
+            self.wait(lambda s: who in s['party']['unlocked'] and s['field']['activity']['welcome'],
+                      '家人加入 ' + who, 20)
+            self.mark('invite-' + who, i == 3, site=site, lines=lines)
+            self.click(dialogue.locator('article [data-action=close]'), site + '-close')
+            self.wait(lambda s: not s['field'].get('location'), '结束现场对话 ' + site)
+            self.verify_world(approach)
+
+        # Three chests, three stones and four invitations fund four draws on this save.
+        stall = self.reach_lamp('lamp5')
+        self.press('f')
+        menu = p.locator('#lanternMenu')
+        menu.wait_for(timeout=10000)
+        self.read()
+        self.verify_world(stall)
+
+        def click_menu(selector):
+            self.click(p.locator('#lanternMenu:not([aria-busy=true]) ' + selector), selector)
+            p.locator('#lanternMenu[aria-busy=true]').wait_for(state='hidden')
+
+        balance = int(p.locator('.lm-total b').inner_text())
+        require(balance >= 12, '正常通关灯签不足')
+        draws = []
+        for _ in range(4):
+            click_menu('[data-page=draw]')
+            click_menu('[data-action=draw]')
+            result = p.locator('#lanternMenu [data-result]')
+            result.wait_for(timeout=15000)
+            draws.append(result.get_attribute('data-result'))
+        require(set(draws) == LAMP_POOL, '四抽没有集齐四人')
+        require(int(p.locator('.lm-total b').inner_text()) == balance - 12, '抽卡灯签差额错误')
+        click_menu('[data-page=team]')
+        family = FOUNDERS | LAMP_POOL | {who for who, _ in LAMP_STORIES}
+        self.wait(lambda s: set(s['party']['unlocked']) == family, '完整队伍同步')
+        require(self.s['party']['order'] == order, '新成员顶替了满编队员')
+        p.locator('.lm-model[data-model]').wait_for(timeout=15000)
+        self.mark('twelve', True, draws=draws, ticketsBeforeDraws=balance)
+        self.press('Escape')
+        menu.wait_for(state='hidden')
+        self.wait(lambda s: len(s['visibleActors']) == 1, '退出图鉴')
+        self.verify_world(stall)
+        self.walk('table', near='table')
+        revision = self.s['revision']
+        # The lamp stall does not write a position. Let the normal ground
+        # checkpoint save the walk back to the table before refreshing.
+        self.wait(lambda s: s['revision'] > revision, '等待桌边自动存档', 25)
+        old = self.s
+        self.open(reload=True)
+        self.verify_reload(old)
+        require(self.s['lantern']['draws'] == draws, '抽签未保存')
+        self.use('table')
+        self.wait(lambda s: s['meal'] and s['home']['seated'] == 11 and len(s['acting']['bowls']) == 12, '十二人重聚')
+        self.wait(lambda s: s['meal'] and s['home']['lanterns'] == 8 and s['home']['t'] >= 17, '升起八盏灯', 35)
+        self.mark('eight-lanterns', True, line=p.locator('#speech').inner_text(), scene=self.s['home'])
+        self.wait(lambda s: s['meal'] and s['home']['t'] >= 20, '团聚尾声', 9)
+        line = p.locator('#speech').inner_text()
+        require('找不到家' in line, '全员结局缺少归灯对白')
+        self.mark('full-family', True, line=line)
+        self.wait(lambda s: not s['meal'] and self.panel, '重聚完成', 15)
+        primary = p.locator('#panelBody .primary')
+        self.verify_credits(primary, title='还留着一个空位')
+        self.click(primary, '沿灯光继续')
+        self.wait(lambda s: not self.panel and s['field']['goal'] == 'story-1' and s['target'] is None,
+                  '团聚后回到同一段主线')
+        require(not self.errors, '浏览器报错 ' + repr(self.errors))
+        self.mark('family-verified', unlocked=self.s['party']['unlocked'], draws=draws,
+                  balance=balance - 12, nextStation=self.s['field']['goal'])
+
+    def play(self, *, family=True):
         print(self.directory, flush=True)
         try:
             self.open()
+            if family:
+                require(self.s.get('worldReady') and self.s.get('worldVersion') == '1.0', '主世界未完成加载')
             self.creek()
             self.grove()
             self.wind()
             self.finale()
+            if family:
+                self.full_family()
+            self.report['passed'] = True
+            self.mark('expedition-verified')
         except Exception as exc:
+            self.report['passed'] = False
             self.hold()
             self.mark('failed', True, reason=str(exc))
             raise

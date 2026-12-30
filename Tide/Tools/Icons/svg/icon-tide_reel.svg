@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="192" height="192" fill="white" fill-rule="evenodd">
+  <title>收一寸</title>
+  <path d="M48 32A13 13 0 1 1 58 32V65C58 98 8 98 8 65V43L30 61H20Q21 92 48 71Z M47 20A6 6 0 1 0 59 20A6 6 0 1 0 47 20Z" opacity="1"/>
+  <path d="M65 62Q64 44 91 37Q91 65 65 62ZM65 65Q89 59 89 86Q68 83 65 65Z" opacity="0.76"/>
+  <g transform="translate(27 29) scale(1)">
+  <path d="M0 -11 Q1 -1 10 0 Q1 1 0 11 Q-1 1 -10 0 Q-1 -1 0 -11Z" opacity="1"/>
+  </g>
+</svg>

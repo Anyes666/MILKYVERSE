@@ -1,0 +1,108 @@
+/* A portable record player in the left pocket of the journal. */
+.vd .vd-shelf-heading{align-items:center}
+.vd .vd-needle-link{
+  display:inline-flex;align-items:center;justify-content:center;gap:.35em;min-height:var(--tap);
+  line-height:1.2;padding:.4em .77em;margin-left:auto;white-space:nowrap;
+  border:1px solid #ecc68aaa;background:#0c2a38da;border-radius:2em;
+  color:#ffe3a3;font-weight:650;box-shadow:0 4px 12px #0d1b3450
+}
+.vd .vd-modal .vd-pop-wake{
+  --brass:#ffdc98;
+  width:min(54em,calc(100vw - var(--left) - var(--right)));padding:clamp(18px,3vh,35px) clamp(24px,3vw,47px);
+  background:
+    radial-gradient(ellipse at 10% 35%,#20554dba,transparent 58%),
+    linear-gradient(123deg,#112f3d,#143542 60%,#0d2438);
+  border:1px solid #f1bd72bb;border-radius:1.1em;
+  box-shadow:0 24px 72px #0006,inset 0 0 0 5px #0d2933,inset 0 0 0 6px #d5ae7059
+}
+.vd .vd-pop-wake>.vd-mini{z-index:3}
+.vd-songbook{display:grid;gap:clamp(10px,2.4vh,26px);--read:0}
+.vd-songbook header{display:flex;align-items:center;gap:1em;padding-right:var(--tap)}
+.vd-songbook header span{color:#bfddd8;letter-spacing:.08em}
+.vd-songbook header h2{font:700 1.68em/1.3 var(--serif);letter-spacing:.12em;white-space:nowrap;color:var(--brass)}
+.vd-spin-room{display:grid;align-items:center;grid-template-columns:min(28%,28vh) 1fr;gap:4.2%;isolation:isolate}
+.vd-turntable{
+  position:relative;aspect-ratio:1;
+  background:radial-gradient(circle at 93% 92%,#1e393c 3%,transparent 3.3%),
+    linear-gradient(158deg,#cb8956,#6c3828 73%,#885639);
+  border-radius:1.08em;box-shadow:inset 0 0 0 2px #eda76c66,inset 0 -5px 0 #41282eab,0 8px 20px #02121c55
+}
+.vd-disc{
+  position:absolute;inset:9% 12% 11% 8%;border-radius:50%;
+  background:conic-gradient(from 30deg,#08151d,#254048,#06161a 21%,#0d1d29,#10252d,#38615f,#081922 69%,#0c1820,#08151d);
+  box-shadow:0 0 0 2px #1d1613,0 4px 6px #240f0a96;
+  display:grid;place-items:center
+}
+.vd-ring{
+  position:absolute;inset:1%;border-radius:inherit;
+  background:repeating-radial-gradient(circle at center,transparent 0 2px,#98cac221 2.5px 3px);
+  border:1px solid #85d4cc66
+}
+.vd-ring:after{
+  content:"";position:absolute;inset:9% 50% auto auto;width:.38em;height:.38em;transform:rotate(45deg);background:#fbe5a5
+}
+.vd-is-playing .vd-ring{animation:vd-wheel 4s linear infinite}
+@keyframes vd-wheel{to{transform:rotate(360deg)}}
+.vd-label{position:relative;width:55%;height:55%;display:grid;place-items:center;
+  background:#c68842;color:var(--brass);border-radius:50%;box-shadow:0 0 0 2px #ecc07d,0 0 0 5px #071b22}
+.vd-label .vd-face{height:100%;width:100%;object-fit:cover;border-radius:50%}
+.vd-label .vd-icon{width:55%;height:55%}
+.vd svg.vd-arm{position:absolute;width:100%;height:100%;inset:0;filter:drop-shadow(0 3px 2px #0618226b);
+  transform-origin:84% 12%;transform:rotate(calc(7deg * var(--read) - 9deg))}
+.vd-is-playing .vd-arm{transform:rotate(calc(5deg * var(--read)))}
+.vd-talkback{display:grid;gap:.72em}
+.vd-talkback small{display:flex;align-items:center;gap:.55em;min-height:1.6em;font-size:max(.85em,12px);color:#a1e6d2}
+.vd-talkback h3{display:flex;flex-wrap:wrap;align-items:baseline;gap:.2em .9em;
+  color:var(--brass);margin:.47em 0 .35em;font:650 1.6em/1.25 var(--serif)}
+.vd-talkback h3 span{font-size:max(14px,.62em);color:#ffedd3}
+.vd .vd-pop-wake .vd-wake-caption p{
+  font:500 clamp(16px,min(1.7vw,3.55vh),26px)/1.64 var(--serif);
+  letter-spacing:.04em;margin:0;min-height:3.28em;text-wrap:pretty;color:#fff9ec
+}
+.vd-spindle{height:4px;border-radius:6px;overflow:hidden;background:#77969547}
+.vd-spindle i{display:block;height:100%;transform-origin:left;background:linear-gradient(90deg,#61ccba,#f8dda4)}
+.vd-record-sides{display:grid;grid-template-columns:repeat(8,1fr);gap:max(4px,.38em)}
+.vd .vd-record-sides button{
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.36em;
+  min-height:max(44px,4em);padding:.52em .15em;border-radius:.4em;
+  color:#d7f3ee;background:#14323e;border:1px solid #b7dcd468;box-shadow:0 2px 0 #06132166
+}
+.vd-record-sides button span{font-size:max(.84em,12px);font-weight:600}
+.vd .vd-record-sides button[aria-pressed="true"]{background:#f8ddb2;color:#183843;border-color:#fff0cb;box-shadow:0 3px #a4683c}
+.vd .vd-record-sides button:disabled{color:#acc3cf;opacity:.6}
+.vd-turn-keys{display:flex;align-items:center;gap:.65em}
+.vd-turn-keys small{margin-right:auto;color:#d1e2df;font-variant-numeric:tabular-nums;font-size:max(.87em,12px)}
+.vd .vd-turn-keys .vd-btn{min-width:7.8em}
+@media(max-width:1170px),(max-height:620px){
+  .vd .vd-shelf-heading:has(.vd-needle-link)>span{display:none}
+  .vd .vd-needle-link{padding:.33em .63em;font-size:max(12px,.88em);min-height:35px}
+}
+@media(max-height:460px) and (orientation:landscape){
+  .vd .vd-modal .vd-pop-wake{width:min(96vw,58em);max-height:96vh;padding:12px 20px}
+  .vd-songbook{gap:clamp(6px,2.1vh,10px)}
+  .vd-songbook header h2{font-size:1.43em}
+  .vd-songbook header{min-height:27px}
+  .vd-spin-room{grid-template-columns:min(25%,35vh) 1fr;gap:3%}
+  .vd-talkback{gap:.23em}
+  .vd-talkback h3{margin:.24em 0 .13em;font-size:1.38em}
+  .vd .vd-pop-wake .vd-wake-caption p{font-size:15px;line-height:1.42;min-height:2.84em}
+  .vd .vd-record-sides button{min-height:40px;padding:4px;gap:.18em}
+  .vd-record-sides .vd-icon{width:1.12em;height:1.12em}
+  .vd .vd-turn-keys .vd-btn{min-height:36px;padding-block:.28em}
+  .vd .vd-shelf-heading{flex-wrap:nowrap;gap:.2em}
+  .vd .vd-shelf-heading h2{font-size:1.25em}
+}
+@media(max-width:570px) and (orientation:portrait){
+  .vd .vd-modal .vd-pop-wake{width:94vw;padding:18px 16px}
+  .vd-songbook{gap:1.1em}
+  .vd-songbook header{display:grid;gap:.3em}
+  .vd-spin-room{grid-template-columns:1fr;gap:1.1em}
+  .vd-turntable{width:min(41vw,20vh);margin:auto}
+  .vd-record-sides{grid-template-columns:repeat(4,1fr)}
+  .vd .vd-turn-keys{flex-wrap:wrap;justify-content:center}
+  .vd-turn-keys small{margin:0;flex-basis:100%;text-align:center}
+}
+@media(prefers-reduced-motion:reduce){
+  .vd-songbook .vd-ring{animation:none}
+  .vd .vd-songbook .vd-arm{transform:rotate(0)}
+}

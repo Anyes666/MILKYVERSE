@@ -1,0 +1,287 @@
+/* 主世界。保留旧控件 ID，确保活动中的隐藏、提示、冷却和键位仍由原规则控制。 */
+#hud {
+  --u:clamp(.5px,min(.052083vw,.088vh),1.22px);
+  --hd-milk:#fff9e9;--hd-gold:#ffe2a5;--hd-ink:#112c43;
+  --hd-shadow:0 1px 3px #081928,0 1px 7px #091a2add;
+  --hd-serif:"Noto Serif SC","Songti SC","STSong","SimSun",serif;
+  --hd-left:max(env(safe-area-inset-left),calc(50 * var(--u)));
+  --hd-right:max(env(safe-area-inset-right),calc(54 * var(--u)));
+  --hd-top:max(calc(env(safe-area-inset-top) + 12px),calc(44 * var(--u)));
+  --hd-map:calc(215 * var(--u));
+  color:var(--hd-milk);text-shadow:var(--hd-shadow);
+}
+#hud::before {
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(0deg,#091b338c,transparent 18%),linear-gradient(#05162963,transparent 14%),
+    radial-gradient(ellipse 28% 48% at 0% 13%,#12273f54,transparent),linear-gradient(270deg,#08192e3d,transparent 14%);
+}
+body:is(.meal-time,.sailing,.recording-echo,.rain-running,.night-running) #hud::before {display:none}
+#hud .nav {display:contents}
+#mapBtn {
+  position:absolute;left:var(--hd-left);top:var(--hd-top);width:var(--hd-map);height:var(--hd-map);
+  border:2px solid #fff0c4;padding:calc(4 * var(--u));background:var(--hd-ink);
+  box-shadow:0 1px 10px #051627a1,0 0 0 4px #11263b52;
+}
+#mapBtn canvas {border:1px solid #fff6dc}
+#mapBtn b {
+  top:-1.2em;left:50%;transform:translateX(-50%);font:700 max(11px,calc(19 * var(--u)))/1.25 Georgia;
+  text-shadow:var(--hd-shadow);color:var(--hd-gold)
+}
+#mapBtn::before,#mapBtn::after {
+  content:"";position:absolute;top:50%;left:0;transform:translate(-50%,-50%) rotate(45deg);
+  width:4%;height:4%;background:#ffe5a8;border:1px solid #273b49;
+}
+#mapBtn::after {left:100%}
+#hud .location {
+  top:calc(var(--hd-top) + var(--hd-map) + 13 * var(--u));left:var(--hd-left);
+  width:var(--hd-map);gap:.34em;justify-content:center;font-size:max(13px,calc(25 * var(--u)));
+}
+.location svg {width:1em;height:1em;flex:none}
+#area {font:700 1em/1.3 var(--hd-serif);white-space:nowrap;letter-spacing:.05em}
+#quest {
+  top:calc(var(--hd-top) + var(--hd-map) + 60 * var(--u));left:0;
+  text-align:left;color:var(--hd-gold);gap:.45em;font-size:max(13px,calc(24 * var(--u)));
+  background:linear-gradient(90deg,#0b2238b8,#102b41aa 68%,transparent);
+  padding:.48em 2em .5em var(--hd-left);max-width:min(34vw,26em);border:0;border-radius:0
+}
+#quest .quest-gem {width:1.42em;height:1.56em;flex:none;filter:drop-shadow(0 1px 2px #102234)}
+#quest strong {font-size:1em;line-height:1.35;letter-spacing:.04em}
+#quest small {font-size:max(11px,.82em);line-height:1.42;margin:.15em 0 0;color:#fff9e7;letter-spacing:0}
+#quest small.detour {color:#98fff3}
+#quest :is(strong,small):empty,#gems {display:none}
+#hud .nav-buttons {
+  position:absolute;left:calc(var(--hd-left) + var(--hd-map) + 30 * var(--u));right:var(--hd-right);top:var(--hd-top);
+  display:flex;align-items:flex-start;gap:calc(17 * var(--u));pointer-events:none
+}
+body:not(.night-running) #hud .nav-buttons {column-gap:calc(17 * var(--u))}
+#hud .nav-buttons button:not(.field-tool) {
+  width:max(31px,calc(48 * var(--u)));height:max(31px,calc(48 * var(--u)));padding:max(6px,calc(9 * var(--u)));
+  background:#102b40b8;border:1px solid #fff2cda3;box-shadow:0 1px 6px #11263970
+}
+#hud .nav-buttons #lanternBtn {display:none!important}
+#hud .nav-buttons button:is(#starBtn,#fieldPartyBtn,#fieldPackBtn,#voyageBtn).field-tool {
+  position:relative;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:.26em;
+  width:calc(106 * var(--u));height:auto;background:none;padding:0;border:0;border-radius:0;box-shadow:none;
+  color:var(--hd-milk);font:700 max(12px,calc(22 * var(--u)))/1.3 var(--hd-serif);text-shadow:var(--hd-shadow);transform:none
+}
+body:not(.night-running) #hud .nav-buttons #starBtn.field-tool {margin-left:auto;transform:none;color:var(--hd-gold)}
+#hud .nav-buttons .field-tool span {position:static;padding:0;background:none;white-space:nowrap;color:inherit;font:inherit}
+#hud .field-tool svg {width:calc(51 * var(--u));height:calc(51 * var(--u));filter:drop-shadow(0 1px 3px #05182be0)}
+#hud .field-tool.available::after {right:auto;left:8%;top:0}
+#hud :is(.field-tool,#mapBtn,.ability,#snack,#callCart) kbd,
+#hud .slot-number {
+  display:grid;place-items:center;min-width:1.65em;height:1.65em;font:700 max(11px,calc(19 * var(--u)))/1 system-ui;
+  padding:0 .23em;background:#102b42f0;border:1px solid #fff2cbcc;box-shadow:0 1px 4px #091b2f70,inset 0 -2px #ffffff24;
+  border-radius:.32em;text-shadow:none;color:var(--hd-milk)
+}
+#hud .field-tool kbd {position:absolute;right:-.6em;top:-.2em}
+#mapBtn kbd {position:absolute;right:3%;bottom:3%}
+#hud #callCart kbd,#hud #snack kbd {left:50%;transform:translateX(-50%);bottom:-1.2em;font-size:max(10px,calc(15 * var(--u)))}
+#hud .nav-buttons button:is(:hover,:focus-visible) svg,#hud #mapBtn:hover {filter:drop-shadow(0 0 7px #fff4b1)}
+body:is(.night-running,.in-cart) #hud .field-tool {display:none!important}
+body.rain-running #hud .nav-buttons {justify-content:flex-end}
+
+/* 队伍列保留生命、能量、冷却和倒下状态。头像位置不受名字长度影响。 */
+#hud #quickParty {pointer-events:none}
+#hud .quick-member {border-radius:50%;background:#152d43c9;border:1px solid #f7edd6ca;box-shadow:0 1px 7px #091a2da8}
+#hud .quick-member img {
+  border-radius:50%;object-fit:cover;background:linear-gradient(150deg,#284c66,#9dbfc3)
+}
+#hud .quick-member[data-member=aster] img {background:linear-gradient(155deg,#253b60,#8fa6fc)}
+#hud .quick-member[data-member=peach] img {background:linear-gradient(155deg,#704861,#f4a7bf)}
+#hud .quick-member[aria-pressed=true] {
+  border-color:#ffe7aa;color:var(--hd-gold);
+  box-shadow:0 0 0 2px #142639a1,0 0 0 3px #ffda90,0 0 15px #ffc666bf
+}
+#hud .quick-member.waiting-turn {border-color:#abffef;box-shadow:0 0 0 2px #abffef,0 0 16px #8cecff}
+#hud .quick-member.swap-delay::after {inset:2px;border-radius:50%}
+#hud .slot-state {font-size:max(10px,calc(15 * var(--u)));background:#11283fe8;bottom:0;right:0;color:#ffedb8;white-space:nowrap}
+#hud .slot-health b,#vitals .hp b {background:linear-gradient(90deg,#54d6b2,#bcffd5)}
+#hud .slot-energy b {background:#a3dcff}
+body:not(.touch) #quickParty {
+  top:48%;right:calc(var(--hd-right) + 53 * var(--u));gap:calc(27 * var(--u));
+}
+body:not(.touch) .quick-member {
+  width:calc(82 * var(--u));height:calc(82 * var(--u));padding:calc(4 * var(--u));
+  font:700 max(13px,calc(24 * var(--u)))/1.25 var(--hd-serif);color:var(--hd-milk);text-shadow:var(--hd-shadow)
+}
+body:not(.touch) #quickParty .quick-member::before {
+  content:attr(data-name);position:absolute;inset:auto calc(100% + .6em) 44% auto;
+  padding:0;border:0;white-space:nowrap;letter-spacing:.04em
+}
+body:not(.touch) #quickParty .quick-member[aria-pressed=true]::before {
+  background:linear-gradient(270deg,#13304a96,transparent);padding:.4em .6em .4em 1.55em;
+  right:100%;bottom:calc(44% - .4em)
+}
+body:not(.touch) #hud .slot-number {left:calc(100% + .82em);top:50%;transform:translateY(-50%)}
+#hud .quick-member[aria-pressed=true] .slot-number,#hud .burst.ready kbd,#hud #context kbd {
+  background:linear-gradient(#fff0be,#ffda92);color:var(--hd-ink);border:1px solid #fff3c9
+}
+body:not(.touch) #quickParty :is(.slot-health,.slot-energy) {
+  width:100%;right:calc(100% + .6em);left:auto;bottom:28%;height:max(3px,calc(6 * var(--u)));
+  box-shadow:0 1px 5px #001a2bd4;border-radius:4px;background:#102a3bda
+}
+body:not(.touch) #quickParty .slot-energy {bottom:17%;height:max(2px,calc(3.5 * var(--u)))}
+body:not(.touch) #vitals {
+  left:var(--hd-left);bottom:calc(72 * var(--u));gap:calc(20 * var(--u))
+}
+#vitals .meter-panel {width:calc(326 * var(--u))}
+#vitals .player-name {gap:.55em;align-items:baseline;font-size:max(13px,calc(24 * var(--u)));white-space:nowrap}
+#playerName {font:700 1.23em/1.3 var(--hd-serif)}
+#vitals #rank {font-size:.8em;padding:0;background:none;border:0;color:var(--hd-gold);letter-spacing:0}
+#fieldHp {margin-left:auto;font-size:.91em;font-variant-numeric:tabular-nums}
+#vitals .hp {height:max(7px,calc(14 * var(--u)));background:#10283cd6;padding:1px;border:1px solid #dcfff4af;border-radius:9px}
+#vitals .hp b {border-radius:inherit}
+#vitals .stamina {height:max(3px,calc(5 * var(--u)));background:#10283cbf}
+#vitals #partyBtn {width:calc(65 * var(--u));height:calc(65 * var(--u));background:#37637ec9}
+#vitals #partyBtn span {display:none}
+#vitals #snack {width:max(31px,calc(49 * var(--u)));height:max(31px,calc(49 * var(--u)));background:#102b40bd;align-self:center}
+#snack b {font-size:max(11px,calc(16 * var(--u)));color:var(--hd-gold)}
+#keyhelp {left:var(--hd-left);bottom:calc(21 * var(--u));font-size:max(11px,calc(16 * var(--u)));color:#e7edf5}
+#keyhelp kbd {font-size:inherit}
+body:not(.touch) #partyStatus {left:var(--hd-left);bottom:calc(169 * var(--u));font-size:max(12px,calc(18 * var(--u)));background:#112942cd}
+#context button {background:linear-gradient(115deg,#173a4def,#0e243bea);color:var(--hd-milk);border-color:#ffe3a4;box-shadow:0 1px 10px #0922376b}
+#context svg {width:1.15em;height:1.15em;color:var(--hd-gold);flex:none}
+body:not(.touch) #context button {
+  max-width:42vw;white-space:normal;line-height:1.4;font:700 max(14px,calc(26 * var(--u)))/1.4 var(--hd-serif);
+  padding:.5em 1em .5em .62em;gap:.48em;border-radius:2em
+}
+body:not(.touch) #context kbd {font-size:.9em;width:1.75em;height:1.75em;border-radius:.3em;flex:none}
+body:not(.touch):not(.in-cart) #context {bottom:15%}
+body:not(.touch):not(.in-cart):has(#context:not([hidden])) #caption {bottom:25%}
+
+/* 手机只换配色，实际按键的尺寸、坐标、手势仍由 TouchLayoutEditor 控制。 */
+#hud .ability:not(.on-beat) {
+  background:radial-gradient(circle at 55% 90%,#316173d1,#0b213ce8);
+  border-color:#fff3d3d1;color:var(--hd-milk)
+}
+#hud .ability.wave {background:radial-gradient(at 50% 90%,#5275ae,#1c2d54 80%);border-color:#bee4ff}
+#hud .ability.burst {background:radial-gradient(at 50% 92%,#977456,#352f4c 77%);border-color:#ffdc91;color:#ffe4a7}
+#hud .ability.burst.ready {box-shadow:0 0 0 2px #49392794,0 0 0 3px #ffe8ac,0 0 21px #ffdb80a8}
+body.wind-landing #hud [data-act=jump],body.night-ready #hud .ability.bowl {color:#4b3011;background:#ffd179}
+body:not(.touch):not(.sailing,.in-cart,.recording-echo) #actions {
+  right:var(--hd-right);bottom:calc(106 * var(--u));gap:calc(37 * var(--u));align-items:flex-end
+}
+body:not(.touch) #actions .ability {
+  --d:calc(65 * var(--u));width:var(--d);height:var(--d);padding:calc(.2 * var(--d));
+  margin:0;outline:1px solid #fff1bc90;outline-offset:2px
+}
+body:not(.touch) #actions .attack {--d:calc(88 * var(--u));order:1}
+body:not(.touch) #actions .wave {--d:calc(88 * var(--u));order:2}
+body:not(.touch) #actions .burst {--d:calc(96 * var(--u));order:3}
+body:not(.touch) #actions .ability:hover {filter:brightness(1.22)}
+body:not(.touch) #actions kbd {bottom:calc(-16 * var(--u));left:50%;transform:translateX(-50%)}
+#actions .attack kbd svg {width:1.15em;height:1.15em}
+body:not(.touch) #actions em {font-size:max(11px,calc(19 * var(--u)))}
+body:not(.touch):not(.in-cart,.sailing,.recording-echo,.night-running,.rain-running) #actions .ability::after {
+  content:attr(data-label);position:absolute;left:50%;top:calc(100% + 25 * var(--u));transform:translateX(-50%);
+  width:max-content;max-width:calc(122 * var(--u));text-align:center;color:var(--hd-milk);text-shadow:var(--hd-shadow);
+  font:700 max(11px,calc(19 * var(--u)))/1.25 "Microsoft YaHei","PingFang SC",sans-serif;pointer-events:none
+}
+
+/* 触屏上把常驻入口收进顶部安全带，右侧只留换人列。 */
+body.touch #hud {
+  --hd-top:max(5px,env(safe-area-inset-top));
+  --hd-left:max(10px,env(safe-area-inset-left));
+  --hd-right:max(8px,env(safe-area-inset-right));
+  --hd-map:clamp(60px,17vh,125px)
+}
+body.touch #hud #mapBtn {top:calc(var(--hd-top) + 10px);border-width:1px}
+body.touch #hud :is(#mapBtn,.field-tool,#callCart,#snack,.ability) kbd,body.touch #hud #context svg {display:none}
+body.touch #hud .nav-buttons {left:calc(var(--hd-left) + var(--hd-map) + 6px);column-gap:clamp(1px,1vw,9px)}
+body.touch #hud .nav-buttons button:not(.field-tool) {
+  height:42px;width:42px;padding:10px;margin:0;border:0;background:radial-gradient(closest-side,#0b243ab8 72%,transparent 100%);box-shadow:none
+}
+body.touch #hud .nav-buttons button:is(#starBtn,#fieldPartyBtn,#fieldPackBtn,#voyageBtn).field-tool {
+  width:48px;height:46px;gap:1px;font:700 12px/1.3 "Microsoft YaHei","PingFang SC",sans-serif
+}
+body.touch #hud .nav-buttons button#starBtn.field-tool {width:60px}
+body.touch #hud .field-tool svg {width:26px;height:26px}
+body.touch #hud .field-tool.available::after {left:4%;width:6px;height:6px}
+body.touch #hud .location {
+  width:auto;left:calc(var(--hd-left) + var(--hd-map) + 13px);top:calc(var(--hd-top) + 49px);font-size:14px
+}
+body.touch #hud #quest {
+  top:calc(var(--hd-top) + var(--hd-map) + 13px);padding:4px 13px 4px var(--hd-left);max-width:min(39vw,302px);
+  font-size:14px;gap:5px;line-height:1.25
+}
+body.touch #quest strong,body.touch #quest small {line-height:1.24;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+body.touch #quest>span:nth-child(2) {min-width:0}
+body.touch #quest .quest-gem {display:block}
+body.touch #hud #vitals {
+  top:calc(var(--hd-top) + var(--hd-map) + 78px);left:var(--hd-left);transform:none;gap:10px
+}
+body.touch #vitals .meter-panel {width:153px}
+body.touch #vitals .player-name {font-size:12px;gap:4px}
+body.touch #vitals #partyBtn,body.touch #vitals #snack {width:42px;height:42px;padding:0}
+body.touch #vitals #snack {padding:9px}
+body.touch #hud #partyStatus {left:var(--hd-left);top:calc(var(--hd-top) + var(--hd-map) + 125px);font-size:11px;max-width:38vw}
+body.touch #hud .quick-member {padding:2px;width:46px;height:46px}
+body.touch #hud .quick-member :is(.slot-health,.slot-energy) {left:6px;right:6px}
+body.touch #hud .quick-member .slot-state {bottom:8px}
+body.touch #hud #context button {padding:6px 12px;max-width:min(29vw,210px);white-space:normal;font-size:13px;line-height:1.24}
+body.touch #hud #quickParty {gap:5px}
+body.touch #hud #boss {top:calc(var(--hd-top) + 51px);width:32vw}
+body.touch #hud #speech:not([hidden]) {top:calc(var(--hd-top) + 54px);bottom:auto;left:53%;transform:translateX(-50%);max-width:37vw}
+body.touch #hud:has(#boss:not([hidden])) #speech:not([hidden]) {top:calc(var(--hd-top) + 117px)}
+body.touch.meal-time #hud #speech:not([hidden]) {top:auto;bottom:6%;left:50%;max-width:60vw}
+body.touch.rain-running #hud #vitals {top:110px}
+body.touch.night-running #hud #vitals {top:92px}
+
+@media(max-height:480px) {
+  body.touch #hud #vitals {top:calc(var(--hd-top) + var(--hd-map) + 71px)}
+  body.touch #hud #partyStatus {left:26%;top:auto;bottom:32%;width:max-content;max-width:26%;text-align:center;font-size:10.5px;white-space:normal}
+  body.touch #hud #quest {font-size:12px;max-width:35vw}
+  body.touch #quest small {font-size:10.5px}
+  body.touch #hud #quickParty {bottom:max(8px,env(safe-area-inset-bottom));top:auto;transform:none}
+  body.touch #hud #boss {font-size:12px}
+}
+@media(max-width:760px) {
+  body.touch #hud .nav-buttons {column-gap:0}
+  body.touch #hud #vitals {gap:7px}
+  body.touch #vitals .meter-panel {width:127px}
+  body.touch #vitals #rank {display:none}
+  body.touch #hud .nav-buttons button:not(.field-tool) {width:40px;height:42px}
+  body.touch #hud .nav-buttons button:is(#starBtn,#fieldPartyBtn,#fieldPackBtn,#voyageBtn).field-tool {width:44px}
+  body.touch #hud .nav-buttons button#starBtn.field-tool {width:57px}
+  body.touch #hud #boss {left:53%;width:31vw}
+  body.touch #hud #context button {max-width:21vw;padding:3px 8px;font-size:12px}
+}
+@media(max-width:1050px),(max-height:550px) {
+  body:not(.touch) #hud {--hd-left:max(14px,env(safe-area-inset-left));--hd-right:max(15px,env(safe-area-inset-right))}
+  body:not(.touch) #vitals .meter-panel {width:146px}
+  body:not(.touch) #vitals #rank {display:none}
+  body:not(.touch) #hud #partyStatus {max-width:32vw;font-size:11px;white-space:normal}
+  body:not(.touch) #keyhelp {display:none}
+  body:not(.touch) #hud #vitals {bottom:23px}
+  body:not(.touch) #hud #quest {max-width:35vw;padding-right:15px}
+  body:not(.touch) #hud #boss {top:75px;left:52%;width:31vw}
+  body:not(.touch):not(.in-cart) #hud #context {bottom:max(20%,104px)}
+  body:not(.touch):not(.in-cart) #hud:has(#context:not([hidden])) #caption {bottom:max(30%,152px)}
+  body:not(.touch) #hud #speech:not([hidden]) {top:76px;bottom:auto}
+}
+@media(max-width:760px),(max-height:440px) {
+  body:not(.touch) #hud {--hd-map:64px;--hd-top:15px}
+  body:not(.touch) #hud .nav-buttons {column-gap:6px}
+  body:not(.touch) #hud .nav-buttons .field-tool span {font-size:11px}
+  body:not(.touch) #hud #vitals {gap:6px}
+  body:not(.touch) #hud .location {width:auto;left:calc(var(--hd-left) + var(--hd-map) + 10px);top:calc(var(--hd-top) + 39px)}
+  body:not(.touch) #hud #quest {top:calc(var(--hd-top) + var(--hd-map) + 4px);font-size:12px}
+  body:not(.touch) #hud #quickParty {gap:5px;top:47%}
+  body:not(.touch) #hud #quickParty .quick-member {width:37px;height:37px}
+  body:not(.touch) #hud #actions {bottom:28px;gap:12px}
+  body:not(.touch) #hud #actions .ability::after {display:none}
+  body:not(.touch):not(.in-cart) #hud #touchDeck #context {bottom:29%}
+  body:not(.touch) #hud .slot-state {font-size:9px}
+}
+
+
+/* 与星柚的旅伴技能页共用图形语义，其他角色沿用各自的动作图标。 */
+#actions .aster-glyph {display:none}
+#quickParty:has([data-member=aster][aria-pressed=true]) ~ #touchDeck #actions .aster-glyph {display:block}
+#quickParty:has([data-member=aster][aria-pressed=true]) ~ #touchDeck #actions i:has(+ .aster-glyph) {display:none}
+
+@media(max-width:1050px),(max-height:550px) {
+  #hud #walkLetter {top:max(78px,calc(env(safe-area-inset-top) + 55px));max-width:32vw;gap:6px;padding:5px 10px;font-size:12px}
+  #hud #walkLetter b {overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+}

@@ -1,4 +1,40 @@
-# 奶家物语 · 回响谷
+# 风起千屿
+
+《风起千屿》是游戏正式名称。回响谷是主世界地名，寄往明天是本期体验版名称。
+
+## 寄往明天 1.3.0 体验版
+
+[下载安卓测试包](https://github.com/Anyes666/MILKYVERSE/releases/download/fengqi-v1.3.0/Fengqi-Qianyu-1.3.0-Android.apk)　·　[下载电脑同步版](https://github.com/Anyes666/MILKYVERSE/releases/download/fengqi-v1.3.0/Fengqi-Qianyu-1.3.0-Desktop.zip)　·　[启动与地图复测](verification/valley/wind-thousand-isles-13/README.md)
+
+电脑端请完整解压 Desktop.zip，双击「启动风起千屿.bat」。需要 Python 3.10 或更高版本，以及支持 WebGL 2 的浏览器。安卓端请下载 Android.apk。已有测试版请保留原存档。
+
+### 从源码运行
+
+- [Unity 工程](Tide/) 使用 6000.3.30f1。原谷网页源码在 [valley](valley/)，使用 Node.js 24，进入该目录后执行 `npm ci`、`npm test`、`npm run build`。
+- GitHub 自动生成的源码包不包含编译好的 Unity WebGL 大文件。可将同版 Desktop.zip 内的 `game/tide/Build/d98f77214ed80a6e` 目录复制到仓库相同位置，再运行根目录的启动脚本。自行构建 WebGL 后可执行 `python Tide/Tools/Desktop/install.py --source Tide/Builds/Web`。
+- 运行资源随当前体验版提供，第三方景物素材的授权范围尚待核实。原始制作素材、签名文件和个人存档未随本次版本上传。
+
+## 历史版本
+
+### 潮游 1.1 · 安卓体验版
+
+[在安卓模拟器里玩](在安卓模拟器里玩回响谷.bat)　·　[安卓测试 APK](交付/奶家物语-回响谷-潮游1.1-安卓测试版.apk)　·　[在 Unity 里玩](在Unity里玩回响谷.bat)　·　[电脑同步包](交付/奶家物语-回响谷-潮游1.1-电脑同步版.zip)　·　[试玩与制作说明](Tide/README.md)
+
+从晾潮埠出发，过桥穿过纸门，或者向右沿溪找鲸门。沿无钟海的栈道向前，给驮星湾招手，等它低头就能登上鲸背。要回家，点左上「退出」就能回到原来的门外。穿过晾潮埠南侧的东岭旧道可以继续旧谷里的旅程。
+
+这次开放 25 位旅伴试用，保留原有故事。安卓使用独立测试包，请保留原安卓应用及其存档。电脑完整解压后双击「启动回响谷·潮游.bat」。在本机也可直接使用 [Unity 工程](Tide/)。
+
+[本机实测与限制](verification/valley/tide/README.md)　·　[看画面和录屏](verification/valley/tide/index.html)　·　[照棠原模与修正对照](verification/valley/tide/portrait/README.md)
+
+## 旧谷 · 主世界 1.0
+
+**电脑浏览器版 · 主世界 1.0**　[本机进入山谷](http://127.0.0.1:8765/game/) · [第一次怎么玩](valley/主世界1.0试玩指南.md) · [本地验收](verification/valley/unified-1/README.md)
+
+从溪边的桌子出发。跟着金色标记敲响小屋的门，下次打开地图时，桥对岸等着你的可能就是那封没有写收件人的信。48 站故事、回响石与聚餐连成一条主线。按 M 找人，走到身边按 F。双击根目录的 **启动回响谷.bat** 就能启动本机服务。
+
+## 安卓历史版本
+
+下方的 3.0 安装包和图片记录原安卓版本。它们不包含本次主世界整合。
 
 **3.0 · 第五只碗**　[下载安卓离线版](https://github.com/Anyes666/MILKYVERSE/releases/download/android-v3.0/EchoValley-3.0.apk) · [电脑试玩](#本地试玩与开发) · [操作与卡关提示](valley/试玩与制作说明.md) · [版本验收](docs/echo-3/tests.md)
 
@@ -8,7 +44,7 @@
 
 *安卓 16 模拟器离线画面。已经玩过 2.4 的话，请直接覆盖安装。旅程一沿用旧进度，想从头听故事可以选另一本空白旅程。*
 
-## 第一章怎么玩
+## 安卓 3.0 的第一章怎么玩
 
 和哞哞打招呼，踩过溪边的石头，去木匣旁找阿鼠。剩下的路自己挑。引水让磨坊转起来，跟阿斑听苔林里的回家歌，或从东面的风口起飞。山谷里有三枚回响石，每一枚都记着涨水那晚的一段声音。
 
@@ -58,7 +94,9 @@ npm ci
 npm test
 npm run build
 node tests/journey.ts
+node tests/journey.ts --explore
 node tests/journey.ts --all
+node tests/unified_journey.ts
 ```
 
 | 目录 | 维护内容 |

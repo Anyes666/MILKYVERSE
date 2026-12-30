@@ -5,15 +5,15 @@ import type {Adventure} from './simulation.ts';
 import {distance,obstacleHeight,type Point} from './world.ts';
 
 type Subject={name:string,center:Vector3,span:number};
-type PhotoWorld={sim:Adventure,view:ValleyView,showPlayer:boolean};
-type Shot={anchor:Point,reach:number,subjects:Subject[]};
+export type PhotoWorld={sim:Adventure,view:ValleyView,showPlayer:boolean};
+type Shot={anchor:Point,reach:number,subjects:Subject[],landmark?:string};
 export type AlbumCard={
   id:string; title:string; place:string; hint:string; line:string;
   shot:(world:PhotoWorld)=>Shot;
   wait?:(world:PhotoWorld)=>string|undefined;
 };
 
-function subject(name:string,x:number,y:number,z:number,span:number):Subject{
+export function subject(name:string,x:number,y:number,z:number,span:number):Subject{
   return {name,center:new Vector3(x,y,-z),span};
 }
 const named=(name:string,center:Vector3,lift:number,span:number):Subject=>({
@@ -66,7 +66,7 @@ export const albumCards:readonly AlbumCard[]=[
     id:'bridge',title:'给溪水披条红被子',place:'苔林吊桥',
     hint:'用山藤接好吊桥，在营火歇到黄昏。回桥东头，从东南朝西北收进桥面和晚霞。',
     line:'果果｜晚霞从桥下面流过去了。你看，明天也会再流回来。',
-    wait:({sim,view})=>!sim.save.groveBridge?'吊桥还缺山藤。':view.dusk<.82?'去营火边歇到黄昏。':undefined,
+    wait:({sim,view})=>!sim.save.groveBridge?'吊桥还缺山藤。':!view.skyClock.evening?'去营火边歇到黄昏。':view.dusk<.82?'把天色转回晚霞。':undefined,
     shot:({sim})=>{
       const b=sim.world.data.bridge;
       return {anchor:{x:b.x+9,z:b.z-3},reach:24,subjects:[
@@ -78,7 +78,7 @@ export const albumCards:readonly AlbumCard[]=[
   },
   {
     id:'cart',title:'栗壳出门照',place:'宽敞的平地',
-    hint:'给接过招的守护兽分一颗蜜果，再到空地按 X 或点车轮叫车。上车后，用「合影」把自己和车斗拍进去。',
+    hint:'给接过招的守护兽分一颗蜜果，再到空地点车轮叫车。上车后，用「合影」把自己和车斗拍进去。',
     line:'守护兽｜呼噜！那是我拉过的第一满车笑声。',
     wait:({sim,showPlayer})=>!sim.cart.unlocked?'先和一只守护兽交朋友。':!sim.cart.active?'上栗壳车再取景。':!showPlayer?'先把伙伴请回画面。':undefined,
     shot:({sim,view})=>({anchor:sim.hero,reach:10,subjects:[
@@ -105,13 +105,15 @@ export type FrameBox={left:number,top:number,width:number,height:number,canvasWi
 
 // Test a sight line along the rendered ground and large scenery. Soft foliage
 // remains in the photograph without hiding an otherwise readable subject.
-function obscured(sim:Adventure,eye:Vector3,subject:Subject){
+function obscured(sim:Adventure,eye:Vector3,subject:Subject,landmark?:string){
   const p=subject.center,len=Vector3.Distance(p,eye),end=len-Math.max(.45,subject.span*.53);
   for(let d=.74;d<end;d+=.74){
     const t=d/len,x=eye.x+(p.x-eye.x)*t,y=eye.y+(p.y-eye.y)*t,z=-eye.z-(p.z-eye.z)*t;
-    if(sim.world.ground(x,z)>y+.09)return true;
+    // South of the last playable row the terrain continues as an inlet.
+    // ground() clamps to the dry lip and would mask the hull in open water.
+    if(z>=sim.world.data.grid.z&&sim.world.ground(x,z)>y+.09)return true;
     if(sim.world.nearby(x,z).some(o=>
-      ['CragPillar','Tent','SupperHouse','MillHouse'].includes(o.k)&&y>o.y+.16&&
+      (!landmark||o.tag!==landmark)&&['CragPillar','Tent','SupperHouse','MillHouse','LoafHall','BlueKiln','GaleOrgan','MoonDome','MilkTree'].includes(o.k)&&y>o.y+.16&&
       y<o.y+obstacleHeight(o)*.87&&distance(o,{x,z})<o.c*.81))return true;
   }
   return false;
@@ -145,7 +147,7 @@ export function checkShot(card:AlbumCard,game:PhotoWorld,box:FrameBox){
   if(missing)return {ready:false,text:`把${missing.part.name}移进取景框。`};
   const small=candidates.find(p=>p.tiny);
   if(small)return {ready:false,text:`稍微放大，让${small.part.name}清楚些。`};
-  const blocked=shot.subjects.find(p=>obscured(sim,eye,p));
+  const blocked=shot.subjects.find(p=>obscured(sim,eye,p,shot.landmark));
   if(blocked)return {ready:false,text:`${blocked.name}被挡住了，换个角度。`};
   return {ready:true,text:'都入镜了，可以盖邮戳。'};
 }

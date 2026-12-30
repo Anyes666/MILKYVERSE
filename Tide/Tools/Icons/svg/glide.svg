@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-3 -3 106 106" width="192" height="192" fill="white" fill-rule="evenodd">
+  <title>glide</title>
+  <path d="M46 40Q34 21 6 16Q8 34 42 47Z M41 52Q18 43 11 37Q15 57 40 60ZM41 65Q25 62 19 57Q24 71 44 74Z" opacity="1"/>
+  <g transform="translate(100 0) scale(-1 1)">
+  <path d="M46 40Q34 21 6 16Q8 34 42 47Z M41 52Q18 43 11 37Q15 57 40 60ZM41 65Q25 62 19 57Q24 71 44 74Z" opacity="1"/>
+  </g>
+  <path d="M50 50.6l8 10.4 -8 10.4 -8 -10.4Z" opacity="1"/>
+  <path d="M50 76.8l4 5.2 -4 5.2 -4 -5.2Z" opacity="1"/>
+</svg>

@@ -1,9 +1,12 @@
 import type {Scene} from '@babylonjs/core/scene.js';
 import type {Vector3} from '@babylonjs/core/Maths/math.vector.js';
-import {isCharacter,type CharacterId} from './characters.ts';
+import {characters,isCharacter,lanternOrder,partyOrder,type CharacterId} from './characters.ts';
 import type {Adventure,Signal} from './simulation.ts';
 import type {Beam,Position} from './combat.ts';
 import {SpellMesh} from './spellMesh.ts';
+import {LanternGlimmer} from './lanternGlimmer.ts';
+import {FounderGlimmer} from './founderGlimmer.ts';
+import {StarFx,type StarAnchors} from './starFx.ts';
 
 const ink={
   foam:0xeafff7,water:0x57e2d0,deepWater:0x119eaa,
@@ -12,29 +15,38 @@ const ink={
   prism:0xe4c4ff,plum:0xa671e8,rose:0xfb93cd,sky:0x8ce7ff,sun:0xffe193
 };
 const spectra=[ink.sky,ink.rose,ink.sun];
-const accents:Record<CharacterId,number>={frog:ink.water,mouse:ink.lime,egg:ink.shell,aban:ink.prism};
+const accents=Object.fromEntries(partyOrder.map(id=>[id,parseInt(characters[id].color.slice(1),16)])) as Record<CharacterId,number>;
+Object.assign(accents,{frog:ink.water,mouse:ink.lime,egg:ink.shell,aban:ink.prism});
+const beamOwner=new Map(lanternOrder.map(id=>[characters[id].color,id]));
 const tau=2*Math.PI;
 const unit=(x:number)=>Math.max(0,Math.min(1,x));
-type Motif='hit'|'water'|'shell'|'swap'|'relay'|'spread'|'refraction'|'shock';
+type Motif='hit'|'water'|'shell'|'swap'|'relay'|'spread'|'refraction'|'shock'|'lantern';
 type Pop=Position&{kind:Motif;age:number;life:number;id:CharacterId;yaw:number;power:number};
 type Hero=Pick<Adventure['hero'],'x'|'y'|'z'|'yaw'>;
 
 const popLife:Record<Motif,number>={
-  hit:.28,water:.46,shell:.4,swap:.25,relay:.55,spread:.68,refraction:.57,shock:.67
+  hit:.28,water:.46,shell:.4,swap:.25,relay:.55,spread:.68,refraction:.57,shock:.67,lantern:.52
 };
-const emphasis:Record<Motif,number>={hit:0,water:1,shell:1,swap:1,relay:2,spread:3,refraction:3,shock:3};
+const emphasis:Record<Motif,number>={hit:0,water:1,shell:1,swap:1,relay:2,spread:3,refraction:3,shock:3,lantern:2};
 
 export class SpellVisuals {
   private readonly draw:SpellMesh;
+  private readonly glimmer:LanternGlimmer;
+  private readonly founders:FounderGlimmer;
+  private readonly stars:StarFx;
   private readonly pops:Pop[]=Array.from({length:28},()=>(
     {kind:'hit',x:0,y:0,z:0,age:0,life:0,id:'frog',power:0,yaw:0}));
   private low=false;
+  private crowded=false;
   private clock=0;
   private eyeX=0;
   private eyeZ=0;
   private sim!:Adventure;
 
-  constructor(scene:Scene){this.draw=new SpellMesh(scene);}
+  constructor(scene:Scene){
+    this.draw=new SpellMesh(scene);this.stars=new StarFx(this.draw);this.glimmer=new LanternGlimmer(this.draw);
+    this.founders=new FounderGlimmer(this.draw);
+  }
 
   private pop(kind:Motif,signal:Signal,id:CharacterId,yaw:number,lift=0,power=1,front=0){
     const slot=this.pops.find(p=>p.life===0)??this.pops.reduce((a,b)=>{
@@ -51,8 +63,9 @@ export class SpellVisuals {
   signal(s:Signal,sim:Adventure){
     const h=sim.hero,id=s.source??sim.character;
     switch(s.type){
+      case 'star':return this.stars.signal(s,sim);
       case 'hit': {
-        const target=sim.foes.find(f=>f.id===s.target);
+        const target=sim.combat.opponents.find(f=>f.id===s.target);
         const large=target?.kind==='boss',lift=large?1.48:target?.kind==='wisp'?1.04:.82;
         this.pop('hit',s,id,Math.atan2(s.x-h.x,s.z-h.z),lift,.66+.54*unit(s.value/45),large?1.30:.49);
         return true;
@@ -73,7 +86,14 @@ export class SpellVisuals {
       case 'charmStart':
         this.pop('relay',s,sim.relay.owner,h.yaw,.22);
         return true;
+      case 'lantern':
+        this.pop('lantern',s,id,h.yaw,.12,s.value);
+        return true;
       case 'reaction': {
+        if(s.label==='连灯'||s.label==='春潮'||s.label==='护月'||s.label==='凝风'){
+          this.pop('relay',s,id,h.yaw,.36);
+          return true;
+        }
         const kind=s.label==='折光共鸣'?'refraction':s.label==='震荡共鸣'?'shock':'spread';
         const boss=sim.drum.boss,large=Math.hypot(boss.x-s.x,boss.z-s.z)<.24&&sim.targetable(boss);
         this.pop(kind,s,id,h.yaw,kind==='refraction'?(large?1.47:1.02):.17,large?1.24:1,
@@ -131,6 +151,12 @@ export class SpellVisuals {
   }
 
   private contact(p:Pop,u:number,fade:number){
+    if(this.crowded){
+      this.draw.glint(p.x,p.y,p.z,.21*fade,.32*fade,accents[p.id],fade);
+      this.draw.glint(p.x,p.y,p.z,.31*fade,.07*fade,ink.foam,fade);
+      return;
+    }
+    if(this.stars.contact(p,p.id,p.power,u,fade))return;
     const n=this.low?3:5;
     for(let i=0;i<n;i++){
       const q=i*2.4+p.yaw;
@@ -160,9 +186,44 @@ export class SpellVisuals {
       const x=p.x+Math.cos(a)*r,z=p.z+Math.sin(a)*r,y=p.y+h+(i%3-1)*.31;
       this.draw.glint(x,y,z,.17*fade,.31*fade,spectra[i%3],fade);
     }
-    for(let i=0;i<3;i++){
+    for(let i=0;i<(this.crowded?1:3);i++){
       const a=p.yaw+i*tau/3+u*.79;
       this.arc(p.x,p.y-.45+i*.23,p.z,.3+u*1.44,a,1.24,.093,spectra[i],fade*.75,.57,.12,ink.foam);
+    }
+  }
+
+  private lantern(p:Pop,u:number,fade:number){
+    const color=accents[p.id],wind=p.id==='gale',tide=p.id==='brook'&&p.power===7;
+    const radius=p.power*(wind?1-.84*u:.16+.84*(1-(1-u)**3));
+    const spin=p.yaw+u*(wind?4.5:1.4);
+    const count=p.id==='frost'?6:this.low?4:7;
+    const start=tide?Math.PI/2-p.yaw-1.32:spin,sweep=tide?2.64:tau;
+    for(let i=0;i<count;i++){
+      const a=start+sweep*i/(tide?count-1:count),dx=Math.cos(a),dz=Math.sin(a);
+      const x=p.x+radius*dx,z=p.z+radius*dz;
+      const y=p.y+Math.sin(u*Math.PI)*(.43+.12*(i%3));
+      if(p.id==='dune'||p.id==='frost'||p.id==='moss'){
+        const w=p.id==='moss'?.19:.13,height=p.id==='frost'?.92:p.id==='dune'?.66:.4;
+        this.draw.facet(x-dz*w,y-.26,z+dx*w,x+dz*w,y-.26,z-dx*w,
+          x+dx*w*2,y+height*fade,z+dz*w*2,color,.87*fade);
+        this.draw.glint(x,y-.07,z,w*.58,height*.43,ink.foam,fade);
+      }else if(p.id==='ember'){
+        this.draw.glint(x,y+u*.6,z,.14,.39,color,fade);
+        this.draw.glint(x,y+u*.6-.1,z,.073,.18,ink.sun,fade);
+      }else if(p.id==='volt'){
+        this.draw.point(p.x,p.y+.62,p.z);
+        this.draw.point(x-dx*.47+dz*.21,y+.38,z-dz*.47-dx*.21);
+        this.draw.point(x-dx*.51-dz*.06,y+.21,z-dz*.51+dx*.06);
+        this.draw.point(x,y,z);
+        this.draw.stroke(.12,color,fade,.6,.08,ink.foam);
+      }else{
+        this.arc(x,y,z,.2+u*.32,a,2.4,.12,color,fade,wind?.62:.26,0,ink.foam);
+      }
+    }
+    const pieces=tide?1:3;
+    for(let i=0;i<pieces;i++){
+      this.arc(p.x,p.y,p.z,radius,start+i*tau/pieces,sweep/pieces*.95,.136,color,.85*fade,
+        wind?.66:.06,0,ink.foam,!wind);
     }
   }
 
@@ -170,6 +231,7 @@ export class SpellVisuals {
     const u=unit(p.age/p.life),fade=unit((1-u)*(p.kind==='hit'?1.42:1.32));
     switch(p.kind){
       case 'hit':this.contact(p,u,fade);break;
+      case 'lantern':this.lantern(p,u,fade);break;
       case 'water':this.splash(p,u,fade);break;
       case 'shell':
         this.shards(p,u,fade);
@@ -244,6 +306,28 @@ export class SpellVisuals {
   private beam(b:Beam){
     const {from:a,to:e,life}=b;
     const dx=e.x-a.x,dy=e.y-a.y,dz=e.z-a.z,d=Math.hypot(dx,dz)||1;
+    if(this.crowded&&b.color==='#eccaff'){
+      this.draw.point(a.x,a.y,a.z);
+      this.draw.point(a.x+dx*.5,a.y+dy*.5+.25,a.z+dz*.5);
+      this.draw.point(e.x,e.y,e.z);
+      this.draw.stroke(.13,ink.prism,unit(life*7),.5,.5,ink.foam);
+      return;
+    }
+    const owner=beamOwner.get(b.color);
+    if(owner){
+      const color=accents[owner],fade=unit(life*6);
+      for(let rail=0;rail<(this.low?1:2);rail++){
+        for(let i=0;i<=8;i++){
+          const u=i/8,curve=Math.sin(u*Math.PI)*(rail?1:-1);
+          const offset=curve*(owner==='volt'?(i%2?.25:-.11):owner==='luna'?.47:.14);
+          const lift=owner==='moss'||owner==='ember'?Math.abs(curve)*.58:curve*.14;
+          this.draw.point(a.x+dx*u+offset*dz/d,a.y+dy*u+lift,a.z+dz*u-offset*dx/d);
+        }
+        this.draw.stroke((rail?.065:.15)*fade,color,fade,.24,.49,ink.foam);
+      }
+      this.draw.glint(e.x,e.y,e.z,.17*fade,.27*fade,color,fade);
+      return;
+    }
     const wind=b.color==='#b5ee98'||b.color==='#bce6a1';
     const water=b.color==='#88eedb',amber=b.color==='#ffc383';
     const relay=water||amber||b.color==='#bce6a1'||b.color==='#d3bcff';
@@ -298,12 +382,13 @@ export class SpellVisuals {
     const yaw=Math.atan2(this.eyeZ-h.z,this.eyeX-h.x);
     for(let j=0;j<5;j++){
       const a=yaw+j*tau/5+.32,steps=this.low?4:6;
+      const crown=.57-.33*unit(Math.cos(a+.48-yaw));
       for(let i=0;i<=steps;i++){
         const u=i/steps,t=a+u*.97,r=radius*(.85+.15*Math.sin(Math.PI*u));
-        const y=h.y+.42+.57*Math.abs(Math.sin(Math.PI*(u+.48)))+(j%2)*.09;
+        const y=h.y+.42+crown*Math.abs(Math.sin(Math.PI*(u+.48)))+(j%2)*.09;
         this.draw.point(h.x+Math.cos(t)*r,y,h.z+Math.sin(t)*r);
         if(i<steps&&j<3){
-          const v=(i+1)/steps,t2=a+v*.97,y2=h.y+.42+.57*Math.abs(Math.sin(Math.PI*(v+.48)))+(j%2)*.09;
+          const v=(i+1)/steps,t2=a+v*.97,y2=h.y+.42+crown*Math.abs(Math.sin(Math.PI*(v+.48)))+(j%2)*.09;
           this.draw.facet(h.x+Math.cos(t)*r,y,h.z+Math.sin(t)*r,h.x+Math.cos(t2)*r,y2,h.z+Math.sin(t2)*r,
             h.x+Math.cos(a+.46)*radius*.54,h.y+.17,h.z+Math.sin(a+.46)*radius*.54,ink.shell,.36*opacity);
         }
@@ -313,16 +398,50 @@ export class SpellVisuals {
     const spin=this.clock*.78;
     this.arc(h.x,h.y+.20,h.z,.88,spin,tau*.64,.09,ink.crust,.65*opacity,.07,.04,ink.milk);
     // A smaller, broken seam when the shield has already absorbed a substantial hit.
-    if(hp>14)this.arc(h.x,h.y+.69,h.z,1.0,spin+Math.PI,1.76,.055,ink.milk,.59*opacity,.60,-.45,ink.shell);
+    if(hp>14)this.arc(h.x,h.y+.58,h.z,1.0,yaw+2.26+.48*Math.sin(spin),1.76,.055,
+      ink.milk,.59*opacity,.60,-.45,ink.shell);
   }
 
-  update(sim:Adventure,h:Hero,eye:Vector3,dt:number,low:boolean){
-    this.sim=sim;this.low=low;this.clock+=dt;this.eyeX=eye.x;this.eyeZ=-eye.z;
+  update(sim:Adventure,h:Hero,eye:Vector3,dt:number,low:boolean,anchors?:StarAnchors,poseAge?:number){
+    this.sim=sim;this.clock+=dt;this.eyeX=eye.x;this.eyeZ=-eye.z;
     this.draw.begin(eye);
     const combat=sim.combat;
-    for(const beam of combat.beams)this.beam(beam);
+    // One burst can trigger a chain per enemy. Thin the secondary hit sparks
+    // before the shared mesh fills; leave the actual hits and their texts alone.
+    this.crowded=combat.beams.length>4||this.pops.reduce((sum,p)=>sum+(p.life?1:0),0)>=9;
+    this.low=low||this.crowded;
+    // A pair of turning husks marks the leading edge, with tapered trails
+    // opposite travel. The opaque core in the scene stays visible from above.
+    for(const s of sim.seeds){
+      const speed=Math.hypot(s.dx,s.dz)||1,dx=s.dx/speed,dz=s.dz/speed;
+      const steps=low?4:9;
+      for(let side=0;side<2;side++){
+        for(let i=0;i<=steps;i++){
+          const u=i/steps,a=this.clock*6+side*Math.PI-u*3.73;
+          const r=.088+Math.sin(u*Math.PI)*.11,back=u*.97-.095,flank=Math.cos(a)*r;
+          this.draw.point(s.x-dx*back+dz*flank,s.y+Math.sin(a)*r,s.z-dz*back-dx*flank);
+        }
+        this.draw.stroke(.086,ink.milk,.98,.52,.02,side?ink.shell:0xff7951);
+      }
+      this.draw.glint(s.x,s.y,s.z,.265,.286,ink.sun,.78);
+    }
+    const light=combat.lantern.pending?sim.character:combat.lantern.ready;
+    if(light){
+      const count=combat.lantern.pending?3:1;
+      for(let i=0;i<count;i++){
+        const a=this.clock*3+i*tau/count;
+        this.draw.glint(h.x+.91*Math.cos(a),h.y+1.05+.22*Math.sin(a*2),h.z+.91*Math.sin(a),.12,.24,accents[light],1);
+        this.arc(h.x,h.y+.84,h.z,.91,a-.87,.87,.066,accents[light],.8,.21+.22*Math.sin(a*2),0,ink.foam);
+      }
+    }
+    this.stars.update(sim,h,eye,dt,this.low,anchors);
+    for(const beam of combat.beams)if(!this.stars.beam(beam))this.beam(beam);
     for(const b of combat.bubbles)this.bubble(b);
-    if(combat.shieldTime>0&&combat.shieldHp>0)this.shell(h,combat.shieldTime,combat.shieldHp);
+    if(combat.shieldTime>0&&combat.shieldHp>0){
+      if(combat.star.lit)this.stars.lampShield(h,combat.star.miracle,combat.shieldTime);
+      else if(combat.star.woven)this.stars.guard(h,combat.shieldTime,combat.shieldHp);
+      else this.shell(h,combat.shieldTime,combat.shieldHp);
+    }
 
     if(combat.rush)this.rush(h,combat.rush);
     for(const r of combat.remnants)this.rush(r,r,true);
@@ -339,9 +458,12 @@ export class SpellVisuals {
       if(Math.hypot(f.x-h.x,f.z-h.z)>30)continue;
       const fade=unit(f.remaining*3),turn=this.clock*(f.owner==='mouse'?5:1.4);
       if(f.owner==='mouse'){
-        for(let i=0;i<(low?2:3);i++)this.arc(f.x,f.y+.25+i*.29,f.z,.8+i*.18,turn+i*2.26,3.07,
-          .17,i===1?ink.lime:ink.wind,fade*.88,1.12,-.38,ink.leaf);
-        this.draw.glint(f.x+.62*Math.cos(turn),f.y+1.22,f.z+.62*Math.sin(turn),.091,.2,ink.leaf,fade*.81);
+        // The wind stays at the cast point. Lower the ribbons while the
+        // performer is standing inside, so the turn never cuts across the eyes.
+        const rise=unit((Math.hypot(f.x-h.x,f.z-h.z)-.9)/1.3);
+        for(let i=0;i<(this.low?2:3);i++)this.arc(f.x,f.y+.19+i*(.095+.19*rise),f.z,.8+i*.18,turn+i*2.26,3.07,
+          .12,i===1?ink.lime:ink.wind,fade*.88,.34+.78*rise,-.38,ink.leaf);
+        this.draw.glint(f.x+.62*Math.cos(turn),f.y+.56+.66*rise,f.z+.62*Math.sin(turn),.091,.16,ink.leaf,fade*.81);
       }else{
         const y=f.y+1.91+.22*Math.sin(this.clock*2.9);
         for(let i=0;i<3;i++){
@@ -353,8 +475,13 @@ export class SpellVisuals {
       }
     }
     // Short accents stay sparse when clustered. Leave nearly all ground and silhouettes exposed.
-    for(const e of sim.foes){
-      if((e.wetUntil<=sim.now&&e.markUntil<=sim.now)||!sim.targetable(e)||Math.hypot(e.x-h.x,e.z-h.z)>25)continue;
+    for(const e of combat.opponents){
+      const bound=combat.star.bound(e),hunted=combat.star.hunted(e),frozen=combat.star.frozen(e),sealed=combat.star.sealed(e);
+      if((!bound&&!hunted&&!frozen&&!sealed&&e.wetUntil<=sim.now&&e.markUntil<=sim.now)||!sim.targetable(e)||Math.hypot(e.x-h.x,e.z-h.z)>25)continue;
+      if(frozen)this.stars.frozen(e);
+      if(sealed)this.stars.sealed(e.x,e.y+(e.kind==='boss'?3.12:1.93)+(hunted?.4:0),e.z);
+      if(bound)this.stars.bind(e);
+      if(hunted)this.stars.hunted(e.x,e.y+(e.kind==='boss'?3.12:1.93),e.z);
       if(e.wetUntil>sim.now){
         const r=e.kind==='boss'?1.52:.57,t=this.clock*1.9;
         this.arc(e.x,e.y+.12,e.z,r,t,1.31,.093,ink.deepWater,.9,.14,0,ink.foam);
@@ -362,6 +489,7 @@ export class SpellVisuals {
       }
       if(e.markUntil>sim.now){
         const y=e.y+(e.kind==='boss'?2.64:e.kind==='wisp'?1.55:1.49)+.083*Math.cos(this.clock*4);
+        if(combat.star.hasFlower(e)){this.stars.flowerMark(e.x,y,e.z);continue;}
         this.draw.glint(e.x,y,e.z,.20,.28,ink.plum,.88);
         this.draw.glint(e.x,y+.03,e.z,.095,.17,ink.foam,.95);
       }
@@ -372,6 +500,11 @@ export class SpellVisuals {
       p.age+=dt;
       if(p.age>=p.life)p.life=0;
     }
+    // The optional flourish only uses space left by actual attacks, fields and contacts.
+    if(sim.busy==='Burst')this.glimmer.paint(sim.character,poseAge??sim.actionAge,h,eye,this.low);
+    if((sim.busy==='Slam'||sim.busy==='Burst')&&
+       !(sim.character==='egg'&&sim.busy==='Slam'&&combat.shieldHp<=0))
+      this.founders.paint(sim.character,sim.busy,poseAge??sim.actionAge,h,eye,this.low);
     this.draw.finish();
   }
 }

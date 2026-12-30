@@ -1,0 +1,57 @@
+{
+  "blender": "5.2.0 LTS",
+  "glb_bytes": 805184,
+  "triangles": 28776,
+  "models": {
+    "PostSkiff": {
+      "triangles": 28776,
+      "size_xyz_blender": [
+        2.67,
+        7.786,
+        8.214
+      ],
+      "bounds_gltf": [
+        [
+          -1.3352,
+          -0.59,
+          -4.038
+        ],
+        [
+          1.3352,
+          7.6239,
+          3.7483
+        ]
+      ],
+      "axis_mount_blender": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "sha256": "e1a518d16fe37e38038ca8493ef3bea0e6ba5a4911586393ccdec919c0583b57",
+  "primitives": 1,
+  "vertices": 17536,
+  "minimum_triangle_m2": 7.69987400417449e-06,
+  "groups": 16,
+  "contact_islands": 1,
+  "color": "linear Paint FLOAT VEC3",
+  "waterline_length_m": 6.7522,
+  "lights_gltf": [
+    [
+      0,
+      1.14,
+      -3.85
+    ],
+    [
+      -0.81,
+      1.72,
+      2.68
+    ],
+    [
+      0.81,
+      1.72,
+      2.68
+    ]
+  ]
+}

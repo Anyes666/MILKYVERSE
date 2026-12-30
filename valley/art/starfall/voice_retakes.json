@@ -1,0 +1,8967 @@
+{
+ "aban-v12hc68a": {
+  "ref": 1,
+  "speed": 1.01,
+  "seed": 1176793,
+  "text": "别拉窗帘。外面那个人，每到一扇窗前，都要挥一次手。",
+  "engine": "v2Pro"
+ },
+ "aban-v15ack82": {
+  "ref": 1,
+  "speed": 1.01,
+  "seed": 421925,
+  "text": "一张也没拍糊。这回，大家都坐稳了。",
+  "engine": "v2Pro"
+ },
+ "aban-v188f9yo": {
+  "ref": 1,
+  "speed": 1.01,
+  "seed": 421840,
+  "text": "噢，原来拍的是倒影。怪不得那片云，游得这么快。",
+  "engine": "v2Pro"
+ },
+ "aban-v1bnjn01": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "看碗底的倒影！是山顶的石鼓。把信拿来，我知道收件人怎么写了。",
+  "engine": "v4"
+ },
+ "aban-v1c9v8u1": {
+  "ref": 1,
+  "speed": 1.027,
+  "seed": 727270,
+  "text": "那枚胸针挂住了门帘。燕子朝里飞的。"
+ },
+ "aban-v1fptk6x": {
+  "ref": 1,
+  "speed": 1.01,
+  "seed": 33081,
+  "text": "快门线记好了。你忘了数三也没事，尾巴，已经学会等了。",
+  "engine": "v4"
+ },
+ "aban-v1g5vrqn": {
+  "ref": 1,
+  "speed": 1.01,
+  "seed": 18207,
+  "text": "奶花母树底下有几块影子，跟我背上的斑点一模一样。",
+  "engine": "v2Pro",
+  "reading": {
+   "模": "mu2"
+  }
+ },
+ "aban-v1ho7wgr": {
+  "ref": 1,
+  "speed": 0.972,
+  "seed": 18774,
+  "text": "桥洞里的风，画成什么样子，才像有人在叫他呢？",
+  "engine": "v4"
+ },
+ "aban-v1jz1pc7": {
+  "ref": 1,
+  "speed": 1.011,
+  "seed": 90102,
+  "text": "我给车票，拍了张照。洗出来，背面是明天。",
+  "engine": "v2Pro"
+ },
+ "aban-v1oi5o0s": {
+  "ref": 1,
+  "speed": 1.047,
+  "seed": 592416,
+  "text": "墙上有面粉印。看来阿鼠也从这儿拐过弯。"
+ },
+ "aban-v1rijmji": {
+  "ref": 1,
+  "speed": 1.038,
+  "seed": 728009,
+  "text": "两张椅子卡在车门口。谁也不肯先过去。"
+ },
+ "aban-v1v42mek": {
+  "ref": 1,
+  "speed": 1.01,
+  "seed": 421823,
+  "text": "刚洗出来的照片。你帮我看看，哪一头朝上？",
+  "engine": "v2Pro"
+ },
+ "aban-v1wf4y1s": {
+  "ref": 1,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "看镜头。"
+ },
+ "aban-v1yivgtq": {
+  "ref": 1,
+  "speed": 1.024,
+  "seed": 591677,
+  "text": "线头勾住了。把红绳再放一点，墙后还有人。"
+ },
+ "aban-v2u1gl2": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "空车也赶着去吃饭？",
+  "engine": "v4"
+ },
+ "aban-v3u7riz": {
+  "ref": 1,
+  "speed": 0.97,
+  "seed": 893800,
+  "text": "给他留一行吧。等他自己想起来。",
+  "reading": {
+   "行": "hang2"
+  }
+ },
+ "aban-v70dzbk": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "先来谱架旁听一遍。记不住音高，就看看哪个碗在亮。",
+  "engine": "v4"
+ },
+ "aban-v79kz3b": {
+  "ref": 1,
+  "speed": 1.024,
+  "seed": 735175,
+  "text": "把回执对着镜子看。两个人的笔迹，一深一浅。"
+ },
+ "aban-v9m44kc": {
+  "ref": 1,
+  "speed": 0.972,
+  "seed": 18774,
+  "text": "我把锅盖的第二声涂重了一点。小晚能看懂吗？",
+  "engine": "v4"
+ },
+ "aban-v9y6ek": {
+  "ref": 1,
+  "speed": 1.01,
+  "seed": 421857,
+  "text": "尾巴露出来了？别裁。就当我也在合照里。",
+  "engine": "v2Pro"
+ },
+ "aban-vh6p1sd": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "再等一滴。那片叶子就快托不住了。",
+  "engine": "v4"
+ },
+ "aban-vhyya6c": {
+  "ref": 1,
+  "speed": 1.047,
+  "seed": 735914,
+  "text": "行李牌在镜子里转了个向。开往家里。"
+ },
+ "aban-vm834f2": {
+  "ref": 1,
+  "speed": 1.027,
+  "seed": 593894,
+  "text": "光从背后打过去。瞧，地上细细的那一条。"
+ },
+ "aban-vmo7dhd": {
+  "ref": 1,
+  "speed": 0.973,
+  "seed": 225420,
+  "text": "把爪印留给我。你往前走，别回头看镜头。",
+  "engine": "v4"
+ },
+ "aban-vn9ut0x": {
+  "ref": 1,
+  "speed": 0.96,
+  "seed": 41669,
+  "text": "手镜，再往下偏一点。这回我想拍，咱俩刚碰到的手。",
+  "engine": "v4"
+ },
+ "aban-vq4nmap": {
+  "ref": 1,
+  "speed": 0.972,
+  "seed": 18774,
+  "text": "那是接你的人。走到这儿，你就看见了。",
+  "engine": "v4"
+ },
+ "aster-01": {
+  "ref": 1,
+  "speed": 1.015,
+  "seed": 5427,
+  "text": "星柚。左口袋是副官小满。口令只有一条，活着回来。听明白就走。"
+ },
+ "aster-02": {
+  "ref": 1,
+  "speed": 1.015,
+  "seed": 5438,
+  "text": "接管现场。"
+ },
+ "aster-03": {
+  "ref": 1,
+  "speed": 1.015,
+  "seed": 5449,
+  "text": "小满，封路。"
+ },
+ "aster-04": {
+  "ref": 1,
+  "speed": 0.97,
+  "seed": 18803,
+  "text": "全队出击。清场！"
+ },
+ "aster-05": {
+  "ref": 1,
+  "speed": 1.015,
+  "seed": 5471,
+  "text": "全员到齐。小满，别偷吃奖品。"
+ },
+ "aster-06": {
+  "ref": 1,
+  "speed": 1.015,
+  "seed": 5955,
+  "text": "它叫小满。它负责可爱，我负责把桥炸开。"
+ },
+ "aster-07": {
+  "ref": 1,
+  "speed": 1.015,
+  "seed": 5977,
+  "text": "看上面。雨水冻成了一座倒悬的冰桥。每十二滴就把水送回起点。你修的那座，丑，但安全。"
+ },
+ "aster-08": {
+  "ref": 1,
+  "speed": 1.015,
+  "seed": 5988,
+  "text": "撤销刚才的指令。桥洞下面有人。黄色雨靴，抱膝，没带伞。"
+ },
+ "aster-09": {
+  "ref": 1,
+  "speed": 1.015,
+  "seed": 6010,
+  "text": "这里只有一条撤退标准。点完名，一个不少。你选位置。"
+ },
+ "aster-10": {
+  "ref": 1,
+  "speed": 1.015,
+  "seed": 6021,
+  "text": "小满，沿标线走。到他手边再松口。三，二，一。"
+ },
+ "aster-11": {
+  "ref": 1,
+  "speed": 1.015,
+  "seed": 6032,
+  "text": "我切开雨幕，你替我报秒。多给它半秒。它腿短。"
+ },
+ "aster-12": {
+  "ref": 1,
+  "speed": 1.015,
+  "seed": 6043,
+  "text": "抗议驳回。回来领鱼。"
+ },
+ "aster-13": {
+  "ref": 1,
+  "speed": 1.015,
+  "seed": 41811,
+  "text": "回收十二滴雨声，送到屋檐下。沿途遇到雨影，清掉。"
+ },
+ "aster-14": {
+  "ref": 1,
+  "speed": 1.015,
+  "seed": 6076,
+  "text": "保温。写进报告里。再多写一个字，明天你值夜。"
+ },
+ "aster-15": {
+  "ref": 1,
+  "speed": 0.94,
+  "seed": 41811,
+  "text": "名单给我，晴玲！"
+ },
+ "aster-16": {
+  "ref": 1,
+  "speed": 1.015,
+  "seed": 6241,
+  "text": "小满，爪印盖在这里。最后一项，核对点名人。"
+ },
+ "aster-17": {
+  "ref": 1,
+  "speed": 1.015,
+  "seed": 6285,
+  "text": "撤离路线已标红。终点，桌边空着的那张椅子。"
+ },
+ "aster-v11n0tot": {
+  "ref": 1,
+  "speed": 1.076,
+  "seed": 742169,
+  "text": "桌上敲了两下！副官要撤，我去接。"
+ },
+ "aster-v11ye1yw": {
+  "ref": 1,
+  "speed": 1.01,
+  "seed": 757636,
+  "text": "到站。全员留在原位。听小晚的。"
+ },
+ "aster-v14zrwc0": {
+  "ref": 1,
+  "speed": 0.972,
+  "seed": 18774,
+  "text": "靠窗座位已分配。小满又交了一份申请，要求把窗户也带走。",
+  "engine": "v4"
+ },
+ "aster-v15a6xi1": {
+  "ref": 1,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "一、二、三、四。我们都到家了。石鼓，轮到你啦！"
+ },
+ "aster-v1667vap": {
+  "ref": 1,
+  "speed": 0.9889999999999999,
+  "seed": 800130,
+  "text": "保持安静。副官，打呼噜也算。",
+  "engine": "v4"
+ },
+ "aster-v17kzt5q": {
+  "ref": 1,
+  "speed": 1.054,
+  "seed": 421449,
+  "text": "潜伏训练？准了。我亲自计时。打一次呼噜，加练十分钟。",
+  "engine": "v2Pro"
+ },
+ "aster-v18196wu": {
+  "ref": 1,
+  "speed": 1.035,
+  "seed": 929674,
+  "text": "解除警戒。它是来接你下班的。",
+  "engine": "v2Pro"
+ },
+ "aster-v18ngvxl": {
+  "ref": 1,
+  "speed": 1.01,
+  "seed": 635680,
+  "text": "入口两处。红笔给我。副官，松口。"
+ },
+ "aster-v18y3v5z": {
+  "ref": 1,
+  "speed": 1.015,
+  "seed": 29258,
+  "text": "路牌可以换，星星不会。抬头，报告你的位置。",
+  "engine": "v2Pro",
+  "reading": {
+   "星": "xing1"
+  }
+ },
+ "aster-v19bhc6i": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "判断合格。隐蔽不合格。你肚子响了四回。",
+  "engine": "v4"
+ },
+ "aster-v1bbres7": {
+  "ref": 1,
+  "speed": 0.972,
+  "seed": 18774,
+  "text": "坐垫划了两份。副官提出异议，它说尾巴要单独买票。",
+  "engine": "v4"
+ },
+ "aster-v1d6xxmy": {
+  "ref": 1,
+  "speed": 1.035,
+  "seed": 928964,
+  "text": "左肩两层，袖口三层。里面再缝个口袋。",
+  "engine": "v2Pro"
+ },
+ "aster-v1fy4mwf": {
+  "ref": 1,
+  "speed": 1.022,
+  "seed": 1176880,
+  "text": "名单上少了一个。把笔给我。你坐哪儿，我记得。",
+  "engine": "v2Pro"
+ },
+ "aster-v1hftom9": {
+  "ref": 1,
+  "speed": 1.015,
+  "seed": 421602,
+  "text": "清点人数。队尾那位，别看别人。我在叫你。",
+  "engine": "v2Pro"
+ },
+ "aster-v1hsfck6": {
+  "ref": 1,
+  "speed": 1.035,
+  "seed": 929461,
+  "text": "报方位。还有，把你手里的鱼干收起来。",
+  "engine": "v2Pro"
+ },
+ "aster-v1iwpnn3": {
+  "ref": 1,
+  "speed": 1.035,
+  "seed": 929177,
+  "text": "能装下一只受惊的猫。保密。",
+  "engine": "v2Pro"
+ },
+ "aster-v1j8hdoj": {
+  "ref": 1,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "静音腰带试过了。对付你肚子里的动静，还是馒头管用。"
+ },
+ "aster-v1jxhdg1": {
+  "ref": 1,
+  "speed": 0.972,
+  "seed": 18774,
+  "text": "半个座位。剩下那半个，它叫我坐。，准了。",
+  "engine": "v4"
+ },
+ "aster-v1l6t24j": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "翻译一下。干得好，可以回去睡了。后面那段涉及我个人，略。",
+  "engine": "v4"
+ },
+ "aster-v1lo4tcz": {
+  "ref": 1,
+  "speed": 0.978,
+  "seed": 777928,
+  "text": "行李认领完毕，阿鼠，你背上怎么又长出一个？",
+  "reading": {
+   "长": "zhang3"
+  }
+ },
+ "aster-v1lpped6": {
+  "ref": 1,
+  "speed": 0.892,
+  "seed": 65127,
+  "text": "顺路，走！",
+  "engine": "v4",
+  "reading": {
+   "顺": "shun4",
+   "路": "lu4"
+  }
+ },
+ "aster-v1lxsqjd": {
+  "ref": 1,
+  "speed": 1.021,
+  "seed": 646541,
+  "text": "口袋里又压出那弯月牙了。坐稳，副官。"
+ },
+ "aster-v1pieth": {
+  "ref": 1,
+  "speed": 1.015,
+  "seed": 421976,
+  "text": "最后一次交接。小晚，这次由你自己报到。",
+  "engine": "v2Pro"
+ },
+ "aster-v1sfmdiu": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "一号座签已固定。乘客刚申请离座，我陪它去喝了口水。",
+  "engine": "v4"
+ },
+ "aster-v1v3clzj": {
+  "ref": 1,
+  "speed": 1.007,
+  "seed": 647280,
+  "text": "静音腰带有效。副官已潜入我的口袋。"
+ },
+ "aster-v1vxe2ux": {
+  "ref": 1,
+  "speed": 1.01,
+  "seed": 753941,
+  "text": "指令已清除。头一回听见轮子打哈欠。"
+ },
+ "aster-v1xhgzsn": {
+  "ref": 1,
+  "speed": 1.04,
+  "seed": 421415,
+  "text": "小满离岗三分四十二秒。它说在巡逻。查一下脚印。",
+  "engine": "v2Pro"
+ },
+ "aster-v1ylzptu": {
+  "ref": 1,
+  "speed": 1.021,
+  "seed": 666785,
+  "text": "队尾的灯，留着。小晚要看自己的票。"
+ },
+ "aster-v2xmyk": {
+  "ref": 1,
+  "speed": 0.972,
+  "seed": 6539,
+  "text": "座椅试过沙坑了。头一声落地，第二声小满打呼噜。通过。",
+  "engine": "v4"
+ },
+ "aster-v3fvs90": {
+  "ref": 1,
+  "speed": 1.025,
+  "seed": 661612,
+  "text": "暗区已过。队尾那盏灯，等我下令再关。"
+ },
+ "aster-v7morge": {
+  "ref": 1,
+  "speed": 1.03,
+  "seed": 644324,
+  "text": "小满，看准水面。我的手给你踩。"
+ },
+ "aster-v8kq7cp": {
+  "ref": 1,
+  "speed": 1.001,
+  "seed": 697199,
+  "text": "假哨已停。耳朵给我检查。两只。",
+  "reading": {
+   "两": "liang3",
+   "只": "zhi1"
+  }
+ },
+ "aster-vazgl5v": {
+  "ref": 1,
+  "speed": 0.973,
+  "seed": 92144,
+  "text": "因为我给它的最后一个口令，是按住。撤销口令时，它已经上岸。水底下这只，没听见。",
+  "engine": "v4"
+ },
+ "aster-vdf23qc": {
+  "ref": 1,
+  "speed": 1.007,
+  "seed": 748992,
+  "text": "最后一行还有空位。谁也不准把纸裁短。",
+  "reading": {
+   "行": "hang2",
+   "空": "kong4"
+  }
+ },
+ "aster-ve467ku": {
+  "ref": 1,
+  "speed": 0.938,
+  "seed": 42730,
+  "text": "椅腿垫了块斜挡木。副官磨过爪，没动。准许在客！",
+  "engine": "v4"
+ },
+ "aster-veunmqt": {
+  "ref": 1,
+  "speed": 1.01,
+  "seed": 666046,
+  "text": "补票一张。请乘客签字，按手印也行。"
+ },
+ "aster-vexpr6r": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "修订禁令。往左让十五厘米。",
+  "engine": "v4"
+ },
+ "aster-vfrqrhq": {
+  "ref": 1,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "跟紧。到坡脚休息。尤其是你。没人批准空降。"
+ },
+ "aster-vjjx9p7": {
+  "ref": 1,
+  "speed": 0.942,
+  "seed": 18774,
+  "text": "当时记录，衣服一件，乘客，零，名。救生衣回收，区域清空。",
+  "engine": "v4"
+ },
+ "aster-vn5zs69": {
+  "ref": 1,
+  "speed": 1.007,
+  "seed": 640853,
+  "text": "红线归位。笔给我，我敲回去。"
+ },
+ "aster-vnm9b10": {
+  "ref": 1,
+  "speed": 1.035,
+  "seed": 929319,
+  "text": "……尺寸合格。再做五件。",
+  "engine": "v2Pro"
+ },
+ "aster-vo51gee": {
+  "ref": 1,
+  "speed": 0.969,
+  "seed": 50143,
+  "text": "接得准，松口还得练。"
+ },
+ "aster-vo9vyph": {
+  "ref": 1,
+  "speed": 1.022,
+  "seed": 1176300,
+  "text": "椅子不许收。就算只剩一个人没回来，也得留着。",
+  "engine": "v2Pro"
+ },
+ "aster-vqu281f": {
+  "ref": 1,
+  "speed": 1.021,
+  "seed": 663090,
+  "text": "副官，盯紧小晚。它又绕到后头推车了。"
+ },
+ "aster-vs7ap04": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 28385,
+  "text": "封存现场。没收赃物。副官，先把你胡子上的证据擦了。",
+  "engine": "v4"
+ },
+ "aster-vsahfw": {
+  "ref": 1,
+  "speed": 0.966,
+  "seed": 30395,
+  "text": "边界，往外挪两寸。给副官留一条回营的路。",
+  "engine": "v2Pro"
+ },
+ "aster-vt2b1ke": {
+  "ref": 1,
+  "speed": 1.035,
+  "seed": 929532,
+  "text": "目标锁定。我来断后。",
+  "engine": "v2Pro"
+ },
+ "aster-vtpk687": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 708060,
+  "text": "星图翻正了，月眠！你脸上那张，还是反的。",
+  "reading": {
+   "眠": "mian2"
+  }
+ },
+ "aster-vtw2w2v": {
+  "ref": 1,
+  "speed": 0.972,
+  "seed": 18774,
+  "text": "画错了。最后这一步，你比我多画了一个人。",
+  "engine": "v4"
+ },
+ "aster-vuddugx": {
+  "ref": 1,
+  "speed": 1.015,
+  "seed": 421551,
+  "text": "禁区边缘有新脚印。小满，收起尾巴，你暴露了。",
+  "engine": "v2Pro"
+ },
+ "aster-vvp7gdo": {
+  "ref": 1,
+  "speed": 1.022,
+  "seed": 1176242,
+  "text": "报告写的是追击。哨子上那圈鱼油，怎么解释？",
+  "engine": "v2Pro"
+ },
+ "aster-vvvgj83": {
+  "ref": 1,
+  "speed": 1.001,
+  "seed": 700894,
+  "text": "哨绳松了，我的手还在这儿，慢慢来。",
+  "reading": {
+   "绳": "sheng2"
+  }
+ },
+ "aster-vwj2ska": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "胡须在工作。眼睛轮休。",
+  "engine": "v4"
+ },
+ "beast-v1ryq00h": {
+  "ref": 1,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "呼噜！那是我拉过的第一满车笑声。"
+ },
+ "brook-v12yg2br": {
+  "ref": 1,
+  "speed": 0.972,
+  "seed": 18774,
+  "text": "一、二，起！哎，怎么少了一朵？",
+  "engine": "v4"
+ },
+ "brook-v140e01c": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "别替我擦啦，我最喜欢胡子上挂着水珠了。",
+  "engine": "v4"
+ },
+ "brook-v153w28e": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "船靠好啦！岸上谁家煮了牛奶？飘得可真远。",
+  "engine": "v4"
+ },
+ "brook-v179rqck": {
+  "ref": 1,
+  "speed": 1.038,
+  "seed": 612951,
+  "text": "雨绕过燕子窝，拐上你辫子了。"
+ },
+ "brook-v1abodfv": {
+  "ref": 1,
+  "speed": 1.021,
+  "seed": 707101,
+  "text": "纸包才下车，那头就有人开瓶盖了。",
+  "engine": "v4",
+  "reading": {
+   "瓶": "ping2",
+   "盖": "gai4"
+  }
+ },
+ "brook-v1apotsx": {
+  "ref": 1,
+  "speed": 1.021,
+  "seed": 722911,
+  "text": "晴铃，你那份干地，船长看着呢。",
+  "engine": "v4",
+  "reading": {
+   "晴": "qing2",
+   "铃": "ling2",
+   "看": "kan1"
+  }
+ },
+ "brook-v1dn04dq": {
+  "ref": 1,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "船靠岸啦！给我留的那碗，可不许偷偷喝掉。"
+ },
+ "brook-v1eyo627": {
+  "ref": 1,
+  "speed": 0.972,
+  "seed": 6539,
+  "text": "浅滩那张票，我另打了俩孔。给鞋的，省得它们又逃票。",
+  "engine": "v4"
+ },
+ "brook-v1f003ik": {
+  "ref": 1,
+  "speed": 1.038,
+  "seed": 592707,
+  "text": "帽子倒会挑，落在檐下最干的地方。",
+  "reading": {
+   "倒": "dao4",
+   "挑": "tiao1"
+  }
+ },
+ "brook-v1gdzri2": {
+  "ref": 1,
+  "speed": 0.969,
+  "seed": 50143,
+  "text": "晴铃，檐下算你家吗？"
+ },
+ "brook-v1haaalc": {
+  "ref": 1,
+  "speed": 1.01,
+  "seed": 1175778,
+  "text": "先别擦船底。你看，这个脚印要在水里才看得全。",
+  "engine": "v2Pro"
+ },
+ "brook-v1hgt3vb": {
+  "ref": 1,
+  "speed": 1.042,
+  "seed": 756897,
+  "text": "最后一位乘客也上车了。票就夹在耳朵后头。"
+ },
+ "brook-v1jdedsj": {
+  "ref": 1,
+  "speed": 1.01,
+  "seed": 6721,
+  "text": "以后绕水车，我让最小那只坐船尾，倒着华，它就领头啦！",
+  "engine": "v2Pro"
+ },
+ "brook-v1ljdj83": {
+  "ref": 1,
+  "speed": 1.038,
+  "seed": 602829,
+  "text": "岸上那只手一伸过来，船就不晃了。"
+ },
+ "brook-v1sxzt6f": {
+  "ref": 1,
+  "speed": 1.01,
+  "seed": 15523,
+  "text": "你看，跟昨天在滩上排的一模一样。它妈在前，它在后。中间那块儿归你的鞋。",
+  "engine": "v2Pro",
+  "reading": {
+   "模": "mu2"
+  }
+ },
+ "brook-v1vg2rwr": {
+  "ref": 1,
+  "speed": 0.942,
+  "seed": 18774,
+  "text": "泼你一身！",
+  "engine": "v4"
+ },
+ "brook-v1xd8vi1": {
+  "ref": 1,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "顺水回家喽！"
+ },
+ "brook-v1xhemrk": {
+  "ref": 1,
+  "speed": 0.972,
+  "seed": 48109,
+  "text": "去营地正南的河口，朝水面开阔的地方看。能把那条有红白帆的邮船，连船舷，一起拍给我吗？",
+  "engine": "v4"
+ },
+ "brook-v1y7f0a8": {
+  "ref": 1,
+  "speed": 1.021,
+  "seed": 699935,
+  "text": "晴铃，低点头，船长帽借你挡雨。",
+  "engine": "v4",
+  "reading": {
+   "晴": "qing2",
+   "铃": "ling2"
+  }
+ },
+ "brook-v2gnld1": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "浪来了！抓紧我！",
+  "engine": "v4"
+ },
+ "brook-v2iopu5": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "一千只空瓶呢？",
+  "engine": "v4"
+ },
+ "brook-v3yvu22": {
+  "ref": 1,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "坐稳喽。咱们倒着进，好让它看清轮子底下。"
+ },
+ "brook-v41f35e": {
+  "ref": 1,
+  "speed": 1.01,
+  "seed": 421959,
+  "text": "我没踮脚。是浪！这么一点点的浪。",
+  "engine": "v2Pro"
+ },
+ "brook-v9g7mcc": {
+  "ref": 1,
+  "speed": 1.01,
+  "seed": 928467,
+  "text": "那我去拿两张躺椅。",
+  "engine": "v2Pro"
+ },
+ "brook-v9nd8nd": {
+  "ref": 1,
+  "speed": 0.952,
+  "seed": 11634,
+  "text": "按我的经验，谁家收了热牛奶，肯定会还，一只洗干净的瓶子。",
+  "engine": "v4",
+  "reading": {
+   "还": "huan2"
+  }
+ },
+ "brook-vai0hgr": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "刚才她跟右边也是这么说的。",
+  "engine": "v4"
+ },
+ "brook-vbhhi90": {
+  "ref": 1,
+  "speed": 0.972,
+  "seed": 18774,
+  "text": "等等，那头还在河对岸。咱俩得同时把绳子提起来。",
+  "engine": "v4"
+ },
+ "brook-vcbopd": {
+  "ref": 1,
+  "speed": 0.973,
+  "seed": 225420,
+  "text": "看我倒着划。怎么，怕我撞上？那你可得，帮我看着。",
+  "engine": "v4"
+ },
+ "brook-vcczdf3": {
+  "ref": 1,
+  "speed": 1.024,
+  "seed": 788517,
+  "text": "开船的时候，水底下是灯。回来时，都是窗。"
+ },
+ "brook-vfimm12": {
+  "ref": 1,
+  "speed": 1.047,
+  "seed": 600612,
+  "text": "听，船头的牛奶瓶比我先喊靠岸。"
+ },
+ "brook-vfjfnlt": {
+  "ref": 1,
+  "speed": 1.027,
+  "seed": 605785,
+  "text": "船绳一松，回来的空瓶子响得真脆。"
+ },
+ "brook-vgvityu": {
+  "ref": 1,
+  "speed": 1.042,
+  "seed": 594924,
+  "text": "刚上车那滴雨，一路坐的是我的帽子。"
+ },
+ "brook-vio8oep": {
+  "ref": 1,
+  "speed": 1.027,
+  "seed": 622334,
+  "text": "看你两手都握着勺子，票就塞你兜里喽。"
+ },
+ "brook-vjbmps6": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "靠稳喽。岸上那两堆包裹，你打算怎么送？",
+  "engine": "v4"
+ },
+ "brook-vls7elk": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 76260,
+  "text": "那根蓝皮筋还扎得牢牢的。她一回头，两条辫子一起抽我脸上了。",
+  "engine": "v4",
+  "reading": {
+   "扎": "za1"
+  }
+ },
+ "brook-vnriiiy": {
+  "ref": 1,
+  "speed": 1.048,
+  "seed": 421942,
+  "text": "多了整整两格！这顶帽子，明年还戴。",
+  "engine": "v2Pro"
+ },
+ "brook-vpomjfw": {
+  "ref": 1,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "都坐稳啦。小晚，车轮子这回肯听你的了。"
+ },
+ "brook-vpsnkg6": {
+  "ref": 1,
+  "speed": 1.01,
+  "seed": 928325,
+  "text": "糟了，这下谁来报时？",
+  "engine": "v2Pro"
+ },
+ "brook-vrbz0ft": {
+  "ref": 1,
+  "speed": 1.02,
+  "seed": 31198,
+  "text": "站稳啦。来，帮船长量量，今年长高多少？",
+  "engine": "v4",
+  "reading": {
+   "量": "liang2"
+  }
+ },
+ "brook-vtoe2ni": {
+  "ref": 1,
+  "speed": 1.01,
+  "seed": 421296,
+  "text": "坐反啦？不怕，我这艘船，船尾也能带路。",
+  "engine": "v2Pro"
+ },
+ "brook-vuv0t6b": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "知道。你在房顶上咯咯笑。",
+  "engine": "v4"
+ },
+ "brook-vvkaso6": {
+  "ref": 1,
+  "speed": 1.01,
+  "seed": 928112,
+  "text": "这朵还没开。要不要把钟拨慢一点？",
+  "engine": "v2Pro"
+ },
+ "brook-vy09nil": {
+  "ref": 1,
+  "speed": 0.973,
+  "seed": 92144,
+  "text": "小船长，凌溪！小的是船，你，上船！",
+  "engine": "v4"
+ },
+ "drum-v1m3bnyl": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "汤凉得刚好。你们真的，等我吃饭了。",
+  "engine": "v4"
+ },
+ "drum-v8yi2aa": {
+  "ref": 1,
+  "speed": 1.035,
+  "seed": 19000,
+  "text": "这只碗不用再空着了。以后拍饭桌，叫我一起摆碗。",
+  "engine": "v2Pro",
+  "reading": {
+   "空": "kong1",
+   "着": "zhe5"
+  }
+ },
+ "drum-vhvj1mt": {
+  "ref": 1,
+  "speed": 0.972,
+  "seed": 48109,
+  "text": "还有，一只空碗吗？",
+  "engine": "v4"
+ },
+ "drum-vyxbxls": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "我坐的这儿，从前是个空位。每年都有人摆一只蓝碗。",
+  "engine": "v4"
+ },
+ "dune-v11qsswv": {
+  "ref": 1,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "拆开铺到梁上，足够挡风。只是剪开了，明天穿什么？"
+ },
+ "dune-v14vyryn": {
+  "ref": 1,
+  "speed": 1.042,
+  "seed": 753202,
+  "text": "板子传到了。名字都朝外，留给它自己挑。"
+ },
+ "dune-v1653chw": {
+  "ref": 1,
+  "speed": 1.024,
+  "seed": 723106,
+  "text": "我给衣带的活结留了道缝，明早一拉就开。"
+ },
+ "dune-v17ping4": {
+  "ref": 1,
+  "speed": 1.038,
+  "seed": 726062,
+  "text": "门把手低了两寸。小晚，不用踮脚了。"
+ },
+ "dune-v184te1s": {
+  "ref": 1,
+  "speed": 1.02,
+  "seed": 717431,
+  "text": "车门一开，两团线先抱了个满怀。",
+  "engine": "v4",
+  "reading": {
+   "团": "tuan2",
+   "抱": "bao4",
+   "怀": "huai2"
+  }
+ },
+ "dune-v1dcz3fd": {
+  "ref": 1,
+  "speed": 0.973,
+  "seed": 92144,
+  "text": "好石头，带回家去！",
+  "engine": "v4"
+ },
+ "dune-v1dsjw9f": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "按你的尺寸盖屋子，省料啊。",
+  "engine": "v4"
+ },
+ "dune-v1eagr2x": {
+  "ref": 1,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "小晚认准了凳腿上那道划痕。刚问我，能不能先别刨掉。"
+ },
+ "dune-v1encgvu": {
+  "ref": 1,
+  "speed": 1.01,
+  "seed": 1176126,
+  "text": "谁说没人踩？凑近点儿，底下三只小羊在倒班呢。",
+  "engine": "v2Pro"
+ },
+ "dune-v1gs8bsl": {
+  "ref": 1,
+  "speed": 1.01,
+  "seed": 421500,
+  "text": "针先搁下。你这凳子，我给你加个靠背。",
+  "engine": "v2Pro"
+ },
+ "dune-v1j1rkw7": {
+  "ref": 1,
+  "speed": 1.024,
+  "seed": 765541,
+  "text": "钟楼跟厨房挨一块儿了。报时可别震翻汤锅！"
+ },
+ "dune-v1j9sa8k": {
+  "ref": 1,
+  "speed": 1.01,
+  "seed": 422180,
+  "text": "你帮我扶一扶。我看看，哪条桌腿短了一点？",
+  "engine": "v2Pro"
+ },
+ "dune-v1jhp8cu": {
+  "ref": 1,
+  "speed": 0.972,
+  "seed": 18774,
+  "text": "收针了？怎么还留着这么长一截？",
+  "engine": "v4"
+ },
+ "dune-v1kmizug": {
+  "ref": 1,
+  "speed": 0.98,
+  "seed": 29130,
+  "text": "桌子接好了，你挨着我坐。",
+  "engine": "v4"
+ },
+ "dune-v1nq5lef": {
+  "ref": 1,
+  "speed": 1.01,
+  "seed": 422214,
+  "text": "哟，原来是车在晃。那就坐会儿，陪我看看河。",
+  "engine": "v2Pro"
+ },
+ "dune-v1nwqpmf": {
+  "ref": 1,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "接锤！"
+ },
+ "dune-v1tyj8xh": {
+  "ref": 1,
+  "speed": 1.027,
+  "seed": 715201,
+  "text": "我接过不少木料，头一回接这么轻的屋顶。"
+ },
+ "dune-v1vs0xby": {
+  "ref": 1,
+  "speed": 0.973,
+  "seed": 9731,
+  "text": "脚底下！给我开，开出一条路！",
+  "engine": "v4"
+ },
+ "dune-v1x9s9wr": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "换把趁手的。",
+  "engine": "v4"
+ },
+ "dune-v1xn2qy4": {
+  "ref": 1,
+  "speed": 0.972,
+  "seed": 6539,
+  "text": "这回也凿成背靠背的。你歇你的，我这边连风都挡得住。",
+  "engine": "v4"
+ },
+ "dune-v2cq0yn": {
+  "ref": 1,
+  "speed": 0.972,
+  "seed": 6539,
+  "text": "新凳子照你那一侧凿。我多留半寸，要是你又把鱼说长了呢。",
+  "engine": "v4"
+ },
+ "dune-vahle4j": {
+  "ref": 1,
+  "speed": 1.047,
+  "seed": 717418,
+  "text": "别拉妈妈的蝴蝶结，来，抓我肩膀，稳当！"
+ },
+ "dune-vbsk5gm": {
+  "ref": 1,
+  "speed": 1.047,
+  "seed": 707296,
+  "text": "这大线轴，竖起来不就是张凳子嘛！",
+  "reading": {
+   "轴": "zhou2",
+   "当": "dang1"
+  }
+ },
+ "dune-vi718wj": {
+  "ref": 1,
+  "speed": 1.01,
+  "seed": 20638,
+  "text": "晾衣杆上添了个木环。最边上那家的袖子短，往里挪挪就够着了。",
+  "engine": "v2Pro",
+  "reading": {
+   "着": "zhao2"
+  }
+ },
+ "dune-vidoqgk": {
+  "ref": 1,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "烧出八只深浅不同的碗。叠起来，正是从屋檐到天边的那一截蓝。"
+ },
+ "dune-vjv6bsb": {
+  "ref": 1,
+  "speed": 0.969,
+  "seed": 50143,
+  "text": "别动，再往常坐的那边歪一点儿。嗯，这下知道该凿哪儿了。"
+ },
+ "dune-vlawu95": {
+  "ref": 1,
+  "speed": 1.027,
+  "seed": 708774,
+  "text": "小助手上车了。这张凳子，你打算让谁坐？"
+ },
+ "dune-vnmiv1l": {
+  "ref": 1,
+  "speed": 1.038,
+  "seed": 722367,
+  "text": "风帆上的亮片不晃了。这面墙，管用吧？"
+ },
+ "dune-vrf01st": {
+  "ref": 1,
+  "speed": 1.01,
+  "seed": 422197,
+  "text": "妥了。把汤端上来，今天一滴也洒不了。",
+  "engine": "v2Pro"
+ },
+ "dune-vrfd74t": {
+  "ref": 1,
+  "speed": 0.972,
+  "seed": 18774,
+  "text": "你牵好这边。另一头的线，我替你拿着。",
+  "engine": "v4"
+ },
+ "dune-vsibxb2": {
+  "ref": 1,
+  "speed": 1.027,
+  "seed": 705079,
+  "text": "隔着这么厚的布，我都听得见踏板在响。"
+ },
+ "dune-vyzuyug": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "按你那缝法，明早能盖上被子，下个月得重新盖房子。",
+  "engine": "v4"
+ },
+ "dune-vzlcr9e": {
+  "ref": 1,
+  "speed": 1.047,
+  "seed": 756158,
+  "text": "扶手放低了两格。个子再小都能自己爬上来。"
+ },
+ "egg-v11sun16": {
+  "ref": 2,
+  "speed": 0.972,
+  "seed": 6539,
+  "text": "这回我绕开了五只睡鼠。第六只呢，自己爬到我壳上啦！",
+  "engine": "v4"
+ },
+ "egg-v12edxb1": {
+  "ref": 2,
+  "speed": 0.973,
+  "seed": 225420,
+  "text": "我来挡！",
+  "engine": "v4"
+ },
+ "egg-v12hdrv1": {
+  "ref": 2,
+  "speed": 1.01,
+  "seed": 421789,
+  "text": "明白了。先把脚放到没有云的那边。",
+  "engine": "v2Pro"
+ },
+ "egg-v156wu68": {
+  "ref": 2,
+  "speed": 1.03,
+  "seed": 799043,
+  "text": "到了上风口，它们还学着朝龙吹气呢。"
+ },
+ "egg-v15qzvfb": {
+  "ref": 2,
+  "speed": 0.99,
+  "seed": 45013,
+  "text": "小晚！",
+  "engine": "v4"
+ },
+ "egg-v18mlcfc": {
+  "ref": 2,
+  "speed": 0.973,
+  "seed": 225420,
+  "text": "要是困了，就靠上来。我卡在这两块石头中间，很稳。",
+  "engine": "v4"
+ },
+ "egg-v18xgn5w": {
+  "ref": 2,
+  "speed": 1.03,
+  "seed": 795348,
+  "text": "小石头敲我的壳，大的全让金光兜住了。"
+ },
+ "egg-v1binlqa": {
+  "ref": 2,
+  "speed": 0.972,
+  "seed": 18774,
+  "text": "好。你走左边，我走右边。这次一人牵他一只手。",
+  "engine": "v4"
+ },
+ "egg-v1bmm05f": {
+  "ref": 2,
+  "speed": 0.91,
+  "seed": 45013,
+  "text": "一，二，三！",
+  "engine": "v4"
+ },
+ "egg-v1bw71vl": {
+  "ref": 2,
+  "speed": 1.008,
+  "seed": 41811,
+  "text": "糟了。它一直用背顶着山！米露，先把小家伙们带走！"
+ },
+ "egg-v1dvskzs": {
+  "ref": 2,
+  "speed": 0.9849999999999999,
+  "seed": 859132,
+  "text": "我一踮脚，灯就照到雪地那边啦！",
+  "engine": "v4",
+  "reading": {
+   "踮": "dian3",
+   "雪": "xue3"
+  }
+ },
+ "egg-v1fz9aja": {
+  "ref": 2,
+  "speed": 1.031,
+  "seed": 421772,
+  "text": "刚才那一坡太长了。你小声告诉我，哪边是天？",
+  "engine": "v2Pro"
+ },
+ "egg-v1iklx7s": {
+  "ref": 2,
+  "speed": 1.01,
+  "seed": 1176590,
+  "text": "把羽毛拿远点！它一打喷嚏，我就滚到山脚啦！",
+  "engine": "v2Pro"
+ },
+ "egg-v1k1l7lu": {
+  "ref": 2,
+  "speed": 0.969,
+  "seed": 50143,
+  "text": "是我！我、我也要，哈啾！"
+ },
+ "egg-v1p0hfsn": {
+  "ref": 2,
+  "speed": 1.021,
+  "seed": 787443,
+  "text": "绕过床脚，我衣角上又多了一双爪子。"
+ },
+ "egg-v1qoz1ge": {
+  "ref": 2,
+  "speed": 0.972,
+  "seed": 6539,
+  "text": "我撞翻的石头围成了个小窝。睡鼠们试过啦，够睡七只。",
+  "engine": "v4"
+ },
+ "egg-v1qq9yht": {
+  "ref": 2,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "我也怕。我叫她名字了。"
+ },
+ "egg-v1rj99hh": {
+  "ref": 2,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "它们成双成对的，跟咱俩一样。",
+  "engine": "v4"
+ },
+ "egg-v1str2mt": {
+  "ref": 2,
+  "speed": 1.021,
+  "seed": 597365,
+  "text": "车里一个人都没有。谁把汤喝了一半？"
+ },
+ "egg-v1ti7vtb": {
+  "ref": 2,
+  "speed": 1.01,
+  "seed": 813375,
+  "text": "我想滚来着，怕你的脚印落单。"
+ },
+ "egg-v1vn8bi9": {
+  "ref": 2,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "那我把它们摆远一点。嗯，再远一点点。",
+  "engine": "v4"
+ },
+ "egg-v2tv2as": {
+  "ref": 2,
+  "speed": 0.976,
+  "seed": 753773,
+  "text": "车拦住了！灶台那边，你摸得到车门吗？",
+  "reading": {
+   "灶": "zao4"
+  }
+ },
+ "egg-v35w607": {
+  "ref": 2,
+  "speed": 1.01,
+  "seed": 790399,
+  "text": "我护着你的小鞋呢，别挠我，痒！"
+ },
+ "egg-v3jddqf": {
+  "ref": 2,
+  "speed": 1.01,
+  "seed": 817070,
+  "text": "壳太硬呀？那你靠我肩膀上吧。"
+ },
+ "egg-v3xwomy": {
+  "ref": 2,
+  "speed": 1.01,
+  "seed": 25084,
+  "text": "呼，总算盖上了。米露，你怎么把灯举得这么高？",
+  "engine": "v2Pro"
+ },
+ "egg-v4tm6fp": {
+  "ref": 2,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "我在这儿！头顶那团雪，帮我掸一掸。",
+  "engine": "v4"
+ },
+ "egg-v5nb6a2": {
+  "ref": 2,
+  "speed": 0.972,
+  "seed": 18774,
+  "text": "我数一二三，咱们一起喊。准备好了？",
+  "engine": "v4"
+ },
+ "egg-v8r7hov": {
+  "ref": 2,
+  "speed": 1.01,
+  "seed": 587467,
+  "text": "还差一块瓦。阿鼠，我把脑袋搁这儿行吗？"
+ },
+ "egg-v9pdvsh": {
+  "ref": 2,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "浪头再高点，纸都要湿了！",
+  "engine": "v4"
+ },
+ "egg-v9v8dpk": {
+  "ref": 2,
+  "speed": 1.021,
+  "seed": 787778,
+  "text": "我才喊了一声，屋顶上的鸟全替我喊起来啦！"
+ },
+ "egg-vcgbgfb": {
+  "ref": 2,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "我扶着碗，奶蛙抹的金漆。阿鼠，你尾巴上还有一点。"
+ },
+ "egg-vd8nhfa": {
+  "ref": 2,
+  "speed": 0.972,
+  "seed": 18774,
+  "text": "它打呼噜的时候走。它一吸气，咱们就一起停。",
+  "engine": "v4"
+ },
+ "egg-ve0yohp": {
+  "ref": 2,
+  "speed": 1.016,
+  "seed": 27415,
+  "text": "我试过啦！我跳一下，窗上那个，要跳两下！",
+  "engine": "v2Pro"
+ },
+ "egg-vh4cwb0": {
+  "ref": 2,
+  "speed": 1.01,
+  "seed": 421806,
+  "text": "刚出炉的？我知道哪边是上了！有面包那边就是！",
+  "engine": "v2Pro"
+ },
+ "egg-vhmphqx": {
+  "ref": 2,
+  "speed": 0.969,
+  "seed": 50143,
+  "text": "奶蛋报到！让我走前头，石头撞不坏我。"
+ },
+ "egg-vhxzan8": {
+  "ref": 2,
+  "speed": 1.008,
+  "seed": 41811,
+  "text": "藏好啦！"
+ },
+ "egg-vk9umlg": {
+  "ref": 2,
+  "speed": 1.01,
+  "seed": 421789,
+  "text": "她睡着了。谁来帮我一下？我想把灯举得和她一样高。",
+  "engine": "v2Pro"
+ },
+ "egg-vkhfy4k": {
+  "ref": 2,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "前面让一让，沙不住啦！",
+  "engine": "v4"
+ },
+ "egg-vr7v4pu": {
+  "ref": 2,
+  "speed": 1.021,
+  "seed": 581779,
+  "text": "它把勺柄转过来了。烫的那头，自己拿着。",
+  "reading": {
+   "柄": "bing3"
+  }
+ },
+ "egg-vrryuz9": {
+  "ref": 2,
+  "speed": 1.008,
+  "seed": 41811,
+  "text": "今天想玩个难的。你来定规矩，我来滚！"
+ },
+ "egg-vsbrpxb": {
+  "ref": 2,
+  "speed": 1.008,
+  "seed": 41811,
+  "text": "跟我的壳好像。你听，里面还在咔嗒咔嗒响。"
+ },
+ "egg-vtzn180": {
+  "ref": 2,
+  "speed": 1.008,
+  "seed": 41811,
+  "text": "我的壳还在抖呢。你看她的灯。"
+ },
+ "egg-vusyoo7": {
+  "ref": 2,
+  "speed": 1.008,
+  "seed": 41811,
+  "text": "你踩我背上。我把你举高些。"
+ },
+ "egg-vwi5fts": {
+  "ref": 2,
+  "speed": 1.03,
+  "seed": 746036,
+  "text": "阿斑，抬头看我。对啦，我在这儿呢！"
+ },
+ "ember-v11uq2w": {
+  "ref": 1,
+  "speed": 1.008,
+  "seed": 41811,
+  "text": "对。我盖的。您要罚就现在罚，墙我还得拆。"
+ },
+ "ember-v11zrtls": {
+  "ref": 1,
+  "speed": 1.008,
+  "seed": 41811,
+  "text": "正着挂，亮堂，谁都夸好看。往这边一歪，能看见底下还有多少人在等。"
+ },
+ "ember-v13g1ws4": {
+  "ref": 1,
+  "speed": 1.024,
+  "seed": 690008,
+  "text": "我踩着招牌送火，怎么还抬头找它呢？"
+ },
+ "ember-v1410nlp": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "哨亭里要是困了，你怎么办？",
+  "engine": "v4"
+ },
+ "ember-v15r4r0t": {
+  "ref": 1,
+  "speed": 1.047,
+  "seed": 690747,
+  "text": "照我七岁那道刻痕挂灯，小晚也够得着啦！"
+ },
+ "ember-v18ivkfv": {
+  "ref": 1,
+  "speed": 1.01,
+  "seed": 421449,
+  "text": "灯有点歪？你把手给我。看，两个人的影子搭上了。",
+  "engine": "v2Pro"
+ },
+ "ember-v1a2bobv": {
+  "ref": 1,
+  "speed": 1.038,
+  "seed": 689269,
+  "text": "钥匙碰了下船沿，陛下，您怎么就站直啦？"
+ },
+ "ember-v1argiq8": {
+  "ref": 1,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "借你两根手指。对，给饼装上腿。跑快点儿！"
+ },
+ "ember-v1cjum2x": {
+  "ref": 1,
+  "speed": 1.047,
+  "seed": 674198,
+  "text": "踩着我的尾巴过来就好，哎，别挠呀！"
+ },
+ "ember-v1esqg16": {
+  "ref": 1,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "这条是我七岁量的。这条，奶蛙，你怎么偷着来量过？"
+ },
+ "ember-v1gyi4u6": {
+  "ref": 1,
+  "speed": 1.008,
+  "seed": 41811,
+  "text": "两头的灯我都照看着呢。您这钥匙怎么还悬着？"
+ },
+ "ember-v1kdy53w": {
+  "ref": 1,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "您的命令，翻过来读。"
+ },
+ "ember-v1lhq3zl": {
+  "ref": 1,
+  "speed": 0.972,
+  "seed": 6539,
+  "text": "先过桥的是个饼。我拿线牵的，没你那两根腿跑得快。",
+  "engine": "v4"
+ },
+ "ember-v1ly4wft": {
+  "ref": 1,
+  "speed": 1.027,
+  "seed": 682103,
+  "text": "我照着那只玻璃糖罐做了盏灯，夜影上当啦！",
+  "reading": {
+   "当": "dang4"
+  }
+ },
+ "ember-v1mrccsi": {
+  "ref": 1,
+  "speed": 1.008,
+  "seed": 41811,
+  "text": "您猜城外那个人要巡视谁？"
+ },
+ "ember-v1muzmb9": {
+  "ref": 1,
+  "speed": 1.01,
+  "seed": 28482,
+  "text": "先别扶正。等墙外那孩子，把影子画完。",
+  "engine": "v2Pro"
+ },
+ "ember-v1ndnxdg": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "猜猜墙上这团影子是什么？哎，尾巴，不许揭底！",
+  "engine": "v4"
+ },
+ "ember-v1pyj5u2": {
+  "ref": 1,
+  "speed": 0.998,
+  "seed": 731283,
+  "text": "梁碰了两下船板，我差点又喊了声爹。",
+  "reading": {
+   "梁": "liang2",
+   "碰": "peng4"
+  }
+ },
+ "ember-v1s9kivm": {
+  "ref": 1,
+  "speed": 1.027,
+  "seed": 661859,
+  "text": "陛下，这回挂在墙头的，是您的影子！"
+ },
+ "ember-v1smbk7o": {
+  "ref": 1,
+  "speed": 1.042,
+  "seed": 681364,
+  "text": "我拿那颗大糖的红纸补了灯，夜影追着跑呢！"
+ },
+ "ember-v1sz2fdh": {
+  "ref": 1,
+  "speed": 0.98,
+  "seed": 29130,
+  "text": "歪灯照河滩，最亮那颗留给你。",
+  "engine": "v4"
+ },
+ "ember-v1tlmbvb": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "常有，我爹顺道就去串个门。",
+  "engine": "v4"
+ },
+ "ember-v1tpkrj6": {
+  "ref": 1,
+  "speed": 0.972,
+  "seed": 18774,
+  "text": "一步不差！这回谁去买糖？",
+  "engine": "v4"
+ },
+ "ember-v1uhfjx2": {
+  "ref": 1,
+  "speed": 1.024,
+  "seed": 669764,
+  "text": "鞋跟镜里，有只小手在地板底下招呼咱们！"
+ },
+ "ember-v1wrkw09": {
+  "ref": 1,
+  "speed": 1.027,
+  "seed": 671981,
+  "text": "陛下，姜汤都见底啦，眉头也该松开了吧？"
+ },
+ "ember-v1xqa0x": {
+  "ref": 1,
+  "speed": 0.9849999999999999,
+  "seed": 721425,
+  "text": "灯花一晃，地板缝里就有只小手跟着晃！",
+  "engine": "v4",
+  "reading": {
+   "缝": "feng4",
+   "晃": "huang4"
+  }
+ },
+ "ember-v3zazo6": {
+  "ref": 1,
+  "speed": 1.027,
+  "seed": 770490,
+  "text": "她提着我的灯，在船头站了好久。船都靠岸了。"
+ },
+ "ember-v6cweu1": {
+  "ref": 1,
+  "speed": 1.01,
+  "seed": 31101,
+  "text": "它俩在鞠躬啦。嘘，等你拍手才肯下台呢。",
+  "engine": "v2Pro",
+  "reading": {
+   "嘘": "xu1"
+  }
+ },
+ "ember-v89uv8d": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "门楣这么高，小时候够得着吗？",
+  "engine": "v4"
+ },
+ "ember-va45gds": {
+  "ref": 1,
+  "speed": 1.01,
+  "seed": 20616,
+  "text": "我给钥匙柄缠了两层灯绳。下回一起拧，就不会硌着她的手了。",
+  "engine": "v2Pro",
+  "reading": {
+   "硌": "ge4",
+   "着": "zhe5"
+  }
+ },
+ "ember-vawysd9": {
+  "ref": 1,
+  "speed": 1.006,
+  "seed": 701621,
+  "text": "灯盖翻过来吧，今天拿它装钉子。",
+  "engine": "v4",
+  "reading": {
+   "装": "zhuang1",
+   "钉": "ding1"
+  }
+ },
+ "ember-vdpws2p": {
+  "ref": 1,
+  "speed": 1.042,
+  "seed": 664815,
+  "text": "您只买一张出城票？行，回城的我买两张。"
+ },
+ "ember-vh3lzjk": {
+  "ref": 1,
+  "speed": 1.038,
+  "seed": 666293,
+  "text": "一，二。陛下，您不回头，我可不往下数啦。"
+ },
+ "ember-vhzu7bi": {
+  "ref": 1,
+  "speed": 1.008,
+  "seed": 41811,
+  "text": "我的。底下还有我爹留下的灯铺。"
+ },
+ "ember-vidk72l": {
+  "ref": 1,
+  "speed": 0.972,
+  "seed": 6539,
+  "text": "两只狐狸分站桥头。你那只偏要挂灯，我给它剪了副小梯子。",
+  "engine": "v4"
+ },
+ "ember-vir9ywj": {
+  "ref": 1,
+  "speed": 1.01,
+  "seed": 421874,
+  "text": "纸狐狸只有一条尾巴。你看幕上，怎么多了一条？",
+  "engine": "v2Pro"
+ },
+ "ember-vj0xnex": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "他们说一只狐狸分一半。你那半我没动，缺的那角儿是他们给尾巴留的。",
+  "engine": "v4"
+ },
+ "ember-vl5b2e5": {
+  "ref": 1,
+  "speed": 0.969,
+  "seed": 50143,
+  "text": "地板下的姜味儿，够呛吧？"
+ },
+ "ember-vl76d2i": {
+  "ref": 1,
+  "speed": 1.045,
+  "seed": 421891,
+  "text": "别揪，别揪！那条长在我身上！",
+  "engine": "v2Pro"
+ },
+ "ember-vmyudka": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "陛下，您还记得桥头的灯谜吗？",
+  "engine": "v4"
+ },
+ "ember-vng91k3": {
+  "ref": 1,
+  "speed": 1.008,
+  "seed": 41811,
+  "text": "那我就认准这个小亮点，走多远都跟你一起回来。"
+ },
+ "ember-vnk2ab2": {
+  "ref": 1,
+  "speed": 1.047,
+  "seed": 687052,
+  "text": "两扇门都稳啦，陛下，您肩膀还抵着呢。"
+ },
+ "ember-vowf2yy": {
+  "ref": 1,
+  "speed": 1.027,
+  "seed": 678408,
+  "text": "我爹捡回来的灯盖，里头总有邻居送的热饼。"
+ },
+ "ember-vqjh7gq": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "看好啦！满城花灯！",
+  "engine": "v4"
+ },
+ "ember-vqnqcog": {
+  "ref": 1,
+  "speed": 1.042,
+  "seed": 746775,
+  "text": "刚才那个亮点看见没？我家铺子开门了！"
+ },
+ "ember-vsy01tj": {
+  "ref": 1,
+  "speed": 1.008,
+  "seed": 41811,
+  "text": "我把罐口拧松了半圈。那姑娘戴着铁手套，可别又拿剑柄砸。"
+ },
+ "ember-vw2cc2r": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "要是我也有一天赶不上晚饭，这盏灯该挂在哪儿？",
+  "engine": "v4"
+ },
+ "ember-vx42y8k": {
+  "ref": 1,
+  "speed": 1.01,
+  "seed": 421432,
+  "text": "看见糖罐了吧？底下那张纸，可千万别舔。",
+  "engine": "v2Pro"
+ },
+ "ember-vxrrjcp": {
+  "ref": 1,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "胆子真大。"
+ },
+ "ember-vywvdbw": {
+  "ref": 1,
+  "speed": 1.01,
+  "seed": 1176010,
+  "text": "这条路只够我爬过去。糖嘛，我还是给你留了半颗。",
+  "engine": "v2Pro"
+ },
+ "ember-vzmjl6d": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "逃兵要门钥匙我懂了。您为什么有一整罐糖？",
+  "engine": "v4"
+ },
+ "ember-vzt97fk": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "那咱们换个规矩。要不要先找个人跟您一道？",
+  "engine": "v4"
+ },
+ "eve-01": {
+  "ref": 2,
+  "speed": 1.045,
+  "seed": 5262,
+  "text": "你听，花钟走慢了一格。我想，今天可以一起绕点远路。"
+ },
+ "eve-02": {
+  "ref": 2,
+  "speed": 1.045,
+  "seed": 5273,
+  "text": "不急，我等你。"
+ },
+ "eve-03": {
+  "ref": 2,
+  "speed": 0.976,
+  "seed": 1418,
+  "text": "花瓣，带路吧。"
+ },
+ "eve-04": {
+  "ref": 2,
+  "speed": 1.045,
+  "seed": 5295,
+  "text": "花钟啊，请为她停一刻。"
+ },
+ "eve-05": {
+  "ref": 2,
+  "speed": 1.045,
+  "seed": 41811,
+  "text": "你听，连花瓣也在轻轻鼓掌。"
+ },
+ "eve-06": {
+  "ref": 2,
+  "speed": 1.045,
+  "seed": 5603,
+  "text": "不要碰那片花瓣。它还在等人呢。"
+ },
+ "eve-07": {
+  "ref": 2,
+  "speed": 0.97,
+  "seed": 18803,
+  "text": "嗯。每次有人跑过这里，衣角都会碰到花瓣。你看，正好十二道擦痕。"
+ },
+ "eve-08": {
+  "ref": 2,
+  "speed": 0.973,
+  "seed": 92144,
+  "text": "小时候我走得慢，等我回到家，汤都凉了。后来我学会了，拨慢钟。",
+  "engine": "v4"
+ },
+ "eve-09": {
+  "ref": 2,
+  "speed": 1.045,
+  "seed": 5658,
+  "text": "只拨慢一分钟就好。多了，家里人会发现。"
+ },
+ "eve-10": {
+  "ref": 2,
+  "speed": 1.045,
+  "seed": 18803,
+  "text": "她才跑了两步，又蹲下来给小蜗牛挪地方了。难怪迟了这么久。"
+ },
+ "eve-11": {
+  "ref": 2,
+  "speed": 0.973,
+  "seed": 92144,
+  "text": "伞下排了好长一队蜗牛。原来，她把伞，借给了它们。",
+  "engine": "v4"
+ },
+ "eve-12": {
+  "ref": 2,
+  "speed": 1.045,
+  "seed": 5691,
+  "text": "有人给每一只蜗牛都留了位置。可她自己的名字，却没有写在座次上。"
+ },
+ "eve-13": {
+  "ref": 2,
+  "speed": 1.045,
+  "seed": 5702,
+  "text": "这次让我等她吧。正好，我还欠家里人好多好多分钟。"
+ },
+ "eve-14": {
+  "ref": 2,
+  "speed": 1.045,
+  "seed": 6208,
+  "text": "我把分针拨回来了。你看，那队蜗牛都已经到家了。"
+ },
+ "eve-15": {
+  "ref": 2,
+  "speed": 1.045,
+  "seed": 6252,
+  "text": "我替你把伞收好了。蜗牛们在花瓣下面睡得很香。"
+ },
+ "eve-v14tpobz": {
+  "ref": 2,
+  "speed": 0.99,
+  "seed": 421262,
+  "text": "我攒下了一分钟。要送给谁呢？",
+  "engine": "v2Pro"
+ },
+ "eve-v174igja": {
+  "ref": 2,
+  "speed": 1.023,
+  "seed": 421296,
+  "text": "你看。它把整整一分钟，都花在打开第一片花瓣上了。",
+  "engine": "v2Pro"
+ },
+ "eve-v17onc2y": {
+  "ref": 2,
+  "speed": 1.043,
+  "seed": 652476,
+  "text": "花钟往前走了一格，水壶也跟着滴答一声。"
+ },
+ "eve-v1985z3s": {
+  "ref": 2,
+  "speed": 1.031,
+  "seed": 28030,
+  "text": "今天早上我没戴花冠，它竟然认不出我来。也好，以后三点钟，我只约你。",
+  "engine": "v4",
+  "reading": {
+   "约": "yue1"
+  }
+ },
+ "eve-v19h75k5": {
+  "ref": 2,
+  "speed": 1.029,
+  "seed": 640361,
+  "text": "蜗牛回头一看，刚翻过的山只剩一粒土了。"
+ },
+ "eve-v1alivhf": {
+  "ref": 2,
+  "speed": 1.047,
+  "seed": 631717,
+  "text": "原来，花在他影子的怀里。"
+ },
+ "eve-v1c3w0x4": {
+  "ref": 2,
+  "speed": 1.032,
+  "seed": 649005,
+  "text": "睫毛一暖，闭着眼也知道天亮了。"
+ },
+ "eve-v1de8286": {
+  "ref": 2,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "我会把正反两面都留好。这一次，我等你来取。",
+  "engine": "v4"
+ },
+ "eve-v1h3rjvg": {
+  "ref": 2,
+  "speed": 0.972,
+  "seed": 6539,
+  "text": "花冠旁挂了块牌子。蜂客照旧三点来，茶客嘛，我等你。",
+  "engine": "v4"
+ },
+ "eve-v1j9699x": {
+  "ref": 2,
+  "speed": 0.973,
+  "seed": 225420,
+  "text": "雪落在花冠上了？让它待一会儿吧。",
+  "engine": "v4"
+ },
+ "eve-v1l70bnm": {
+  "ref": 2,
+  "speed": 1.045,
+  "seed": 421398,
+  "text": "四点十七分。下一分钟，我想听听你怎么过。",
+  "engine": "v2Pro"
+ },
+ "eve-v1lc0og5": {
+  "ref": 2,
+  "speed": 0.971,
+  "seed": 9900,
+  "text": "等那朵最小的花打开。我们就回家。",
+  "engine": "v4"
+ },
+ "eve-v1lyzr93": {
+  "ref": 2,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "原来醒来的时候，可以先看见花。我想把这盆摆在床头。"
+ },
+ "eve-v1nd7ihz": {
+  "ref": 2,
+  "speed": 1.045,
+  "seed": 1175865,
+  "text": "我的影子先下班了。劳驾，替我跟她说声晚安。",
+  "engine": "v2Pro"
+ },
+ "eve-v1oq9cs4": {
+  "ref": 2,
+  "speed": 1.018,
+  "seed": 816199,
+  "text": "接缝这儿有块亮斑。晴铃，把你的脚放上来。",
+  "reading": {
+   "缝": "feng4",
+   "晴": "qing2",
+   "铃": "ling2"
+  }
+ },
+ "eve-v1p0908y": {
+  "ref": 2,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "把它放到亮的地方。签名底下压着的，原来是这一句。",
+  "engine": "v4"
+ },
+ "eve-v1q618i6": {
+  "ref": 2,
+  "speed": 0.972,
+  "seed": 18774,
+  "text": "手印旁边还空着一小块。来，把花籽按在这儿。",
+  "engine": "v4"
+ },
+ "eve-v1r7q91g": {
+  "ref": 2,
+  "speed": 1.045,
+  "seed": 19056,
+  "text": "我把午睡牌翻了个面，背后添了一航小字，醒了也可以再躺会儿。",
+  "engine": "v2Pro"
+ },
+ "eve-v1ug0npe": {
+  "ref": 2,
+  "speed": 1.052,
+  "seed": 647527,
+  "text": "两束光一碰，分针和我都眨了一下眼。"
+ },
+ "eve-v1v8i0dp": {
+  "ref": 2,
+  "speed": 0.974,
+  "seed": 421279,
+  "text": "给我？可花房还没，嗯。就让我再睡一分钟。",
+  "engine": "v2Pro"
+ },
+ "eve-v1w3ejj4": {
+  "ref": 2,
+  "speed": 1.043,
+  "seed": 639622,
+  "text": "银线绕了个圈，它舍不得那朵花呢。"
+ },
+ "eve-v1wlw7lv": {
+  "ref": 2,
+  "speed": 1.032,
+  "seed": 737392,
+  "text": "这里按得最用力。那天，你捏着什么呀？"
+ },
+ "eve-v4eaoua": {
+  "ref": 2,
+  "speed": 0.971,
+  "seed": 9733,
+  "text": "你看。花在跟着浪走。",
+  "engine": "v4"
+ },
+ "eve-v6ynjko": {
+  "ref": 2,
+  "speed": 1.047,
+  "seed": 638144,
+  "text": "桥下飘过去一朵黄云，原来是花粉。"
+ },
+ "eve-v795g5p": {
+  "ref": 2,
+  "speed": 1.045,
+  "seed": 421364,
+  "text": "别替它抄近路。它刚发现，叶子背面有一片海。",
+  "engine": "v2Pro"
+ },
+ "eve-v7hc6v9": {
+  "ref": 2,
+  "speed": 1.043,
+  "seed": 629500,
+  "text": "从伞顶往下看，抱花的人也像一朵花。"
+ },
+ "eve-v81oucw": {
+  "ref": 2,
+  "speed": 1.045,
+  "seed": 1175952,
+  "text": "这一分钟，够我们再泡一壶茶吗？水已经开了。",
+  "engine": "v2Pro"
+ },
+ "eve-vcb1ec8": {
+  "ref": 2,
+  "speed": 1.021,
+  "seed": 730077,
+  "text": "影子散开了，他的双手还围着一个圆。",
+  "engine": "v4",
+  "reading": {
+   "圆": "yuan2"
+  }
+ },
+ "eve-vdf8emy": {
+  "ref": 2,
+  "speed": 1.008,
+  "seed": 41811,
+  "text": "背面是你的笔迹，奶蛙。"
+ },
+ "eve-vhwgawf": {
+  "ref": 2,
+  "speed": 0.972,
+  "seed": 18774,
+  "text": "这下好了。它们想见面，不用再翻日历了。",
+  "engine": "v4"
+ },
+ "eve-vikgsp2": {
+  "ref": 2,
+  "speed": 0.972,
+  "seed": 6539,
+  "text": "金盏花上了大碟。小碟留给最熟的客人，蛋糕尖都在这儿。",
+  "engine": "v4"
+ },
+ "eve-vjea5xn": {
+  "ref": 2,
+  "speed": 1.008,
+  "seed": 41811,
+  "text": "他不想领。他说，领了，就要赶上那趟车了。"
+ },
+ "eve-vkiz8qq": {
+  "ref": 2,
+  "speed": 0.972,
+  "seed": 18774,
+  "text": "夜班单上刚好空了一格。我把它剪下来，垫在了花盆底下。",
+  "engine": "v4"
+ },
+ "eve-vlj2vok": {
+  "ref": 2,
+  "speed": 1.029,
+  "seed": 738870,
+  "text": "看，名字写到一半，停了一会儿，又接着写了。"
+ },
+ "eve-voi2uc4": {
+  "ref": 2,
+  "speed": 1.062,
+  "seed": 76352,
+  "text": "别转花盆。她背着光，也想看看那扇窗里的人。",
+  "engine": "v2Pro",
+  "reading": {
+   "转": "zhuan4"
+  }
+ },
+ "eve-vosh7b5": {
+  "ref": 2,
+  "speed": 1.021,
+  "seed": 748843,
+  "text": "船还没靠稳，帘子底下就亮了。",
+  "engine": "v4",
+  "reading": {
+   "帘": "lian2"
+  }
+ },
+ "eve-vqvf101": {
+  "ref": 2,
+  "speed": 1.021,
+  "seed": 760443,
+  "text": "纸没湿，那一滴落在我手背上了。",
+  "engine": "v4",
+  "reading": {
+   "纸": "zhi3"
+  }
+ },
+ "eve-vrnffy": {
+  "ref": 2,
+  "speed": 1.047,
+  "seed": 654693,
+  "text": "我把午睡牌挂在船头，小苗安安静静睡了一路。"
+ },
+ "eve-vtbnmui": {
+  "ref": 2,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "是我。今天能不能等我睁开眼，再跟我说早安？"
+ },
+ "eve-vtcfb64": {
+  "ref": 2,
+  "speed": 0.971,
+  "seed": 9566,
+  "text": "我想试试，把钟摘下来。",
+  "engine": "v4"
+ },
+ "eve-vtvllhc": {
+  "ref": 2,
+  "speed": 0.969,
+  "seed": 50143,
+  "text": "够不到的地方，留给雨擦。"
+ },
+ "eve-vukfinq": {
+  "ref": 2,
+  "speed": 1.032,
+  "seed": 655432,
+  "text": "白花坐在船头，一船小苗都朝着它。"
+ },
+ "eve-vwakeyp": {
+  "ref": 2,
+  "speed": 1.043,
+  "seed": 656171,
+  "text": "壶嘴上那颗水珠，装得下整座花钟呢。"
+ },
+ "frog-01": {
+  "ref": 1,
+  "speed": 0.96,
+  "seed": 18803,
+  "text": "我没笑。你把水溅到我汤里了。"
+ },
+ "frog-02": {
+  "ref": 1,
+  "speed": 1.02,
+  "seed": 18803,
+  "text": "你这一听，怎么就听了七天？"
+ },
+ "frog-03": {
+  "ref": 1,
+  "speed": 1.02,
+  "seed": 41811,
+  "text": "花瓣也会等人？"
+ },
+ "frog-04": {
+  "ref": 1,
+  "speed": 1.02,
+  "seed": 5636,
+  "text": "你一直拿花钟记谁迟到吗？"
+ },
+ "frog-05": {
+  "ref": 1,
+  "speed": 1.02,
+  "seed": 5724,
+  "text": "姜汤。有人说你守着一扇空门，不吃也不睡。"
+ },
+ "frog-06": {
+  "ref": 1,
+  "speed": 1.02,
+  "seed": 5757,
+  "text": "她有听到你让她下哨吗？"
+ },
+ "frog-07": {
+  "ref": 1,
+  "speed": 1.02,
+  "seed": 18803,
+  "text": "那你呢？你也得听这道命令吧？"
+ },
+ "frog-08": {
+  "ref": 1,
+  "speed": 1.02,
+  "seed": 5845,
+  "text": "你都快把袖子拆没了，怎么还不打个结？"
+ },
+ "frog-09": {
+  "ref": 1,
+  "speed": 1.02,
+  "seed": 5922,
+  "text": "说出来了呀。"
+ },
+ "frog-10": {
+  "ref": 1,
+  "speed": 1.02,
+  "seed": 5944,
+  "text": "好可爱的小猫！可以摸一下吗？"
+ },
+ "frog-11": {
+  "ref": 1,
+  "speed": 1.02,
+  "seed": 5966,
+  "text": "那座桥是我拿三束山藤修好的！"
+ },
+ "frog-12": {
+  "ref": 1,
+  "speed": 1.02,
+  "seed": 5999,
+  "text": "这是去年留下的影子，还救吗？"
+ },
+ "frog-13": {
+  "ref": 1,
+  "speed": 1.02,
+  "seed": 6065,
+  "text": "刚才你偷偷把影子裹进自己的帽子里了。"
+ },
+ "frog-14": {
+  "ref": 1,
+  "speed": 1.02,
+  "seed": 6098,
+  "text": "你数到自己了吗？"
+ },
+ "frog-15": {
+  "ref": 1,
+  "speed": 1.02,
+  "seed": 6153,
+  "text": "热了三百六十五回。今天总算能洗锅了。"
+ },
+ "frog-16": {
+  "ref": 1,
+  "speed": 1.02,
+  "seed": 6186,
+  "text": "好。那借给你的晴天呢？"
+ },
+ "frog-18": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "今天的字是伞。连起来是，下、雨、记、得、带、伞。",
+  "engine": "v4"
+ },
+ "frog-19": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "是啊。我新买了一把，刚好能遮住两个人。",
+  "engine": "v4"
+ },
+ "frog-21": {
+  "ref": 1,
+  "speed": 1.008,
+  "seed": 41811,
+  "text": "上一回你也这么说。那时候我有两只热包子。"
+ },
+ "frog-23": {
+  "ref": 1,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "那是玻璃上倒映的台灯。"
+ },
+ "frog-24": {
+  "ref": 1,
+  "speed": 1.02,
+  "seed": 6747,
+  "text": "那要擦掉吗？"
+ },
+ "frog-25": {
+  "ref": 1,
+  "speed": 1.008,
+  "seed": 41811,
+  "text": "我想把床底下的袜子拿出来。"
+ },
+ "frog-26": {
+  "ref": 1,
+  "speed": 1.008,
+  "seed": 41811,
+  "text": "哎哟！"
+ },
+ "frog-29": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "可你踩到我画的起跑线了。",
+  "engine": "v4"
+ },
+ "frog-30": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "三十七步。你量过它跑多远才飞得起来？",
+  "engine": "v4"
+ },
+ "frog-31": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "要是今天它不想飞呢？",
+  "engine": "v4"
+ },
+ "frog-v106n6v7": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "门牌淋花了，你还能认？",
+  "engine": "v4"
+ },
+ "frog-v10xldbn": {
+  "ref": 1,
+  "speed": 1.008,
+  "seed": 41811,
+  "text": "还差调度员同意。"
+ },
+ "frog-v1123fh9": {
+  "ref": 1,
+  "speed": 0.998,
+  "seed": 633915,
+  "text": "这回接住了，哎，你也吹一吹呀！"
+ },
+ "frog-v11kwi1t": {
+  "ref": 1,
+  "speed": 1.024,
+  "seed": 646788,
+  "text": "有人领回一分钟，光打哈欠就用了一半！"
+ },
+ "frog-v11mlsdc": {
+  "ref": 1,
+  "speed": 0.985,
+  "seed": 1418,
+  "text": "星图一翻，你眼睛不花吗？",
+  "engine": "v4"
+ },
+ "frog-v121d8cr": {
+  "ref": 1,
+  "speed": 1,
+  "seed": 27124,
+  "text": "你把勺子放平。嘿，车开进汤里了！",
+  "engine": "v2Pro"
+ },
+ "frog-v123d6vr": {
+  "ref": 1,
+  "speed": 1.038,
+  "seed": 596402,
+  "text": "怪不得只留了半个脚印，她一直踮着脚呀。"
+ },
+ "frog-v12mb6hq": {
+  "ref": 1,
+  "speed": 0.969,
+  "seed": 50143,
+  "text": "你的伞怎么总比你快？"
+ },
+ "frog-v12y4v40": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "花钟里头也要浇水吗？",
+  "engine": "v4"
+ },
+ "frog-v1301gke": {
+  "ref": 1,
+  "speed": 1.027,
+  "seed": 753606,
+  "text": "看水里，小晚从围巾暗袋掏出票朝咱们挥呢！"
+ },
+ "frog-v138i2z2": {
+  "ref": 1,
+  "speed": 1.042,
+  "seed": 714462,
+  "text": "隔间一打开，小姑娘就给妈妈戴上蝴蝶结啦！"
+ },
+ "frog-v14z6c5i": {
+  "ref": 1,
+  "speed": 0.998,
+  "seed": 741897,
+  "text": "她把杯子转了半圈，小耳朵正好朝着我。",
+  "reading": {
+   "转": "zhuan3"
+  }
+ },
+ "frog-v15jwc1b": {
+  "ref": 1,
+  "speed": 0.973,
+  "seed": 225420,
+  "text": "我平安。我真的平安。牟牟，你先吃饭，今夜不用等我。",
+  "engine": "v4"
+ },
+ "frog-v15p6jy4": {
+  "ref": 1,
+  "speed": 1.038,
+  "seed": 640114,
+  "text": "那两声在水里拐了个弯，跑到船头啦！"
+ },
+ "frog-v15qzvfb": {
+  "ref": 1,
+  "speed": 0.956,
+  "seed": 45013,
+  "text": "小晚！",
+  "engine": "v4"
+ },
+ "frog-v165ew9x": {
+  "ref": 1,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "你还要检查指纹吗？"
+ },
+ "frog-v16dgp2z": {
+  "ref": 1,
+  "speed": 1.02,
+  "seed": 421670,
+  "text": "就剩最后一块锅巴。要不，咱俩猜拳？",
+  "engine": "v2Pro"
+ },
+ "frog-v17yd65k": {
+  "ref": 1,
+  "speed": 1.038,
+  "seed": 696188,
+  "text": "最后一袋信这么沉，谁把家也寄过来了？"
+ },
+ "frog-v18dgp1l": {
+  "ref": 1,
+  "speed": 1.047,
+  "seed": 697174,
+  "text": "我给花册添了根线，一翻就到夜班单那页。"
+ },
+ "frog-v18ms9uu": {
+  "ref": 1,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "泡泡，走！"
+ },
+ "frog-v19y2e39": {
+  "ref": 1,
+  "speed": 0.969,
+  "seed": 50143,
+  "text": "栗芽！你又把过冬的栗子埋在地板底下了？"
+ },
+ "frog-v1a78moi": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "这么多回声，咱俩一块儿听。",
+  "engine": "v4"
+ },
+ "frog-v1aveggz": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "谁的衣服这么大？",
+  "engine": "v4"
+ },
+ "frog-v1bh28ie": {
+  "ref": 1,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "你一直捧着它？"
+ },
+ "frog-v1bqguhh": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "一、二、三、四、五。正好！明年换你来敲第一声。",
+  "engine": "v4"
+ },
+ "frog-v1c5tvb3": {
+  "ref": 1,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "那先学问。第一句，谁还没回来？"
+ },
+ "frog-v1cdexo0": {
+  "ref": 1,
+  "speed": 0.993,
+  "seed": 934064,
+  "text": "风要把纸吹走啦！借我那个铜环，压一压。",
+  "reading": {
+   "铜": "tong2",
+   "环": "huan2"
+  }
+ },
+ "frog-v1ce84bl": {
+  "ref": 1,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "桥工托我也给你捎碗汤。慢点儿，今年谁都不赶路。"
+ },
+ "frog-v1d1rr": {
+  "ref": 1,
+  "speed": 1.02,
+  "seed": 421245,
+  "text": "手贴在玻璃上。对，你碰到我了！",
+  "engine": "v2Pro"
+ },
+ "frog-v1dhnh84": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "认得，哞哞，总提着它走来走去。",
+  "engine": "v4"
+ },
+ "frog-v1drhvpy": {
+  "ref": 1,
+  "speed": 0.969,
+  "seed": 50143,
+  "text": "连天上也有禁区？"
+ },
+ "frog-v1e9rwjh": {
+  "ref": 1,
+  "speed": 0.993,
+  "seed": 867868,
+  "text": "椅脚不晃啦。鸟还站在她手上，谁来坐呀？",
+  "reading": {
+   "椅": "yi3"
+  }
+ },
+ "frog-v1epipn2": {
+  "ref": 1,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "过坡了！小晚，你怎么还在后头帮我托椅子呢？"
+ },
+ "frog-v1ffezaf": {
+  "ref": 1,
+  "speed": 1.024,
+  "seed": 696435,
+  "text": "都上岸了，这俩人怎么还勾着小指头呀？"
+ },
+ "frog-v1g3h3bp": {
+  "ref": 1,
+  "speed": 0.985,
+  "seed": 12202,
+  "text": "燕子不倒着睡了。哎，这两家的瓦长得一模一样。",
+  "engine": "v4",
+  "reading": {
+   "着": "zhe5",
+   "倒": "dao4",
+   "模": "mu2"
+  }
+ },
+ "frog-v1h061uv": {
+  "ref": 1,
+  "speed": 1.024,
+  "seed": 754693,
+  "text": "地板底下都泡烂了，偏偏这半张纸还干着。",
+  "engine": "v4"
+ },
+ "frog-v1h6ibz4": {
+  "ref": 1,
+  "speed": 1.001,
+  "seed": 31683,
+  "text": "明天别敲门了！拿上你的碗，进来就喊，开饭啦！",
+  "engine": "v2Pro"
+ },
+ "frog-v1hd56cf": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "你看，纸一离开齿轮，背面的字就往下掉！",
+  "engine": "v4"
+ },
+ "frog-v1ie63n6": {
+  "ref": 1,
+  "speed": 1.024,
+  "seed": 702077,
+  "text": "风刚从我耳朵边过去，麦子到现在才倒。",
+  "reading": {
+   "倒": "dao3"
+  }
+ },
+ "frog-v1iokylq": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "隔两条街也能拍张合照？",
+  "engine": "v4"
+ },
+ "frog-v1iujbww": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "那你怎么把这两百多封全扣下来了？",
+  "engine": "v4"
+ },
+ "frog-v1jtvjf5": {
+  "ref": 1,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "哞哞！我踩着你的脚印，都快踩到锅里啦！"
+ },
+ "frog-v1k9u1x0": {
+  "ref": 1,
+  "speed": 1.024,
+  "seed": 755084,
+  "text": "飞这么高，闻着香味也能报站啦！"
+ },
+ "frog-v1kbwng7": {
+  "ref": 1,
+  "speed": 1.038,
+  "seed": 760772,
+  "text": "沙发一叹气，弹出个猫耳朵小夹子！"
+ },
+ "frog-v1kifsjs": {
+  "ref": 1,
+  "speed": 1.038,
+  "seed": 679639,
+  "text": "翻张纸，咱俩怎么都长了橘子指头？"
+ },
+ "frog-v1kkqo3t": {
+  "ref": 1,
+  "speed": 0.972,
+  "seed": 22051,
+  "text": "空着吧。下次寄点什么给慢吞吞的我。",
+  "engine": "v4",
+  "reading": {
+   "空": "kong1",
+   "着": "zhe5"
+  }
+ },
+ "frog-v1koxud5": {
+  "ref": 1,
+  "speed": 1.02,
+  "seed": 421381,
+  "text": "我在这边挥了半天手。原来背光，难怪你看不见。",
+  "engine": "v2Pro"
+ },
+ "frog-v1l1s27f": {
+  "ref": 1,
+  "speed": 1.042,
+  "seed": 593155,
+  "text": "小晚，你把票翻过来。能看见我吗？"
+ },
+ "frog-v1lc8bk0": {
+  "ref": 1,
+  "speed": 1.008,
+  "seed": 41811,
+  "text": "按我的经验，有时候瓶底黏了糖，得多舔几天。"
+ },
+ "frog-v1lt2j6g": {
+  "ref": 1,
+  "speed": 1.038,
+  "seed": 764467,
+  "text": "小猫上岸了，可可上还漂着两只奶泡耳朵。"
+ },
+ "frog-v1na3v7m": {
+  "ref": 1,
+  "speed": 0.87,
+  "seed": 16288,
+  "text": "换哨！",
+  "engine": "v4"
+ },
+ "frog-v1o2s0uk": {
+  "ref": 1,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "就差这条缝了。它伸着脑袋，试了好几回呢。"
+ },
+ "frog-v1o5ndt1": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "矮墙也要修这么厚吗？",
+  "engine": "v4"
+ },
+ "frog-v1p8dcn7": {
+  "ref": 1,
+  "speed": 1.021,
+  "seed": 917647,
+  "text": "这小块金色天幕，正好给歇脚的灯挡风。",
+  "engine": "v4",
+  "reading": {
+   "金": "jin1",
+   "色": "se4"
+  }
+ },
+ "frog-v1pqbosv": {
+  "ref": 1,
+  "speed": 0.96,
+  "seed": 9754,
+  "text": "我给包子按了颗芝麻牙，揭盖就输了！公平吧！",
+  "engine": "v4"
+ },
+ "frog-v1qcdewp": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "从花底下看，蜜蜂真大呀。",
+  "engine": "v4"
+ },
+ "frog-v1s0lcz5": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "找着块干砖！哎，你趴下干什么？",
+  "engine": "v4"
+ },
+ "frog-v1s23cv9": {
+  "ref": 1,
+  "speed": 1.02,
+  "seed": 421704,
+  "text": "留给晚回来的人？那我守着。保证只闻一闻。",
+  "engine": "v2Pro"
+ },
+ "frog-v1scew1i": {
+  "ref": 1,
+  "speed": 0.973,
+  "seed": 92144,
+  "text": "快，趁汤还热。",
+  "engine": "v4"
+ },
+ "frog-v1t5nb4h": {
+  "ref": 1,
+  "speed": 1.027,
+  "seed": 780277,
+  "text": "伞在这儿，装钥匙的小口袋正好装糖！"
+ },
+ "frog-v1tf1g3f": {
+  "ref": 1,
+  "speed": 1.02,
+  "seed": 421687,
+  "text": "怎么你那块小一点？等下，我再掰一回！",
+  "engine": "v2Pro"
+ },
+ "frog-v1thnumi": {
+  "ref": 1,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "都送到啦。小晚，口袋捂得这么紧，怕我偷看呀？"
+ },
+ "frog-v1txvbbz": {
+  "ref": 1,
+  "speed": 1.021,
+  "seed": 756748,
+  "text": "大钟都响完了，壶嘴这只小钟还在走呢！",
+  "engine": "v4",
+  "reading": {
+   "都": "dou1",
+   "响": "xiang3"
+  }
+ },
+ "frog-v1u3bfru": {
+  "ref": 1,
+  "speed": 1.008,
+  "seed": 41811,
+  "text": "说了。你挺有毅力的。"
+ },
+ "frog-v1u46l2w": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "奶蛋，你的壳能铺这么远？",
+  "engine": "v4"
+ },
+ "frog-v1ugkivj": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "我在末航画了个明早的太阳。她在旁边添了只钟，问我几点。",
+  "engine": "v4"
+ },
+ "frog-v1up2011": {
+  "ref": 1,
+  "speed": 0.969,
+  "seed": 50143,
+  "text": "你折信之前，还量一量？"
+ },
+ "frog-v1uy1am7": {
+  "ref": 1,
+  "speed": 1.047,
+  "seed": 788921,
+  "text": "我照着小满的双人坐垫，给尾巴也留了座！"
+ },
+ "frog-v1vzc5l8": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "权杖的影子，跟树枝好像。",
+  "engine": "v4"
+ },
+ "frog-v1w93lv0": {
+  "ref": 1,
+  "speed": 0.972,
+  "seed": 18774,
+  "text": "别告诉它啊。我原本想吓它一跳的。",
+  "engine": "v4"
+ },
+ "frog-v1wjm4e8": {
+  "ref": 1,
+  "speed": 1.027,
+  "seed": 628761,
+  "text": "我抱着那只晾干的鞋过河，鞋里半盆泥！"
+ },
+ "frog-v1wslciv": {
+  "ref": 1,
+  "speed": 1.038,
+  "seed": 797565,
+  "text": "先飞到岩台的是你的帽子，算它赢！"
+ },
+ "frog-v1wypoe7": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "你自己的袖子呢？",
+  "engine": "v4"
+ },
+ "frog-v1x5i3c7": {
+  "ref": 1,
+  "speed": 1.027,
+  "seed": 662351,
+  "text": "椅子上来前，还冲我吐了四串泡泡！"
+ },
+ "frog-v1xrjdyv": {
+  "ref": 1,
+  "speed": 1.038,
+  "seed": 672720,
+  "text": "墙头没摆西瓜，倒印了一排小脚丫！",
+  "reading": {
+   "倒": "dao4"
+  }
+ },
+ "frog-v1xz4145": {
+  "ref": 1,
+  "speed": 1.024,
+  "seed": 725383,
+  "text": "信上那颗太阳，我贴门上啦。开门就天亮！",
+  "reading": {
+   "贴": "tie1",
+   "亮": "liang4"
+  }
+ },
+ "frog-v1y3ob99": {
+  "ref": 1,
+  "speed": 1.027,
+  "seed": 806948,
+  "text": "红羽毛在你帽子里动呢，这条缝透风！"
+ },
+ "frog-v1yd8qe1": {
+  "ref": 1,
+  "speed": 1.008,
+  "seed": 41811,
+  "text": "我问你，面团从鼻子里笑，算不算笑？"
+ },
+ "frog-v1ygevb9": {
+  "ref": 1,
+  "speed": 1.02,
+  "seed": 45207,
+  "text": "四只小碗，一只大碗。咦？我还没进屋呢，谁在里面喊我回来啦？"
+ },
+ "frog-v1yn29rd": {
+  "ref": 1,
+  "speed": 1.024,
+  "seed": 598104,
+  "text": "小晚拿明天的车票，一粒一粒往岸上扇。"
+ },
+ "frog-v20pu0j": {
+  "ref": 1,
+  "speed": 1.038,
+  "seed": 807687,
+  "text": "隔着这颗霜珠看，石缝那头也有光！"
+ },
+ "frog-v2s3wp7": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "照到了！米露，看那条缝，奶蛋在往你这边伸手！",
+  "engine": "v4"
+ },
+ "frog-v2vow85": {
+  "ref": 1,
+  "speed": 1.042,
+  "seed": 697913,
+  "text": "我把线头摆在那半个手印上，刚好勾住小指。"
+ },
+ "frog-v2wnnil": {
+  "ref": 1,
+  "speed": 1.038,
+  "seed": 635927,
+  "text": "我趴下来一瞧，这棵草比钟楼都高！"
+ },
+ "frog-v33y571": {
+  "ref": 1,
+  "speed": 0.952,
+  "seed": 45013,
+  "text": "头班车一会儿就到！咱们去接小晚，谁也别辣下。",
+  "engine": "v4"
+ },
+ "frog-v388fcz": {
+  "ref": 1,
+  "speed": 1.042,
+  "seed": 661120,
+  "text": "咦，谁踩着我的脚印，一路踩出城了？"
+ },
+ "frog-v3m4py4": {
+  "ref": 1,
+  "speed": 0.973,
+  "seed": 92144,
+  "text": "刊，你的纸鸢一般飞多高？",
+  "engine": "v4"
+ },
+ "frog-v3w3bf": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "沙发缝里最爱藏什么呀？",
+  "engine": "v4"
+ },
+ "frog-v4fgg8t": {
+  "ref": 1,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "米露，最后那三只都是你找到的。好厉害呀。"
+ },
+ "frog-v4nkjp8": {
+  "ref": 1,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "有人等你？"
+ },
+ "frog-v51l8u7": {
+  "ref": 1,
+  "speed": 0.985,
+  "seed": 1418,
+  "text": "你送急件，也这么神气吗？",
+  "engine": "v4"
+ },
+ "frog-v5drp1m": {
+  "ref": 1,
+  "speed": 1.009,
+  "seed": 834226,
+  "text": "那盏右边歪一点的，我认得。去年我挂的。",
+  "reading": {
+   "得": "de5"
+  }
+ },
+ "frog-v5h19k1": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "小满走路，后脚踩前脚印？",
+  "engine": "v4"
+ },
+ "frog-v6cgb6y": {
+  "ref": 1,
+  "speed": 1.024,
+  "seed": 653707,
+  "text": "我还没握拳呢，小晚就来跟我碰拳啦！"
+ },
+ "frog-v7fkos0": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "快把碗拿出来！今天的汤，天上管添。",
+  "engine": "v4"
+ },
+ "frog-v7lbt9c": {
+  "ref": 1,
+  "speed": 1.027,
+  "seed": 787039,
+  "text": "还记得这儿吗？我敲门的时候，勺子撞的。"
+ },
+ "frog-v82t378": {
+  "ref": 1,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "奶蛙，到了。"
+ },
+ "frog-v8lhlm3": {
+  "ref": 1,
+  "speed": 1.047,
+  "seed": 697666,
+  "text": "我给门把手穿上杯套啦，这下不冰手了。"
+ },
+ "frog-v91z5ge": {
+  "ref": 1,
+  "speed": 1.027,
+  "seed": 790734,
+  "text": "这回没漏。一滴也没漏。我手心里全是汗。"
+ },
+ "frog-v9gnqsx": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "哞哞，喊一声能传到多远？",
+  "engine": "v4"
+ },
+ "frog-v9wif9p": {
+  "ref": 1,
+  "speed": 0.973,
+  "seed": 92144,
+  "text": "最后一封，也有人接了。刊，你还在门后吗？",
+  "engine": "v4"
+ },
+ "frog-va9ui4y": {
+  "ref": 1,
+  "speed": 1.008,
+  "seed": 41811,
+  "text": "你帮我扒开看看，面团里面真没长牙吗？"
+ },
+ "frog-vacavzn": {
+  "ref": 1,
+  "speed": 1.042,
+  "seed": 709982,
+  "text": "燕子从王座背后穿过去了。那儿有条细缝！",
+  "reading": {
+   "缝": "feng4"
+  }
+ },
+ "frog-vb3ph84": {
+  "ref": 1,
+  "speed": 1.038,
+  "seed": 683334,
+  "text": "两行字都寄给我呀？那我得回两封信！",
+  "reading": {
+   "得": "dei3",
+   "行": "hang2"
+  }
+ },
+ "frog-vb8tnxz": {
+  "ref": 1,
+  "speed": 1.015,
+  "seed": 30131,
+  "text": "乘客月见里澪，您的热可可，还有我，都到啦！",
+  "engine": "v4"
+ },
+ "frog-vbokp4k": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "你手里的小灯，能借我们照一下路吗？",
+  "engine": "v4"
+ },
+ "frog-vck3cur": {
+  "ref": 1,
+  "speed": 0.985,
+  "seed": 1418,
+  "text": "用线，送人，最远能送到哪儿？",
+  "engine": "v4"
+ },
+ "frog-vcthlgd": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "爬布山能一路滚下来吗？",
+  "engine": "v4"
+ },
+ "frog-veoug7q": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "你左边的辫子都能拧出水了。",
+  "engine": "v4"
+ },
+ "frog-veqwae0": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "你的真印章，刻的什么呀？",
+  "engine": "v4"
+ },
+ "frog-vfd64g5": {
+  "ref": 1,
+  "speed": 0.969,
+  "seed": 50143,
+  "text": "燕子也来爬雨墙吗？"
+ },
+ "frog-vg5btdh": {
+  "ref": 1,
+  "speed": 1.042,
+  "seed": 740348,
+  "text": "那条鱼游走的时候，我也松开了手。"
+ },
+ "frog-vg8akgo": {
+  "ref": 1,
+  "speed": 1.042,
+  "seed": 628022,
+  "text": "我掉的那点焦锅巴，蚂蚁正抱着往岸上爬！"
+ },
+ "frog-vh41s16": {
+  "ref": 1,
+  "speed": 1.003,
+  "seed": 626518,
+  "text": "我在水底捡米，小晚的铅笔影子给我指路。",
+  "reading": {
+   "晚": "wan3",
+   "指": "zhi3",
+   "捡": "jian3"
+  }
+ },
+ "frog-vhnee5i": {
+  "ref": 1,
+  "speed": 1.024,
+  "seed": 609995,
+  "text": "灯一亮，窗上好大一只燕子，原来是你呀！"
+ },
+ "frog-vht0e8q": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "我。",
+  "engine": "v4"
+ },
+ "frog-vilx0l0": {
+  "ref": 1,
+  "speed": 0.995,
+  "seed": 807959,
+  "text": "最后那位面包师，下车塞给我一个甜甜圈！",
+  "reading": {
+   "塞": "sai1",
+   "给": "gei3"
+  }
+ },
+ "frog-vj0xe6e": {
+  "ref": 1,
+  "speed": 0.969,
+  "seed": 50143,
+  "text": "哈哈！大伙儿一起笑！"
+ },
+ "frog-vjwufiw": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "你们管床底下叫什么？",
+  "engine": "v4"
+ },
+ "frog-vl3iyde": {
+  "ref": 1,
+  "speed": 1.047,
+  "seed": 779134,
+  "text": "糖纸垫在下面，这张纸上就能写字了。",
+  "reading": {
+   "纸": "zhi3"
+  }
+ },
+ "frog-vl5tq4d": {
+  "ref": 1,
+  "speed": 0.973,
+  "seed": 225420,
+  "text": "在量什么？",
+  "engine": "v4"
+ },
+ "frog-vlqm3bu": {
+  "ref": 1,
+  "speed": 1.021,
+  "seed": 909003,
+  "text": "龙尾巴挪开啦，底下有奶蛋滚过的印子！",
+  "engine": "v4",
+  "reading": {
+   "龙": "long2"
+  }
+ },
+ "frog-vlsswdi": {
+  "ref": 1,
+  "speed": 1.027,
+  "seed": 773850,
+  "text": "交班铃一响，刚才打哈欠那位跑得最快！"
+ },
+ "frog-vm9f8iu": {
+  "ref": 1,
+  "speed": 1.009,
+  "seed": 608018,
+  "text": "我哈一口气，底下那扇窗上就有个圆。",
+  "reading": {
+   "哈": "ha1"
+  }
+ },
+ "frog-vnhlj7u": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "来了！等我找一下鞋。对，是我自己的那只。",
+  "engine": "v4"
+ },
+ "frog-vniyv4d": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "树干上两排脚印，一边是他，另一边是我们四个轮着踩。",
+  "engine": "v4"
+ },
+ "frog-vnpds7n": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "三十六盆。它们同一分钟开的？",
+  "engine": "v4"
+ },
+ "frog-vo9ig3s": {
+  "ref": 1,
+  "speed": 0.995,
+  "seed": 824508,
+  "text": "对岸接灯那位，两手都忙，冲我点了点头。",
+  "reading": {
+   "冲": "chong4"
+  }
+ },
+ "frog-voavt24": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "我怕。再来接我一回吧。",
+  "engine": "v4"
+ },
+ "frog-vozxjfj": {
+  "ref": 1,
+  "speed": 1.042,
+  "seed": 691486,
+  "text": "两边的小晚，连扣错的那颗扣子都一样！"
+ },
+ "frog-vpkpr4c": {
+  "ref": 1,
+  "speed": 1.02,
+  "seed": 1176822,
+  "text": "头两张都在憋笑。第三张你打了个嗝，这才像咱们！",
+  "engine": "v2Pro"
+ },
+ "frog-vpl0lm6": {
+  "ref": 1,
+  "speed": 1.021,
+  "seed": 890976,
+  "text": "小晚有靠窗座号，它们也领到靠灯的座号啦！",
+  "engine": "v4",
+  "reading": {
+   "晚": "wan3"
+  }
+ },
+ "frog-vpvm6sn": {
+  "ref": 1,
+  "speed": 1.027,
+  "seed": 612212,
+  "text": "两扇窗一翻正，窝里的小脑袋也摆正了。"
+ },
+ "frog-vq72nwb": {
+  "ref": 1,
+  "speed": 0.994,
+  "seed": 74021,
+  "text": "肚皮刚才咕噜了。蒜我输！头名纸帽给包子戴上吧！",
+  "engine": "v4"
+ },
+ "frog-vq72ulu": {
+  "ref": 1,
+  "speed": 1.042,
+  "seed": 752867,
+  "text": "看水里，小晚拿空白姓名布当旗子挥呢！"
+ },
+ "frog-vrh84s6": {
+  "ref": 1,
+  "speed": 0.985,
+  "seed": 1418,
+  "text": "小麦冬天，也怕冷吗？",
+  "engine": "v4"
+ },
+ "frog-vshczri": {
+  "ref": 1,
+  "speed": 1.035,
+  "seed": 927888,
+  "text": "小晚，你挑的那张纸条，我折好放你兜里啦！",
+  "reading": {
+   "折": "zhe2",
+   "兜": "dou1",
+   "晚": "wan3"
+  }
+ },
+ "frog-vsir4xw": {
+  "ref": 1,
+  "speed": 0.969,
+  "seed": 50143,
+  "text": "你挑一条。咱们顺着找找。"
+ },
+ "frog-vsiv19z": {
+  "ref": 1,
+  "speed": 1.024,
+  "seed": 806516,
+  "text": "才下六级台阶，你都摸了七回口袋啦。",
+  "reading": {
+   "摸": "mo1",
+   "下": "xia4"
+  }
+ },
+ "frog-vt6hvj0": {
+  "ref": 1,
+  "speed": 0.969,
+  "seed": 50143,
+  "text": "你在问哪一个？"
+ },
+ "frog-vtd0r19": {
+  "ref": 1,
+  "speed": 1.021,
+  "seed": 827378,
+  "text": "你听，那声等一等，坐的倒是快车！",
+  "engine": "v4",
+  "reading": {
+   "等": "deng3"
+  }
+ },
+ "frog-vthkmab": {
+  "ref": 1,
+  "speed": 1.038,
+  "seed": 636419,
+  "text": "我刚飞到红线那头，她又添了一笔！"
+ },
+ "frog-vtm3acz": {
+  "ref": 1,
+  "speed": 1.008,
+  "seed": 41811,
+  "text": "你先把我帽子里的药拿出来再问。谁塞的？"
+ },
+ "frog-vtxtp0k": {
+  "ref": 1,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "你怎么知道我想说什么？"
+ },
+ "frog-vuckt85": {
+  "ref": 1,
+  "speed": 1.042,
+  "seed": 665307,
+  "text": "小晚，再挥一下！车头也在闪灯答你呢！"
+ },
+ "frog-vukh9jy": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "那你钻到桌子底下干什么？",
+  "engine": "v4"
+ },
+ "frog-vv2r9fs": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "他接住了！他能接住水里的东西。",
+  "engine": "v4"
+ },
+ "frog-vvkrhfs": {
+  "ref": 1,
+  "speed": 1.047,
+  "seed": 815592,
+  "text": "我借米露手心那颗星，给歇脚的小灯添点光。"
+ },
+ "frog-vwpu0nr": {
+  "ref": 1,
+  "speed": 1.047,
+  "seed": 648019,
+  "text": "它用尾巴扫了我一下，这算收到吗？"
+ },
+ "frog-vx2937p": {
+  "ref": 1,
+  "speed": 1.047,
+  "seed": 620856,
+  "text": "勺子里那个倒着的晴铃，也有人牵着啦！",
+  "reading": {
+   "倒": "dao4"
+  }
+ },
+ "frog-vxfza8s": {
+  "ref": 1,
+  "speed": 0.972,
+  "seed": 18774,
+  "text": "鞋里那三只蜗牛也要跟来。咱们还走得完吗？",
+  "engine": "v4"
+ },
+ "frog-vydbzpc": {
+  "ref": 1,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "你一次拨了这么多？"
+ },
+ "frog-vyqfdzs": {
+  "ref": 1,
+  "speed": 1.013,
+  "seed": 789528,
+  "text": "那天我手里攥了条鱼。它比我还怕。",
+  "reading": {
+   "攥": "zuan4"
+  }
+ },
+ "frog-vywnojr": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "这一段我拉你。",
+  "engine": "v4"
+ },
+ "frog-vz8sm4v": {
+  "ref": 1,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "我可以把它们一起端过去。"
+ },
+ "frost-v125x4wi": {
+  "ref": 1,
+  "speed": 1.008,
+  "seed": 41811,
+  "text": "那我想订两只耳套。等等，左耳朵量到这儿就好，尖尖得露出来听动静。"
+ },
+ "frost-v13gndht": {
+  "ref": 1,
+  "speed": 1.01,
+  "seed": 422129,
+  "text": "我的小店快画好了。第一位客人，想买点什么？",
+  "engine": "v2Pro"
+ },
+ "frost-v15fjoka": {
+  "ref": 1,
+  "speed": 0.92,
+  "seed": 42730,
+  "text": "这次，我给冰果，盖了层热果酱。你尝第一口，先甜一下，再凉。",
+  "engine": "v4"
+ },
+ "frost-v1a2g0af": {
+  "ref": 1,
+  "speed": 1.01,
+  "seed": 421228,
+  "text": "拿好，杯子有点烫。等窗上的雾散了，再还给我。",
+  "engine": "v2Pro",
+  "reading": {
+   "还": "huan2"
+  }
+ },
+ "frost-v1bvyjci": {
+  "ref": 1,
+  "speed": 1.038,
+  "seed": 705033,
+  "text": "你看最高那块田。王庭也有过冬的麦子了！"
+ },
+ "frost-v1cpl0mk": {
+  "ref": 1,
+  "speed": 1.024,
+  "seed": 695650,
+  "text": "那儿，王冠后面。她白头发里藏了片白羽毛。"
+ },
+ "frost-v1gy8rcr": {
+  "ref": 1,
+  "speed": 0.972,
+  "seed": 18774,
+  "text": "陛下，您那只手套，叫它们叼上树了。",
+  "engine": "v4"
+ },
+ "frost-v1h6jli6": {
+  "ref": 1,
+  "speed": 1.027,
+  "seed": 710721,
+  "text": "手套缝好了。那截银线还勾着一根鸟羽。",
+  "reading": {
+   "缝": "feng2"
+  }
+ },
+ "frost-v1mjidgq": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "怕呀。盖薄薄一层雪就睡了。",
+  "engine": "v4"
+ },
+ "frost-v1o8l2fv": {
+  "ref": 1,
+  "speed": 0.952,
+  "seed": 864925,
+  "text": "这里补过好多回。绒毛都给磨平啦。",
+  "engine": "v4",
+  "reading": {
+   "绒": "rong2",
+   "磨": "mo2"
+  }
+ },
+ "frost-v1oa23vt": {
+  "ref": 1,
+  "speed": 1.01,
+  "seed": 422146,
+  "text": "只卖半条。另一半，我得围着陪你走回去呀。",
+  "engine": "v2Pro"
+ },
+ "frost-v1pit4jl": {
+  "ref": 1,
+  "speed": 1.01,
+  "seed": 1176706,
+  "text": "我把耳朵贴在雪上，听见麦子在底下伸懒腰。",
+  "engine": "v2Pro"
+ },
+ "frost-v1sxujk1": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "咦，这么暖。北边的麦子应该也醒了吧。",
+  "engine": "v4"
+ },
+ "frost-v1uib9vm": {
+  "ref": 1,
+  "speed": 1.05,
+  "seed": 7635,
+  "text": "风里全是冰屑，先护住钟楼。",
+  "engine": "v4"
+ },
+ "frost-v1v2nqbd": {
+  "ref": 1,
+  "speed": 1.01,
+  "seed": 421806,
+  "text": "往前看。陛下的脚印，一直在你前面半步呢。",
+  "engine": "v2Pro"
+ },
+ "frost-v3adjjc": {
+  "ref": 1,
+  "speed": 0.973,
+  "seed": 92144,
+  "text": "白雪，绕个圈圈！",
+  "engine": "v4"
+ },
+ "frost-v3lsfqc": {
+  "ref": 1,
+  "speed": 1.008,
+  "seed": 41811,
+  "text": "我们找一只知更鸟。那年有个孩子，托它捎了半句话。"
+ },
+ "frost-v84w4hl": {
+  "ref": 1,
+  "speed": 0.973,
+  "seed": 92144,
+  "text": "王庭也该有一穗麦。",
+  "engine": "v4"
+ },
+ "frost-v9ro28p": {
+  "ref": 1,
+  "speed": 1.047,
+  "seed": 702816,
+  "text": "脚印回来了。每一棵小苗，她都绕开了。"
+ },
+ "frost-vbuig0j": {
+  "ref": 1,
+  "speed": 0.973,
+  "seed": 872078,
+  "text": "衣角的燕子飞得好低。戴帽子的小家伙也追得上。",
+  "reading": {
+   "燕": "yan4"
+  }
+ },
+ "frost-vi0xc73": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "再往我这边挪一点。围巾中间最暖和。",
+  "engine": "v4"
+ },
+ "frost-vl10rka": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "风这么大，您的羽冠戴得稳吗？",
+  "engine": "v4"
+ },
+ "frost-vp4x7sw": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "我是雪绒。手冷吗？给你腾一截围巾。",
+  "engine": "v4"
+ },
+ "frost-vr7heqa": {
+  "ref": 1,
+  "speed": 1.042,
+  "seed": 699860,
+  "text": "山顶这一户，怎么连块写名字的木牌都没有？"
+ },
+ "frost-vs7mb4s": {
+  "ref": 1,
+  "speed": 0.973,
+  "seed": 225420,
+  "text": "你想在窗户上开家什么店？我先画个小招牌。",
+  "engine": "v4"
+ },
+ "frost-vspr95g": {
+  "ref": 1,
+  "speed": 0.972,
+  "seed": 18774,
+  "text": "好。麦子一人一半，咱们从两边撒过去。",
+  "engine": "v4"
+ },
+ "frost-vsqsgbd": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "上回带的雪，走到半山就化成了水。这一次该带什么呢？",
+  "engine": "v4"
+ },
+ "frost-vsvcmf1": {
+  "ref": 1,
+  "speed": 0.91,
+  "seed": 42730,
+  "text": "药圃那株麦子只订一只耳套，掌柜呢？量耳朵的尺，我带着。",
+  "engine": "v4"
+ },
+ "frost-vu51e": {
+  "ref": 1,
+  "speed": 0.98,
+  "seed": 29130,
+  "text": "围巾还有半截，分给月亮吧。",
+  "engine": "v4"
+ },
+ "frost-vvlt3pt": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "廊下的椅子晒热了。刚才有只飞燕落上去，舒舒服服地伸了个懒腰。",
+  "engine": "v4"
+ },
+ "frost-vwor9bs": {
+  "ref": 1,
+  "speed": 1.038,
+  "seed": 711460,
+  "text": "两包药摆在一块儿。她把大的那包推给了小鸟。"
+ },
+ "frost-vxpqhk6": {
+  "ref": 1,
+  "speed": 1.024,
+  "seed": 708504,
+  "text": "权杖的影子正指着座椅底下。有东西在发抖。"
+ },
+ "fruit-v1tull82": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "蜜果吃一个就够了。给奶蛋留两颗，他说自己不饿，那就是饿得要命。",
+  "engine": "v4"
+ },
+ "fruit-v33imud": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "北边暖汤埠的饭好了。把热汤捎给断桥的桥工，就能拿三束藤修桥。",
+  "engine": "v4"
+ },
+ "fruit-vaz26up": {
+  "ref": 1,
+  "speed": 0.952,
+  "seed": 43241,
+  "text": "我负责华，你负责看路。刚才那道漩涡，算咱俩一起看漏的！",
+  "engine": "v4"
+ },
+ "fruit-vj7pw09": {
+  "ref": 1,
+  "speed": 1.008,
+  "seed": 41811,
+  "text": "桌子摇晃，他每回都掰一小块自己的鼓边来垫桌腿。"
+ },
+ "gale-v134t5l1": {
+  "ref": 1,
+  "speed": 0.969,
+  "seed": 50143,
+  "text": "底下那家在炒栗子。你闻闻，刚出锅！"
+ },
+ "gale-v137ub1c": {
+  "ref": 1,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "原来是寄给我的啊。"
+ },
+ "gale-v15a6xi1": {
+  "ref": 1,
+  "speed": 1.008,
+  "seed": 41811,
+  "text": "一、二、三、四。我们都到家了。石鼓，轮到你啦！"
+ },
+ "gale-v1848fpf": {
+  "ref": 1,
+  "speed": 1.008,
+  "seed": 41811,
+  "text": "陪我去水帘邮局翻一翻旧信袋，最底下还有一件没送到。"
+ },
+ "gale-v18kxmmo": {
+  "ref": 1,
+  "speed": 0.972,
+  "seed": 18774,
+  "text": "一样快。你信上画的那个小爱心，倒是正好在路中间。",
+  "engine": "v4"
+ },
+ "gale-v18n345l": {
+  "ref": 1,
+  "speed": 1.045,
+  "seed": 31586,
+  "text": "那你得拉住我。飞过栗子摊，我可刹不住。",
+  "engine": "v4",
+  "reading": {
+   "刹": "sha1"
+  }
+ },
+ "gale-v1cv6xh4": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "亲自拆开看看吧。",
+  "engine": "v4"
+ },
+ "gale-v1cxfane": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "给奶家人的信，今天我也能拆一封了。",
+  "engine": "v4"
+ },
+ "gale-v1gkcuhm": {
+  "ref": 2,
+  "speed": 1.03,
+  "seed": 29452,
+  "text": "三条巷子都没人应声。再飞一圈，咱们轻点敲。",
+  "engine": "v4"
+ },
+ "gale-v1gkld3m": {
+  "ref": 1,
+  "speed": 0.969,
+  "seed": 50143,
+  "text": "屋顶这么多纸，像下雪了！"
+ },
+ "gale-v1h2urqc": {
+  "ref": 1,
+  "speed": 0.985,
+  "seed": 1418,
+  "text": "山顶见。",
+  "engine": "v4"
+ },
+ "gale-v1hqx12n": {
+  "ref": 1,
+  "speed": 0.969,
+  "seed": 53116,
+  "text": "这些年你替人说了那么多声「我送就好」。喏！全折成你的形状了。",
+  "engine": "v4",
+  "reading": {
+   "喏": "nuo4"
+  }
+ },
+ "gale-v1luzc07": {
+  "ref": 1,
+  "speed": 0.972,
+  "seed": 48109,
+  "text": "在取景时，点追鲸。从上方，拍下它背上的星点。我想给眼神不太好的老邮差，画一张夜路图。",
+  "engine": "v4"
+ },
+ "gale-v1mou38z": {
+  "ref": 1,
+  "speed": 0.954,
+  "seed": 10073,
+  "text": "这回，的地址，写的是你家屋顶！",
+  "engine": "v4"
+ },
+ "gale-v1n0uyqr": {
+  "ref": 1,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "我走了呀。第一家说，怕送信的摸黑，留了一盏。第二家说，隔壁亮着，自己也想挂一盏。"
+ },
+ "gale-v1n2sfxm": {
+  "ref": 1,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "先卸在站台上。嚯，谁搭把手？这包得另想个运法。"
+ },
+ "gale-v1oprc4o": {
+  "ref": 1,
+  "speed": 1.008,
+  "seed": 41811,
+  "text": "来，跟紧我！"
+ },
+ "gale-v1qps68z": {
+  "ref": 1,
+  "speed": 0.988,
+  "seed": 728748,
+  "text": "这箱的名字从正面写到了背面，没一个写全。"
+ },
+ "gale-v1tctd83": {
+  "ref": 1,
+  "speed": 0.947,
+  "seed": 700148,
+  "text": "我学城头吹了半声哨，屋里补了半声。",
+  "reading": {
+   "哨": "shao4",
+   "补": "bu3"
+  }
+ },
+ "gale-v1tmm48v": {
+  "ref": 1,
+  "speed": 1.066,
+  "seed": 799721,
+  "text": "给你的那封倒是轻。她却用两只手托了一路。",
+  "reading": {
+   "托": "tuo1"
+  }
+ },
+ "gale-v1ujws66": {
+  "ref": 1,
+  "speed": 1.002,
+  "seed": 699883,
+  "text": "退件口封好了。最后这封，她说要自己拿。"
+ },
+ "gale-v1v371zv": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "这张有折痕。上次送急信，我把它夹在翅膀底下，忘了寄。你凑近点，还能听见风。",
+  "engine": "v4"
+ },
+ "gale-v1vo7wll": {
+  "ref": 1,
+  "speed": 0.942,
+  "seed": 18774,
+  "text": "是我的，家人。",
+  "engine": "v4"
+ },
+ "gale-v1wjyoe8": {
+  "ref": 1,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "嗯。还有，你们谁见过写信的人？落款是一只沾奶的小爪子。"
+ },
+ "gale-v1xh25eu": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "我头一回追着情书满天飞。",
+  "engine": "v4"
+ },
+ "gale-v1xsxl5t": {
+  "ref": 1,
+  "speed": 0.99,
+  "seed": 6721,
+  "text": "爷爷把水车第三响单装了个袋。诺，给你开栗子铺用。",
+  "engine": "v2Pro"
+ },
+ "gale-v1yx0k4o": {
+  "ref": 1,
+  "speed": 0.959,
+  "seed": 781623,
+  "text": "它回来了。你猜，退件理由写的什么？太沉啦！",
+  "reading": {
+   "退": "tui4"
+  }
+ },
+ "gale-v2x8uhs": {
+  "ref": 1,
+  "speed": 0.969,
+  "seed": 50143,
+  "text": "好风，送我一程！"
+ },
+ "gale-v6us3sn": {
+  "ref": 1,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "糟糕。山上那位爷爷托我捎点家乡的风，我从栗子摊上头飞过去了。"
+ },
+ "gale-v8sevm7": {
+  "ref": 1,
+  "speed": 0.99,
+  "seed": 422010,
+  "text": "原来是说给我听的。嗯，我把翅膀收起来了。",
+  "engine": "v2Pro"
+ },
+ "gale-v9agosx": {
+  "ref": 1,
+  "speed": 0.99,
+  "seed": 1176387,
+  "text": "我送信的时候没下雨。这一小圈，闻着倒像杏仁茶。",
+  "engine": "v2Pro"
+ },
+ "gale-vczzhpz": {
+  "ref": 1,
+  "speed": 0.99,
+  "seed": 6721,
+  "text": "傍晚我又停在那根松枝。你没来，我给你留了一小袋风。",
+  "engine": "v2Pro"
+ },
+ "gale-vfdsexg": {
+  "ref": 1,
+  "speed": 0.991,
+  "seed": 774185,
+  "text": "我没敲门。我刚落在门口，下一家就开了。"
+ },
+ "gale-vi4e7l7": {
+  "ref": 1,
+  "speed": 1.011,
+  "seed": 687544,
+  "text": "这封真信有点怪，落款旁边还盖了个大圆圈。"
+ },
+ "gale-vknq8cc": {
+  "ref": 1,
+  "speed": 0.9489999999999998,
+  "seed": 716710,
+  "text": "咱们挨家查门牌，她在窗边给谁烤拖鞋呢？",
+  "engine": "v4",
+  "reading": {
+   "烤": "kao3",
+   "拖": "tuo1",
+   "窗": "chuang1"
+  }
+ },
+ "gale-vmap9v4": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "听清了？他学的是早市卖栗子的。说以前天天听见水车拍到第三下，那人就开张。",
+  "engine": "v4"
+ },
+ "gale-vmwxcol": {
+  "ref": 1,
+  "speed": 1.043,
+  "seed": 776006,
+  "text": "这家门也得两个人一起开。来呀，咱俩试试！",
+  "reading": {
+   "两": "liang3"
+  }
+ },
+ "gale-vng4653": {
+  "ref": 1,
+  "speed": 1.008,
+  "seed": 41811,
+  "text": "他小时候住在这两处中间。你说，先装哪一边的风？"
+ },
+ "gale-vq6vnr0": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "光听敲门，能认出我吗？",
+  "engine": "v4"
+ },
+ "gale-vt6uzn9": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "机器读了你所有的退信。它认定这句话最像你。",
+  "engine": "v4"
+ },
+ "gale-vuv8v04": {
+  "ref": 2,
+  "speed": 1.05,
+  "seed": 32820,
+  "text": "要捎什么话？我一拍翅膀就到。",
+  "engine": "v4",
+  "reading": {
+   "捎": "shao1"
+  }
+ },
+ "gale-vvi8qiq": {
+  "ref": 1,
+  "speed": 1.002,
+  "seed": 689761,
+  "text": "情书追回来了。我拿翅膀挡着，谁也没看。"
+ },
+ "gale-vvu9am7": {
+  "ref": 1,
+  "speed": 0.972,
+  "seed": 18774,
+  "text": "一人试一条。要是同时到了，走哪条呢？",
+  "engine": "v4"
+ },
+ "gardener-vqs8fpr": {
+  "ref": 1,
+  "speed": 1.013,
+  "seed": 34519,
+  "text": "有个矮矮的小家伙，围巾反着寄。它说夜里反正没事，能替所有人上班。",
+  "engine": "v2Pro"
+ },
+ "luna-v12uxo86": {
+  "ref": 1,
+  "speed": 1.04,
+  "seed": 421568,
+  "text": "别吵。我闭着眼睛，才听得出哪一声是真的。",
+  "engine": "v2Pro"
+ },
+ "luna-v13hx1cq": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "水静了。你瞧，它俩的耳朵都转过来了。",
+  "engine": "v4"
+ },
+ "luna-v13pt96i": {
+  "ref": 1,
+  "speed": 1.04,
+  "seed": 422248,
+  "text": "在我脸上？那我翻个身，把另一半也印上。",
+  "engine": "v2Pro"
+ },
+ "luna-v13u5u8n": {
+  "ref": 1,
+  "speed": 1.024,
+  "seed": 654446,
+  "text": "带牙印的那半条鱼干，副官悄悄推给小晚了。"
+ },
+ "luna-v140765o": {
+  "ref": 1,
+  "speed": 1.019,
+  "seed": 655185,
+  "text": "副官把哨子推到小晚手边，还热着呢。"
+ },
+ "luna-v18xcco4": {
+  "ref": 1,
+  "speed": 0.972,
+  "seed": 6539,
+  "text": "夏天那三颗，我把最后那颗压浅啦。摸不着就叫我，我醒得快。",
+  "engine": "v4"
+ },
+ "luna-v19cxubs": {
+  "ref": 1,
+  "speed": 0.991,
+  "seed": 422265,
+  "text": "找到了。轻一点，让它也多睡五分钟。",
+  "engine": "v2Pro"
+ },
+ "luna-v19gerit": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "陪我走到月相台。我画的星图上，少了一颗会动的星星。",
+  "engine": "v4"
+ },
+ "luna-v19tzzf0": {
+  "ref": 1,
+  "speed": 0.969,
+  "seed": 50143,
+  "text": "我醒着呢。嗯，从哪颗开始，你没听见了？"
+ },
+ "luna-v1bw0u8v": {
+  "ref": 1,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "最远的一扇也要听。夜还长着呢。"
+ },
+ "luna-v1iqd9ft": {
+  "ref": 1,
+  "speed": 1.019,
+  "seed": 638636,
+  "text": "晴铃晒暖的影子，够小满摊开四只爪子。"
+ },
+ "luna-v1pfhjbc": {
+  "ref": 1,
+  "speed": 1.015,
+  "seed": 652968,
+  "text": "这块路牌可真忙，刚指完你，又指小晚。"
+ },
+ "luna-v1s3d5sz": {
+  "ref": 1,
+  "speed": 0.9829999999999999,
+  "seed": 681869,
+  "text": "小晚把新星草图绑在树枝上，做了面小旗。",
+  "engine": "v4",
+  "reading": {
+   "新": "xin1",
+   "面": "mian4"
+  }
+ },
+ "luna-v1t7s6jr": {
+  "ref": 1,
+  "speed": 1.04,
+  "seed": 422231,
+  "text": "少了一小片星空。你帮我找找，我先闭会儿眼。",
+  "engine": "v2Pro"
+ },
+ "luna-v1tv6wxg": {
+  "ref": 1,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "纸鸢从风口拐弯，谷钟刚好响了一下。我在信纸上描完八颗星，才发现多了一颗。那是你在下面踮着脚，把歪灯举过头顶了。"
+ },
+ "luna-v1u2obqa": {
+  "ref": 1,
+  "speed": 1.004,
+  "seed": 655924,
+  "text": "咱们都上岸了，水里的月亮还在坐船。"
+ },
+ "luna-v2xvbhl": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "你问我，天上哪颗星叫奶家。我往下指，你还笑我看反了。从山顶飞回来的时候，河弯那一串灯里，真有一颗会朝我跑过来。就是你手里那一颗。",
+  "engine": "v4"
+ },
+ "luna-va10ojo": {
+  "ref": 1,
+  "speed": 1.079,
+  "seed": 739952,
+  "text": "车都绕过去了。听，桌底下还在响。",
+  "reading": {
+   "桌": "zhuo1"
+  }
+ },
+ "luna-vjcradr": {
+  "ref": 1,
+  "speed": 0.972,
+  "seed": 18774,
+  "text": "那就去量一量吧。你走左边，我走右边。",
+  "engine": "v4"
+ },
+ "luna-vlxuvcg": {
+  "ref": 1,
+  "speed": 1.019,
+  "seed": 645063,
+  "text": "哨声都过桥了，她的手还伸着呢。"
+ },
+ "luna-vopk7ak": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "是你提灯等我的那一小会儿。",
+  "engine": "v4"
+ },
+ "luna-vposi9b": {
+  "ref": 1,
+  "speed": 1.04,
+  "seed": 1176271,
+  "text": "嘘，别踩着它。它跟了我们一晚上，刚刚才睡着。",
+  "engine": "v2Pro"
+ },
+ "luna-vq0s9cu": {
+  "ref": 1,
+  "speed": 1.024,
+  "seed": 637897,
+  "text": "晴铃那把小银勺，刚好给小满暖一只爪子。"
+ },
+ "luna-vqac7cc": {
+  "ref": 1,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "以后你闭上眼也能认星星了。把手给我，先学哪一片？"
+ },
+ "luna-vt4cjm6": {
+  "ref": 1,
+  "speed": 1.019,
+  "seed": 648758,
+  "text": "她袖口又开了朵小梅花。摸摸，湿的。"
+ },
+ "luna-vv2qeyi": {
+  "ref": 1,
+  "speed": 0.972,
+  "seed": 6539,
+  "text": "北边那颗我压深了一点。万一我睡着了，它替我等你。",
+  "engine": "v4"
+ },
+ "luna-vwem8tb": {
+  "ref": 1,
+  "speed": 1.001,
+  "seed": 657402,
+  "text": "我把翅膀抬高点。小晚，看得见路了吗？"
+ },
+ "luna-vwoeb8a": {
+  "ref": 1,
+  "speed": 1.024,
+  "seed": 664568,
+  "text": "小晚拿那条带红爪印的毛巾，当小旗挥呢。"
+ },
+ "luna-vya2yqz": {
+  "ref": 1,
+  "speed": 1.024,
+  "seed": 658141,
+  "text": "月灯往这一放，你瞧，路牌也有伴了。"
+ },
+ "milu-03": {
+  "ref": 2,
+  "speed": 0.969,
+  "seed": 50143,
+  "text": "橡果灯，亮起来！"
+ },
+ "milu-09": {
+  "ref": 2,
+  "speed": 1.008,
+  "seed": 41811,
+  "text": "它、它也吓到了吗？"
+ },
+ "milu-10": {
+  "ref": 23,
+  "speed": 1.005,
+  "seed": 87624,
+  "text": "它抱着灯就不抖了。每次晚上睡不着，我也这样。",
+  "engine": "v4"
+ },
+ "milu-11": {
+  "ref": 23,
+  "speed": 0.989,
+  "seed": 33063,
+  "text": "脚尖这里要留个洞。它醒来的时候，得看得见天亮了。",
+  "engine": "v2Pro"
+ },
+ "milu-v11q3bih": {
+  "ref": 2,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "黑的地方，脚印会不会也怕？",
+  "engine": "v4"
+ },
+ "milu-v13w5c7i": {
+  "ref": 23,
+  "speed": 1.005,
+  "seed": 87700,
+  "text": "今晚能让小灯挨着你吗？那、那我也挨着小灯。",
+  "engine": "v4"
+ },
+ "milu-v14f3sxc": {
+  "ref": 2,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "刚刚把手松开，星星还在。我跟奶蛋一人按着一角，补了声三。",
+  "engine": "v4"
+ },
+ "milu-v154s48y": {
+  "ref": 2,
+  "speed": 1.023,
+  "seed": 823510,
+  "text": "星星举到山顶了，奶蛋，你看得见几颗？",
+  "engine": "v4",
+  "reading": {
+   "举": "ju3",
+   "蛋": "dan4"
+  }
+ },
+ "milu-v15a6xi1": {
+  "ref": 2,
+  "speed": 1.008,
+  "seed": 41811,
+  "text": "一、二、三、四。我们都到家了。石鼓，轮到你啦！"
+ },
+ "milu-v161eoow": {
+  "ref": 2,
+  "speed": 0.989,
+  "seed": 754952,
+  "text": "药草只够敷一只手吗？那我再去找。",
+  "reading": {
+   "药": "yao4",
+   "敷": "fu1"
+  }
+ },
+ "milu-v1745eg3": {
+  "ref": 2,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "抖。你能帮我托住手肘吗？",
+  "engine": "v4"
+ },
+ "milu-v188trfh": {
+  "ref": 23,
+  "speed": 1.08,
+  "seed": 29355,
+  "text": "你手上怎么有伤？灯给我！这次，换我来保护你。",
+  "engine": "v4"
+ },
+ "milu-v1a5ghdq": {
+  "ref": 23,
+  "speed": 1.005,
+  "seed": 87662,
+  "text": "它做噩梦了。醒来的时候，先看见光，就没那么怕了。",
+  "engine": "v4"
+ },
+ "milu-v1arnrhn": {
+  "ref": 22,
+  "speed": 0.97,
+  "seed": 6833,
+  "text": "你睡里面，我，睡外面。外面黑一点，所以，你能不能牵着我呀？",
+  "engine": "v4",
+  "reading": {
+   "睡": "shui4"
+  }
+ },
+ "milu-v1c7r7um": {
+  "ref": 2,
+  "speed": 1.018,
+  "seed": 691955,
+  "text": "两个小枕头，一人一个。耳朵湿了也没关系。"
+ },
+ "milu-v1c98ujt": {
+  "ref": 2,
+  "speed": 0.989,
+  "seed": 867728,
+  "text": "我才眯了一小会儿，两盏灯就找到对方啦。",
+  "reading": {
+   "眯": "mi1",
+   "两": "liang3"
+  }
+ },
+ "milu-v1edwj1y": {
+  "ref": 22,
+  "speed": 1.066,
+  "seed": 30492,
+  "text": "它、它一直在抖。我说的是灯，你能帮我扶一下吗？",
+  "engine": "v4"
+ },
+ "milu-v1flsk2m": {
+  "ref": 2,
+  "speed": 0.969,
+  "seed": 50143,
+  "text": "我从椅背后面探了下头。她把披风掀开一点，让我也挤进去啦。"
+ },
+ "milu-v1hz5l9f": {
+  "ref": 2,
+  "speed": 1.041,
+  "seed": 696389,
+  "text": "她走一步，就等一下。我、我能跟上的。"
+ },
+ "milu-v1i9nc33": {
+  "ref": 2,
+  "speed": 1.096,
+  "seed": 821420,
+  "text": "顺着燕子的影子，能看见那棵树！雪化啦！",
+  "reading": {
+   "顺": "shun4"
+  }
+ },
+ "milu-v1ixmk63": {
+  "ref": 2,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "小家伙们都过去了。雪绒，她不冷吗？",
+  "engine": "v4"
+ },
+ "milu-v1j3wcpq": {
+  "ref": 2,
+  "speed": 1.091,
+  "seed": 815732,
+  "text": "别怕，脚丫缩起来，风吹过来，我替你挡着！"
+ },
+ "milu-v1jmgbjq": {
+  "ref": 2,
+  "speed": 1.036,
+  "seed": 789660,
+  "text": "两头的灯一亮，它们就拿鞋带荡起秋千了。"
+ },
+ "milu-v1jxaswi": {
+  "ref": 23,
+  "speed": 0.971,
+  "seed": 930952,
+  "text": "您总把披风给我。您的手好凉。",
+  "engine": "v2Pro"
+ },
+ "milu-v1kvm59w": {
+  "ref": 2,
+  "speed": 1.021,
+  "seed": 796826,
+  "text": "奶蛋一打喷嚏，蛋壳窗外的山都跳了一下。"
+ },
+ "milu-v1lj7bbz": {
+  "ref": 23,
+  "speed": 0.989,
+  "seed": 33165,
+  "text": "要是还有人害怕，就来这儿睡。我把小灯分给他一半。",
+  "engine": "v2Pro"
+ },
+ "milu-v1n25cw3": {
+  "ref": 2,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "地上的小爪印，怎么一深一浅？",
+  "engine": "v4"
+ },
+ "milu-v1n9qjfm": {
+  "ref": 2,
+  "speed": 1.036,
+  "seed": 812636,
+  "text": "那只鸟飞一段就停一停，它在等我吗？"
+ },
+ "milu-v1ncknu1": {
+  "ref": 2,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "那我还是，咦？它在哭吗？"
+ },
+ "milu-v1ohb9ha": {
+  "ref": 2,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "它们都有伴儿了。那，我能挨着谁呀？"
+ },
+ "milu-v1scl873": {
+  "ref": 2,
+  "speed": 1.032,
+  "seed": 701338,
+  "text": "冰上还有她的手印。新芽正好从指缝里冒出来！"
+ },
+ "milu-v1sutov9": {
+  "ref": 23,
+  "speed": 1.005,
+  "seed": 87852,
+  "text": "是知更鸟的。它好暖呀。像刚刚藏在谁的手心里。",
+  "engine": "v4"
+ },
+ "milu-v1tz51we": {
+  "ref": 2,
+  "speed": 1.032,
+  "seed": 791473,
+  "text": "我可以走得再慢一点。她还在后面等我呢。"
+ },
+ "milu-v1umhp5t": {
+  "ref": 23,
+  "speed": 0.944,
+  "seed": 12496,
+  "text": "这边有个小家伙睡着了。我想守到它睡醒。",
+  "engine": "v4"
+ },
+ "milu-v1usk7rs": {
+  "ref": 2,
+  "speed": 1.041,
+  "seed": 723060,
+  "text": "这回换我数步子。你走了，我才走。"
+ },
+ "milu-v1v2aufh": {
+  "ref": 23,
+  "speed": 1.005,
+  "seed": 87681,
+  "text": "今晚我从一数到一百。你先睡呀，数多了我也不叫醒你。",
+  "engine": "v4"
+ },
+ "milu-v1vpzigx": {
+  "ref": 2,
+  "speed": 1.036,
+  "seed": 799782,
+  "text": "它吸气，我也吸气，好像没那么怕了。"
+ },
+ "milu-v1vrsbxr": {
+  "ref": 2,
+  "speed": 1.036,
+  "seed": 720104,
+  "text": "你不用转身。风从哪儿来，我都看得见！"
+ },
+ "milu-v1w4rc8": {
+  "ref": 23,
+  "speed": 1.005,
+  "seed": 87833,
+  "text": "毯子快滑下来了。你拉着另一边，好、好不好？",
+  "engine": "v4"
+ },
+ "milu-v1yboury": {
+  "ref": 2,
+  "speed": 1.0,
+  "seed": 818855,
+  "text": "我的衣角轻了，它敢自己走到灯下啦。",
+  "reading": {
+   "角": "jiao3",
+   "轻": "qing1"
+  }
+ },
+ "milu-v35tr0p": {
+  "ref": 2,
+  "speed": 1.041,
+  "seed": 719365,
+  "text": "羽灯照到雪地上，有好长一串小爪印！",
+  "reading": {
+   "长": "chang2"
+  }
+ },
+ "milu-v3kb68o": {
+  "ref": 2,
+  "speed": 1.021,
+  "seed": 903315,
+  "text": "这把绒毛垫进帽子里，够它们睡一觉啦。",
+  "engine": "v4",
+  "reading": {
+   "绒": "rong2"
+  }
+ },
+ "milu-v3mhq7w": {
+  "ref": 2,
+  "speed": 1.018,
+  "seed": 798304,
+  "text": "我的帽子真能当船，捞上来两只小睡鼠呢。"
+ },
+ "milu-v5ixlq5": {
+  "ref": 23,
+  "speed": 0.971,
+  "seed": 930597,
+  "text": "我偷偷留了一盏。你看，它认得你。",
+  "engine": "v2Pro"
+ },
+ "milu-v6uvhse": {
+  "ref": 23,
+  "speed": 1.005,
+  "seed": 87795,
+  "text": "我在灯上也做了个小帽子。你看，只漏一点点光。它敢在这儿睡觉了，我也敢。",
+  "engine": "v4"
+ },
+ "milu-v7yklcd": {
+  "ref": 2,
+  "speed": 1.04,
+  "seed": 1176561,
+  "text": "先别穿鞋。里面有颗星星，好像，好像在打呼噜。",
+  "engine": "v2Pro"
+ },
+ "milu-v95ax14": {
+  "ref": 23,
+  "speed": 0.971,
+  "seed": 11904,
+  "text": "看不见的，我把灯转过去了。",
+  "engine": "v4"
+ },
+ "milu-v9hex0j": {
+  "ref": 23,
+  "speed": 1.018,
+  "seed": 29258,
+  "text": "牵错啦，嗯，先别松开。灯好像不抖了。",
+  "engine": "v4"
+ },
+ "milu-v9rwgbi": {
+  "ref": 23,
+  "speed": 0.971,
+  "seed": 930810,
+  "text": "我、我可不可以，站在您前面一次？",
+  "engine": "v2Pro"
+ },
+ "milu-va6t70l": {
+  "ref": 22,
+  "speed": 0.97,
+  "seed": 7075,
+  "text": "小灯，捂暖一点，那边有只睡鼠在发抖。",
+  "engine": "v4",
+  "reading": {
+   "捂": "wu3",
+   "暖": "nuan3"
+  }
+ },
+ "milu-valla03": {
+  "ref": 23,
+  "speed": 0.944,
+  "seed": 12496,
+  "text": "可以把那只枕头挪过来吗？轻一点，龙宝宝睡着了。",
+  "engine": "v4"
+ },
+ "milu-valyrm6": {
+  "ref": 2,
+  "speed": 1.032,
+  "seed": 803992,
+  "text": "你的手挨着我，我、我就撑得住。"
+ },
+ "milu-vb9qw8l": {
+  "ref": 2,
+  "speed": 1.018,
+  "seed": 808426,
+  "text": "我旁边这个座，留给奶蛋好不好？"
+ },
+ "milu-vc37aj7": {
+  "ref": 2,
+  "speed": 1.01,
+  "seed": 931094,
+  "text": "这样就能把您全都挡住啦！",
+  "engine": "v2Pro"
+ },
+ "milu-vd07l30": {
+  "ref": 2,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "怕的时候，就叫我的名字。",
+  "engine": "v4"
+ },
+ "milu-vefj6an": {
+  "ref": 2,
+  "speed": 1.061,
+  "seed": 51531,
+  "text": "这只，给迷路的人。我的嘛，我的能挨着你放吗？",
+  "engine": "v2Pro"
+ },
+ "milu-vep5sq3": {
+  "ref": 2,
+  "speed": 0.989,
+  "seed": 847484,
+  "text": "听见那声喷嚏。我又给你围巾，捏了个小褶子。",
+  "reading": {
+   "声": "sheng1",
+   "喷": "pen1",
+   "嚏": "ti4"
+  }
+ },
+ "milu-vflrgv8": {
+  "ref": 2,
+  "speed": 0.942,
+  "seed": 18774,
+  "text": "手指蹭破了，一点点。",
+  "engine": "v4"
+ },
+ "milu-vfz65dx": {
+  "ref": 2,
+  "speed": 1.041,
+  "seed": 809165,
+  "text": "撑住呀，最大的那颗星要留给奶蛋数。"
+ },
+ "milu-vh89j2m": {
+  "ref": 2,
+  "speed": 1.032,
+  "seed": 691216,
+  "text": "那条小毯子刚好，能把它们一起裹起来。"
+ },
+ "milu-vhd3icd": {
+  "ref": 2,
+  "speed": 0.982,
+  "seed": 844668,
+  "text": "好暖，雪花还没碰到她的手，就化成雨了。",
+  "reading": {
+   "还": "hai2"
+  }
+ },
+ "milu-vhg3gyw": {
+  "ref": 2,
+  "speed": 1.018,
+  "seed": 804731,
+  "text": "奶蛋，石头我挡住了，你别往上冲！"
+ },
+ "milu-vhnrf8r": {
+  "ref": 2,
+  "speed": 1.04,
+  "seed": 1176619,
+  "text": "我把盾留了一小条缝。你说过，想看今晚的星星。",
+  "engine": "v2Pro"
+ },
+ "milu-vhv2uuf": {
+  "ref": 23,
+  "speed": 1.005,
+  "seed": 87738,
+  "text": "我可以拉着你的衣角吗？就一小会儿。",
+  "engine": "v4"
+ },
+ "milu-vi816yx": {
+  "ref": 2,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "捡回去的羽毛，能当书签吗？",
+  "engine": "v4"
+ },
+ "milu-vid4crf": {
+  "ref": 23,
+  "speed": 0.971,
+  "seed": 930455,
+  "text": "那、那接姐姐下班的灯呢？",
+  "engine": "v2Pro"
+ },
+ "milu-vj1sx2c": {
+  "ref": 2,
+  "speed": 0.932,
+  "seed": 33081,
+  "text": "帽子底下漏了点光。最小那只敢追着亮线，跑到我前头啦。",
+  "engine": "v4"
+ },
+ "milu-vjj3hel": {
+  "ref": 2,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "那片红羽毛我藏进帽子了。有只小睡鼠冷得发抖，正盖着它呢。",
+  "engine": "v4"
+ },
+ "milu-vk3z7a7": {
+  "ref": 2,
+  "speed": 1.021,
+  "seed": 786704,
+  "text": "那只大爪印里，还藏着一只小的。"
+ },
+ "milu-vkm8p4t": {
+  "ref": 22,
+  "speed": 1.018,
+  "seed": 31656,
+  "text": "奶蛋，你敲一下壳！多小的声音，我都听得见。",
+  "engine": "v4",
+  "reading": {
+   "多": "duo1"
+  }
+ },
+ "milu-vkpru28": {
+  "ref": 23,
+  "speed": 1.005,
+  "seed": 87890,
+  "text": "帽子的耳朵。另一只，右边，谢谢。",
+  "engine": "v4"
+ },
+ "milu-vky8w90": {
+  "ref": 2,
+  "speed": 1.014,
+  "seed": 809178,
+  "text": "它们都牵好啦，咦，也有人牵我衣角了。",
+  "engine": "v4",
+  "reading": {
+   "牵": "qian1",
+   "角": "jiao3"
+  }
+ },
+ "milu-vod1frj": {
+  "ref": 2,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "柱子森林。最里面那棵有点瘸。",
+  "engine": "v4"
+ },
+ "milu-voo6dwa": {
+  "ref": 2,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "呜呜呜！不要过来啊。！不许，不许伤害我的朋友！"
+ },
+ "milu-vqdw8il": {
+  "ref": 2,
+  "speed": 0.969,
+  "seed": 50143,
+  "text": "你听，它是不是又要，又要，"
+ },
+ "milu-vqgh5zr": {
+  "ref": 23,
+  "speed": 0.989,
+  "seed": 33267,
+  "text": "可以呀，我们轮着来，好不好？",
+  "engine": "v2Pro"
+ },
+ "milu-vuwzic2": {
+  "ref": 2,
+  "speed": 1.021,
+  "seed": 920603,
+  "text": "小鸟，你先飞吧，这回换我等一等。",
+  "engine": "v4",
+  "reading": {
+   "回": "hui2",
+   "换": "huan4"
+  }
+ },
+ "milu-vvm1wfy": {
+  "ref": 2,
+  "speed": 0.94,
+  "seed": 900505,
+  "text": "披风上掉了根线。我给麦苗也围一圈，好吗？",
+  "engine": "v4",
+  "reading": {
+   "麦": "mai4",
+   "苗": "miao2",
+   "披": "pi1"
+  }
+ },
+ "milu-vxs548f": {
+  "ref": 2,
+  "speed": 1.008,
+  "seed": 41811,
+  "text": "是只小刺猬，脚上缠着线。它怕亮，可我一怕黑，灯就更亮了。怎么办呀？"
+ },
+ "milu-vz9mgoa": {
+  "ref": 2,
+  "speed": 1.041,
+  "seed": 762585,
+  "text": "灯罩上接了好多冰珠。能给她冰一下手吗？"
+ },
+ "milu-vzgeq2u": {
+  "ref": 23,
+  "speed": 1.045,
+  "seed": 421755,
+  "text": "嘘，鞋子里还有一只。你等它自己钻出来。",
+  "engine": "v2Pro"
+ },
+ "milu-vzgjg3w": {
+  "ref": 23,
+  "speed": 0.927,
+  "seed": 7247,
+  "text": "那天我听见你数了三个一百。今天换我数给它听。一、二。呀！它先睡着了。",
+  "engine": "v4",
+  "reading": {
+   "数": "shu3"
+  }
+ },
+ "mio-04": {
+  "ref": 2,
+  "speed": 1.024,
+  "seed": 60871,
+  "text": "末班列车！准点发车！",
+  "engine": "v4"
+ },
+ "mio-05": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "平安到站。嗯，辛苦啦。",
+  "engine": "v4"
+ },
+ "mio-06": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "再给你十五分钟，然后乖乖去睡觉。",
+  "engine": "v4"
+ },
+ "mio-12": {
+  "ref": 1,
+  "speed": 0.985,
+  "seed": 1418,
+  "text": "不许。",
+  "engine": "v4"
+ },
+ "mio-13": {
+  "ref": 1,
+  "speed": 0.973,
+  "seed": 92144,
+  "text": "最后一班，悦见里零，从公司开往家里。途中经停热可可店。",
+  "engine": "v4"
+ },
+ "mio-v10l278r": {
+  "ref": 1,
+  "speed": 0.972,
+  "seed": 18774,
+  "text": "那张车票，是你藏进伞带的吧？我睡过站了几分钟？",
+  "engine": "v4"
+ },
+ "mio-v11kktaa": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "给小个子留个座。坐稳了，我才开。",
+  "engine": "v4"
+ },
+ "mio-v12d4vmk": {
+  "ref": 1,
+  "speed": 1.038,
+  "seed": 771633,
+  "text": "我给那张眯眼猫贴纸盖了个下班章。",
+  "reading": {
+   "眯": "mi1"
+  }
+ },
+ "mio-v1393cin": {
+  "ref": 1,
+  "speed": 1.018,
+  "seed": 421534,
+  "text": "今天换你来照顾我？，好。话筒给你，姐姐下班啦。",
+  "engine": "v2Pro"
+ },
+ "mio-v14mo4sm": {
+  "ref": 1,
+  "speed": 0.969,
+  "seed": 50143,
+  "text": "两块站牌重名了。看背后的星号。"
+ },
+ "mio-v157zzep": {
+  "ref": 1,
+  "speed": 1.052,
+  "seed": 744558,
+  "text": "那一小截回程，我给它留在今天的班次里。"
+ },
+ "mio-v16427s3": {
+  "ref": 1,
+  "speed": 1.032,
+  "seed": 815125,
+  "text": "猫助理申请换个座位，背对电视的那种。",
+  "reading": {
+   "个": "ge5"
+  }
+ },
+ "mio-v16a12k": {
+  "ref": 1,
+  "speed": 1.038,
+  "seed": 781755,
+  "text": "风把松开的发带吹到眼前，差点走错门。"
+ },
+ "mio-v16xx49f": {
+  "ref": 1,
+  "speed": 0.972,
+  "seed": 6539,
+  "text": "下次你还看画面，我来报时。从开场到散场，大约一杯可可。",
+  "engine": "v4"
+ },
+ "mio-v1782xbe": {
+  "ref": 1,
+  "speed": 1.052,
+  "seed": 754345,
+  "text": "小青蛙，那个圈是杯印，那里可没车站。"
+ },
+ "mio-v17cp0q2": {
+  "ref": 1,
+  "speed": 0.969,
+  "seed": 50143,
+  "text": "末班车第三次经过我身边了。真巧。"
+ },
+ "mio-v17wj6zy": {
+  "ref": 1,
+  "speed": 0.969,
+  "seed": 50143,
+  "text": "灯匠分坐两边，桥头桥尾一起修。"
+ },
+ "mio-v197sjc2": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 928893,
+  "text": "好。被角也替您掖好了。",
+  "engine": "v2Pro"
+ },
+ "mio-v198nzf3": {
+  "ref": 1,
+  "speed": 1.045,
+  "seed": 421687,
+  "text": "我没事。再接一班车，我就休息。",
+  "engine": "v2Pro"
+ },
+ "mio-v19lyf6d": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "靴底有雪。进城后找个地方烤烤。",
+  "engine": "v4"
+ },
+ "mio-v1bfgrku": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "小晚，最后一盏门灯，留给你开。",
+  "engine": "v4"
+ },
+ "mio-v1ctmf7i": {
+  "ref": 1,
+  "speed": 1.028,
+  "seed": 421551,
+  "text": "热可可，还有猫爪棉花糖。哎呀，这下怎么舍得喝？",
+  "engine": "v2Pro"
+ },
+ "mio-v1d56tsj": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "伞放这儿，接下来的站我自己来报。",
+  "engine": "v4"
+ },
+ "mio-v1diltb4": {
+  "ref": 1,
+  "speed": 1.045,
+  "seed": 1176967,
+  "text": "这一格先空着。等她想好了，我们再替她报站。",
+  "engine": "v2Pro"
+ },
+ "mio-v1ds40rg": {
+  "ref": 1,
+  "speed": 0.969,
+  "seed": 50143,
+  "text": "迷路了就上车。这一站我认得。"
+ },
+ "mio-v1e91jkh": {
+  "ref": 1,
+  "speed": 1.035,
+  "seed": 780290,
+  "text": "刚才那阵沙沙声呀，是报站稿自己在抖。",
+  "engine": "v4",
+  "reading": {
+   "报": "bao4",
+   "站": "zhan4",
+   "稿": "gao3",
+   "抖": "dou3"
+  }
+ },
+ "mio-v1eus8kt": {
+  "ref": 1,
+  "speed": 0.969,
+  "seed": 50143,
+  "text": "别急着拆。看看角落里那行小字。"
+ },
+ "mio-v1fv1smb": {
+  "ref": 1,
+  "speed": 1.008,
+  "seed": 41811,
+  "text": "两个人一组，都对上了。小晚，手上怎么沾了这么多墨？"
+ },
+ "mio-v1hub343": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "链环会一起转。快车过岔，再看慢车。",
+  "engine": "v4"
+ },
+ "mio-v1jbtcte": {
+  "ref": 1,
+  "speed": 1.045,
+  "seed": 1176532,
+  "text": "今天换我坐窗边？好啊。那，能再帮我加一颗棉花糖吗？",
+  "engine": "v2Pro"
+ },
+ "mio-v1keft0i": {
+  "ref": 1,
+  "speed": 0.973,
+  "seed": 92144,
+  "text": "园丁先生，环您的那一分钟到了。",
+  "engine": "v4"
+ },
+ "mio-v1kr42ap": {
+  "ref": 1,
+  "speed": 0.969,
+  "seed": 50143,
+  "text": "这封信啊，寄件人和收件人同名。"
+ },
+ "mio-v1kwcs4w": {
+  "ref": 1,
+  "speed": 1.045,
+  "seed": 20946,
+  "text": "刚才重新扎头发，才发现发带一直攥在手里。你再夸一次试试？",
+  "engine": "v2Pro",
+  "reading": {
+   "扎": "za1"
+  }
+ },
+ "mio-v1ni06fs": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "站在这里，原来听不清最后三个字。难怪那么多人不知道往哪边换乘。",
+  "engine": "v4"
+ },
+ "mio-v1o0aihv": {
+  "ref": 1,
+  "speed": 0.985,
+  "seed": 1418,
+  "text": "夜渡末班车，进站。值班结束，辛苦啦，各位。",
+  "engine": "v4"
+ },
+ "mio-v1oa4fyr": {
+  "ref": 1,
+  "speed": 1.012,
+  "seed": 31683,
+  "text": "米露，灯举高一点。咱们一起找奶蛋。",
+  "engine": "v4",
+  "reading": {
+   "露": "lu4"
+  }
+ },
+ "mio-v1ophxn1": {
+  "ref": 1,
+  "speed": 0.969,
+  "seed": 50143,
+  "text": "这段桥换了上下行。目光跟着亮轨走。"
+ },
+ "mio-v1pjrr18": {
+  "ref": 1,
+  "speed": 1.041,
+  "seed": 743819,
+  "text": "没盖章的半页还在。麻烦你帮我按住这一头。"
+ },
+ "mio-v1poaowm": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "小客人，掌心暖和一点了吗？",
+  "engine": "v4"
+ },
+ "mio-v1r01zle": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "我跟伞聊过。它守口如瓶。",
+  "engine": "v4"
+ },
+ "mio-v1r6hmd5": {
+  "ref": 1,
+  "speed": 0.969,
+  "seed": 50143,
+  "text": "天放晴啦。搭桥的人也请过桥吧。"
+ },
+ "mio-v1r70ulw": {
+  "ref": 1,
+  "speed": 0.969,
+  "seed": 50143,
+  "text": "靠窗那排留个座，好吗？没人打扰的。"
+ },
+ "mio-v1rap670": {
+  "ref": 1,
+  "speed": 1.041,
+  "seed": 770155,
+  "text": "好啦，伞小姐，今天准你先下班。"
+ },
+ "mio-v1sj3mbw": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 930384,
+  "text": "最后一盏灯送出去，今天就可以收工了。",
+  "engine": "v2Pro"
+ },
+ "mio-v1sjgaax": {
+  "ref": 1,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "是吗？可是你今天已经叹了七次气了哦。"
+ },
+ "mio-v1u3nn1l": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "屋檐下面有窝燕子。雨得绕个弯。",
+  "engine": "v4"
+ },
+ "mio-v1uoiuli": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "请小满副官接听。对，有尾巴那位。",
+  "engine": "v4"
+ },
+ "mio-v1w5ub5h": {
+  "ref": 1,
+  "speed": 0.969,
+  "seed": 50143,
+  "text": "赶上啦。喜欢哪朵，慢慢挑。"
+ },
+ "mio-v1xzhdg0": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 930526,
+  "text": "来得及。姐姐替你抢两秒。",
+  "engine": "v2Pro"
+ },
+ "mio-v1y3ycd6": {
+  "ref": 1,
+  "speed": 1.023,
+  "seed": 775341,
+  "text": "水下都回话了，图上这圈糖，谁来认领呀？",
+  "engine": "v4",
+  "reading": {
+   "圈": "quan1",
+   "领": "ling3"
+  }
+ },
+ "mio-v1yujkvs": {
+  "ref": 1,
+  "speed": 0.972,
+  "seed": 6539,
+  "text": "杯子交给小猫啦。我腾出两只手，正好把毯子匀你一半。",
+  "engine": "v4"
+ },
+ "mio-v2yilpf": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "还剩一张票。小姑娘，你忘了拿。",
+  "engine": "v4"
+ },
+ "mio-v4hittl": {
+  "ref": 1,
+  "speed": 0.989,
+  "seed": 421517,
+  "text": "我没事。只是，刚才把自己的站名，报了两遍。",
+  "engine": "v2Pro"
+ },
+ "mio-v66hatf": {
+  "ref": 1,
+  "speed": 0.972,
+  "seed": 18774,
+  "text": "白云还浮在可可上。你算算，我能休息到它化掉吗？",
+  "engine": "v4"
+ },
+ "mio-v8q9qd7": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "今天已经叹了七次气了哦。第八次，换我来？",
+  "engine": "v4"
+ },
+ "mio-vb581ul": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "我的发卡。够给全车人发一轮。",
+  "engine": "v4"
+ },
+ "mio-vbvk07f": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 930668,
+  "text": "这么准呀。连我躲在伞底下哭都看得见？",
+  "engine": "v2Pro"
+ },
+ "mio-vbzandx": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "交接完毕。小晚，话筒还开着呢。",
+  "engine": "v4"
+ },
+ "mio-vdnh2ng": {
+  "ref": 1,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "两杯可可我都喝完了。等你发现的时候，猫的脸都被你捏扁了。今晚要不要换我抱猫？"
+ },
+ "mio-vdv30pv": {
+  "ref": 1,
+  "speed": 1.061,
+  "seed": 778799,
+  "text": "窗边好，谁在值班时偷吃，我也看得见。"
+ },
+ "mio-vdx2vzv": {
+  "ref": 1,
+  "speed": 1.056,
+  "seed": 789995,
+  "text": "代班券我给你们盖了章。哪天想用，自己填。"
+ },
+ "mio-ve05vfj": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "明天的票，今天可以自己挑座位了。",
+  "engine": "v4"
+ },
+ "mio-vge3bc0": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "米露，我看见你举的灯了。",
+  "engine": "v4"
+ },
+ "mio-vgvnrn6": {
+  "ref": 1,
+  "speed": 0.969,
+  "seed": 50143,
+  "text": "线头给我一下。我捏着，你来打结。"
+ },
+ "mio-vhh7tku": {
+  "ref": 1,
+  "speed": 1.012,
+  "seed": 829457,
+  "text": "两边都接好了吗？那姐姐松手喽。",
+  "reading": {
+   "两": "liang3"
+  }
+ },
+ "mio-vi6er3a": {
+  "ref": 1,
+  "speed": 0.969,
+  "seed": 50143,
+  "text": "靠窗的座位留给我？谢谢啦。"
+ },
+ "mio-vk4crct": {
+  "ref": 1,
+  "speed": 1.056,
+  "seed": 783568,
+  "text": "我把话筒往下调了调。小晚，不用再踮脚了。"
+ },
+ "mio-vkhdhu5": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 928609,
+  "text": "陛下，印章拿反了。",
+  "engine": "v2Pro"
+ },
+ "mio-vkoppha": {
+  "ref": 1,
+  "speed": 0.972,
+  "seed": 18774,
+  "text": "嘘。好不容易学会赖床，可得多练几回。",
+  "engine": "v4"
+ },
+ "mio-vl1pdcp": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "下一圈，陪花钟走过四点十七分。",
+  "engine": "v4"
+ },
+ "mio-vl38mwj": {
+  "ref": 1,
+  "speed": 1.045,
+  "seed": 1176474,
+  "text": "今晚不看恐怖片。你看，连小猫都替我按了暂停。",
+  "engine": "v2Pro"
+ },
+ "mio-vl6spw6": {
+  "ref": 1,
+  "speed": 1.035,
+  "seed": 872962,
+  "text": "挥了三回手，这趟车可算开远啦。",
+  "engine": "v4",
+  "reading": {
+   "开": "kai1",
+   "远": "yuan3"
+  }
+ },
+ "mio-vleiqd2": {
+  "ref": 1,
+  "speed": 1.052,
+  "seed": 781351,
+  "text": "最后一页送到了。背面朝下，别急着翻。"
+ },
+ "mio-vm0qf4f": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "主要是怕你害怕。你走前面，姐姐断后。",
+  "engine": "v4"
+ },
+ "mio-vne352e": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "把报平安的灯，送回各自的窗下。",
+  "engine": "v4"
+ },
+ "mio-vpg7gjo": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "巡逻车，今晚换条没走过的路吧。",
+  "engine": "v4"
+ },
+ "mio-vpoqlg9": {
+  "ref": 1,
+  "speed": 0.969,
+  "seed": 50143,
+  "text": "灯梁到了。今晚桥上会很亮吧。"
+ },
+ "mio-vpouxro": {
+  "ref": 1,
+  "speed": 1.052,
+  "seed": 781016,
+  "text": "新改的广播词，倒把我自己领到门口了。",
+  "reading": {
+   "倒": "dao4"
+  }
+ },
+ "mio-vqzgw50": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 928751,
+  "text": "剑会自己站岗。现在您能去睡了吗？",
+  "engine": "v2Pro"
+ },
+ "mio-vsar4fu": {
+  "ref": 1,
+  "speed": 1.062,
+  "seed": 886027,
+  "text": "这杯可可，今天能暖两只手了。",
+  "engine": "v4",
+  "reading": {
+   "暖": "nuan3"
+  }
+ },
+ "mio-vt124p9": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "夜渡最后一班，乘客们，准备好了吗？",
+  "engine": "v4"
+ },
+ "mio-vt7wv7z": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "麻烦给后面那位推车的也补张票。",
+  "engine": "v4"
+ },
+ "mio-vudyp72": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "你上回说「门后是亲戚」，我信了。今晚来看家庭喜剧吧。我特地查过，亲戚都还活着。",
+  "engine": "v4"
+ },
+ "mio-vukqbo5": {
+  "ref": 1,
+  "speed": 1.062,
+  "seed": 865783,
+  "text": "刚才那阵沙沙声呀，是半张甜点券自己在抖。",
+  "engine": "v4",
+  "reading": {
+   "券": "quan4"
+  }
+ },
+ "mio-vuky9a5": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "有只猫在话筒上睡着了。小声点哦。",
+  "engine": "v4"
+ },
+ "mio-vuumzw7": {
+  "ref": 1,
+  "speed": 1.041,
+  "seed": 720843,
+  "text": "我给她也留了杯可可。白云多铺一层。"
+ },
+ "mio-vuvdt2y": {
+  "ref": 1,
+  "speed": 1.023,
+  "seed": 840653,
+  "text": "明天的第一句话，你们两个留到明天再讲吧。",
+  "reading": {
+   "句": "ju4"
+  }
+ },
+ "mio-vw4xcs6": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "陛下，回去的车票也替您备好了。",
+  "engine": "v4"
+ },
+ "mio-vw545og": {
+  "ref": 1,
+  "speed": 1.038,
+  "seed": 778395,
+  "text": "末班车发出。今晚，报站的人也能下班啦。"
+ },
+ "mio-vxoh8c5": {
+  "ref": 1,
+  "speed": 1.062,
+  "seed": 875166,
+  "text": "照着猫爪纽扣画个印，大猫也下班啦。",
+  "engine": "v4",
+  "reading": {
+   "爪": "zhua3",
+   "个": "ge5"
+  }
+ },
+ "mio-vylsq9h": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "返程名单上，请添上她的名字。",
+  "engine": "v4"
+ },
+ "mio-vyuo6b": {
+  "ref": 1,
+  "speed": 1.052,
+  "seed": 721582,
+  "text": "那张靠窗票借我描一下。给她也留个好位置。"
+ },
+ "mio-vz9umph": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "两行字分开了。记得让它们同站下。",
+  "engine": "v4"
+ },
+ "mio-vzkt0ah": {
+  "ref": 1,
+  "speed": 1.045,
+  "seed": 1176445,
+  "text": "水里的车早到了三秒。嗯，看来它也想早点下班。",
+  "engine": "v2Pro"
+ },
+ "moo-v1b0h8vq": {
+  "ref": 2,
+  "speed": 0.985,
+  "seed": 11377,
+  "text": "你俩的围巾系反了。小蛙，我给你打的结，蝴蝶朝右。",
+  "engine": "v4",
+  "reading": {
+   "系": "ji4"
+  }
+ },
+ "moo-v1b709sa": {
+  "ref": 2,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "听见碗里哗啦啦了？他先替大家盛了汤。快去桌边！"
+ },
+ "moo-v1ddt2q3": {
+  "ref": 2,
+  "speed": 1.03,
+  "seed": 50259,
+  "text": "哎，先别收碗。阿鼠刚跑去泥脚印巷了，你看，脚印怎么是倒着的？"
+ },
+ "moo-v4x1d8t": {
+  "ref": 2,
+  "speed": 0.969,
+  "seed": 50143,
+  "text": "得看你们几个肚子有多饿啦。"
+ },
+ "moo-vefp5kj": {
+  "ref": 2,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "你们俩谁不吃葱？"
+ },
+ "moo-vgnheqd": {
+  "ref": 2,
+  "speed": 1.03,
+  "seed": 421959,
+  "text": "三扇门我都开着呢。你爱走哪一扇，就走哪一扇。",
+  "engine": "v2Pro"
+ },
+ "moo-vgqy0dl": {
+  "ref": 2,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "先接着。烫。",
+  "engine": "v4"
+ },
+ "moo-vhwuzfj": {
+  "ref": 2,
+  "speed": 0.966,
+  "seed": 10950,
+  "text": "给你盛着呢！",
+  "engine": "v4"
+ },
+ "moo-vmxi0vm": {
+  "ref": 2,
+  "speed": 1.03,
+  "seed": 421262,
+  "text": "我先不问你是谁。刚才，是哪只手烫着了？",
+  "engine": "v2Pro"
+ },
+ "moss-v12zkjsx": {
+  "ref": 1,
+  "speed": 1.006,
+  "seed": 657217,
+  "text": "车门开这么宽，是把花盆也算上啦。",
+  "reading": {
+   "盆": "pen2"
+  }
+ },
+ "moss-v13rktlg": {
+  "ref": 1,
+  "speed": 1.008,
+  "seed": 41811,
+  "text": "长成一大片花海吧！"
+ },
+ "moss-v1462xnr": {
+  "ref": 1,
+  "speed": 1.008,
+  "seed": 41811,
+  "text": "我就出门两天。你瞧，脑袋在外头，屁股还在里头。"
+ },
+ "moss-v15a6xi1": {
+  "ref": 1,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "一、二、三、四。我们都到家了。石鼓，轮到你啦！"
+ },
+ "moss-v15viob9": {
+  "ref": 1,
+  "speed": 1.009,
+  "seed": 803860,
+  "text": "我认得这扇窗。窗沿上那颗豆子是我种的。",
+  "reading": {
+   "种": "zhong4",
+   "的": "de5"
+  }
+ },
+ "moss-v16zu49e": {
+  "ref": 1,
+  "speed": 1.035,
+  "seed": 97642,
+  "text": "吊南瓜的布，还没收呢！路走完的蜗牛，倒挂在上头午睡啦。",
+  "engine": "v2Pro"
+ },
+ "moss-v17yf2pt": {
+  "ref": 1,
+  "speed": 1.024,
+  "seed": 656910,
+  "text": "纸角刚露出来，壶嘴上又挂了一滴水！"
+ },
+ "moss-v18zf1f6": {
+  "ref": 1,
+  "speed": 0.969,
+  "seed": 50143,
+  "text": "好，左边那排也浇到了。今天可以早点收工。"
+ },
+ "moss-v1byq72f": {
+  "ref": 1,
+  "speed": 1.042,
+  "seed": 644571,
+  "text": "那半扇叶桥贴上窗，刚好给我挡挡光。"
+ },
+ "moss-v1cl0ynh": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "这盆里的纸条说要回家取眼镜。这盆是去告诉人家，下午的球赛改了地方。",
+  "engine": "v4"
+ },
+ "moss-v1i0mfyt": {
+  "ref": 1,
+  "speed": 1.01,
+  "seed": 422061,
+  "text": "还在兜里呀。哈哈，我光顾着找地方，忘了埋。",
+  "engine": "v2Pro"
+ },
+ "moss-v1j6jkkt": {
+  "ref": 1,
+  "speed": 1.05,
+  "seed": 27900,
+  "text": "花盆给我。两只手空出来，你就能抱住她啦。",
+  "engine": "v4"
+ },
+ "moss-v1kuqr8r": {
+  "ref": 1,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "最前面那只吃了一口。行，我在后面再种一片。"
+ },
+ "moss-v1l4yg0c": {
+  "ref": 1,
+  "speed": 0.972,
+  "seed": 18774,
+  "text": "两边一起浇吗？先发芽的，可得等一等。",
+  "engine": "v4"
+ },
+ "moss-v1l8lgh6": {
+  "ref": 1,
+  "speed": 0.973,
+  "seed": 225420,
+  "text": "发芽啦！",
+  "engine": "v4"
+ },
+ "moss-v1q4w0r2": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "我沿着长针的影子摆了一溜花盆。这会儿一看，全得往旁边挪啦。",
+  "engine": "v4"
+ },
+ "moss-v1q629lw": {
+  "ref": 1,
+  "speed": 0.98,
+  "seed": 27997,
+  "text": "我在车头放了片菜叶。现在呀，谁都追不上它。",
+  "engine": "v2Pro"
+ },
+ "moss-v1rj4ol3": {
+  "ref": 1,
+  "speed": 1.01,
+  "seed": 422044,
+  "text": "长出来了！你看，它比我还认得路。",
+  "engine": "v2Pro"
+ },
+ "moss-v1tc2hyi": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "先平托着！趁字还在，得把它留下来。",
+  "engine": "v4"
+ },
+ "moss-v1vx7ikl": {
+  "ref": 1,
+  "speed": 1.021,
+  "seed": 751060,
+  "text": "那只手刚拨完分针，顺手拍了拍枕头。",
+  "engine": "v4",
+  "reading": {
+   "顺": "shun4",
+   "手": "shou3",
+   "枕": "zhen3"
+  }
+ },
+ "moss-v1wux3bo": {
+  "ref": 1,
+  "speed": 1.003,
+  "seed": 665080,
+  "text": "瓜子票往浮叶上一插，嘿，小船有帆啦！",
+  "reading": {
+   "浮": "fu2",
+   "叶": "ye4",
+   "插": "cha1"
+  }
+ },
+ "moss-v26ov3s": {
+  "ref": 1,
+  "speed": 1.029,
+  "seed": 649018,
+  "text": "他明明空着手，拐弯还怕碰着什么似的。",
+  "engine": "v4",
+  "reading": {
+   "空": "kong4",
+   "拐": "guai3"
+  }
+ },
+ "moss-v37fjds": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "这下得轻点搬。瓜挪走了，小家伙们拿什么当屋顶呢？",
+  "engine": "v4"
+ },
+ "moss-v44wlxu": {
+  "ref": 1,
+  "speed": 1.024,
+  "seed": 626544,
+  "text": "花瓣一路往外跑，倒省了我扫地。",
+  "reading": {
+   "倒": "dao4"
+  }
+ },
+ "moss-v5klsey": {
+  "ref": 1,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "分针过去啦！它刚才爬的那段银线还在！"
+ },
+ "moss-v60nifc": {
+  "ref": 1,
+  "speed": 1.008,
+  "seed": 41811,
+  "text": "你背上那排名字，我想先把我的领回来。"
+ },
+ "moss-v6fsbzh": {
+  "ref": 1,
+  "speed": 0.972,
+  "seed": 6539,
+  "text": "我捡了瓜叶棚掉下来的一个角，给蜗牛也搭了个小雨亭。",
+  "engine": "v4"
+ },
+ "moss-v7bjwue": {
+  "ref": 1,
+  "speed": 1.01,
+  "seed": 422027,
+  "text": "这张图是我自己画的呀。怎么挖了三回，都没挖着？",
+  "engine": "v2Pro"
+ },
+ "moss-v9cxl5c": {
+  "ref": 1,
+  "speed": 0.985,
+  "seed": 1418,
+  "text": "这底下有颗栗子！大概吧，咱们挖挖看？",
+  "engine": "v4"
+ },
+ "moss-vfjfvh3": {
+  "ref": 1,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "信绳满啦。绯灯把屋檐的晚霞缝在翼边，泠汐添了一道浪。下次展开滑翔翼，八个人都在风里陪你。"
+ },
+ "moss-vg4c66n": {
+  "ref": 1,
+  "speed": 1.029,
+  "seed": 661872,
+  "text": "屋顶亮得像面镜子，谁在上头打哈欠呀？",
+  "engine": "v4",
+  "reading": {
+   "像": "xiang4"
+  }
+ },
+ "moss-vghvq28": {
+  "ref": 1,
+  "speed": 0.972,
+  "seed": 18774,
+  "text": "呀，它俩从盆底钻出来，长到一块儿去了。",
+  "engine": "v4"
+ },
+ "moss-vl7u3w": {
+  "ref": 1,
+  "speed": 1.018,
+  "seed": 686585,
+  "text": "这么小一粒土，到蜗牛跟前就是座山。",
+  "reading": {
+   "土": "tu3"
+  }
+ },
+ "moss-vnou4by": {
+  "ref": 1,
+  "speed": 0.972,
+  "seed": 48109,
+  "text": "苔林双铃后面，有棵白里透粉的树。请从南边，把树冠和挂铃的枝杈一起拍下来。贴近树干时，先退几步。",
+  "engine": "v4"
+ },
+ "moss-vo7ak0h": {
+  "ref": 1,
+  "speed": 0.969,
+  "seed": 50143,
+  "text": "对呀，他站得最久。"
+ },
+ "moss-vqjochh": {
+  "ref": 1,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "都别进来！我把饭厅挖了。"
+ },
+ "moss-vqzlx4s": {
+  "ref": 1,
+  "speed": 1.024,
+  "seed": 636666,
+  "text": "长针的影子落在浮叶上，刚够蜗牛乘凉。"
+ },
+ "moss-vr0leju": {
+  "ref": 1,
+  "speed": 1.024,
+  "seed": 653215,
+  "text": "齿轮旁边这片青苔，刚好长在壶嘴底下。",
+  "reading": {
+   "长": "zhang3"
+  }
+ },
+ "moss-vt1optp": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "怕把辫子，卷进伞骨里吧？",
+  "engine": "v4"
+ },
+ "moss-vthgkpv": {
+  "ref": 1,
+  "speed": 1.021,
+  "seed": 741677,
+  "text": "两列车擦肩过去，触角倒是挨个碰了一遍。",
+  "engine": "v4",
+  "reading": {
+   "两": "liang3",
+   "列": "lie4"
+  }
+ },
+ "moss-vtl3me6": {
+  "ref": 1,
+  "speed": 0.973,
+  "seed": 92144,
+  "text": "人家丢手套，丢围巾。头一次有人来我这儿，丢了一分钟。",
+  "engine": "v4"
+ },
+ "moss-vtwtyjz": {
+  "ref": 1,
+  "speed": 1.027,
+  "seed": 645310,
+  "text": "蜗牛爬上窗啦，触角上的虹也印到玻璃上了！"
+ },
+ "moss-vzbkcip": {
+  "ref": 1,
+  "speed": 0.95,
+  "seed": 16118,
+  "text": "看！那根树枝，也够着，星星了！",
+  "engine": "v4",
+  "reading": {
+   "着": "zhao2"
+  }
+ },
+ "mouse-v13kjed6": {
+  "ref": 1,
+  "speed": 0.974,
+  "seed": 90412,
+  "text": "纸可不是我咬的！你看，我的牙印比这齐多了！",
+  "engine": "v2Pro"
+ },
+ "mouse-v179f26u": {
+  "ref": 1,
+  "speed": 1.01,
+  "seed": 16771,
+  "text": "人家说，娃娃一见小红旗就招手。喏！这双送给举旗子的。咱俩一人一只。",
+  "engine": "v4",
+  "reading": {
+   "喏": "nuo4"
+  }
+ },
+ "mouse-v18nu96p": {
+  "ref": 1,
+  "speed": 1.01,
+  "seed": 1176938,
+  "text": "我在里头推了老半天。你一敲门，嘿，它自己让开了！",
+  "engine": "v2Pro"
+ },
+ "mouse-v1csgowd": {
+  "ref": 1,
+  "speed": 1.01,
+  "seed": 929390,
+  "text": "队长，山坡上有团东西在动。毛茸茸的！",
+  "engine": "v2Pro"
+ },
+ "mouse-v1dsvjnd": {
+  "ref": 1,
+  "speed": 1.01,
+  "seed": 421755,
+  "text": "我家？那我今天，头一回等别人来给我送信。",
+  "engine": "v2Pro"
+ },
+ "mouse-v1iblxu": {
+  "ref": 1,
+  "speed": 0.973,
+  "seed": 92144,
+  "text": "零姐，你怎么一眼就认出我？",
+  "engine": "v4"
+ },
+ "mouse-v1it7ikq": {
+  "ref": 1,
+  "speed": 0.972,
+  "seed": 18774,
+  "text": "当然。我的邮袋底下，正好有个慢件夹层。",
+  "engine": "v4"
+ },
+ "mouse-v1l1lk8x": {
+  "ref": 1,
+  "speed": 1.01,
+  "seed": 6721,
+  "text": "今天换娃娃举旗了。诺！给咱俩的，信上就一个巴掌印。",
+  "engine": "v2Pro"
+ },
+ "mouse-v1mf93ku": {
+  "ref": 1,
+  "speed": 1.009,
+  "seed": 637386,
+  "text": "米粒一滚，停在我名字上了。信是给我的？",
+  "reading": {
+   "滚": "gun3",
+   "停": "ting2"
+  }
+ },
+ "mouse-v1qm9nl": {
+  "ref": 1,
+  "speed": 1.012,
+  "seed": 27221,
+  "text": "车一过弯，我家那栋歪房子，就站直啦。",
+  "engine": "v4"
+ },
+ "mouse-v1qxqcyj": {
+  "ref": 1,
+  "speed": 1.01,
+  "seed": 6721,
+  "text": "箱盖垫了软布，娃娃还要给信也盖一层。诺，怕它着凉！",
+  "engine": "v2Pro"
+ },
+ "mouse-v1rpabsl": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "我把影子拦住了。它肯停，背上那包东西还往前冲！",
+  "engine": "v4"
+ },
+ "mouse-v1rspqjt": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "谁不吃葱、谁怕雷，我怕记混了。只剩一个角，写点什么好呢？",
+  "engine": "v4"
+ },
+ "mouse-v1rud7mi": {
+  "ref": 1,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "有信就得让人知道。咱们想个没声儿的招？"
+ },
+ "mouse-v1rvbhzi": {
+  "ref": 1,
+  "speed": 1.008,
+  "seed": 41811,
+  "text": "让我听听。嗯，比我踮脚走路还轻。得学学。"
+ },
+ "mouse-v1u0951p": {
+  "ref": 1,
+  "speed": 1.01,
+  "seed": 929603,
+  "text": "报告！目标钻进我的包里了！",
+  "engine": "v2Pro"
+ },
+ "mouse-v1w0ufid": {
+  "ref": 1,
+  "speed": 1.008,
+  "seed": 41811,
+  "text": "这封信走得可真远。收件人，石鼓。麻烦您在这儿按个手印！"
+ },
+ "mouse-v29wqz3": {
+  "ref": 1,
+  "speed": 1.01,
+  "seed": 421874,
+  "text": "行李都有主人。那这张没写名字的票，交给谁呀？",
+  "engine": "v2Pro"
+ },
+ "mouse-v2l0egz": {
+  "ref": 1,
+  "speed": 1.038,
+  "seed": 774924,
+  "text": "试试往前迈。脚抬这么高，像只小白鹅。"
+ },
+ "mouse-v33hhty": {
+  "ref": 1,
+  "speed": 1.038,
+  "seed": 731704,
+  "text": "我把椅子让给影子了。邮包还在赶路呢。"
+ },
+ "mouse-v3ixc4n": {
+  "ref": 1,
+  "speed": 1.047,
+  "seed": 729487,
+  "text": "那个背影跑起来一颠一颠的。像我赶着送早信。"
+ },
+ "mouse-v3rvwsy": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "我认得邮筒，认得灶边那棵树。我就是想不起，从邮筒到灶边该怎么走。",
+  "engine": "v4"
+ },
+ "mouse-v65z1ix": {
+  "ref": 1,
+  "speed": 1.038,
+  "seed": 588206,
+  "text": "你别动。对着那块会眨眼的瓦，我认认路。"
+ },
+ "mouse-v665hf5": {
+  "ref": 1,
+  "speed": 1.01,
+  "seed": 929745,
+  "text": "那队长呢？你也是来接我的？",
+  "engine": "v2Pro"
+ },
+ "mouse-v88f4xm": {
+  "ref": 1,
+  "speed": 1.027,
+  "seed": 730965,
+  "text": "门外那只爪子也有茧。跑了挺久吧。"
+ },
+ "mouse-v8jez9k": {
+  "ref": 1,
+  "speed": 1.01,
+  "seed": 30034,
+  "text": "最后一封，没写地址？哎，上头画着我的帽子！",
+  "engine": "v2Pro"
+ },
+ "mouse-v9gbz88": {
+  "ref": 1,
+  "speed": 0.972,
+  "seed": 18774,
+  "text": "签收人，奶蛙。咦，这一格该谁签？",
+  "engine": "v4"
+ },
+ "mouse-v9pirdw": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "借个道！",
+  "engine": "v4"
+ },
+ "mouse-veeuhr9": {
+  "ref": 1,
+  "speed": 1.01,
+  "seed": 421738,
+  "text": "送到了！等我摘个帽子，哇，还有一张吃饭的请帖。",
+  "engine": "v2Pro"
+ },
+ "mouse-vfwpbjm": {
+  "ref": 1,
+  "speed": 1.01,
+  "seed": 927615,
+  "text": "好，以后要跟人和好，又不好意思先开口的，到我这儿租一只碗。",
+  "engine": "v2Pro"
+ },
+ "mouse-vjqnili": {
+  "ref": 1,
+  "speed": 0.97,
+  "seed": 49258,
+  "text": "慢点关门，楼上有个小娃娃，刚哄睡着。",
+  "engine": "v4"
+ },
+ "mouse-vjrnu36": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "签收啦！下一家！",
+  "engine": "v4"
+ },
+ "mouse-vk9ivmv": {
+  "ref": 1,
+  "speed": 1.042,
+  "seed": 586728,
+  "text": "两个碗印正好圈住了我的名字。连圈两回哎！"
+ },
+ "mouse-vl92snv": {
+  "ref": 1,
+  "speed": 1.008,
+  "seed": 41811,
+  "text": "我只有一只邮包呀。怎么还有二十多页签收单？"
+ },
+ "mouse-vooyrnq": {
+  "ref": 1,
+  "speed": 1.01,
+  "seed": 11520,
+  "text": "它长脚自己跑了？",
+  "engine": "v2Pro",
+  "reading": {
+   "长": "zhang3"
+  }
+ },
+ "mouse-vrifhcf": {
+  "ref": 1,
+  "speed": 1.038,
+  "seed": 771229,
+  "text": "这里到我家只有三步。咦，到你家也只有三步！"
+ },
+ "mouse-vxrkg3": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "收件人，山顶那位。退件原因，手太大，伸不进信箱。",
+  "engine": "v4"
+ },
+ "peach-01": {
+  "ref": 2,
+  "speed": 1.045,
+  "seed": 5372,
+  "text": "手给我一下，好吗？啊，我量一量。下次就不用猜手套的大小了。"
+ },
+ "peach-02": {
+  "ref": 2,
+  "speed": 1.045,
+  "seed": 5383,
+  "text": "我、我准备好了。"
+ },
+ "peach-03": {
+  "ref": 2,
+  "speed": 1.045,
+  "seed": 5394,
+  "text": "系紧一点。"
+ },
+ "peach-04": {
+  "ref": 2,
+  "speed": 1.045,
+  "seed": 5405,
+  "text": "别怕，我牵着你呢！"
+ },
+ "peach-05": {
+  "ref": 2,
+  "speed": 0.973,
+  "seed": 92144,
+  "text": "手给我看看，太好了，没受伤。",
+  "engine": "v4"
+ },
+ "peach-06": {
+  "ref": 2,
+  "speed": 1.045,
+  "seed": 5834,
+  "text": "小声一点。线头在睡觉，啊，它又跑了。"
+ },
+ "peach-07": {
+  "ref": 2,
+  "speed": 1.045,
+  "seed": 5856,
+  "text": "另一头有人牵着呢。去年下雨，晴铃怕我走丢，把我们两个人的袖口缝在一起了。"
+ },
+ "peach-08": {
+  "ref": 2,
+  "speed": 1.045,
+  "seed": 18803,
+  "text": "刚一推开门，大家就笑了。我一害羞，就把线剪了。"
+ },
+ "peach-09": {
+  "ref": 2,
+  "speed": 1.045,
+  "seed": 5878,
+  "text": "这是我们约好的暗号。她问我，到家了吗？"
+ },
+ "peach-10": {
+  "ref": 2,
+  "speed": 0.976,
+  "seed": 1418,
+  "text": "拉两下，就表示到家了。再等一等，我还有一句，"
+ },
+ "peach-11": {
+  "ref": 2,
+  "speed": 1.045,
+  "seed": 5900,
+  "text": "你这只耳朵有点长。我那只正好有点短。靠在一起，刚刚好。"
+ },
+ "peach-12": {
+  "ref": 2,
+  "speed": 1.045,
+  "seed": 41811,
+  "text": "到家了。还有，我也想牵你的手。明天也想。"
+ },
+ "peach-13": {
+  "ref": 2,
+  "speed": 1.045,
+  "seed": 5933,
+  "text": "嗯。你能先帮我穿一下针吗？我手抖得厉害。"
+ },
+ "peach-14": {
+  "ref": 2,
+  "speed": 1.045,
+  "seed": 6230,
+  "text": "这次，换我拉一拉线。晴铃，你到家了吗？"
+ },
+ "peach-15": {
+  "ref": 2,
+  "speed": 1.045,
+  "seed": 6274,
+  "text": "我的蝴蝶结找到另一只了。你看，耳朵一长一短。"
+ },
+ "peach-v10kc99g": {
+  "ref": 2,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "你的手伸出来一点。这样。就算灯灭了，我也知道你在。"
+ },
+ "peach-v121wzmf": {
+  "ref": 2,
+  "speed": 1.058,
+  "seed": 763324,
+  "text": "我把线系在梁上了。你看，它在水里织布呢。"
+ },
+ "peach-v14kxjth": {
+  "ref": 2,
+  "speed": 1.045,
+  "seed": 929106,
+  "text": "用力一点也没关系，线很结实。",
+  "engine": "v2Pro"
+ },
+ "peach-v16efw4y": {
+  "ref": 2,
+  "speed": 0.969,
+  "seed": 50143,
+  "text": "雪落在睫毛上了。你别眨，我轻轻吹一下。"
+ },
+ "peach-v16uq5lp": {
+  "ref": 2,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "嗯。因为我想牵着你们走。"
+ },
+ "peach-v172emxw": {
+  "ref": 2,
+  "speed": 1.058,
+  "seed": 704340,
+  "text": "两头一起拆才看出来，原来是同一根线呀。"
+ },
+ "peach-v1athjbk": {
+  "ref": 2,
+  "speed": 0.972,
+  "seed": 18774,
+  "text": "从口袋里掉出来的零钱，一枚一枚排开，像不像脚印？",
+  "engine": "v4"
+ },
+ "peach-v1biddn": {
+  "ref": 2,
+  "speed": 1.035,
+  "seed": 731763,
+  "text": "没借的那片裙角，我也包好，写上名字啦。",
+  "engine": "v4",
+  "reading": {
+   "借": "jie4",
+   "角": "jiao3"
+  }
+ },
+ "peach-v1bkmkq1": {
+  "ref": 2,
+  "speed": 0.978,
+  "seed": 757479,
+  "text": "晾衣杆上的木环一响，我就摸到门边啦。",
+  "engine": "v4",
+  "reading": {
+   "晾": "liang4",
+   "杆": "gan1",
+   "环": "huan2"
+  }
+ },
+ "peach-v1bom73s": {
+  "ref": 2,
+  "speed": 1.043,
+  "seed": 725323,
+  "text": "小晚，你瞧，没点头的人也坐船回来啦。"
+ },
+ "peach-v1c5fu72": {
+  "ref": 2,
+  "speed": 1.043,
+  "seed": 698652,
+  "text": "手心都摊平了，线头偏往小指上绕。"
+ },
+ "peach-v1ej4lpk": {
+  "ref": 2,
+  "speed": 1.04,
+  "seed": 716679,
+  "text": "睡着的小羊守在门口，我来陪你撑帐篷。"
+ },
+ "peach-v1i9v437": {
+  "ref": 2,
+  "speed": 1.054,
+  "seed": 715940,
+  "text": "四张小单分出去一半，我能帮你撑帐篷啦。"
+ },
+ "peach-v1it5hm9": {
+  "ref": 2,
+  "speed": 0.969,
+  "seed": 50143,
+  "text": "我做裙子，总留够转圈的份。"
+ },
+ "peach-v1iu9utp": {
+  "ref": 2,
+  "speed": 1.045,
+  "seed": 1176155,
+  "text": "歪掉那一针是我缝的。拆了三回，他说，留下吧，好认。",
+  "engine": "v2Pro"
+ },
+ "peach-v1jeirqu": {
+  "ref": 2,
+  "speed": 1.045,
+  "seed": 421398,
+  "text": "要分给大家吗？等我一下。你这块，我多抹一层果酱。",
+  "engine": "v2Pro"
+ },
+ "peach-v1kqx5tx": {
+  "ref": 2,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "你摸摸，现在有半边已经热啦。"
+ },
+ "peach-v1nto252": {
+  "ref": 2,
+  "speed": 1.067,
+  "seed": 199122,
+  "text": "给你系个活结。想走远一点的时候，自己就能解开。",
+  "engine": "v2Pro",
+  "reading": {
+   "系": "ji4"
+  }
+ },
+ "peach-v1ocnnme": {
+  "ref": 2,
+  "speed": 1.045,
+  "seed": 421534,
+  "text": "两只耳朵，非得一样长吗？我喜欢歪着的这只。",
+  "engine": "v2Pro"
+ },
+ "peach-v1qxmlbs": {
+  "ref": 2,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "今天只想去吃碗甜的。",
+  "engine": "v4"
+ },
+ "peach-v1s4xenq": {
+  "ref": 2,
+  "speed": 1.04,
+  "seed": 700130,
+  "text": "别缩手呀，那圈红印在我的小指上。"
+ },
+ "peach-v1t614hv": {
+  "ref": 2,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "我娘送我，能把线团牵空。",
+  "engine": "v4"
+ },
+ "peach-v1tkcd87": {
+  "ref": 2,
+  "speed": 1.045,
+  "seed": 421483,
+  "text": "线的另一头，还有个人。拉一下就好，别弄疼她。",
+  "engine": "v2Pro"
+ },
+ "peach-v1uun7ka": {
+  "ref": 2,
+  "speed": 1.045,
+  "seed": 1176909,
+  "text": "碗沿都磕掉了一点。拼在一起，正好是朵小花。",
+  "engine": "v2Pro"
+ },
+ "peach-v1v2p2f9": {
+  "ref": 2,
+  "speed": 0.985,
+  "seed": 1418,
+  "text": "我也有件事，明天帮我做被子，好不好？今天先陪我去街口吃碗甜的。",
+  "engine": "v4"
+ },
+ "peach-v1vyqiya": {
+  "ref": 2,
+  "speed": 0.96,
+  "seed": 42730,
+  "text": "瓢虫的脚，我缝朝兜口啦。糯，它替我守了一块果酱饼。",
+  "engine": "v4"
+ },
+ "peach-v1wf57vs": {
+  "ref": 2,
+  "speed": 1.04,
+  "seed": 726801,
+  "text": "嗯，我听清了。短的那只耳朵也听清了。"
+ },
+ "peach-v1x0ornc": {
+  "ref": 2,
+  "speed": 0.972,
+  "seed": 6539,
+  "text": "那颗青莓我没补色。今天咱们出去吃，让它替我在这儿看铺子。",
+  "engine": "v4"
+ },
+ "peach-v1x3zr79": {
+  "ref": 2,
+  "speed": 1.043,
+  "seed": 721628,
+  "text": "屋角那块，我挑了桃红色。嗯，我喜欢。"
+ },
+ "peach-v1ys26cc": {
+  "ref": 2,
+  "speed": 1.058,
+  "seed": 718157,
+  "text": "开了三回窗的那家，窗帘也不往屋里飘了。"
+ },
+ "peach-v2r5a8c": {
+  "ref": 2,
+  "speed": 0.969,
+  "seed": 50143,
+  "text": "那个人还在拉，她想要的，好像不是上岸。"
+ },
+ "peach-v566i2t": {
+  "ref": 2,
+  "speed": 1.025,
+  "seed": 775242,
+  "text": "我小声说了句想歇歇，两只耳朵都凑过来了。",
+  "reading": {
+   "两": "liang3"
+  }
+ },
+ "peach-v5g6szq": {
+  "ref": 2,
+  "speed": 1.04,
+  "seed": 712984,
+  "text": "她开了三回窗，才好意思跟我说不借。"
+ },
+ "peach-v5ntgyi": {
+  "ref": 2,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "这是我头一回照自己喜欢的样子缝的。可一想到油点子会溅上来，"
+ },
+ "peach-v6l3th5": {
+  "ref": 2,
+  "speed": 0.942,
+  "seed": 18774,
+  "text": "针线都收好啦！今晚，说好陪你，我记得呢。",
+  "engine": "v4"
+ },
+ "peach-v6p6qut": {
+  "ref": 2,
+  "speed": 1.008,
+  "seed": 41811,
+  "text": "我把四张小单别在了针线包上。刚才有人来，领走了两张。"
+ },
+ "peach-v7pkez7": {
+  "ref": 2,
+  "speed": 1.054,
+  "seed": 705818,
+  "text": "你的草绿袖扣一闪，我就知道咱们没挤散。"
+ },
+ "peach-v8mec6r": {
+  "ref": 2,
+  "speed": 1.045,
+  "seed": 798490,
+  "text": "剪刀没碰着船。我的袖子，是我自己拆的呀。",
+  "engine": "v4",
+  "reading": {
+   "剪": "jian3",
+   "刀": "dao1"
+  }
+ },
+ "peach-va2hcid": {
+  "ref": 2,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "我先留四张。嗯，我一天真的只能做好四床。",
+  "engine": "v4"
+ },
+ "peach-valhb0p": {
+  "ref": 2,
+  "speed": 0.973,
+  "seed": 225420,
+  "text": "能呀，挑块比从前好看的。",
+  "engine": "v4"
+ },
+ "peach-vd5546x": {
+  "ref": 2,
+  "speed": 1.01,
+  "seed": 128665,
+  "text": "另一头，另一头给我。我留着线，没有剪。砂砾，梁找到了吗？",
+  "engine": "v2Pro"
+ },
+ "peach-vd7zn4x": {
+  "ref": 2,
+  "speed": 0.973,
+  "seed": 225420,
+  "text": "线还剩一点。给你袖口，缝个小桃子，好不好？",
+  "engine": "v4"
+ },
+ "peach-ve31blp": {
+  "ref": 2,
+  "speed": 1.008,
+  "seed": 41811,
+  "text": "那晚太冷了。有个人问，能再多做一床吗？我点了一下头。"
+ },
+ "peach-vfmhewn": {
+  "ref": 2,
+  "speed": 1.058,
+  "seed": 708035,
+  "text": "那块软布留给我吧，正好给凳子添个坐垫。"
+ },
+ "peach-vfvymp1": {
+  "ref": 2,
+  "speed": 1.045,
+  "seed": 929035,
+  "text": "好呀。口袋要多大？",
+  "engine": "v2Pro"
+ },
+ "peach-vgc54g1": {
+  "ref": 2,
+  "speed": 1.045,
+  "seed": 29328,
+  "text": "还剩这么长一截，你帮我按住这头，好吗？",
+  "engine": "v4"
+ },
+ "peach-vgdv7he": {
+  "ref": 2,
+  "speed": 0.971,
+  "seed": 11403,
+  "text": "嗯，我在里边留了个小洞，够它探头。",
+  "engine": "v4"
+ },
+ "peach-vh2d1ph": {
+  "ref": 2,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "这回先听我说。把你的图纸借我，还有，我想请十个人帮忙。"
+ },
+ "peach-vjopz9b": {
+  "ref": 2,
+  "speed": 1.043,
+  "seed": 764063,
+  "text": "这边最后一针，落在了那边的窗台上。"
+ },
+ "peach-vohvd08": {
+  "ref": 2,
+  "speed": 1.045,
+  "seed": 421517,
+  "text": "领子里面的名字，是我一针一针绣的。我认得。",
+  "engine": "v2Pro"
+ },
+ "peach-vom1po": {
+  "ref": 2,
+  "speed": 1.054,
+  "seed": 709513,
+  "text": "最后一个结也松了。凳子，能挪到我这边吗？"
+ },
+ "peach-vooszen": {
+  "ref": 2,
+  "speed": 1.045,
+  "seed": 1176097,
+  "text": "你轻轻扯一下。好，我也扯一下。现在知道我在了吧？",
+  "engine": "v2Pro"
+ },
+ "peach-vprc6aq": {
+  "ref": 2,
+  "speed": 0.972,
+  "seed": 18774,
+  "text": "我在姓名布上试着绣了条路。歪掉的地方，你走走看。",
+  "engine": "v4"
+ },
+ "peach-vr9sc90": {
+  "ref": 2,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "谢谢。剩下的够啦，裙边能兜住风，带子也结实。",
+  "engine": "v4"
+ },
+ "peach-vrzkq9o": {
+  "ref": 2,
+  "speed": 1.045,
+  "seed": 28094,
+  "text": "扎在我头发上呀？那，请你系紧些，我想戴一整天。",
+  "engine": "v2Pro",
+  "reading": {
+   "扎": "za1",
+   "系": "ji4"
+  }
+ },
+ "peach-vsj668f": {
+  "ref": 2,
+  "speed": 1.063,
+  "seed": 700869,
+  "text": "剪刀过去了。你的手指，能让我勾一下吗？"
+ },
+ "peach-vu4ix3n": {
+  "ref": 2,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "那个，我能不能先把袖子缝回去？手指冻得有点弯不过来了。",
+  "engine": "v4"
+ },
+ "peach-vw5h6fm": {
+  "ref": 2,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "能陪我去一趟野炊灶吗？我想再量一量那张漏风的长凳。"
+ },
+ "peach-vxe1bal": {
+  "ref": 2,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "我！缝云彩，得用什么线呀？",
+  "engine": "v4"
+ },
+ "radio-v1bfatry": {
+  "ref": 1,
+  "speed": 1.008,
+  "seed": 41811,
+  "text": "女王的手离开了剑柄。"
+ },
+ "radio-v1g4d5h7": {
+  "ref": 1,
+  "speed": 1.01,
+  "seed": 7297,
+  "text": "她取下一截发带，牢牢寄在伞柄上。",
+  "engine": "v2Pro"
+ },
+ "radio-v1m72hp3": {
+  "ref": 1,
+  "speed": 0.998,
+  "seed": 8831,
+  "text": "刊按了按发夹，忽然把手放下来。她没再藏起嘴角那一点笑。",
+  "engine": "v4"
+ },
+ "radio-v1rhuv7k": {
+  "ref": 1,
+  "speed": 0.985,
+  "seed": 10607,
+  "text": "伞尖点着地，慢慢地，靠在了你的鞋边。",
+  "engine": "v4",
+  "reading": {
+   "着": "zhe5"
+  }
+ },
+ "radio-v1w47ek9": {
+  "ref": 1,
+  "speed": 0.973,
+  "seed": 92144,
+  "text": "知羹鸟停在你的鞋上。你每走一步，它就往前跳一步。",
+  "engine": "v4"
+ },
+ "radio-v1x6xkbx": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "你和桃绒一起把线轻轻拉了两下。另一头终于松了些。",
+  "engine": "v4"
+ },
+ "radio-v6d1jdq": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "入夜后，王座是空的。王庭外的药圃，留下一串很深的靴印。",
+  "engine": "v4"
+ },
+ "radio-vhuv1eb": {
+  "ref": 1,
+  "speed": 0.973,
+  "seed": 225420,
+  "text": "麦垄里，一只知羹鸟展开翅膀，又很快收了回去。",
+  "engine": "v4"
+ },
+ "radio-vir8kpo": {
+  "ref": 1,
+  "speed": 0.973,
+  "seed": 225420,
+  "text": "哒。哒。哒！十二只空碗，一只接一只地亮了。",
+  "engine": "v4"
+ },
+ "radio-vn6x8i5": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "第一声没排练过的笑传到窗外。沿着屋檐，过了磨坊，绕过钟楼。天亮了。",
+  "engine": "v4"
+ },
+ "radio-vtz6893": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "鼻尖的凉意落进灯里。一只红胸脯的小鸟掠过灯芯，没入远方的一双黑手套。",
+  "engine": "v4"
+ },
+ "radio-vw363t5": {
+  "ref": 1,
+  "speed": 1.01,
+  "seed": 10289,
+  "text": "她指着小晚脖子上反寄的围巾。小晚死死捂住了它。",
+  "engine": "v2Pro"
+ },
+ "radio-vyl3t49": {
+  "ref": 1,
+  "speed": 0.973,
+  "seed": 92144,
+  "text": "还没过第一座桥，零，睡着了。手机停在一条没发出去的消息上，是一只缩进被窝的小猫。",
+  "engine": "v4"
+ },
+ "rice-v1v92oo1": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "我藏得可好啦。是肚子太亮了。",
+  "engine": "v4"
+ },
+ "serenna-05": {
+  "ref": 2,
+  "speed": 0.973,
+  "seed": 92144,
+  "text": "没受伤吧？那就好。",
+  "engine": "v4"
+ },
+ "serenna-10": {
+  "ref": 2,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "原来，少的是一个想去的地方。",
+  "engine": "v4"
+ },
+ "serenna-v10ehzb3": {
+  "ref": 2,
+  "speed": 1.011,
+  "seed": 421619,
+  "text": "风雪太大。它认不出旧日的屋檐了。替它指条路吧。",
+  "engine": "v2Pro"
+ },
+ "serenna-v122gcyy": {
+  "ref": 2,
+  "speed": 1.018,
+  "seed": 94404,
+  "text": "停，前面是禁飞区。",
+  "engine": "v4",
+  "reading": {
+   "禁": "jin4",
+   "区": "qu1"
+  }
+ },
+ "serenna-v14wynvx": {
+  "ref": 2,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "它睡了。"
+ },
+ "serenna-v16ip8gv": {
+  "ref": 2,
+  "speed": 1.045,
+  "seed": 421857,
+  "text": "让它自己飞。别关窗。",
+  "engine": "v2Pro"
+ },
+ "serenna-v18ibv83": {
+  "ref": 2,
+  "speed": 0.971,
+  "seed": 10902,
+  "text": "准了，往左站半步。",
+  "engine": "v4"
+ },
+ "serenna-v1dblb2g": {
+  "ref": 2,
+  "speed": 0.983,
+  "seed": 712199,
+  "text": "不用飞。到这儿就够了。我的手还在。"
+ },
+ "serenna-v1f2c0si": {
+  "ref": 2,
+  "speed": 0.986,
+  "seed": 704294,
+  "text": "一份给那个孩子。另一份，谁写的我的名字？"
+ },
+ "serenna-v1f5g4u4": {
+  "ref": 2,
+  "speed": 1.006,
+  "seed": 709243,
+  "text": "轻些。它还记得冰裂开的声音。"
+ },
+ "serenna-v1h9unok": {
+  "ref": 2,
+  "speed": 0.972,
+  "seed": 6539,
+  "text": "那柄伞已擦干。只有伞骨相接之处，我留了一点初雪给你。",
+  "engine": "v4"
+ },
+ "serenna-v1l4huuk": {
+  "ref": 2,
+  "speed": 0.996,
+  "seed": 931520,
+  "text": "记好。明早第一件事，拆掉这座桥。",
+  "engine": "v2Pro"
+ },
+ "serenna-v1ofq97i": {
+  "ref": 2,
+  "speed": 0.971,
+  "seed": 10735,
+  "text": "说说理由。",
+  "engine": "v4"
+ },
+ "serenna-v1tcd0nr": {
+  "ref": 2,
+  "speed": 1.016,
+  "seed": 29646,
+  "text": "又回来了。我的手这么冷，你怎么也不肯走。",
+  "engine": "v4"
+ },
+ "serenna-v1wi3azw": {
+  "ref": 2,
+  "speed": 1.045,
+  "seed": 421636,
+  "text": "东边第三扇窗，留一条缝。麦子，取最饱满的。",
+  "engine": "v2Pro"
+ },
+ "serenna-v1ycj9df": {
+  "ref": 2,
+  "speed": 0.996,
+  "seed": 931165,
+  "text": "嗯。风一点也吹不到我了。",
+  "engine": "v2Pro"
+ },
+ "serenna-v28p13q": {
+  "ref": 2,
+  "speed": 0.972,
+  "seed": 18774,
+  "text": "把椅背转向南边。风从北面来，让它们躲一会儿。",
+  "engine": "v4"
+ },
+ "serenna-v4e0tzv": {
+  "ref": 2,
+  "speed": 0.954,
+  "seed": 744830,
+  "text": "谁许你们站着等了，炉边有位置。",
+  "reading": {
+   "炉": "lu2"
+  }
+ },
+ "serenna-v4vp002": {
+  "ref": 2,
+  "speed": 1.035,
+  "seed": 136671,
+  "text": "它又回来了。无妨。今日的朝会，推迟片刻。",
+  "engine": "v2Pro",
+  "reading": {
+   "朝": "chao2"
+  }
+ },
+ "serenna-v6yb6pq": {
+  "ref": 2,
+  "speed": 0.971,
+  "seed": 11236,
+  "text": "足够了。把水引过来。",
+  "engine": "v4"
+ },
+ "serenna-v9u16d9": {
+  "ref": 2,
+  "speed": 1.045,
+  "seed": 421823,
+  "text": "这些药分成两份。另一份，送到城外。",
+  "engine": "v2Pro"
+ },
+ "serenna-vc53hpi": {
+  "ref": 2,
+  "speed": 0.957,
+  "seed": 773718,
+  "text": "小家伙，你的灯一直在抖，来，握紧些。"
+ },
+ "serenna-vejk6al": {
+  "ref": 2,
+  "speed": 0.942,
+  "seed": 18774,
+  "text": "受伤了？",
+  "engine": "v4"
+ },
+ "serenna-vkf6diu": {
+  "ref": 2,
+  "speed": 1.022,
+  "seed": 5516,
+  "text": "收起权杖。一根羽毛，足够了。",
+  "engine": "v2Pro"
+ },
+ "serenna-vox3fyw": {
+  "ref": 2,
+  "speed": 1.053,
+  "seed": 71861,
+  "text": "把雪拂开。这里，方才有一只鸟歇过脚。",
+  "engine": "v2Pro"
+ },
+ "serenna-voztn9o": {
+  "ref": 2,
+  "speed": 0.972,
+  "seed": 6539,
+  "text": "我往鸟浴盆里又落了一点雪。那截枝上，如今站了两只。",
+  "engine": "v4"
+ },
+ "serenna-vpsjjh0": {
+  "ref": 2,
+  "speed": 0.986,
+  "seed": 717148,
+  "text": "这点火，够他们走到家了。怎么又送回来了？"
+ },
+ "serenna-vtytqof": {
+  "ref": 2,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "伞暂借我一日。它睡着了，醒来若不见雪，我答应过，等它尽兴。"
+ },
+ "serenna-vxvq5qd": {
+  "ref": 2,
+  "speed": 0.996,
+  "seed": 931662,
+  "text": "它该学会重新飞了。我会在下面接。",
+  "engine": "v2Pro"
+ },
+ "serenna-vzlzslu": {
+  "ref": 2,
+  "speed": 0.973,
+  "seed": 225420,
+  "text": "等最后一扇窗，熄灯，我就回去。你，还要等我？",
+  "engine": "v4"
+ },
+ "shiori-04": {
+  "ref": 1,
+  "speed": 1.14,
+  "seed": 18808,
+  "text": "这一次，给我好好听着！",
+  "engine": "v4"
+ },
+ "shiori-07": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "前面有只蜗牛。它排了两天了。",
+  "engine": "v4"
+ },
+ "shiori-13": {
+  "ref": 1,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "等。，最后一个字是等。"
+ },
+ "shiori-v10eu0go": {
+  "ref": 1,
+  "speed": 1.02,
+  "seed": 927899,
+  "text": "等一下。你怎么知道我有空？",
+  "engine": "v2Pro"
+ },
+ "shiori-v11nkkbc": {
+  "ref": 1,
+  "speed": 1.09,
+  "seed": 874762,
+  "text": "手都松开了，掌心还热着呢。那就，再牵一次啊。"
+ },
+ "shiori-v12hxbe9": {
+  "ref": 1,
+  "speed": 1.026,
+  "seed": 694911,
+  "text": "我的票根压在你那张下面。风大，别分开拿。"
+ },
+ "shiori-v132aa5b": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "刚才掌柜问，明天还留两杯杏仁茶吗？我说留。你可别睡过头。",
+  "engine": "v4"
+ },
+ "shiori-v13b0fo2": {
+  "ref": 1,
+  "speed": 1.03,
+  "seed": 688283,
+  "text": "印章就三枚。那个圈是杯底，笨蛋。"
+ },
+ "shiori-v14uj90b": {
+  "ref": 1,
+  "speed": 1.035,
+  "seed": 674690,
+  "text": "逐羽，退件条借我一张。我把这机器退了。"
+ },
+ "shiori-v154yj44": {
+  "ref": 1,
+  "speed": 0.944,
+  "seed": 801463,
+  "text": "你哄扇门都这么认真。，风筝线分我一半。",
+  "engine": "v4",
+  "reading": {
+   "扇": "shan4",
+   "筝": "zheng1",
+   "哄": "hong3",
+   "线": "xian4"
+  }
+ },
+ "shiori-v15p3fdx": {
+  "ref": 1,
+  "speed": 1.02,
+  "seed": 930171,
+  "text": "嗯。笔在你右手边。",
+  "engine": "v2Pro"
+ },
+ "shiori-v17kxnmb": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "也可能是你每天蹭鞋底的地方。",
+  "engine": "v4"
+ },
+ "shiori-v17pyghw": {
+  "ref": 1,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "挺好。省下两个人的工夫。"
+ },
+ "shiori-v186s13z": {
+  "ref": 1,
+  "speed": 1.02,
+  "seed": 929958,
+  "text": "怕你又把自己的信送到别人家去。",
+  "engine": "v2Pro"
+ },
+ "shiori-v18bxls1": {
+  "ref": 1,
+  "speed": 1.035,
+  "seed": 701361,
+  "text": "你先别看我。，我腾不出手来挡脸。"
+ },
+ "shiori-v18rcht8": {
+  "ref": 1,
+  "speed": 1.018,
+  "seed": 94738,
+  "text": "亲手拆，听见没有？",
+  "engine": "v4",
+  "reading": {
+   "亲": "qin1",
+   "拆": "chai1"
+  }
+ },
+ "shiori-v18s17ms": {
+  "ref": 1,
+  "speed": 1.02,
+  "seed": 421670,
+  "text": "我只把门开一条缝。，你倒是快进来啊。",
+  "engine": "v2Pro"
+ },
+ "shiori-v19bffi7": {
+  "ref": 1,
+  "speed": 1.015,
+  "seed": 682595,
+  "text": "手给我。沾点凉水，指头上的墨就能洗掉了。"
+ },
+ "shiori-v1b815k9": {
+  "ref": 1,
+  "speed": 1.026,
+  "seed": 748253,
+  "text": "手拿开，让我吹一吹。别误会，我怕字花了。"
+ },
+ "shiori-v1cxlox0": {
+  "ref": 1,
+  "speed": 1.02,
+  "seed": 927686,
+  "text": "你填了整张申请，就为了放晴十分钟？",
+  "engine": "v2Pro"
+ },
+ "shiori-v1de0wxc": {
+  "ref": 1,
+  "speed": 0.972,
+  "seed": 18774,
+  "text": "两张票根我拼好了。别看背面！那里，我还没擦干净。",
+  "engine": "v4"
+ },
+ "shiori-v1dr5fsy": {
+  "ref": 1,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "这儿。你得自己拉。信封看着薄，里面装得挺沉的。"
+ },
+ "shiori-v1e7wle2": {
+  "ref": 1,
+  "speed": 0.991,
+  "seed": 421500,
+  "text": "你还记得我怕黑啊。，那盏灯，能留到我睡着吗？",
+  "engine": "v2Pro"
+ },
+ "shiori-v1eeb637": {
+  "ref": 1,
+  "speed": 1.058,
+  "seed": 93912,
+  "text": "灯，忘了关而已。你要是正好路过，就上来坐坐。",
+  "engine": "v2Pro"
+ },
+ "shiori-v1egjqdz": {
+  "ref": 1,
+  "speed": 0.972,
+  "seed": 6539,
+  "text": "书签背面有回话。你念正面就行，那几个字我想自己说。",
+  "engine": "v4"
+ },
+ "shiori-v1g63h95": {
+  "ref": 1,
+  "speed": 0.9909999999999999,
+  "seed": 800382,
+  "text": "门上这道印子眼熟吧？就是那张凳子蹭的。",
+  "reading": {
+   "蹭": "ceng4",
+   "熟": "shu2"
+  }
+ },
+ "shiori-v1huajrg": {
+  "ref": 1,
+  "speed": 1.02,
+  "seed": 1176851,
+  "text": "别擦。我想留着这滴水。，反正你也没看见我哭。",
+  "engine": "v2Pro"
+ },
+ "shiori-v1k5yzmv": {
+  "ref": 1,
+  "speed": 1.034,
+  "seed": 421483,
+  "text": "你要留下来？，正好，茶泡多了。过来点，笨蛋。",
+  "engine": "v2Pro"
+ },
+ "shiori-v1lulf8": {
+  "ref": 1,
+  "speed": 1.012,
+  "seed": 684073,
+  "text": "谁要两封啊。，等等，少给了你一张纸。"
+ },
+ "shiori-v1m0ym1g": {
+  "ref": 1,
+  "speed": 1.012,
+  "seed": 673951,
+  "text": "信送到了，鞋也干了。谁说你得走了？",
+  "reading": {
+   "得": "dei3"
+  }
+ },
+ "shiori-v1mc4h84": {
+  "ref": 1,
+  "speed": 1.015,
+  "seed": 692717,
+  "text": "三枚章都停了。这个杯底印，算我签的。"
+ },
+ "shiori-v1n6fjc0": {
+  "ref": 1,
+  "speed": 1.026,
+  "seed": 754680,
+  "text": "我把名字写到窗上了。擦了也没用，还有一遍。"
+ },
+ "shiori-v1n9erwt": {
+  "ref": 1,
+  "speed": 1.008,
+  "seed": 41811,
+  "text": "一个墨点你也看那么久。往旁边坐点，光都让你挡了。"
+ },
+ "shiori-v1nfp6uy": {
+  "ref": 1,
+  "speed": 0.969,
+  "seed": 50143,
+  "text": "送信的，请你出去透气。"
+ },
+ "shiori-v1oy1px3": {
+  "ref": 1,
+  "speed": 1.008,
+  "seed": 41811,
+  "text": "你要是把每扇门都敲过来，我们天亮也回不去。"
+ },
+ "shiori-v1pv873u": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "你写的「下次一起读」我看见了。橙色的归你。往这边坐，别隔着桌子看倒字。",
+  "engine": "v4"
+ },
+ "shiori-v1ui6g9t": {
+  "ref": 1,
+  "speed": 0.983,
+  "seed": 726826,
+  "text": "绳子给我捆信，拖鞋放门边，下次还穿这双。"
+ },
+ "shiori-v1v394s2": {
+  "ref": 1,
+  "speed": 1.015,
+  "seed": 694172,
+  "text": "第二杯茶还温着。捧一会儿，杯子再还我。",
+  "reading": {
+   "还": "huan2"
+  }
+ },
+ "shiori-v1xrstqe": {
+  "ref": 1,
+  "speed": 1.015,
+  "seed": 747514,
+  "text": "我写坏了也爱这么擦。纸都快擦穿了。"
+ },
+ "shiori-v1ylu5e7": {
+  "ref": 1,
+  "speed": 1.015,
+  "seed": 28579,
+  "text": "信上就写了一个留字。切，谁说是写给你的了！",
+  "engine": "v4"
+ },
+ "shiori-v3xke1n": {
+  "ref": 1,
+  "speed": 1.02,
+  "seed": 421636,
+  "text": "纸都烫白了。笨蛋，翻过来，背面还有一行呢。",
+  "engine": "v2Pro"
+ },
+ "shiori-v4nfxni": {
+  "ref": 1,
+  "speed": 1.03,
+  "seed": 691978,
+  "text": "橘子香那么淡，你还认得咱俩拆过的那封啊。"
+ },
+ "shiori-v518lrt": {
+  "ref": 1,
+  "speed": 0.969,
+  "seed": 50143,
+  "text": "除了你，谁还会用脚敲？"
+ },
+ "shiori-v5w7ux2": {
+  "ref": 1,
+  "speed": 1.012,
+  "seed": 700622,
+  "text": "听见了。我一手拿信，一手握门把，等一下。"
+ },
+ "shiori-vbkmfib": {
+  "ref": 1,
+  "speed": 1.035,
+  "seed": 691239,
+  "text": "试写那页你都认得。夸我字好看，没哄我啊。"
+ },
+ "shiori-ve4dzno": {
+  "ref": 1,
+  "speed": 1.012,
+  "seed": 755419,
+  "text": "一号座签我看着呢。小晚，你倒是坐稳啊。"
+ },
+ "shiori-vg51wcv": {
+  "ref": 1,
+  "speed": 1.02,
+  "seed": 1176358,
+  "text": "别对着光看！我写了多少遍你的名字，跟你有什么关系？",
+  "engine": "v2Pro"
+ },
+ "shiori-vgw3fly": {
+  "ref": 1,
+  "speed": 1.03,
+  "seed": 681856,
+  "text": "屋顶风大，我才摸发夹的。，没偷笑。",
+  "reading": {
+   "夹": "jia1"
+  }
+ },
+ "shiori-vh2dr7d": {
+  "ref": 1,
+  "speed": 1.008,
+  "seed": 41811,
+  "text": "给你的。亲启。别现在就拆。"
+ },
+ "shiori-vj3vjju": {
+  "ref": 1,
+  "speed": 1.008,
+  "seed": 41811,
+  "text": "连这个都记得。那我得挑本厚的，薄的用两天就用完了。"
+ },
+ "shiori-vjckbhi": {
+  "ref": 1,
+  "speed": 0.971,
+  "seed": 10568,
+  "text": "小点声，只念给我听。",
+  "engine": "v4"
+ },
+ "shiori-vlmv1c6": {
+  "ref": 1,
+  "speed": 1.012,
+  "seed": 670256,
+  "text": "接封信而已，怎么连鞋里都进了水？"
+ },
+ "shiori-vm09dy9": {
+  "ref": 1,
+  "speed": 0.972,
+  "seed": 6539,
+  "text": "箭头停在你上回笑的地方。再念两行吧，我今天不急着开门。",
+  "engine": "v4"
+ },
+ "shiori-vmi9hr7": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "一只猫。盖歪了就是它摔了。",
+  "engine": "v4"
+ },
+ "shiori-vn815po": {
+  "ref": 1,
+  "speed": 1.015,
+  "seed": 689022,
+  "text": "水端来了。你坐着，别又起来给我让座。"
+ },
+ "shiori-vn8qebb": {
+  "ref": 1,
+  "speed": 1.07,
+  "seed": 774528,
+  "text": "拖鞋从窗口拿。鞋面那两个字，不许念出来。",
+  "reading": {
+   "念": "nian4"
+  }
+ },
+ "shiori-vou4b74": {
+  "ref": 1,
+  "speed": 0.972,
+  "seed": 18774,
+  "text": "那是集合地点！，你把坐标给他，别给别人。",
+  "engine": "v4"
+ },
+ "shiori-vpqwxfm": {
+  "ref": 1,
+  "speed": 1.02,
+  "seed": 421653,
+  "text": "情书也找人代写？写得再难看，我也想认你的字。",
+  "engine": "v2Pro"
+ },
+ "shiori-vqlgul4": {
+  "ref": 1,
+  "speed": 1.035,
+  "seed": 681117,
+  "text": "信封扣修得还行。我也就开合了二十遍。"
+ },
+ "shiori-vstff2z": {
+  "ref": 1,
+  "speed": 1.012,
+  "seed": 680378,
+  "text": "那张杏色邮票，我连边上的小齿都数了两遍。",
+  "reading": {
+   "数": "shu3"
+  }
+ },
+ "shiori-vt7tx7e": {
+  "ref": 1,
+  "speed": 1.02,
+  "seed": 928041,
+  "text": "……把纸给我。明天那个，也要签字。",
+  "engine": "v2Pro"
+ },
+ "shiori-vuftr1d": {
+  "ref": 1,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "你进来。鞋底擦干净。"
+ },
+ "shiori-vurw2mc": {
+  "ref": 1,
+  "speed": 1.008,
+  "seed": 41811,
+  "text": "不行。不许和机器回得一样。，写你明天来不来。"
+ },
+ "shiori-vuvmmtq": {
+  "ref": 1,
+  "speed": 1.006,
+  "seed": 730297,
+  "text": "信纸太薄，我写一张，底下那张也有字。",
+  "reading": {
+   "纸": "zhi3",
+   "薄": "bao2",
+   "字": "zi4"
+  }
+ },
+ "shiori-vv9txi8": {
+  "ref": 1,
+  "speed": 0.972,
+  "seed": 18774,
+  "text": "杏仁茶快凉了。你帮我看看，那个人从哪条路来得快。",
+  "engine": "v4"
+ },
+ "shiori-vvlxerj": {
+  "ref": 1,
+  "speed": 1.02,
+  "seed": 1176416,
+  "text": "读完了就还我。，算了，明天再还。你得亲自来。",
+  "engine": "v2Pro"
+ },
+ "sunny-01": {
+  "ref": 2,
+  "speed": 1.005,
+  "seed": 5207,
+  "text": "快伸手！左边给你，右边给我。你看，一场晴天刚好可以掰成两半！"
+ },
+ "sunny-02": {
+  "ref": 2,
+  "speed": 0.976,
+  "seed": 1418,
+  "text": "嘿，我来啦！"
+ },
+ "sunny-03": {
+  "ref": 2,
+  "speed": 1.005,
+  "seed": 18803,
+  "text": "跳起来！接好啦！"
+ },
+ "sunny-04": {
+  "ref": 2,
+  "speed": 1.005,
+  "seed": 18803,
+  "text": "放晴啦！分你一半！"
+ },
+ "sunny-05": {
+  "ref": 2,
+  "speed": 1.005,
+  "seed": 18803,
+  "text": "听！这滴雨在笑呢！"
+ },
+ "sunny-06": {
+  "ref": 2,
+  "speed": 1.005,
+  "seed": 50143,
+  "text": "踩这里！这一块会响。嘿，刚才笑出声的，是你吗？"
+ },
+ "sunny-07": {
+  "ref": 2,
+  "speed": 1.005,
+  "seed": 5504,
+  "text": "那就对啦！听，嗒、嗒、嗒，第十二滴！"
+ },
+ "sunny-08": {
+  "ref": 2,
+  "speed": 0.976,
+  "seed": 1418,
+  "text": "还记得去年那场大雨吗？我偷偷装了一点。想家了，就从雨靴里倒出来听。"
+ },
+ "sunny-09": {
+  "ref": 2,
+  "speed": 1.005,
+  "seed": 18803,
+  "text": "我把塞子弄丢了。每次听到还差一个，这场雨就重新下一遍。"
+ },
+ "sunny-10": {
+  "ref": 2,
+  "speed": 1.005,
+  "seed": 18803,
+  "text": "再这么下去，明天咱们就没法去野餐啦。你帮我把这句话接完好不好？"
+ },
+ "sunny-11": {
+  "ref": 2,
+  "speed": 1.016,
+  "seed": 28071,
+  "text": "右脚，它怎么一个人跑了？你等等！我把左脚也借给你！",
+  "engine": "v4",
+  "reading": {
+   "脚": "jiao3"
+  }
+ },
+ "sunny-12": {
+  "ref": 2,
+  "speed": 1.005,
+  "seed": 5570,
+  "text": "还真有人在外面呀。碗先别收走，万一她想喝汤呢？"
+ },
+ "sunny-13": {
+  "ref": 2,
+  "speed": 1.005,
+  "seed": 5581,
+  "text": "我去追雨！这十张雨笺给你。写上想见的人的名字，往屋檐外面一递。"
+ },
+ "sunny-14": {
+  "ref": 2,
+  "speed": 1.005,
+  "seed": 18803,
+  "text": "对了，能先借我一场晴吗？明天就还你，再送你一道彩虹！"
+ },
+ "sunny-15": {
+  "ref": 2,
+  "speed": 1.005,
+  "seed": 6087,
+  "text": "我记起来了！那天我一直在门外数。伊芙琳到了，薇尔娜到了，桃绒到了，小满也到了，"
+ },
+ "sunny-16": {
+  "ref": 2,
+  "speed": 1.005,
+  "seed": 6109,
+  "text": "我？可我在给大家点名呀。"
+ },
+ "sunny-17": {
+  "ref": 2,
+  "speed": 0.97,
+  "seed": 18803,
+  "text": "到！我在这儿！"
+ },
+ "sunny-18": {
+  "ref": 2,
+  "speed": 0.99,
+  "seed": 18803,
+  "text": "给我的？汤还热着。我都在门口站了一年啦！"
+ },
+ "sunny-19": {
+  "ref": 2,
+  "speed": 1.005,
+  "seed": 18803,
+  "text": "啊，原来屋子里面听起来，雨是这么小的声音。"
+ },
+ "sunny-20": {
+  "ref": 2,
+  "speed": 0.973,
+  "seed": 92144,
+  "text": "明天去野餐，大家要一起出门。点名的，也得一起走！",
+  "engine": "v4"
+ },
+ "sunny-21": {
+  "ref": 2,
+  "speed": 1.005,
+  "seed": 18803,
+  "text": "你回头呀，看见没有，彩虹也还你啦！"
+ },
+ "sunny-v10ulur0": {
+  "ref": 2,
+  "speed": 1.021,
+  "seed": 698457,
+  "text": "雨篷两头都不漏，哎，中间正好是我。",
+  "engine": "v4",
+  "reading": {
+   "雨": "yu3",
+   "篷": "peng2",
+   "两": "liang3",
+   "头": "tou2",
+   "漏": "lou4"
+  }
+ },
+ "sunny-v117gggd": {
+  "ref": 2,
+  "speed": 1.005,
+  "seed": 931591,
+  "text": "咦？为什么呀？",
+  "engine": "v2Pro"
+ },
+ "sunny-v11keu39": {
+  "ref": 2,
+  "speed": 0.965,
+  "seed": 698011,
+  "text": "窝放稳啦，这根头发嘛，送你铺床！",
+  "reading": {
+   "窝": "wo1",
+   "放": "fang4",
+   "稳": "wen3",
+   "铺": "pu1",
+   "床": "chuang2"
+  }
+ },
+ "sunny-v141sht3": {
+  "ref": 2,
+  "speed": 1.045,
+  "seed": 421245,
+  "text": "奶蛙！那是我的鞋！，好吧，你再划一圈。",
+  "engine": "v2Pro"
+ },
+ "sunny-v17cbi2k": {
+  "ref": 2,
+  "speed": 1.026,
+  "seed": 27706,
+  "text": "燕子在屋檐底下瞪我。好好好，这就把雨挪开！",
+  "engine": "v4"
+ },
+ "sunny-v181v7fc": {
+  "ref": 2,
+  "speed": 1.021,
+  "seed": 706362,
+  "text": "帆吃饱了风，牛奶也冒了一嘴泡泡！",
+  "engine": "v4",
+  "reading": {
+   "帆": "fan1"
+  }
+ },
+ "sunny-v18eeu3c": {
+  "ref": 2,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "你知道瓦片干透了什么声儿吗？",
+  "engine": "v4"
+ },
+ "sunny-v1domyo5": {
+  "ref": 2,
+  "speed": 0.998,
+  "seed": 639635,
+  "text": "这么大个太阳，一把小勺就接住啦！",
+  "engine": "v4",
+  "reading": {
+   "接": "jie1",
+   "勺": "shao2"
+  }
+ },
+ "sunny-v1dxxaez": {
+  "ref": 2,
+  "speed": 0.972,
+  "seed": 18774,
+  "text": "借我那把小银勺！今天的云，挖一口尝尝。",
+  "engine": "v4"
+ },
+ "sunny-v1f572zk": {
+  "ref": 2,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "你也来躲雨？好，肩膀往这儿靠。哎呀，怎么只够盖一边了。",
+  "engine": "v4"
+ },
+ "sunny-v1f8dwd": {
+  "ref": 2,
+  "speed": 1.018,
+  "seed": 94571,
+  "text": "信封上怎么画了一双雨靴？",
+  "engine": "v4",
+  "reading": {
+   "靴": "xue1",
+   "画": "hua4"
+  }
+ },
+ "sunny-v1fbtvi5": {
+  "ref": 2,
+  "speed": 1.005,
+  "seed": 1175807,
+  "text": "快把花盆倒过来！要不，明天咱们得上天浇花啦！",
+  "engine": "v2Pro"
+ },
+ "sunny-v1g1myxa": {
+  "ref": 2,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "我让雨靴跟着船跑。每到一家，替他们跺一下脚。我好知道下一个往哪儿送。"
+ },
+ "sunny-v1gq3f2g": {
+  "ref": 2,
+  "speed": 1.01,
+  "seed": 27221,
+  "text": "挂月亮上啦！等会儿，它一低头，我就跳起来拿！",
+  "engine": "v4"
+ },
+ "sunny-v1i0h71f": {
+  "ref": 2,
+  "speed": 0.942,
+  "seed": 18774,
+  "text": "云漏了个洞，谁带针啦？",
+  "engine": "v4"
+ },
+ "sunny-v1i9hjns": {
+  "ref": 2,
+  "speed": 0.968,
+  "seed": 650748,
+  "text": "我进来啦，勺子里的我也进来啦。",
+  "reading": {
+   "勺": "shao2",
+   "啦": "la5"
+  }
+ },
+ "sunny-v1iffcd2": {
+  "ref": 2,
+  "speed": 0.969,
+  "seed": 50143,
+  "text": "算呀！雨一停我就搬家！"
+ },
+ "sunny-v1iu4pt0": {
+  "ref": 2,
+  "speed": 0.972,
+  "seed": 18774,
+  "text": "我就舔了一下。真的。它自己化的！",
+  "engine": "v4"
+ },
+ "sunny-v1jsi4ge": {
+  "ref": 2,
+  "speed": 1.021,
+  "seed": 714267,
+  "text": "粉笔地图上多了个爪印，正好指着雨墙的出口！",
+  "engine": "v4",
+  "reading": {
+   "粉": "fen3",
+   "爪": "zhua3"
+  }
+ },
+ "sunny-v1kbngs9": {
+  "ref": 2,
+  "speed": 1.005,
+  "seed": 421942,
+  "text": "我把晴天铺在桥上了。跑吧，摔了也不疼！",
+  "engine": "v2Pro"
+ },
+ "sunny-v1leouje": {
+  "ref": 2,
+  "speed": 1.005,
+  "seed": 421279,
+  "text": "第十二滴藏得真好。你把帽子摘下来试试？",
+  "engine": "v2Pro"
+ },
+ "sunny-v1maq6xy": {
+  "ref": 2,
+  "speed": 1.005,
+  "seed": 930100,
+  "text": "里面还有一张空白的信纸哎。",
+  "engine": "v2Pro"
+ },
+ "sunny-v1mv3965": {
+  "ref": 2,
+  "speed": 0.994,
+  "seed": 637418,
+  "text": "那片带泥的瓦挡住雨啦，底下有根干羽毛！",
+  "engine": "v4",
+  "reading": {
+   "瓦": "wa3"
+  }
+ },
+ "sunny-v1n041jt": {
+  "ref": 2,
+  "speed": 1.005,
+  "seed": 1175749,
+  "text": "想好啦！一只脚陪你踩雨，另一只替你晒袜子！",
+  "engine": "v2Pro"
+ },
+ "sunny-v1nh4mau": {
+  "ref": 2,
+  "speed": 0.973,
+  "seed": 92144,
+  "text": "我把金，云，往左挪了挪。哎呀，连左耳朵上的小水珠都晒热啦！",
+  "engine": "v4"
+ },
+ "sunny-v1obwgrb": {
+  "ref": 2,
+  "speed": 0.987,
+  "seed": 812504,
+  "text": "刚才那两声锅盖响，差点把我的晴天吓跑了！",
+  "reading": {
+   "两": "liang3"
+  }
+ },
+ "sunny-v1oc6pyu": {
+  "ref": 2,
+  "speed": 0.985,
+  "seed": 1418,
+  "text": "雨靴里头，脚趾也想过夏天！",
+  "engine": "v4"
+ },
+ "sunny-v1oyek22": {
+  "ref": 2,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "我在上头！我这边看得见门牌！"
+ },
+ "sunny-v1ra2un0": {
+  "ref": 2,
+  "speed": 0.98,
+  "seed": 779886,
+  "text": "桥洞那阵风跟过来了，正好把晴天撑开！",
+  "engine": "v4",
+  "reading": {
+   "晴": "qing2",
+   "撑": "cheng1"
+  }
+ },
+ "sunny-v1u1semx": {
+  "ref": 2,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "暖汤埠的取餐铃下面有一块干地。陪我去看看，两个人挤不挤？",
+  "engine": "v4"
+ },
+ "sunny-v1vbxucr": {
+  "ref": 2,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "一户，两户，原来它把人家的屋檐也顺走了！",
+  "engine": "v4"
+ },
+ "sunny-v1vdygp4": {
+  "ref": 2,
+  "speed": 1.016,
+  "seed": 605046,
+  "text": "这张收条得吹吹，小手印还没干呢！"
+ },
+ "sunny-v1vx6sxq": {
+  "ref": 2,
+  "speed": 1.04,
+  "seed": 27124,
+  "text": "我的另一只雨靴呢？刚踩了个水洼，咻的一下就飞了！",
+  "engine": "v4"
+ },
+ "sunny-v1vyc2zk": {
+  "ref": 2,
+  "speed": 0.985,
+  "seed": 1418,
+  "text": "踩这里！水花最大，哎，你别躲呀！",
+  "engine": "v4"
+ },
+ "sunny-v1wm8g7s": {
+  "ref": 2,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "燕子从瓦上衔走一嘴泥，把窝又垫高了一层。嘿，住上二楼啦！"
+ },
+ "sunny-v1wsgaqc": {
+  "ref": 2,
+  "speed": 0.972,
+  "seed": 18774,
+  "text": "我闭上眼睛，你走一趟。再睁眼，我就知道哪串脚印是你的。",
+  "engine": "v4"
+ },
+ "sunny-v1yn006b": {
+  "ref": 2,
+  "speed": 0.983,
+  "seed": 817677,
+  "text": "桌子底下全是影子！快数数，谁还缺一双脚？",
+  "reading": {
+   "桌": "zhuo1",
+   "数": "shu3"
+  }
+ },
+ "sunny-v23qbx5": {
+  "ref": 2,
+  "speed": 0.983,
+  "seed": 662131,
+  "text": "我一吹梅核哨。雨墙那头，就有燕子答我！",
+  "reading": {
+   "梅": "mei2",
+   "核": "he2",
+   "哨": "shao4",
+   "雨": "yu3",
+   "墙": "qiang2"
+  }
+ },
+ "sunny-v4il7ns": {
+  "ref": 2,
+  "speed": 1.008,
+  "seed": 41811,
+  "text": "奶奶家在上坡，学校在下坡。哎，这回我自己跑！"
+ },
+ "sunny-v64i5xi": {
+  "ref": 2,
+  "speed": 0.998,
+  "seed": 593446,
+  "text": "我拿袖子挡住水啦，你的焦锅巴还脆吧？"
+ },
+ "sunny-v7kz88p": {
+  "ref": 2,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "雨又往下落啦！我挪挪脚，你也进来呀！"
+ },
+ "sunny-v8452qo": {
+  "ref": 2,
+  "speed": 0.971,
+  "seed": 10401,
+  "text": "我可以把回信，直接念给你听吗？",
+  "engine": "v4"
+ },
+ "sunny-v989si7": {
+  "ref": 2,
+  "speed": 1.012,
+  "seed": 609256,
+  "text": "一飞起来，我的辫子就是燕子尾巴！"
+ },
+ "sunny-va5hd6b": {
+  "ref": 2,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "好甜！你也尝。就一小口哦，今天这把归我。"
+ },
+ "sunny-va6bqzo": {
+  "ref": 2,
+  "speed": 0.985,
+  "seed": 2098,
+  "text": "泥里有两个薛印！我舀点太阳进去，看看能不能晒出金鞋。",
+  "engine": "v4"
+ },
+ "sunny-veen7gw": {
+  "ref": 2,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "去年大家野餐，我在这儿挖了个坑，准备存一点太阳。冬天谁冷就挖一勺。",
+  "engine": "v4"
+ },
+ "sunny-vefda41": {
+  "ref": 2,
+  "speed": 1.021,
+  "seed": 694762,
+  "text": "船长，你的帽子飞得比我高！",
+  "engine": "v4",
+  "reading": {
+   "船": "chuan2",
+   "长": "zhang3"
+  }
+ },
+ "sunny-vetqeep": {
+  "ref": 2,
+  "speed": 1.021,
+  "seed": 766870,
+  "text": "船板凉，快把湿脚丫搁在我晒暖的影子上！",
+  "engine": "v4",
+  "reading": {
+   "船": "chuan2",
+   "板": "ban3",
+   "凉": "liang2"
+  }
+ },
+ "sunny-veynz4l": {
+  "ref": 2,
+  "speed": 1.005,
+  "seed": 1175836,
+  "text": "手怎么这么凉呀？来，我口袋里还藏着半个下午。",
+  "engine": "v2Pro"
+ },
+ "sunny-vfohq4n": {
+  "ref": 2,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "藏好，快藏好。给别人看见要笑我的。"
+ },
+ "sunny-vh1gx4x": {
+  "ref": 2,
+  "speed": 1.005,
+  "seed": 927757,
+  "text": "嗯！够两个人从这儿跑到河边啦。",
+  "engine": "v2Pro"
+ },
+ "sunny-vkg9y5g": {
+  "ref": 2,
+  "speed": 0.972,
+  "seed": 6539,
+  "text": "空缸边放了把勺。我刚才磕出一声响，连云都抖了一下！",
+  "engine": "v4"
+ },
+ "sunny-vmcni16": {
+  "ref": 2,
+  "speed": 0.972,
+  "seed": 714734,
+  "text": "手冻僵啦？来，握住我的小银勺，热乎的！",
+  "reading": {
+   "银": "yin2",
+   "勺": "shao2"
+  }
+ },
+ "sunny-vp2nvfm": {
+  "ref": 2,
+  "speed": 1.016,
+  "seed": 617900,
+  "text": "屋檐一靠岸，我勺子里也多了个屋檐！"
+ },
+ "sunny-vq8bctn": {
+  "ref": 2,
+  "speed": 1.001,
+  "seed": 618639,
+  "text": "黑狗把饼干藏在翘角底下，一点都没湿！",
+  "reading": {
+   "翘": "qiao4"
+  }
+ },
+ "sunny-vrfio9k": {
+  "ref": 2,
+  "speed": 0.998,
+  "seed": 613690,
+  "text": "小燕子，轻点，这根头发我还用呢！"
+ },
+ "sunny-vrjzkqs": {
+  "ref": 2,
+  "speed": 1.005,
+  "seed": 931307,
+  "text": "可这条路上，只有一只小鸟呀。",
+  "engine": "v2Pro"
+ },
+ "sunny-vrsixrl": {
+  "ref": 2,
+  "speed": 0.985,
+  "seed": 1418,
+  "text": "船长！我饿，哎呀，灌饱啦！",
+  "engine": "v4"
+ },
+ "sunny-vt1dqu": {
+  "ref": 2,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "银勺放在兜里还热呢！我揣进去一颗糖，拿出来一兜糖浆。",
+  "engine": "v4"
+ },
+ "sunny-vtzsvli": {
+  "ref": 2,
+  "speed": 0.972,
+  "seed": 18774,
+  "text": "这就认出来啦。你每次都绕开那朵小黄花。",
+  "engine": "v4"
+ },
+ "sunny-vuynmj5": {
+  "ref": 2,
+  "speed": 0.971,
+  "seed": 9232,
+  "text": "接到了。你可不许赖账！",
+  "engine": "v4"
+ },
+ "sunny-vvq3jnh": {
+  "ref": 2,
+  "speed": 0.971,
+  "seed": 9399,
+  "text": "因为背面写着，希望明天再约我一次！",
+  "engine": "v4"
+ },
+ "sunny-vw0250l": {
+  "ref": 2,
+  "speed": 1.021,
+  "seed": 704145,
+  "text": "半朵金云一晒，门牌上的小枣树又冒出来啦！",
+  "engine": "v4",
+  "reading": {
+   "金": "jin1",
+   "云": "yun2"
+  }
+ },
+ "sunny-vwjamj1": {
+  "ref": 2,
+  "speed": 1.005,
+  "seed": 931449,
+  "text": "它踩着冰走过去了！原来它的翅膀受伤啦。",
+  "engine": "v2Pro"
+ },
+ "sunny-vxe8zy1": {
+  "ref": 2,
+  "speed": 0.9829999999999999,
+  "seed": 620130,
+  "text": "有蓝皮筋管着，辫子总算不去擦门牌啦！",
+  "engine": "v4",
+  "reading": {
+   "蓝": "lan2",
+   "筋": "jin1"
+  }
+ },
+ "sunny-vy9gt8q": {
+  "ref": 2,
+  "speed": 1.021,
+  "seed": 594185,
+  "text": "你那只晾干的鞋保住啦，水全进我袖子了！"
+ },
+ "sunny-vycrjxx": {
+  "ref": 2,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "趴在缸边听！哈啾，刚才那个是我。大的还在后头！"
+ },
+ "sunny-vzwoh9v": {
+  "ref": 2,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "这一勺，留给我。",
+  "engine": "v4"
+ },
+ "verna-01": {
+  "ref": 2,
+  "speed": 0.97,
+  "seed": 5317,
+  "text": "我的名字叫薇尔娜。称号可以省去。至于你身后的路，交给我。"
+ },
+ "verna-02": {
+  "ref": 2,
+  "speed": 0.97,
+  "seed": 5328,
+  "text": "由我开路。"
+ },
+ "verna-03": {
+  "ref": 2,
+  "speed": 0.99,
+  "seed": 41811,
+  "text": "出窍！"
+ },
+ "verna-04": {
+  "ref": 2,
+  "speed": 1.058,
+  "seed": 31903,
+  "text": "今夜，群星俯首！",
+  "engine": "v4"
+ },
+ "verna-05": {
+  "ref": 2,
+  "speed": 0.97,
+  "seed": 5361,
+  "text": "这一仗，我记在你的名下。"
+ },
+ "verna-06": {
+  "ref": 2,
+  "speed": 0.97,
+  "seed": 5713,
+  "text": "止步。报姓名，来意，还有，你那口锅里装的什么？"
+ },
+ "verna-07": {
+  "ref": 2,
+  "speed": 0.97,
+  "seed": 5735,
+  "text": "去年水涨到第三块砖时，我下了令。最后一人过门，才准熄灯。"
+ },
+ "verna-08": {
+  "ref": 2,
+  "speed": 0.97,
+  "seed": 5746,
+  "text": "她说要替我守一刻钟。我回来的时候，只剩一盏灯。"
+ },
+ "verna-09": {
+  "ref": 2,
+  "speed": 0.97,
+  "seed": 5768,
+  "text": "门外风大。我的声音传不过去。"
+ },
+ "verna-10": {
+  "ref": 2,
+  "speed": 0.97,
+  "seed": 5779,
+  "text": "第三声再喊。听令。一，二。"
+ },
+ "verna-11": {
+  "ref": 2,
+  "speed": 0.97,
+  "seed": 5790,
+  "text": "她每次都嫌我煮的姜汤太辣。连一句谢也不肯当面说。"
+ },
+ "verna-12": {
+  "ref": 2,
+  "speed": 0.97,
+  "seed": 41811,
+  "text": "我撤回那道令！今后最后一班哨，必须两人一同回来。"
+ },
+ "verna-13": {
+  "ref": 2,
+  "speed": 0.97,
+  "seed": 5823,
+  "text": "当然。所以，你能在这里等我把门锁好吗？"
+ },
+ "verna-14": {
+  "ref": 2,
+  "speed": 0.97,
+  "seed": 6219,
+  "text": "你听见的换哨声，是我们两个人一起喊的。现在，该进门了。"
+ },
+ "verna-15": {
+  "ref": 2,
+  "speed": 0.973,
+  "seed": 92144,
+  "text": "你送回来的糖，我加在这一锅姜汤里了。尝一口吧。",
+  "engine": "v4"
+ },
+ "verna-v11whax5": {
+  "ref": 2,
+  "speed": 0.973,
+  "seed": 680625,
+  "text": "绯灯，那道灯谜也不许挂在桥底下。"
+ },
+ "verna-v12ze02z": {
+  "ref": 2,
+  "speed": 0.994,
+  "seed": 928822,
+  "text": "……再准你一件事。把灯关了。",
+  "engine": "v2Pro"
+ },
+ "verna-v1487i2l": {
+  "ref": 2,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "梁已落稳。绯灯，你手里攥着什么？",
+  "engine": "v4"
+ },
+ "verna-v14tldsf": {
+  "ref": 2,
+  "speed": 0.97,
+  "seed": 421415,
+  "text": "记下那双往城外走的靴子。是我的。",
+  "engine": "v2Pro"
+ },
+ "verna-v152totm": {
+  "ref": 2,
+  "speed": 0.969,
+  "seed": 50143,
+  "text": "认得。你收笔时，总挑个灯钩。"
+ },
+ "verna-v16pjy86": {
+  "ref": 2,
+  "speed": 0.964,
+  "seed": 662598,
+  "text": "尾灯给我。队尾那孩子走一步，我走半步。"
+ },
+ "verna-v1aqt0qk": {
+  "ref": 2,
+  "speed": 1.023,
+  "seed": 78656,
+  "text": "试试同时转。听见了吗？另一边，也有人等着你。",
+  "engine": "v2Pro",
+  "reading": {
+   "转": "zhuan4"
+  }
+ },
+ "verna-v1du62dq": {
+  "ref": 2,
+  "speed": 0.968,
+  "seed": 773446,
+  "text": "最后那位客人，是来接我的。劳你们久等。"
+ },
+ "verna-v1eiu3re": {
+  "ref": 2,
+  "speed": 1.006,
+  "seed": 32432,
+  "text": "今夜的值班表，给我也留一行。",
+  "engine": "v2Pro",
+  "reading": {
+   "行": "hang2"
+  }
+ },
+ "verna-v1f8y9zt": {
+  "ref": 2,
+  "speed": 0.97,
+  "seed": 421313,
+  "text": "我的王已经无路可走了。怎么，还不落子？",
+  "engine": "v2Pro"
+ },
+ "verna-v1fbvalw": {
+  "ref": 2,
+  "speed": 0.972,
+  "seed": 6539,
+  "text": "我从你那边重摆了棋。骑士最先看见的，原来是城里那盏灯。",
+  "engine": "v4"
+ },
+ "verna-v1gvygex": {
+  "ref": 2,
+  "speed": 0.95,
+  "seed": 745297,
+  "text": "把我的名字也撤了。我自己来写。"
+ },
+ "verna-v1i98pzq": {
+  "ref": 2,
+  "speed": 0.968,
+  "seed": 671242,
+  "text": "药送到了。都看着我，我先喝。"
+ },
+ "verna-v1iuj9jt": {
+  "ref": 2,
+  "speed": 0.97,
+  "seed": 1175981,
+  "text": "查清了。那个人回头，是去捡一只小得可怜的鞋。",
+  "engine": "v2Pro"
+ },
+ "verna-v1jjt9pt": {
+  "ref": 2,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "停。前面是暗冰。扶着我的手，别松。",
+  "engine": "v4"
+ },
+ "verna-v1na3v7m": {
+  "ref": 2,
+  "speed": 0.985,
+  "seed": 1418,
+  "text": "换哨！",
+  "engine": "v4"
+ },
+ "verna-v1r3bton": {
+  "ref": 2,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "往常只消一拧，他们就得守到天亮。",
+  "engine": "v4"
+ },
+ "verna-v1r3d0h3": {
+  "ref": 2,
+  "speed": 0.953,
+  "seed": 688530,
+  "text": "绯灯，回城票给我看一眼。就一眼。"
+ },
+ "verna-v1r6q69j": {
+  "ref": 2,
+  "speed": 0.939,
+  "seed": 734239,
+  "text": "两头的师傅都听好。何时落梁，听绯灯的。",
+  "reading": {
+   "两": "liang3",
+   "头": "tou2"
+  }
+ },
+ "verna-v1u8uicu": {
+  "ref": 2,
+  "speed": 1.014,
+  "seed": 421330,
+  "text": "让棋？好大的胆子。坐回去，这一局重来。",
+  "engine": "v2Pro"
+ },
+ "verna-v1xk5lsl": {
+  "ref": 2,
+  "speed": 0.95,
+  "seed": 673459,
+  "text": "我托着闸门。王冠掉了，随它去。"
+ },
+ "verna-v1yudtzu": {
+  "ref": 2,
+  "speed": 0.953,
+  "seed": 692225,
+  "text": "钥匙我拿着。绯灯，那盏灯能照两个人吗？"
+ },
+ "verna-v5xlzkm": {
+  "ref": 2,
+  "speed": 0.972,
+  "seed": 18774,
+  "text": "哨子分你一半。等我抬手，再接后半声。",
+  "engine": "v4"
+ },
+ "verna-v9x4ajf": {
+  "ref": 2,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "把你的值班簿拿来。"
+ },
+ "verna-vab0gnm": {
+  "ref": 2,
+  "speed": 0.994,
+  "seed": 928680,
+  "text": "这三剑，听你调遣。",
+  "engine": "v2Pro"
+ },
+ "verna-vafb0go": {
+  "ref": 2,
+  "speed": 0.97,
+  "seed": 421466,
+  "text": "我守了这么多年的门。头一回，站在外面等它开。",
+  "engine": "v2Pro"
+ },
+ "verna-vakvzux": {
+  "ref": 2,
+  "speed": 0.972,
+  "seed": 18774,
+  "text": "按军规，无人落后。按我的私心，买两袋。",
+  "engine": "v4"
+ },
+ "verna-vay6vc7": {
+  "ref": 2,
+  "speed": 0.972,
+  "seed": 18774,
+  "text": "两把钥匙，一人一把。听我口令，同时转动。",
+  "engine": "v4"
+ },
+ "verna-ve9mwdo": {
+  "ref": 2,
+  "speed": 0.972,
+  "seed": 6539,
+  "text": "我在哨台上也留了一格悔棋的位置。想换班的人，放枚骑士就好。",
+  "engine": "v4"
+ },
+ "verna-vev576a": {
+  "ref": 2,
+  "speed": 0.969,
+  "seed": 50143,
+  "text": "无妨。正好通一通鼻子。"
+ },
+ "verna-vf9jeha": {
+  "ref": 2,
+  "speed": 0.994,
+  "seed": 928538,
+  "text": "最后三班岗都划给我。印章在这里。",
+  "engine": "v2Pro"
+ },
+ "verna-vhh03r9": {
+  "ref": 2,
+  "speed": 0.968,
+  "seed": 769751,
+  "text": "有风从城里吹出来了。举好灯，我们走。"
+ },
+ "verna-viplcop": {
+  "ref": 2,
+  "speed": 0.968,
+  "seed": 674937,
+  "text": "听。最后这三步，那孩子没等糖响。"
+ },
+ "verna-vj1la50": {
+  "ref": 2,
+  "speed": 0.968,
+  "seed": 687791,
+  "text": "灯交给你。先照哪一边，由你定。"
+ },
+ "verna-vkd4att": {
+  "ref": 2,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "那名哨兵呢？"
+ },
+ "verna-vnj789j": {
+  "ref": 2,
+  "speed": 0.969,
+  "seed": 50143,
+  "text": "收班。"
+ },
+ "verna-vnx3ue7": {
+  "ref": 2,
+  "speed": 0.97,
+  "seed": 29231,
+  "text": "你赢了。抬头，堂堂正正地笑给我看。",
+  "engine": "v2Pro"
+ },
+ "verna-vqjae7": {
+  "ref": 2,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "你的手已经离开棋子了。我要吃它了。想起来没有？我还欠你一次。"
+ },
+ "verna-vt59wvd": {
+  "ref": 2,
+  "speed": 0.953,
+  "seed": 665554,
+  "text": "两扇都开。牵着手的，不必松开。"
+ },
+ "verna-vumi74a": {
+  "ref": 2,
+  "speed": 0.964,
+  "seed": 679147,
+  "text": "就这么歪着。谁来扶正，我去拦。"
+ },
+ "volt-v102cybx": {
+  "ref": 1,
+  "speed": 1.012,
+  "seed": 32265,
+  "text": "就是这声！每回你搬凳子坐下来，我才敢开场。",
+  "engine": "v4"
+ },
+ "volt-v104kocj": {
+  "ref": 1,
+  "speed": 0.972,
+  "seed": 18774,
+  "text": "没找到嫌疑人。姐姐，你袖子里什么在响？",
+  "engine": "v4"
+ },
+ "volt-v11twju2": {
+  "ref": 1,
+  "speed": 1.008,
+  "seed": 41811,
+  "text": "那你慢慢往后靠。我跟着你，想打哈欠就打。"
+ },
+ "volt-v12b2zd1": {
+  "ref": 1,
+  "speed": 0.973,
+  "seed": 92144,
+  "text": "零姐，下班，走楼梯有几级？",
+  "engine": "v4"
+ },
+ "volt-v12scw9v": {
+  "ref": 1,
+  "speed": 1.027,
+  "seed": 780612,
+  "text": "听，咱们俩连换气的地方都不一样。"
+ },
+ "volt-v150q0kg": {
+  "ref": 1,
+  "speed": 1.021,
+  "seed": 868000,
+  "text": "听，天线也跟着隔壁唱高音呢。",
+  "engine": "v4",
+  "reading": {
+   "高": "gao1"
+  }
+ },
+ "volt-v15a6xi1": {
+  "ref": 1,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "一、二、三、四。我们都到家了。石鼓，轮到你啦！"
+ },
+ "volt-v17fehnp": {
+  "ref": 1,
+  "speed": 1.01,
+  "seed": 30034,
+  "text": "这一拍，留空。听！那边终于有人答了。",
+  "engine": "v2Pro"
+ },
+ "volt-v17lam91": {
+  "ref": 1,
+  "speed": 1.021,
+  "seed": 868739,
+  "text": "广播停了，姐姐，你捂的是我的耳朵。",
+  "engine": "v4",
+  "reading": {
+   "广": "guang3",
+   "播": "bo1"
+  }
+ },
+ "volt-v1gkz080": {
+  "ref": 1,
+  "speed": 1.01,
+  "seed": 422078,
+  "text": "最后这一拍，留给你。听，门那边也安静了。",
+  "engine": "v2Pro"
+ },
+ "volt-v1i665hn": {
+  "ref": 1,
+  "speed": 1.024,
+  "seed": 761511,
+  "text": "灯都开啦，不用给大猫捂耳朵了吧？"
+ },
+ "volt-v1ief6hl": {
+  "ref": 1,
+  "speed": 0.942,
+  "seed": 18774,
+  "text": "虚，屋檐在试音。等它定下调子，咱们再跟。",
+  "engine": "v4"
+ },
+ "volt-v1iwldev": {
+  "ref": 1,
+  "speed": 0.992,
+  "seed": 30034,
+  "text": "等墨水干了，再合上。来！陪我数四拍。",
+  "engine": "v2Pro"
+ },
+ "volt-v1phfp1": {
+  "ref": 1,
+  "speed": 1.047,
+  "seed": 782494,
+  "text": "我把钥匙捂住啦，免得一响她又回头。"
+ },
+ "volt-v1s95bn7": {
+  "ref": 1,
+  "speed": 1.038,
+  "seed": 770894,
+  "text": "右边慢了一拍，有人正打哈欠呢。"
+ },
+ "volt-v1ti2lmf": {
+  "ref": 1,
+  "speed": 1.01,
+  "seed": 422095,
+  "text": "接得真准。楼上那位，已经用拖鞋跟上了。",
+  "engine": "v2Pro"
+ },
+ "volt-v1vmudq7": {
+  "ref": 1,
+  "speed": 0.98,
+  "seed": 29130,
+  "text": "别急着吹灯，最后一拍你来敲。",
+  "engine": "v4"
+ },
+ "volt-v589g76": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "接个响的！",
+  "engine": "v4"
+ },
+ "volt-va78yz9": {
+  "ref": 1,
+  "speed": 0.972,
+  "seed": 6539,
+  "text": "摇篮曲最后一拍我补好了。你睡着的地方，我画了个枕头。",
+  "engine": "v4"
+ },
+ "volt-vakm5ah": {
+  "ref": 1,
+  "speed": 0.96,
+  "seed": 90546,
+  "text": "听见这三个音，就知道是我敲门！小时候小蛙还得踩着凳子给我开门呢。",
+  "engine": "v4"
+ },
+ "volt-viykzqk": {
+  "ref": 1,
+  "speed": 1.021,
+  "seed": 858617,
+  "text": "第三声铃？哎呀，我尾巴碰着杯子了。",
+  "engine": "v4",
+  "reading": {
+   "碰": "peng4",
+   "着": "zhe5"
+  }
+ },
+ "volt-vlx85e0": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "跟上拍子！",
+  "engine": "v4"
+ },
+ "volt-vpgz369": {
+  "ref": 1,
+  "speed": 0.973,
+  "seed": 92144,
+  "text": "两头的回话，听得清清楚楚。零姐，你倒是喘口气呀。",
+  "engine": "v4"
+ },
+ "volt-vqko2g2": {
+  "ref": 1,
+  "speed": 1.042,
+  "seed": 769416,
+  "text": "两列车都开过去了，伞尖还在抢拍呢。"
+ },
+ "volt-vqt9pa0": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "从最后一排传句话给前头吧。",
+  "engine": "v4"
+ },
+ "volt-vr3vpqt": {
+  "ref": 1,
+  "speed": 1.038,
+  "seed": 774589,
+  "text": "多等了一拍，听见有人说，明天见。"
+ },
+ "volt-vrwwlp": {
+  "ref": 1,
+  "speed": 1.01,
+  "seed": 421704,
+  "text": "第七次了。姐姐，这声叹气可比车轮响。",
+  "engine": "v2Pro"
+ },
+ "volt-vumqngn": {
+  "ref": 1,
+  "speed": 0.97,
+  "seed": 45013,
+  "text": "十七分钟。走，你往左，我往右。查查，是谁把闹钟关了？",
+  "engine": "v4"
+ },
+ "volt-vwbabyx": {
+  "ref": 1,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "我把那张皱巴巴的票展平，夹在她的伞带里。轻点儿，她还睡着呢。"
+ },
+ "volt-vyd0bs": {
+  "ref": 1,
+  "speed": 1.01,
+  "seed": 19088,
+  "text": "四个音，第四个要拖长。纸鸢在屋顶上绊了一下，我的琴弦正好跟着颤了颤。",
+  "engine": "v2Pro",
+  "reading": {
+   "颤": "chan4",
+   "着": "zhe5"
+  }
+ },
+ "volt-vz34syr": {
+  "ref": 1,
+  "speed": 0.972,
+  "seed": 6539,
+  "text": "换站铃是一下再两下。听出来啦？我借了你那把椅子的快拍。",
+  "engine": "v4"
+ },
+ "wan-v10depm6": {
+  "ref": 1,
+  "speed": 1.008,
+  "seed": 41811,
+  "text": "第二个字太难写。叫我小晚。"
+ },
+ "wan-v14dfu37": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "等一等。还有一件事，我想自己选。",
+  "engine": "v4"
+ },
+ "wan-v15w709w": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "坐过。笑得太早，会喝一肚子水。",
+  "engine": "v4"
+ },
+ "wan-v166cy8m": {
+  "ref": 1,
+  "speed": 0.948,
+  "seed": 10901,
+  "text": "我只喜欢，一根！一根葱！",
+  "engine": "v4"
+ },
+ "wan-v17xb4qe": {
+  "ref": 1,
+  "speed": 1.075,
+  "seed": 421891,
+  "text": "别急着擦掉那个手印。你把手放上来，比一比。",
+  "engine": "v2Pro"
+ },
+ "wan-v17yjjh4": {
+  "ref": 1,
+  "speed": 1.008,
+  "seed": 41811,
+  "text": "哞哞，早！头班车第一站的名字好长，我俩一人写了一半。"
+ },
+ "wan-v1bk8sku": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "我的！我在这边！我松开一只手了，然后呢？",
+  "engine": "v4"
+ },
+ "wan-v1eqmq5l": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "手印，也能当地址吗？",
+  "engine": "v4"
+ },
+ "wan-v1evj16z": {
+  "ref": 1,
+  "speed": 0.988,
+  "seed": 27124,
+  "text": "靠窗这个座位，怎么总是湿的？",
+  "engine": "v4"
+ },
+ "wan-v1isag51": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "最底下还有一航。我认得。那航写着，今夜不用等我。",
+  "engine": "v4"
+ },
+ "wan-v1p0beel": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "你们怎么连这点工夫都不肯省呀。",
+  "engine": "v4"
+ },
+ "wan-v1p13pph": {
+  "ref": 1,
+  "speed": 1.008,
+  "seed": 41811,
+  "text": "有人开了！这扇门原来这么轻。"
+ },
+ "wan-v1xfa527": {
+  "ref": 1,
+  "speed": 1.008,
+  "seed": 41811,
+  "text": "我想带「再来接我一回」。这几个字，摸着都很暖和。"
+ },
+ "wan-v2xar6u": {
+  "ref": 1,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "黑狗家那个翘角我没压平。刚才它从底下探出鼻子，认出我了。"
+ },
+ "wan-v3h0d7h": {
+  "ref": 1,
+  "speed": 0.989,
+  "seed": 34045,
+  "text": "我坐到长椅这头啦。另一头，你要不要试试？",
+  "engine": "v2Pro"
+ },
+ "wan-v3rrd7y": {
+  "ref": 1,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "我想好明天要做什么啦。你陪我去，好不好？"
+ },
+ "wan-v3yhvql": {
+  "ref": 1,
+  "speed": 0.972,
+  "seed": 18774,
+  "text": "来啦！今天你们的脚步声，我一下就认出来了。",
+  "engine": "v4"
+ },
+ "wan-v44govq": {
+  "ref": 1,
+  "speed": 1.008,
+  "seed": 41811,
+  "text": "我薄得连脚印都踩不出来，怎么留个来过的记号呀？"
+ },
+ "wan-v5j6s70": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "蜗牛上桥，也怕高吗？",
+  "engine": "v4"
+ },
+ "wan-v5rokoq": {
+  "ref": 1,
+  "speed": 0.969,
+  "seed": 50143,
+  "text": "今天要多盛一点！"
+ },
+ "wan-v5tq730": {
+  "ref": 1,
+  "speed": 0.969,
+  "seed": 50143,
+  "text": "我喜欢厨房，那种黄灯。"
+ },
+ "wan-v84a4h7": {
+  "ref": 1,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "可是上面只写了坐车的人。我是在下面推车的。"
+ },
+ "wan-v8b39x7": {
+  "ref": 1,
+  "speed": 1.075,
+  "seed": 12059,
+  "text": "收路的时候，屋檐常粘在路上。得用指甲一点一点抠。",
+  "engine": "v2Pro",
+  "reading": {
+   "粘": "zhan1",
+   "得": "dei3"
+  }
+ },
+ "wan-ve2cw1b": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "那我能，我也到了换哨的时候吗？",
+  "engine": "v4"
+ },
+ "wan-vgkwyi2": {
+  "ref": 1,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "这家晒橘子，那家有只黑狗。你看，我记得可牢了。"
+ },
+ "wan-vjypny7": {
+  "ref": 1,
+  "speed": 0.969,
+  "seed": 50143,
+  "text": "那我能听清你最小声的话啦。"
+ },
+ "wan-vma8b0z": {
+  "ref": 1,
+  "speed": 1.008,
+  "seed": 41811,
+  "text": "今天，要多盛一点。"
+ },
+ "wan-vn0dzr2": {
+  "ref": 1,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "「天亮以后，叫醒我。」落款也是小晚。我什么时候写过这个？"
+ },
+ "wan-vnyogz": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "小晚，也到了。",
+  "engine": "v4"
+ },
+ "wan-vq4jvna": {
+  "ref": 1,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "背面签了字的。值班人同意。"
+ },
+ "wan-vq8azx0": {
+  "ref": 1,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "我还没说要去哪儿呢。能不能先开一扇窗，让我听听？"
+ },
+ "wan-vrw6hxv": {
+  "ref": 1,
+  "speed": 0.978,
+  "seed": 18803,
+  "text": "很大的行李可以托运。脚不行。"
+ },
+ "wan-vsbas1a": {
+  "ref": 1,
+  "speed": 1.075,
+  "seed": 421993,
+  "text": "你听，碗筷在响。还没到门口，我就知道是咱们家。",
+  "engine": "v2Pro"
+ },
+ "wan-vsxb9et": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "像有人给整条街过生日。",
+  "engine": "v4"
+ },
+ "wan-vtaq8em": {
+  "ref": 1,
+  "speed": 0.942,
+  "seed": 18774,
+  "text": "锅盖响。某某掀锅盖的时候，先用手指，敲两下。",
+  "engine": "v4"
+ },
+ "wan-vu3rkn6": {
+  "ref": 1,
+  "speed": 1.075,
+  "seed": 421330,
+  "text": "你们分勺子，为什么要分到我这儿？",
+  "engine": "v2Pro"
+ },
+ "wan-vw7x6wr": {
+  "ref": 1,
+  "speed": 0.996,
+  "seed": 74821,
+  "text": "我的手有点凉。你再抓一会儿。",
+  "engine": "v4"
+ }
+}

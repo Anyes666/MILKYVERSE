@@ -1,10 +1,12 @@
+import {readMix,type Mix} from './mix.ts';
 import {renderTune, sampleRate, type Beat, type Partner} from './song.ts';
 import type {Adventure, Signal} from './simulation.ts';
 import {isCharacter, type CharacterId} from './characters.ts';
 import {beatSeconds, frequency, listeningNotes, musicNotes, phraseLength, phraseRest, type Mood, type Note, type Timbre} from './music.ts';
 import {dialogueSpeaker, replyNotes, type Speaker} from './milktone.ts';
 
-const hurtPitch: Record<CharacterId, number> = {frog: 130, mouse: 262, egg: 98, aban: 196};
+const hurtPitch: Record<CharacterId, number> = {frog: 130, mouse: 262, egg: 98, aban: 196, ember: 208, brook: 175, gale: 294, moss: 247, volt: 330, frost: 370, dune: 110, luna: 220,
+  sunny: 453, eve: 285, verna: 168, peach: 387, aster: 208, shiori: 325, mio: 239, milu: 412, serenna: 182};
 const layers = {
   music: {gain: .36, voices: 8, peak: .085},
   ambience: {gain: .35, voices: 4, peak: .055},
@@ -24,6 +26,24 @@ function smooth(param: AudioParam, value: number, now: number, time = .025) {
   if (typeof param.cancelAndHoldAtTime === 'function') param.cancelAndHoldAtTime(now);
   else param.cancelScheduledValues(now);
   param.setTargetAtTime(value, now, time);
+}
+
+// A couple of isolated falling drops. No continuous noise on the ambience bus.
+function creek(context: AudioContext) {
+  const rate = context.sampleRate;
+  const buffer = context.createBuffer(1, rate * 15, rate);
+  const samples = buffer.getChannelData(0);
+  for (const [at, hz, endHz, level] of [[2.46,465,704,1],[2.85,643,876,.6],[9.41,530,834,.84]]) {
+    const start = Math.round(at * rate);
+    const n = Math.round(.235 * rate);
+    for (let i = 0; i < n; i++) {
+      const u = i / n;
+      const phase = 2 * Math.PI * i / rate * (hz + .5 * (endHz - hz) * u);
+      const envelope = Math.sin(Math.PI * Math.min(1,u * 11) / 2) ** 2 * (1 - u) ** 4;
+      samples[start + i] = waterPeak * level * envelope * Math.sin(phase);
+    }
+  }
+  return buffer;
 }
 
 function noise(context: AudioContext, seconds: number, seed: number, follow: number, peak: number) {
@@ -57,6 +77,29 @@ export class ValleyAudio {
   private ctx: AudioContext | null = null;
   private master!: GainNode;
   private gameplay!: GainNode;
+  private speech!: GainNode;
+  private foley!: GainNode;
+  private finaleVolume!: GainNode;
+  private levels=readMix();
+  get mix():Readonly<Mix>{return this.levels;}
+  adjust(mix:Mix){
+    this.levels=readMix(JSON.stringify(mix));
+    if(this.ctx)this.setLevels(this.ctx);
+  }
+  private setLevels(context:AudioContext,initial=false){
+    const set=(node:GainNode,value:number)=>{
+      if(initial)node.gain.value=value;
+      else smooth(node.gain,value,context.currentTime,.013);
+    };
+    const m=this.levels;
+    set(this.speech,m.speech/100);
+    set(this.foley,m.effects/100);
+    set(this.buses.effects,layers.effects.gain*m.effects/100);
+    set(this.buses.cue,layers.cue.gain*m.effects/100);
+    set(this.buses.ambience,layers.ambience.gain*m.ambience/100);
+    set(this.buses.music,layers.music.gain*m.music/100);
+    set(this.finaleVolume,m.music/100);
+  }
   private underlay!: GainNode;
   private buses!: Record<Layer, GainNode>;
   private waterGain!: GainNode;
@@ -109,11 +152,25 @@ export class ValleyAudio {
     this.createContext = createContext;
   }
 
+  // Dialogue bypasses the paused gameplay bus, but always observes the
+  // player's master switch, tab visibility, and AudioContext lifecycle.
+  get dialogueBus(){
+    if(this.enabled&&!this.hidden&&this.ctx?.state==='running')return {context:this.ctx,output:this.speech};
+    return undefined;
+  }
+  get foleyBus(){
+    if(this.enabled&&!this.hidden&&this.ctx?.state==='running')return {context:this.ctx,output:this.foley};
+    return undefined;
+  }
+
   private open() {
     const context = this.createContext();
     this.master = context.createGain();
     this.master.gain.value = 0;
     this.master.connect(context.destination);
+    this.speech=context.createGain();this.speech.connect(this.master);
+    this.foley=context.createGain();this.foley.connect(this.master);
+    this.finaleVolume=context.createGain();this.finaleVolume.connect(this.master);
     this.gameplay = context.createGain();
     this.gameplay.gain.value = 0;
     this.gameplay.connect(this.master);
@@ -126,12 +183,13 @@ export class ValleyAudio {
     for (const layer of Object.keys(layers) as Layer[]) {
       const bus = this.buses[layer];
       bus.gain.value = layers[layer].gain;
-      bus.connect(layer === 'finale' ? this.master : layer === 'cue' ? this.gameplay : this.underlay);
+      bus.connect(layer === 'finale' ? this.finaleVolume : layer === 'cue' ? this.gameplay : this.underlay);
     }
+    this.setLevels(context,true);
     this.waterGain = context.createGain();
     this.waterGain.gain.value = 0;
     this.waterGain.connect(this.buses.ambience);
-    this.waterBuffer = noise(context, 2.7, 771, .036, waterPeak);
+    this.waterBuffer = creek(context);
     this.gritBuffer = noise(context, .95, 5323, .38, .92);
     if (typeof document !== 'undefined') {
       this.hidden = document.hidden;
@@ -216,7 +274,7 @@ export class ValleyAudio {
   waterside(distance: number) {
     this.waterDistance = distance;
     if (!this.ctx || !this.stream) return;
-    const level = .009 + (waterMax - .009) * Math.exp(-Math.max(0, distance) / 8.4);
+    const level = waterMax * Math.exp(-Math.max(0, distance) / 8.4);
     if (!Number.isFinite(level) || Math.abs(level - this.lastWaterLevel) < .004) return;
     this.lastWaterLevel = level;
     smooth(this.waterGain.gain, level, this.ctx.currentTime, .28);
@@ -315,6 +373,33 @@ export class ValleyAudio {
     if (now - (this.lastEffect.get(key) ?? -Infinity) < interval) return false;
     this.lastEffect.set(key, now);
     return true;
+  }
+
+  // A short paper rustle and the weight of the stamp. Uses the same mute
+  // and visibility controls as the other foreground interactions.
+  postmark(kind:'centre'|'miss'|'stamp'|'wind'|'photo'){
+    const context=this.ctx;
+    if(!this.enabled||this.hidden||context?.state!=='running')return;
+    const t=context.currentTime;
+    if(!this.spacing('postmark-'+kind,t,.09))return;
+    if(kind==='wind'){
+      this.voice('finale',t,{hz:307,seconds:.81,attack:.13,peak:.079,timbre:'noise'});return;
+    }
+    this.voice('finale',t,{hz:kind==='photo'?1210:613,seconds:.126,attack:.002,peak:.09,timbre:'noise'});
+    if(kind==='miss')return;
+    this.voice('finale',t+.012,{hz:kind==='photo'?432:259,endHz:79,seconds:.17,peak:.114,attack:.003,timbre:'sine'});
+    if(kind==='centre')this.voice('finale',t+.034,{hz:1441,endHz:1327,seconds:.35,peak:.033,attack:.001,timbre:'sine'});
+  }
+
+  // Explicit dialogue turns can sound while the field is paused.
+  letter(name: string, warm = false) {
+    const speaker = dialogueSpeaker(name), context = this.ctx;
+    if (!speaker || !this.enabled || this.hidden || context?.state !== 'running') return;
+    const now = context.currentTime;
+    if (now < this.finaleEnd || now < this.cueEnd || !this.spacing('letter', now, .48)) return;
+    const variant = this.variation.get(speaker) ?? 0;
+    this.play('finale', now + .015, replyNotes(speaker, variant, warm));
+    this.variation.set(speaker, (variant + 1) % 4);
   }
 
   private reply(speaker: Speaker | undefined, now: number, warm = false) {

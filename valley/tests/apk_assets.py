@@ -5,6 +5,8 @@ import re
 from pathlib import Path
 from zipfile import ZipFile
 
+from android_candidate import ASSET_PATH, ASSET_VERSION, UNVERSIONED_ASSETS, resources
+
 ROOT = Path(__file__).resolve().parents[2]
 
 
@@ -15,29 +17,29 @@ def check(game: Path, apk: Path | None):
         "runtime/draco/draco_decoder_gltf.wasm", "runtime/draco/draco_decoder_gltf.js",
         "runtime/draco/draco_wasm_wrapper_gltf.js",
         "assets/title-valley.webp", "assets/title-valley-wide.webp", "assets/canopies.png",
-        "assets/valley.json", "assets/valley-kit.glb", "assets/valley-ground.jpg", "assets/supper-song.glb",
+        "assets/valley.json", "assets/valley-kit.glb", "assets/valley-roam-kit.glb", "assets/valley-ground.jpg", "assets/supper-song.glb",
     }
-    names.update(f.relative_to(game).as_posix() for f in (game / "assets").rglob("*") if f.is_file())
-    for entry, resources in [("index.html", ("journeyMenu.js", "title.css")),
+    names.update(name for name, _ in resources(game))
+    for entry, links in [("index.html", ("journeyMenu.js", "title.css")),
                              ("adventure.html", ("runtime/valley.js", "valley.css"))]:
         html = (game / entry).read_text(encoding="utf-8")
-        for resource in resources:
+        for resource in links:
             digest = hashlib.sha256((game / resource).read_bytes()).hexdigest()[:12]
             if f'"{resource}?v={digest}"' not in html:
                 raise ValueError(f"{entry} references a missing or stale {resource}")
     bundle = (game / "runtime/valley.js").read_text(encoding="utf-8")
-    versions = dict(re.findall(r'"([\w.-]+\.(?:json|glb|webp|jpg))":"([a-f0-9]{12})"', bundle))
+    versions = dict(ASSET_VERSION.findall(bundle))
+    versions.update(re.findall(rf'"assets/({ASSET_PATH})\?v=([a-f0-9]{{12}})"', bundle))
     names.update("assets/" + name for name in versions)
     for name in names:
         if not (game / name).stat().st_size or not re.fullmatch(r"[\w./-]+", name, re.ASCII):
             raise ValueError(f"Empty or unsupported asset path: {name}")
-        if name.startswith(("assets/party-", "assets/portrait-", "assets/supper-", "assets/valley")):
+        if name.startswith("assets/"):
+            key = name.removeprefix("assets/")
+            if key in UNVERSIONED_ASSETS and key not in versions:
+                continue
             digest = hashlib.sha256((game / name).read_bytes()).hexdigest()[:12]
-            if name == "assets/valley-kit.glb":
-                matches = f"{name}?v={digest}" in bundle
-            else:
-                matches = versions.get(Path(name).name) == digest
-            if not matches:
+            if versions.get(key) != digest:
                 raise ValueError(f"Rebuild the game after updating {name}")
     print(f"Web resources OK ({len(names)} files)")
     if apk is None:

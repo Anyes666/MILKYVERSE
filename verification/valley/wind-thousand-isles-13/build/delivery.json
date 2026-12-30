@@ -1,0 +1,16 @@
+{
+  "revision": "d98f77214ed80a6e",
+  "webEntries": 2982,
+  "artifacts": [
+    {
+      "file": "风起千屿-寄往明天1.3.0-安卓测试版.apk",
+      "bytes": 999840820,
+      "sha256": "63970b3f87210d6b5e80e118dbf6d65528f76246286268bb71028c65899487c7"
+    },
+    {
+      "file": "风起千屿-寄往明天1.3.0-电脑同步版.zip",
+      "bytes": 779562209,
+      "sha256": "b8ecbf10e9d67d40167452a2a983cb7ddcb98a281b0d02b9afe6290e6cf68fb6"
+    }
+  ]
+}

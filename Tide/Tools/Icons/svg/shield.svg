@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="192" height="192" fill="white" fill-rule="evenodd">
+  <title>shield</title>
+  <path d="M50 9Q69 21 86 21Q88 69 50 92Q12 69 14 21Q31 21 50 9ZM50 23Q35 31 25 31Q27 61 50 79Q73 61 75 31Q65 31 50 23Z" opacity="1"/>
+  <g transform="translate(50 47) scale(1.8)">
+  <path d="M0 -11 Q1 -1 10 0 Q1 1 0 11 Q-1 1 -10 0 Q-1 -1 0 -11Z" opacity="1"/>
+  </g>
+</svg>

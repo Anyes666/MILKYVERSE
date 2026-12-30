@@ -364,4 +364,21 @@ def build(data):
         pool=waterfall['pool']
         props[:]=[p for p in props if not (p['k'].startswith(('Tree','Shrub','Meadow','Flowers')) and
             p['y']<pool['y']+1.1 and hypot((p['x']-pool['x'])/pool['rx'],(p['z']-pool['z'])/pool['rz'])<1.14)]
+    # Four workshops sit off the road. Keep travel markers outside the wall
+    # and on the front step. Angles and coordinates follow the valley rules.
+    for mesh,key,label,x,z,angle in [
+        ('LoafHall','bakery','花火面包房',20,-42,2.4493),
+        ('BlueKiln','kiln','蓝瓷窑',-186,140,2.03),
+        ('GaleOrgan','windmill','风琴驿',144,160,-0.5062),
+        ('MoonDome','stargazer','月相台',58,350,-2.3516),
+    ]:
+        prop(mesh,x,z,1,3.1,angle,tag=key)
+        item(key,'workshop',label,round(x-4.52*sin(angle),3),round(z-4.52*cos(angle),3))
+    # The family photo line and the view of the outgoing boat stay clear
+    # of both the chime encounter and the navigable water.
+    prop('MilkTree',-189,248.5,1,1.43,0,tag='mother')
+    item('mother','wish','奶花母树',-189,245.12)
+    item('inlet','wish','南湾望帆处',1.46,-57.12)
+    from snow_terrace import snow_terrace
+    snow_terrace(data,height,prop,item)
     return data

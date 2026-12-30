@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -3 101 101" width="192" height="192" fill="white" fill-rule="evenodd">
+  <title>护心砧</title>
+  <path d="M8 27H34V45H21ZM39 21H91L87 45H39ZM31 50H76Q62 68 84 73V84H19V73Q44 66 31 50ZM54 54 46 65 54 76 62 65Z" opacity="1"/>
+  <g transform="translate(22 15) scale(0.8)">
+  <path d="M0 -11 Q1 -1 10 0 Q1 1 0 11 Q-1 1 -10 0 Q-1 -1 0 -11Z" opacity="1"/>
+  </g>
+</svg>

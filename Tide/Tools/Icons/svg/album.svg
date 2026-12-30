@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="192" height="192" fill="white" fill-rule="evenodd">
+  <title>album</title>
+  <path fill="none" stroke="white" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" d="M12 34V84H76" opacity="1"/>
+  <path d="M23 15H91V72H23ZM30 58 46 40 60 53 71 45 84 58V22H30Z" opacity="1"/>
+  <circle cx="69" cy="33" r="6" opacity="1"/>
+</svg>

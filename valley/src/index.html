@@ -3,51 +3,59 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#a5cdba">
-  <title>奶家物语：回响谷</title>
-  <link rel="icon" type="image/png" href="app-icon.png">
-  <script>
-    const options = new URLSearchParams(location.search);
-    const adventure = 'adventure.html' + location.search + location.hash;
-    if (options.has('trial') || options.get('view') === 'nature') {
-      location.replace(adventure);
-    }
-  </script>
+  <meta name="theme-color" content="#24352a">
+  <title>风起千屿</title>
+  <link rel="icon" type="image/webp" href="assets/portrait-frog.webp">
   <link rel="stylesheet" href="title.css">
   <script defer src="journeyMenu.js"></script>
 </head>
 <body>
   <main class="title-screen" aria-labelledby="game-name">
-    <h1 id="game-name">奶家物语：回响谷</h1>
-    <div class="title-art">
-      <div class="title-actions">
-        <a id="begin" class="start-game" href="adventure.html"><span class="play-mark" aria-hidden="true"></span><span id="begin-label">开始游戏</span></a>
-        <button id="open-journeys" class="open-journeys" type="button" aria-haspopup="dialog" aria-controls="journeys" hidden>旅程存档</button>
-      </div>
+    <div class="title-art" aria-hidden="true"></div>
+    <div class="title-frame" aria-hidden="true"></div>
+    <h1 id="game-name" class="title-brand">风起千屿</h1>
+    <div class="title-actions">
+      <a id="begin" class="start-game" href="adventure.html">
+        <span class="button-flourish" aria-hidden="true"></span>
+        <span id="begin-label">进入山谷</span>
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg>
+      </a>
     </div>
+    <footer class="title-footer">
+      <small class="edition">主世界 1.0</small>
+      <div class="title-tools">
+        <button id="open-journeys" class="tool-button" type="button" aria-haspopup="dialog" aria-controls="journeys" hidden>
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 3.5h13v16H6a2 2 0 0 1 0-4h13M6 3.5a2 2 0 0 0-2 2v12m5-9.5h6m-6 4h4"/></svg>
+          存档<span class="tool-divider" aria-hidden="true"></span><span id="journey-current" aria-live="polite">旅程一</span>
+        </button>
+        <button id="title-sound" class="tool-button sound-toggle" type="button" aria-label="游戏声音" aria-pressed="true" hidden>
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 9v6h4l5 4V5L7 9H3Z"/><path class="sound-waves" d="M16 9a4 4 0 0 1 0 6m2-9a8 8 0 0 1 0 12"/><path class="sound-off" d="m16 10 5 5m0-5-5 5"/></svg>
+        </button>
+      </div>
+    </footer>
   </main>
   <dialog class="journeys" id="journeys" aria-labelledby="journeys-title" aria-describedby="journeys-note">
     <header class="journeys-header">
       <h2 id="journeys-title">选择旅程</h2>
-      <form method="dialog"><button class="journeys-close" type="submit" autofocus>返回标题</button></form>
+      <form method="dialog"><button class="journeys-close" type="submit" autofocus>关闭 <span aria-hidden="true">×</span></button></form>
     </header>
     <ul class="journey-list" id="journey-list"></ul>
-    <p class="journeys-note" id="journeys-note">三段旅程使用独立存档，保存状态可在游戏设置中查看。</p>
+    <p class="journeys-note" id="journeys-note">三个本机存档独立保存。</p>
   </dialog>
   <template id="journey-card">
     <li>
-      <a class="journey-card" href="adventure.html">
-        <div class="journey-heading">
-          <span class="journey-seal" aria-hidden="true"></span>
-          <div><h3></h3><p class="journey-status"></p></div>
-        </div>
-        <dl class="journey-progress" hidden>
-          <div><dt>已玩</dt><dd class="journey-time"></dd></div>
-          <div><dt>回响石</dt><dd class="journey-stones"></dd></div>
-          <div><dt>伙伴</dt><dd class="journey-party"></dd></div>
-        </dl>
-        <span class="journey-enter"><span></span><i class="play-mark" aria-hidden="true"></i></span>
-      </a>
+      <button class="journey-card" type="button">
+        <span class="journey-heading">
+          <span class="journey-name"></span>
+          <span class="journey-status"></span>
+        </span>
+        <span class="journey-progress" hidden>
+          <span>已玩 <b class="journey-time"></b></span>
+          <span>回响石 <b class="journey-stones"></b></span>
+          <span>伙伴 <b class="journey-party"></b></span>
+        </span>
+        <span class="journey-seal" aria-hidden="true"></span>
+      </button>
     </li>
   </template>
 </body>

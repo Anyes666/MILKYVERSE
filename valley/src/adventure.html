@@ -1,27 +1,66 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#233e37"><link rel="icon" type="image/png" href="app-icon.png"><title>奶家物语：回响谷</title><link rel="stylesheet" href="valley.css"></head>
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#233e37"><link rel="icon" type="image/webp" href="assets/portrait-frog.webp"><title>风起千屿</title><link rel="stylesheet" href="valley.css"></head>
 <body>
 <div id="stage">
-<canvas id="world" tabindex="0" aria-label="奶家物语：回响谷，WASD 移动，拖动环顾"></canvas>
-<div id="loading" role="status"><div class="load-mark" data-icon="bell"></div><h1>奶家物语：回响谷</h1><p id="loadmsg">正在进入山谷…</p><progress></progress></div>
+<canvas id="world" tabindex="0" aria-label="风起千屿，WASD 移动，拖动环顾"></canvas>
+<div id="loading" role="status">
+  <div class="pier-copy">
+    <svg class="pier-badge" viewBox="0 0 120 75" aria-hidden="true" fill="none">
+      <g stroke="currentColor" stroke-linecap="round">
+        <path d="M37 47a24 24 0 0 1 46 0" opacity=".48"/><path d="M45 37a18 18 0 0 1 21-10" opacity=".6"/>
+        <path d="M8 61h31m39 0h34M21 66h24m27 0h18M51 70h16" opacity=".77"/>
+      </g>
+      <path d="M83 10q0 10 9 11-9 0-9 10 0-10-9-10 9-1 9-11M32 25q0 6 6 6-6 1-6 7 0-6-6-7 6 0 6-6" fill="#fff1b9"/>
+      <g class="pier-boat" stroke="#f3d797" stroke-linejoin="round">
+        <path d="M27 43l27 8 8-17 9 16 25-9-23 20H46z" fill="#c5915b"/>
+        <path d="M27 43l32 8 14 10H46z" fill="#ffe7b5"/>
+        <path d="M96 41L59 51l-13 10h27z" fill="#e9ba79"/>
+        <path d="M46 61l13-10 37-10" stroke="#ffedbf" fill="none"/>
+      </g>
+    </svg>
+    <h1>风起千屿</h1>
+    <div class="pier-info"><p id="loadmsg">正在进入山谷…</p><span id="loadCount" aria-hidden="true"></span></div>
+    <progress aria-labelledby="loadmsg"></progress>
+    <p id="loadTip"></p>
+  </div>
+</div>
 <div id="hud" hidden>
-<header class="location"><span class="sigil" data-icon="valley"></span><div><small>奶家物语：回响谷</small><h1 id="area">溪边营地</h1></div></header>
-<button id="quest" class="quest hudbtn"><span class="quest-gem" data-icon="gem"></span><span><strong id="goalTitle">唤醒山顶石钟</strong><small id="goalHint"></small><small id="taskAction"></small></span><i id="gems"></i></button>
-<div class="nav"><button id="mapBtn" class="minimap" aria-label="打开山谷地图"><canvas id="mini" width="214" height="214"></canvas><b>N</b></button><div class="nav-buttons"><button id="callCart" hidden data-act="cart" title="栗壳车（X）" aria-label="召唤栗壳车"><i data-icon="cart"></i><kbd>X</kbd></button><button id="audioBtn" aria-label="开启环境声" title="环境声"></button><button id="settingsBtn" data-icon="settings" aria-label="设置与操作" title="设置与操作"></button></div></div>
+<header class="location"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 29Q5 19 5 13A11 11 0 0 1 27 13Q27 19 16 29Z"/><circle cx="16" cy="13" r="4"/></svg><h1 id="area">溪边营地</h1></header>
+<button id="quest" class="quest hudbtn"><span class="quest-gem"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 1 28 16 16 31 4 16Z" fill="#122a3f"/><path d="M16 6q-1 8-7 10 6 1 7 10 1-9 7-10-6-2-7-10Z" fill="#ffe09e" stroke="none"/></svg></span><span><strong id="goalTitle">唤醒山顶石钟</strong><small id="goalHint"></small><small id="taskAction"></small></span><i id="gems"></i></button>
+<div class="nav">
+  <button id="mapBtn" class="minimap" title="山谷地图（M）" aria-keyshortcuts="M" aria-label="打开山谷地图"><canvas id="mini" width="214" height="214"></canvas><b>N</b><kbd>M</kbd></button>
+  <div class="nav-buttons">
+    <button id="audioBtn" aria-label="开启环境声" title="环境声"></button><button id="settingsBtn" data-icon="settings" aria-label="设置与操作" title="设置与操作"></button>
+    <button id="callCart" hidden data-act="cart" title="栗壳车（X）" aria-label="召唤栗壳车"><i data-icon="cart"></i><kbd>X</kbd></button>
+    <button id="lanternBtn" hidden disabled aria-hidden="true"></button>
+    <button id="starBtn" class="field-tool" title="星雨邀约（F3）" aria-label="星雨邀约" aria-keyshortcuts="F3"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 13l16 4 11-9-5 18-17-3z" fill="currentColor" opacity=".2"/><path d="M2 13l16 4 11-9-5 18-17-3ZM7 23l7-6m10 9-4-10M2 13l8-3m9-3 10 1"/><path d="M13 1Q12 7 6 8q6 1 7 7 1-6 7-7-6-1-7-7Z" fill="#ffda8f" stroke="#fff1c4"/><path d="M21 2l.4 1M1 20h1m15 9h1"/></svg><span>星雨邀约</span><kbd>F3</kbd></button>
+    <button id="fieldPartyBtn" class="field-tool" title="旅伴（C）" aria-label="旅伴" aria-keyshortcuts="C"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 28q1-9 8-10l4 5 4-5q7 1 8 10Q16 31 4 28Z" fill="currentColor" opacity=".2"/><path d="M4 28q1-9 8-10l4 5 4-5q7 1 8 10Q16 31 4 28ZM9 11c-1-5 3-8 7-8 6 0 8 4 7 8q-2 6-7 6t-7-6ZM9 10q5-1 7-4 1 2 7 4M1 22q0-4 5-5-5-3-3-7l2-2m26 14q0-4-5-5 5-3 3-7l-2-2"/><path d="M16 19l1.7 3.1L16 26l-1.7-3Z" fill="#ffe0a2" stroke="#ffe0a2"/></svg><span>旅伴</span><kbd>C</kbd></button>
+    <button id="fieldPackBtn" class="field-tool" title="行囊（B）" aria-label="行囊" aria-keyshortcuts="B"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M11 6Q11 1 16 2q5 0 5 4M6 10q-1-5 10-5t10 5l2 14q1 6-12 5T4 24Z"/><path d="M5 10q2 7 11 7t11-7M3 18q-4 7 1 8m25-8q4 7-1 8M9 21v3m14-3v3"/><path d="M16 13l3 4-3 4-3-4Z" stroke="#ffe1aa" fill="#ffe1aa"/><path d="M9 9h14" opacity=".7"/></svg><span>行囊</span><kbd>B</kbd></button>
+    <button id="voyageBtn" class="field-tool" title="行记（J）" aria-label="行记" aria-keyshortcuts="J"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M7 5l17 1 1 22-18-1Q4 27 4 24L3 8Q3 5 7 5ZM5 24l16 1m-13-3L7 8M16 26v4l-2-2-2 2v-4"/><path d="M12 22Q16 12 29 2q1 6-2 9l-4 1 2 1q-4 4-10 5l-3 4" fill="#ffe2a0" stroke="#fff0c3"/><path d="M14 19L26 6" stroke="#395368" stroke-width="1.1"/></svg><span>行记</span><kbd>J</kbd></button>
+  </div>
+</div>
 <div id="boss" hidden><strong>石鼓守卫</strong><small id="bossHint"></small><i><b></b></i></div>
 <aside id="speech" aria-live="polite" hidden><b></b><span></span></aside><div id="impact" aria-hidden="true"></div>
 <div id="toast" aria-live="polite"></div><div id="caption"></div>
 <aside id="keepsake" aria-live="polite" hidden><i data-icon="bell"></i><div><strong></strong><small></small></div></aside>
-<div id="vitals"><button type="button" id="partyBtn" class="portrait" aria-label="打开队伍配置" title="队伍配置（C）"><img id="playerPortrait" alt=""><span>队伍</span></button><div class="meter-panel"><div class="player-name"><span id="playerName">奶蛙</span> <small id="rank">回响 0</small></div><div class="meter hp"><b></b></div><div class="meter stamina"><b></b></div></div><button id="snack" data-act="eat" aria-label="食用蜜果"><span data-icon="fruit"></span><b id="fruitCount">1</b><kbd>V</kbd></button></div>
+<div id="vitals"><button type="button" id="partyBtn" class="portrait" aria-label="打开队伍配置" title="队伍配置"><img id="playerPortrait" alt=""><span>队伍</span></button><div class="meter-panel"><div class="player-name"><span id="playerName">奶蛙</span> <small id="rank">回响 0</small><strong id="fieldHp"></strong></div><div class="meter hp"><b></b></div><div class="meter stamina"><b></b></div></div><button id="snack" data-act="eat" aria-label="食用蜜果"><span data-icon="fruit"></span><b id="fruitCount">1</b><kbd>V</kbd></button></div>
 <div id="quickParty" role="group" aria-label="队伍快捷切换"></div>
 <div id="partyStatus" hidden></div>
+<button type="button" id="walkLetter" hidden aria-live="polite"><b></b><span>听一听　›</span></button>
 <div id="touchDeck" class="touch-area">
-  <div id="context" data-control-id="use" hidden><button data-act="use"><kbd>F</kbd><span></span></button></div>
+  <div id="context" data-control-id="use" hidden><button data-act="use"><kbd>F</kbd><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4C7 4 2 9 2 15q0 6 7 9l-1 5 7-3c9 0 15-4 15-11S24 4 16 4Z"/><path d="M9 15h.2m6.7 0h.2m6.7 0h.2" stroke-width="3.2"/></svg><span></span></button></div>
   <div id="movePad" data-control-id="move" aria-label="移动摇杆"><div></div></div>
-  <div id="actions"><button data-act="bowl" data-control-id="bowl" class="ability bowl" title="敲碗寻声 · 金圈时招架（G）" aria-label="敲碗寻声"><i data-icon="bowl"></i><em id="echoMeter"></em><kbd>G</kbd></button><button data-act="dodge" data-control-id="dodge" class="ability small" aria-label="闪避"><i data-icon="dodge"></i><kbd>Shift</kbd></button><button data-act="jump" data-control-id="jump" class="ability small" aria-label="跳跃、攀爬或滑翔"><i data-icon="jump"></i><kbd>空格</kbd></button><button data-act="wave" data-control-id="wave" class="ability wave" aria-label="水滴冲击"><i data-icon="wave"></i><em id="cool"></em><kbd>E</kbd></button><button data-act="burst" data-control-id="burst" class="ability burst" aria-label="雷霆狂笑"><i data-icon="bell"></i><em id="burstMeter"></em><kbd>Q</kbd></button><button data-act="attack" data-control-id="attack" class="ability attack" aria-label="普通攻击"><i data-icon="punch"></i><kbd>J</kbd></button></div>
+  <div id="actions">
+    <button data-act="bowl" data-label="敲碗" data-control-id="bowl" class="ability bowl" title="敲碗寻声 · 金圈时招架（G）" aria-label="敲碗寻声"><i data-icon="bowl"></i><em id="echoMeter"></em><kbd>G</kbd></button>
+    <button data-act="dodge" data-label="闪避" data-control-id="dodge" class="ability small" aria-label="闪避"><i data-icon="dodge"></i><kbd>Shift</kbd></button>
+    <button data-act="jump" data-label="跳跃" data-control-id="jump" class="ability small" aria-label="跳跃、攀爬或滑翔"><i data-icon="jump"></i><kbd>空格</kbd></button>
+    <button data-act="wave" data-label="水滴冲击" data-control-id="wave" class="ability wave" aria-label="水滴冲击"><i data-icon="wave"></i><svg aria-hidden="true" class="aster-glyph" viewBox="0 0 32 32"><path d="M5 15L4 4 12 9Q16 8 20 9L28 4 27 15Q32 26 16 28Q0 26 5 15Z"/><path d="M9 17l2-1 2 1m6 0 2-1 2 1M13 21Q14 23 16 21Q18 23 19 21M1 20l6 1M25 21l6-1"/></svg><em id="cool"></em><kbd>E</kbd></button>
+    <button data-act="burst" data-label="雷霆狂笑" data-control-id="burst" class="ability burst" aria-label="雷霆狂笑"><i data-icon="bell"></i><svg aria-hidden="true" class="aster-glyph" viewBox="0 0 32 32"><path d="M16 1Q18 13 30 16Q18 18 16 31Q14 18 2 16Q14 13 16 1Z"/><path d="M4 7a15 15 0 0 0 0 18M28 7a15 15 0 0 1 0 18M6 4l4 5M22 23l4 5M26 4l-4 5M6 28l4-5"/></svg><em id="burstMeter"></em><kbd>Q</kbd></button>
+    <button data-act="attack" data-label="普通攻击" data-control-id="attack" class="ability attack" aria-label="普通攻击"><i data-icon="punch"></i><svg aria-hidden="true" class="aster-glyph" viewBox="0 0 32 32"><path d="M3 24Q5 12 23 4Q10 13 3 24ZM10 27Q13 15 29 7Q17 16 10 27ZM18 29Q19 20 30 14Q22 23 18 29Z" fill="currentColor" stroke-width="1"/></svg><kbd aria-label="鼠标左键"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="7" y="1" width="18" height="30" rx="9"/><path d="M7 13h18M16 1v12"/><path d="M16 2Q7 2 8 13H16Z" fill="currentColor"/></svg></kbd></button>
+  </div>
   <button id="sprint" data-control-id="sprint" aria-label="切换疾跑" data-icon="run"></button>
 </div>
 <button id="skipMeal" data-act="use" hidden>跳过聚餐　F</button>
-<div id="keyhelp"><kbd>WASD</kbd> 移动 <span>·</span> 拖动环顾 <span>·</span> <kbd>T</kbd> 疾跑 <span>·</span> <kbd>M</kbd> 地图手记 <span>·</span> <kbd>C</kbd> 队伍 <span>·</span> <kbd>I</kbd> 挎包</div>
+<div id="keyhelp"><kbd>WASD</kbd> 移动 <span>·</span> 拖动环顾 <span>·</span> <kbd>T</kbd> 疾跑</div>
 </div>
 <aside id="sailCue" hidden>
   <header><b id="sailTitle"></b><span id="sailTally"></span><time id="sailTime"></time><button id="exitSail">返岸</button></header>
@@ -49,7 +88,7 @@
  <small id="cookAction"></small><div id="cookHeat"><i id="cookBand"></i><b></b></div><p id="cookTip"></p>
  <footer><button id="cookFire">添柴</button><button id="cookDo">开火</button><button id="cookCancel">离开</button></footer>
 </section>
-<section id="panel" hidden aria-label="游戏面板"><div class="sheet"><header><div><small>奶家物语：回响谷</small><h2 id="panelTitle"></h2></div><button id="closePanel" aria-label="关闭面板" data-icon="close"></button></header><div id="panelBody"></div></div>
+<section id="panel" hidden aria-label="游戏面板"><div class="sheet"><header><div><small>风起千屿</small><h2 id="panelTitle"></h2></div><button id="closePanel" aria-label="关闭面板" data-icon="close"></button></header><div id="panelBody"></div></div>
   <section id="touchEditor" role="dialog" aria-modal="true" aria-labelledby="layoutHeading" hidden>
     <header class="layout-toolbar">
       <div><h2 id="layoutHeading">调整键位</h2><p id="layoutHint" role="status">拖动按键到顺手的位置</p></div>

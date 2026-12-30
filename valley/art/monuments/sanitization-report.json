@@ -1,0 +1,35 @@
+[
+  {
+    "filename": "valley-monuments.blend",
+    "cleared_directory_fields": 1,
+    "source_sha256": "999dd59366311f340cc9b3189c095adb7cd217147fd409381d273a03da554d3c",
+    "sanitized_sha256": "dd2e1ca1ddbbf06fb195712d9347ca92915c68f7370ab24561b472f14056ed8c",
+    "sanitized_bytes": 2422959,
+    "decoded_sha256": "9ec5ff9c0769ce958a59f8fc873e4c3d13d28d08bef9ae55e9673bbde5ce9287",
+    "verified_unchanged_outside_fields": true,
+    "blender_reopen": {
+      "version": [
+        5,
+        2,
+        44
+      ],
+      "objects": 9,
+      "object_types": {
+        "MESH": 9
+      },
+      "meshes": 9,
+      "vertices": 67326,
+      "polygons": 57151,
+      "materials": 1,
+      "actions": 0,
+      "scenes": 1,
+      "libraries": 0,
+      "images": [],
+      "missing_data_ids": 0,
+      "dependency_kinds": {
+        "unpacked": 0,
+        "all": 0
+      }
+    }
+  }
+]

@@ -1,0 +1,91 @@
+{
+  "blender": "5.2.0 LTS",
+  "glb_bytes": 3840528,
+  "triangles": 96306,
+  "models": {
+    "MillHouse": {
+      "triangles": 34700,
+      "size_xyz_blender": [
+        5.954,
+        4.583,
+        5.93
+      ],
+      "bounds_gltf": [
+        [
+          -2.9769,
+          0,
+          -2.2915
+        ],
+        [
+          2.9769,
+          5.9302,
+          2.2915
+        ]
+      ],
+      "axis_mount_blender": null
+    },
+    "SoupStall": {
+      "triangles": 14550,
+      "size_xyz_blender": [
+        2.928,
+        1.891,
+        2.614
+      ],
+      "bounds_gltf": [
+        [
+          -1.464,
+          0,
+          -0.8342
+        ],
+        [
+          1.464,
+          2.6141,
+          1.0565
+        ]
+      ],
+      "axis_mount_blender": null
+    },
+    "SupperHouse": {
+      "triangles": 31456,
+      "size_xyz_blender": [
+        6.236,
+        6.236,
+        5.02
+      ],
+      "bounds_gltf": [
+        [
+          -3.118,
+          0,
+          -3.118
+        ],
+        [
+          3.118,
+          5.02,
+          3.118
+        ]
+      ],
+      "axis_mount_blender": null
+    },
+    "Tent": {
+      "triangles": 15600,
+      "size_xyz_blender": [
+        4.764,
+        5.004,
+        2.589
+      ],
+      "bounds_gltf": [
+        [
+          -2.3819,
+          -0.0279,
+          -2.5019
+        ],
+        [
+          2.3819,
+          2.561,
+          2.5019
+        ]
+      ],
+      "axis_mount_blender": null
+    }
+  }
+}

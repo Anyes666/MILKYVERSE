@@ -1,0 +1,114 @@
+[
+ {
+  "station": 1,
+  "after": 1,
+  "favor": "soup",
+  "actor": "sunny",
+  "text": "汤还热着呢！左边那只金碗，给你留着啦。"
+ },
+ {
+  "station": 1,
+  "after": 1,
+  "favor": "hand",
+  "actor": "shiori",
+  "text": "别松手。右边那个蓝手印……是它在牵你。"
+ },
+ {
+  "station": 1,
+  "after": 2,
+  "favor": "soup",
+  "actor": "shiori",
+  "text": "碗底写了什么？烫，慢点喝。……谁让你念出来的！"
+ },
+ {
+  "station": 1,
+  "after": 2,
+  "favor": "hand",
+  "actor": "sunny",
+  "text": "咦？我就擦了一下碗底，它就戳我手心！好痒呀！"
+ },
+ {
+  "station": 1,
+  "after": 4,
+  "actor": "milu",
+  "text": "我的灯，能借它摸一下吗？灯罩是暖的。"
+ },
+ {
+  "station": 1,
+  "after": 7,
+  "actor": "serenna",
+  "text": "再低一点。那孩子，够不着灯。"
+ },
+ {
+  "station": 2,
+  "after": 1,
+  "actor": "aster",
+  "text": "报告。邮筒没动，擅自挪窝的是这条街。"
+ },
+ {
+  "station": 2,
+  "after": 3,
+  "actor": "peach",
+  "text": "邮袋破了个洞！怪不得，一路上都在掉邮票。"
+ },
+ {
+  "station": 2,
+  "after": 5,
+  "actor": "eve",
+  "text": "阿鼠，闻一闻。你家的栀子花，开在风里了。"
+ },
+ {
+  "station": 2,
+  "after": 7,
+  "actor": "mio",
+  "text": "告诉你个秘密。姐姐头一天上班，也坐反了车。"
+ },
+ {
+  "station": 3,
+  "after": 1,
+  "actor": "mio",
+  "text": "小晚，这张票给你。免票的小朋友，也能留一张。"
+ },
+ {
+  "station": 3,
+  "after": 3,
+  "actor": "verna",
+  "text": "谁说薄一点，就不占位子？我身边这张，留给它。"
+ },
+ {
+  "station": 3,
+  "after": 4,
+  "actor": "milu",
+  "text": "我的影子好大呀……分你一半，好不好？"
+ },
+ {
+  "station": 3,
+  "after": 7,
+  "actor": "aster",
+  "text": "查票完毕。少一条影子，没少人。开门。"
+ },
+ {
+  "station": 4,
+  "after": 1,
+  "actor": "serenna",
+  "text": "窗子开着。灶火要灭了，站到我身后来。"
+ },
+ {
+  "station": 4,
+  "after": 3,
+  "actor": "eve",
+  "text": "别碰门边那朵花。看，有人从里面推它。"
+ },
+ {
+  "station": 4,
+  "after": 4,
+  "actor": "peach",
+  "text": "袖口我替你卷好啦。要敲门，得自己伸手哦。"
+ },
+ {
+  "station": 4,
+  "after": 7,
+  "actor": "verna",
+  "text": "门外的人，想好了再答。锅里的汤……我替你看着。"
+ }
+]

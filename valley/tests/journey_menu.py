@@ -17,7 +17,7 @@ from playwright.sync_api import expect, sync_playwright
 
 
 ROOT = Path(__file__).resolve().parents[2]
-REPORT = ROOT / 'verification/valley/echo-3/journeys'
+REPORT = ROOT / 'verification/valley/starfall/journeys'
 PREFIX = 'milkwa.echo-valley.v1'
 KEY = 'echo-valley.journey'
 DATABASES = [PREFIX, PREFIX + '.journey2', PREFIX + '.journey3']
@@ -57,6 +57,10 @@ PLAYING = {'version': 1, 'revision': 27, 'seconds': 172.8, 'won': False,
 DINNER = {'version': 1, 'revision': 71, 'seconds': 15.8, 'won': True,
           'stones': ['crag', 'grove', 'wind'], 'party': {'unlocked': ['frog', 'mouse', 'egg', 'aban']},
           'supper': {'invited': True, 'dinner': True}}
+FAMILY = {**DINNER, 'party': {'unlocked': [
+    'frog', 'mouse', 'egg', 'aban', 'ember', 'brook', 'gale', 'moss', 'volt', 'frost', 'dune', 'luna',
+    'sunny', 'eve', 'verna', 'peach', 'aster', 'shiori', 'mio', 'milu', 'serenna', 'milu', 'invalid'
+]}}
 
 
 class QuietHandler(SimpleHTTPRequestHandler):
@@ -71,15 +75,17 @@ def source_title():
         for file in ('index.html', 'title.css', 'journeyMenu.js'):
             shutil.copyfile(ROOT / 'valley/src' / file, directory / file)
         (directory / 'assets').mkdir()
-        for file in ('title-valley.webp', 'title-valley-wide.webp'):
-            shutil.copyfile(ROOT / 'game/assets' / file, directory / 'assets' / file)
+        artwork = ROOT / 'game/assets/night-title.webp'
+        if not artwork.is_file():
+            artwork = ROOT / 'game/assets/rain-title.webp'
+        shutil.copyfile(artwork, directory / 'assets/night-title.webp')
         shutil.copyfile(ROOT / 'game/app-icon.png', directory / 'app-icon.png')
         (directory / 'adventure.html').write_text('<!doctype html><title>Title navigation fixture</title>', 'utf-8')
         with ThreadingHTTPServer(('127.0.0.1', 0), partial(QuietHandler, directory=temporary)) as server:
             worker = Thread(target=server.serve_forever, daemon=True)
             worker.start()
             try:
-                yield f'http://127.0.0.1:{server.server_port}/'
+                yield f'http://127.0.0.1:{server.server_port}/', artwork.name
             finally:
                 server.shutdown()
                 worker.join()
@@ -93,7 +99,7 @@ def check_saved(page, slot, status, seconds, stones, companions):
     element = card(page, slot)
     expect(element).to_have_attribute('data-state', 'saved')
     for selector, value in (('.journey-status', status), ('.journey-time', seconds),
-                            ('.journey-stones', f'{stones} / 3'), ('.journey-party', f'{companions} / 4')):
+                            ('.journey-stones', f'{stones} / 3'), ('.journey-party', f'{companions} / 21')):
         expect(element.locator(selector)).to_have_text(value)
 
 
@@ -103,7 +109,7 @@ def check_reachable(page, selectors):
         control = page.locator(selector)
         expect(control).to_be_visible()
         box = control.bounding_box()
-        assert box['height'] >= 44, (selector, box)
+        assert min(box['width'], box['height']) >= 44, (selector, box)
         assert control.evaluate('''element => {
           const box = element.getBoundingClientRect();
           if (box.bottom > window.innerHeight || box.top < 0 || box.left < 0 || box.right > window.innerWidth) return false;
@@ -111,6 +117,30 @@ def check_reachable(page, selectors):
         }'''), (selector, box, page.viewport_size)
         bounds[selector] = box
     return bounds
+
+
+def tab_to(page, selectors):
+    for selector in selectors:
+        page.keyboard.press('Tab')
+        expect(page.locator(selector)).to_be_focused()
+
+
+def check_artwork(page):
+    return page.locator('.title-art').evaluate('''art => {
+      const box = art.getBoundingClientRect();
+      const panel = document.querySelector('.title-panel').getBoundingClientRect();
+      const stacked = matchMedia('(max-aspect-ratio: 7/5)').matches;
+      const width = stacked ? box.height * 16 / 9 : Math.min(box.width, box.height * 16 / 9);
+      const height = width * 9 / 16;
+      const faces = {
+        right: box.left + width * .64,
+        bottom: box.top + (stacked ? 0 : (box.height - height) / 2) + height * .8
+      };
+      if (faces.right > innerWidth || (stacked ? panel.top < faces.bottom : panel.left < faces.right)) {
+        throw new Error('Artwork overlaps the menu or leaves the viewport: ' + JSON.stringify({box, panel, faces}));
+      }
+      return {...faces, mode: stacked ? 'stacked' : 'side by side'};
+    }''')
 
 
 def screenshot(page, name):
@@ -123,9 +153,10 @@ def verify_title(browser, origin):
     checks = report['checks']
     matrix = [
         ('desktop', 1440, 810, False), ('ultrawide', 1920, 800, False),
-        ('landscape', 866, 308, True), ('portrait', 390, 844, True), ('compact-landscape', 568, 320, True)
+        ('landscape', 866, 308, True), ('portrait', 390, 844, True), ('compact-landscape', 568, 320, True),
+        ('compact-portrait', 320, 568, True)
     ]
-    title_controls = ['#begin', '#open-journeys']
+    title_controls = ['#voyageBegin', '#begin', '#rainBegin', '#breezeBegin', '#open-journeys']
     menu_controls = ['.journeys-close'] + [f'.journey-card[data-journey="{n}"]' for n in range(1, 4)]
     for name, width, height, touch in matrix:
         context = browser.new_context(viewport={'width': width, 'height': height}, has_touch=touch, is_mobile=touch)
@@ -140,23 +171,22 @@ def verify_title(browser, origin):
             }
         page.wait_for_function("document.querySelectorAll('[data-state=empty]').length === 3")
         assert page.evaluate('indexedDB.databases().then(list => list.map(db => db.name))') == []
-        expect(page.locator('#begin')).to_have_text('开始游戏')
-        assert page.locator('#begin').get_attribute('href') == 'adventure.html'
-        report['layouts'][name] = {'title': check_reachable(page, title_controls)}
-        if name in ('desktop', 'ultrawide', 'landscape', 'portrait'):
-            screenshot(page, f'{name}-title')
+        expect(page.locator('#journey-current')).to_have_text('旅程一')
+        for selector, href in (('#voyageBegin', 'adventure.html?event=voyage'),
+                               ('#begin', 'adventure.html'), ('#rainBegin', 'adventure.html?event=rain'),
+                               ('#breezeBegin', 'adventure.html?event=breeze')):
+            expect(page.locator(selector)).to_have_attribute('href', href)
+        report['layouts'][name] = {'title': check_reachable(page, title_controls), 'artwork': check_artwork(page)}
+        screenshot(page, f'{name}-title')
 
         page.evaluate(SEED, [DATABASES[0], LEGACY])
         page.evaluate(SEED, [DATABASES[1], PLAYING])
         if name != 'desktop':
-            page.evaluate(SEED, [DATABASES[2], DINNER])
+            page.evaluate(SEED, [DATABASES[2], FAMILY if name == 'ultrawide' else DINNER])
         if touch:
             page.locator('#open-journeys').tap()
         else:
-            page.keyboard.press('Tab')
-            expect(page.locator('#begin')).to_be_focused()
-            page.keyboard.press('Tab')
-            expect(page.locator('#open-journeys')).to_be_focused()
+            tab_to(page, title_controls)
             page.keyboard.press('Enter')
             expect(page.locator('.journeys-close')).to_be_focused()
         expect(page.locator('#journeys')).to_be_visible()
@@ -166,64 +196,104 @@ def verify_title(browser, origin):
             expect(card(page, 3)).to_have_attribute('data-state', 'empty')
             expect(card(page, 3).locator('.journey-progress')).to_be_hidden()
         else:
-            check_saved(page, 3, '已达成结局', '15 秒', 3, 4)
+            check_saved(page, 3, '已达成结局', '15 秒', 3, 21 if name == 'ultrawide' else 4)
         report['layouts'][name]['menu'] = check_reachable(page, menu_controls)
         if name in ('desktop', 'landscape', 'portrait'):
             screenshot(page, f'{name}-journeys')
         assert page.evaluate(READ, DATABASES[0]) == LEGACY
         assert page.evaluate(READ, DATABASES[1]) == PLAYING
         if name != 'desktop':
-            assert page.evaluate(READ, DATABASES[2]) == DINNER
+            assert page.evaluate(READ, DATABASES[2]) == (FAMILY if name == 'ultrawide' else DINNER)
 
         if touch:
             page.locator('.journeys-close').tap()
         else:
-            page.keyboard.press('Tab')
-            expect(card(page, 1)).to_be_focused()
+            tab_to(page, menu_controls[1:])
             page.keyboard.press('Escape')
             expect(page.locator('#open-journeys')).to_be_focused()
         expect(page.locator('#journeys')).to_be_hidden()
+        if name == 'landscape':
+            for selector, event in (('#voyageBegin', 'event=voyage&'), ('#begin', ''), ('#rainBegin', 'event=rain&'),
+                                    ('#breezeBegin', 'event=breeze&')):
+                page.goto(origin + '?journey=2#bell')
+                page.locator(selector).tap()
+                expect(page).to_have_url(origin + 'adventure.html?' + event + 'journey=2#bell')
+                assert page.evaluate('key => localStorage.getItem(key)', KEY) == '2'
         if name != 'desktop':
             context.close()
             continue
 
-        page.locator('#open-journeys').click()
-        expect(card(page, 1)).to_have_attribute('aria-current', 'true')
-        expect(page.locator('#begin')).to_have_text('继续旅程一')
         fixture = '?mode=a%20b&flag&foo=%2B#bell'
         page.goto(origin + fixture)
-        page.locator('#open-journeys').click()
+        tab_to(page, title_controls)
+        page.keyboard.press('Enter')
+        expect(card(page, 1)).to_have_attribute('aria-current', 'true')
         expect(card(page, 2)).to_have_attribute('href', 'adventure.html?mode=a%20b&flag&foo=%2B&journey=2#bell')
-        card(page, 2).click()
+        tab_to(page, menu_controls[1:3])
+        page.keyboard.press('Enter')
         expect(page).to_have_url(origin + 'adventure.html?mode=a%20b&flag&foo=%2B&journey=2#bell')
         assert page.evaluate('key => localStorage.getItem(key)', KEY) == '2'
         page.goto(origin)
-        expect(page.locator('#begin')).to_have_text('继续旅程二')
+        expect(page.locator('#journey-current')).to_have_text('旅程二')
+        expect(page.locator('#voyageBegin')).to_have_attribute('href', 'adventure.html?event=voyage&journey=2')
         expect(page.locator('#begin')).to_have_attribute('href', 'adventure.html?journey=2')
+        expect(page.locator('#rainBegin')).to_have_attribute('href', 'adventure.html?event=rain&journey=2')
+        expect(page.locator('#breezeBegin')).to_have_attribute('href', 'adventure.html?event=breeze&journey=2')
+        for index, event in enumerate(('event=voyage&', '', 'event=rain&', 'event=breeze&')):
+            page.evaluate('key => localStorage.setItem(key, "2")', KEY)
+            page.goto(origin + '?journey=3&event=rain&mode=a%20b#bell')
+            expect(page.locator('#journey-current')).to_have_text('旅程三')
+            assert page.evaluate('key => localStorage.getItem(key)', KEY) == '2'
+            tab_to(page, title_controls[:index + 1])
+            page.keyboard.press('Enter')
+            expect(page).to_have_url(origin + 'adventure.html?' + event + 'journey=3&mode=a%20b#bell')
+            assert page.evaluate('key => localStorage.getItem(key)', KEY) == '3'
         page.goto(origin + '?journey=3&mode=a%20b#bell')
-        expect(page.locator('#begin')).to_have_attribute('href', 'adventure.html?journey=3&mode=a%20b#bell')
-        assert page.evaluate('key => localStorage.getItem(key)', KEY) == '2'
-        page.locator('#open-journeys').click()
+        tab_to(page, title_controls)
+        page.keyboard.press('Enter')
         expect(card(page, 1)).to_have_attribute('href', 'adventure.html?mode=a%20b#bell')
-        card(page, 1).click()
+        tab_to(page, menu_controls[1:2])
+        page.keyboard.press('Enter')
         expect(page).to_have_url(origin + 'adventure.html?mode=a%20b#bell')
         assert page.evaluate('key => localStorage.getItem(key)', KEY) == '1'
+        # A partial station already counts as an active night journey.
+        # Test both the displayed time and the actual destination on activation.
+        for count in (0, 1, 48):
+            night = {**PLAYING, 'seconds': 0, 'voyage': {'pages': {
+                str(n): dict(result=[{'frames': 6000}]*8,reply=1) for n in range(1, count+1)
+            } if count else {'1': dict(result=[{'frames': 6000}])}}}
+            page.evaluate(SEED, [DATABASES[1], night])
+            page.goto(origin + '?mode=a%20b&journey=2&event=rain#bell')
+            page.locator('#open-journeys').click()
+            c = card(page, 2)
+            expect(c).to_have_attribute('data-state','saved')
+            expect(c.locator('.journey-status')).to_have_text('夜渡已完结' if count==48 else f'夜渡　{count} / 48 站')
+            expect(c.locator('.journey-time')).to_have_text({0:'1 分 40 秒',1:'13 分 20 秒',48:'10 小时 40 分'}[count])
+            expect(c).to_have_attribute('href','adventure.html?event=voyage&mode=a%20b&journey=2#bell')
+            expect(page.locator('#begin')).to_have_attribute('href','adventure.html?mode=a%20b&journey=2#bell')
+            c.click()
+            expect(page).to_have_url(origin + 'adventure.html?event=voyage&mode=a%20b&journey=2#bell')
+        page.evaluate('key=>localStorage.setItem(key,"1")',KEY)
         for params in ('?trial=play&journey=3&slot=qa%20title#go', '?view=nature&kind=tree#back'):
             page.goto(origin + params)
             expect(page).to_have_url(origin + 'adventure.html' + params)
             assert page.evaluate('key => localStorage.getItem(key)', KEY) == '1'
         context.close()
 
-    checks.extend(['五种视口均可见且控件命中', '首次直接开始及空白位无进度、未创建数据库',
-                   '键盘与触摸打开关闭、焦点返回', '旧档与新档摘要，实读记录没有写入',
-                   '切槽记忆与显式地址优先，参数和锚点保留', '试验入口和素材图鉴原样跳转'])
+    checks.extend(['六种视口中 44px 触控范围处于屏内，菜单避开主视觉人脸区域',
+                   '首次进入空白位无进度，标题未创建数据库',
+                   '键盘遍历三个游戏入口及旅程菜单，回车选择，Esc 返回焦点；触摸可打开关闭菜单并进入三种游玩模式',
+                   '旧档、旅途中、全员新档与聚餐后的摘要正确，读取未改写记录',
+                   '三个游戏入口的事件参数正确，切槽记忆与显式地址优先，其他参数和锚点保留',
+                   '首段、首站和全线完结的夜渡存档均能直接续行，标题仍可自由进入谷地',
+                   '试验入口和素材图鉴原样跳转'])
     context = browser.new_context()
     context.add_init_script('''Object.defineProperty(window, 'indexedDB', { get() { throw new Error('denied'); } });
     Object.defineProperty(window, 'localStorage', { get() { throw new Error('denied'); } });''')
     page = context.new_page()
     page.on('pageerror', lambda error: errors.append(str(error)))
     page.goto(origin)
-    expect(page.locator('#begin')).to_have_text('进入旅程一')
+    expect(page.locator('#journey-current')).to_have_text('旅程一')
     page.locator('#open-journeys').click()
     for slot in range(1, 4):
         expect(card(page, slot)).to_have_attribute('data-state', 'unavailable')
@@ -251,7 +321,7 @@ def verify_game(browser, origin):
         expect(page.locator('#savedInfo')).to_contain_text(f'旅程{label} · 本机自动存档')
         page.get_by_role('button', name='保存并切换旅程').tap()
         expect(page).to_have_url(origin + f'?journey={slot}', timeout=15000)
-        expect(page.locator('#begin')).to_have_text(f'继续旅程{label}')
+        expect(page.locator('#journey-current')).to_have_text(f'旅程{label}')
         records = database_snapshot(page, DATABASES[:slot])
         state = records[-1]
         assert state['revision'] > 0 and state['seconds'] > 0, state
@@ -284,7 +354,7 @@ def verify_game(browser, origin):
     first_after_third, second_after_third, third = save_and_return(3, '三')
     assert first_after_third == first and second_after_third == second
     page.goto(origin)
-    expect(page.locator('#begin')).to_have_text('继续旅程三')
+    expect(page.locator('#journey-current')).to_have_text('旅程三')
     page.locator('#begin').tap()
     expect(page).to_have_url(origin + 'adventure.html?journey=3')
     expect(page.locator('#hud')).to_be_visible(timeout=40000)
@@ -292,11 +362,28 @@ def verify_game(browser, origin):
     expect(page.locator('#savedInfo')).to_contain_text('旅程三 · 本机自动存档')
     page.locator('#savedInfo').scroll_into_view_if_needed()
     screenshot(page, 'landscape-game-journey')
+    page.get_by_role('button', name='保存并切换旅程').tap()
+    expect(page).to_have_url(origin + '?journey=3', timeout=15000)
+    page.locator('#voyageBegin').tap()
+    expect(page.locator('#voyage[data-view=map]')).to_be_visible(timeout=40000)
+    assert 'journey=3' in page.url and 'event=voyage' in page.url
+    page.locator('#voyage .vd-nav [data-vdo="tab:crew"]').tap()
+    page.locator('#voyage [data-vdo="category:1"]').tap()
+    page.locator('#voyage [data-vdo="rank:1"]').tap()
+    expect(page.locator('#voyage .vd-lv b')).to_have_text('01')
+    first_after_voyage, second_after_voyage, current = database_snapshot(page, DATABASES)
+    assert first_after_voyage == first and second_after_voyage == second
+    assert current['voyage']['training']['sunny']['rank'] == 1
+    page.reload()
+    expect(page.locator('#voyage[data-view=map]')).to_be_visible(timeout=40000)
+    page.locator('#voyage .vd-nav [data-vdo="tab:crew"]').tap()
+    expect(page.locator('#voyage .vd-lv b')).to_have_text('01')
     context.close()
     assert not errors, errors
     return {
         'checks': ['实际游戏三槽分别写入，前两槽记录没有被后续旅程写入改变',
-                   '触摸从设置保存回到标题，选择空槽并进入，从标题再次直接继续第三旅程'],
+                   '触摸从设置保存回到标题，选择空槽并进入，从标题再次直接继续第三旅程',
+                   '第三旅程进入夜渡和培养后读档，前两槽保持原值，三个旅程及各自相册独立'],
         'runtime': runtime,
         'saves': {name: {k: save[k] for k in ('revision', 'seconds', 'checkpoint')}
                   for name, save in zip(DATABASES, (first, second, third))},
@@ -333,7 +420,11 @@ def verify_hybrid(browser, origin):
 
 
 def database_snapshot(page, names):
-    assert page.evaluate('indexedDB.databases().then(list => list.map(db => db.name).sort())') == sorted(names)
+    # Opening a playable slot also opens its private photo album. No other
+    # database, including an album for an unvisited slot, may be created.
+    expected = sorted(names + [name + '.album' for name in names])
+    actual = page.evaluate('indexedDB.databases().then(list => list.map(db => db.name).sort())')
+    assert actual == expected, (actual, expected)
     return [page.evaluate(READ, name) for name in names]
 
 
@@ -354,8 +445,9 @@ def main():
             report = verify_title(browser, origin)
             report['game'] = verify_game(browser, origin)
         else:
-            with source_title() as origin:
+            with source_title() as (origin, artwork):
                 report = verify_title(browser, origin)
+                report['artwork'] = artwork
         browser.close()
     name = 'preview-title.json' if args.url else 'source-title.json'
     (REPORT / name).write_text(json.dumps(report, ensure_ascii=False, indent=2), 'utf-8')

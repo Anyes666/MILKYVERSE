@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="192" height="192" fill="white" fill-rule="evenodd">
+  <title>dodge</title>
+  <path d="M7 70Q25 41 67 31L61 15 92 32 70 61 69 44Q36 45 7 70Z" opacity="1"/>
+  <path d="M12 86Q35 54 62 51Q28 67 25 83Z M12 43Q24 25 51 17L54 25Q38 24 12 43Z" opacity="0.66"/>
+  <g transform="translate(74 75) scale(1.1)">
+  <path d="M0 -11 Q1 -1 10 0 Q1 1 0 11 Q-1 1 -10 0 Q-1 -1 0 -11Z" opacity="1"/>
+  </g>
+</svg>

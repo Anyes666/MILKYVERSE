@@ -1,0 +1,35 @@
+[
+  {
+    "filename": "camp.blend",
+    "cleared_directory_fields": 1,
+    "source_sha256": "9579076e0e9620ecf055e378e7f49c1ab07b723f6a055c5d78577c173c97efb0",
+    "sanitized_sha256": "86755f4966e705e8665534a475e12a3e9d1efa438828cdb470c113b9a3e53a9b",
+    "sanitized_bytes": 1128866,
+    "decoded_sha256": "2be8d545b95b615c8bc6c469ac1e9e0a794bc72697506ec0dd865ae3f19a67c8",
+    "verified_unchanged_outside_fields": true,
+    "blender_reopen": {
+      "version": [
+        5,
+        2,
+        44
+      ],
+      "objects": 10,
+      "object_types": {
+        "MESH": 10
+      },
+      "meshes": 10,
+      "vertices": 31633,
+      "polygons": 26768,
+      "materials": 1,
+      "actions": 0,
+      "scenes": 1,
+      "libraries": 0,
+      "images": [],
+      "missing_data_ids": 0,
+      "dependency_kinds": {
+        "unpacked": 0,
+        "all": 0
+      }
+    }
+  }
+]

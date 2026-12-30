@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="192" height="192" fill="white" fill-rule="evenodd">
+  <title>run</title>
+  <circle cx="65" cy="18" r="10" opacity="1"/>
+  <path fill="none" stroke="white" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" d="M20 47 37 29 55 36 68 51 85 38" opacity="1"/>
+  <path fill="none" stroke="white" stroke-width="11" stroke-linejoin="round" stroke-linecap="round" d="M55 36 41 56 62 65 57 87" opacity="1"/>
+  <path fill="none" stroke="white" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" d="M40 56 27 75 12 76" opacity="1"/>
+  <path d="M8 55 31 51 25 59Z M15 23 36 19 43 23Z" opacity="0.66"/>
+</svg>

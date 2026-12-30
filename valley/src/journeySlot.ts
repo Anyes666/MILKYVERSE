@@ -4,7 +4,14 @@ export function journeySlot(q:URLSearchParams){
   return raw==='2'||raw==='3'?Number(raw):1;
 }
 export function journalName(q:URLSearchParams){
-  if(q.get('trial')==='play')return 'milkwa.echo-valley.qa.'+((q.get('slot')||'play').replace(/[^a-z0-9-]/gi,'').slice(0,48)||'play');
+  const trial=q.get('trial');
+  if(trial!==null){
+    // Performance trials keep the main save in memory. Secondary stores
+    // (photos, wings, songs, kite postmarks) still need a separate name.
+    const clean=(text:string)=>text.replace(/[^a-z0-9-]/gi,'').slice(0,48);
+    const prefix=trial==='play'?'':(clean(trial)||'test')+'.';
+    return 'milkwa.echo-valley.qa.'+prefix+(clean(q.get('slot')??'')||'play');
+  }
   const slot=journeySlot(q);
   return 'milkwa.echo-valley.v1'+(slot===1?'':'.journey'+slot);
 }

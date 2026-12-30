@@ -1,0 +1,10 @@
+{
+  "package": "game.milkwa.echovalley.tideunity",
+  "apkSha256": "63970b3f87210d6b5e80e118dbf6d65528f76246286268bb71028c65899487c7",
+  "files": 2966,
+  "version": "1.3.0",
+  "code": 30,
+  "bytes": 999840820,
+  "runtimeSha256": "a00797112b2ee2bc89017bbd4cd1f1093a7f2292536e53b44bb420be8c953d07",
+  "manifestActivity": "game.milkwa.echovalley.ValleyActivity"
+}

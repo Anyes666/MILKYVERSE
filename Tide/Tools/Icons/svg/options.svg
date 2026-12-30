@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="192" height="192" fill="white" fill-rule="evenodd">
+  <title>options</title>
+  <g transform="rotate(0 50 50)">
+  <path d="M41 22 44 9H56L59 22Z" opacity="1"/>
+  </g>
+  <g transform="rotate(45 50 50)">
+  <path d="M41 22 44 9H56L59 22Z" opacity="1"/>
+  </g>
+  <g transform="rotate(90 50 50)">
+  <path d="M41 22 44 9H56L59 22Z" opacity="1"/>
+  </g>
+  <g transform="rotate(135 50 50)">
+  <path d="M41 22 44 9H56L59 22Z" opacity="1"/>
+  </g>
+  <g transform="rotate(180 50 50)">
+  <path d="M41 22 44 9H56L59 22Z" opacity="1"/>
+  </g>
+  <g transform="rotate(225 50 50)">
+  <path d="M41 22 44 9H56L59 22Z" opacity="1"/>
+  </g>
+  <g transform="rotate(270 50 50)">
+  <path d="M41 22 44 9H56L59 22Z" opacity="1"/>
+  </g>
+  <g transform="rotate(315 50 50)">
+  <path d="M41 22 44 9H56L59 22Z" opacity="1"/>
+  </g>
+  <path d="M50 18A32 32 0 1 1 50 82A32 32 0 1 1 50 18ZM50 32A18 18 0 1 0 50 68A18 18 0 1 0 50 32Z" opacity="1"/>
+  <path d="M50 38.3l9 11.700000000000001 -9 11.700000000000001 -9 -11.700000000000001Z" opacity="1"/>
+</svg>

@@ -1,0 +1,61 @@
+/* Quiet title before JavaScript, then the actual waterfront during a journey. */
+#loading{
+  --honey:#f4d292;--ink:#111b35;
+  background:radial-gradient(ellipse at 40% 15%,#273956,#101831 72%);
+  color:var(--honey);text-align:center;overflow:hidden;isolation:isolate;
+}
+#loading.by-the-lake{
+  background:linear-gradient(90deg,#090e2418 0%,#0e142451 34%,#151c34f2 72%,#0e152dfc),
+    linear-gradient(#0d143138 1%,transparent 30%,#090e238c 99%),
+    url("assets/rain-palace.webp") 40% 55% / cover no-repeat,var(--ink);
+}
+#loading.by-the-lake::before{
+  content:"";position:absolute;inset:clamp(7px,2.3vmin,30px);
+  border:1px solid #efcf852e;pointer-events:none;
+  clip-path:polygon(0 0,15% 0,15% 12%,85% 12%,85% 0,100% 0,100% 18%,95% 18%,95% 82%,100% 82%,100% 100%,85% 100%,85% 88%,15% 88%,15% 100%,0 100%,0 82%,5% 82%,5% 18%,0 18%);
+}
+#loading .pier-copy{position:relative;width:min(77vw,395px);max-height:98%;display:grid;justify-items:center;align-content:center;
+  text-shadow:0 2px 8px #060b2bba}
+#loading.by-the-lake .pier-copy{margin-left:48vw;width:clamp(210px,32vw,490px)}
+#loading .pier-badge{width:clamp(82px,17vh,172px);filter:drop-shadow(0 3px 8px #e7ad493b)}
+#loading .pier-boat{transform-origin:60px 52px;animation:pierBoat 4s ease-in-out infinite}
+@keyframes pierBoat{0%,100%{transform:translateY(1px) rotate(-3deg)}50%{transform:translateY(-2px) rotate(2deg)}}
+#loading h1{color:#ffe7ab;font:600 clamp(32px,min(5.35vw,8.2vh),88px)/1.24 "Kaiti SC","STKaiti","KaiTi",serif;
+  margin:.16em 0 .62em;letter-spacing:.18em;text-indent:.18em}
+#loading .pier-info{display:flex;align-items:baseline;justify-content:space-between;gap:1em;width:100%;font-size:clamp(12px,min(1.37vw,2.31vh),21px);min-height:1.5em}
+#loading #loadmsg{font-size:inherit;text-align:left;line-height:1.55;margin:0;letter-spacing:.082em;color:#fff2d0}
+#loadCount{font-variant-numeric:tabular-nums;white-space:nowrap;font-size:.92em;letter-spacing:.07em}
+#loading progress{display:block;appearance:none;height:3px;width:100%;border:none;border-radius:7px;margin:.62em 0;
+  background:#bfcaff36;color:var(--honey);overflow:hidden}
+#loading progress::-webkit-progress-bar{background:transparent}
+#loading progress::-moz-progress-bar{background:var(--honey)}
+#loading progress::-webkit-progress-value{background:linear-gradient(90deg,#d59f62,#fff0ba);transition:width .18s}
+#loading progress:indeterminate{background:linear-gradient(90deg,transparent,#f2cf8e,transparent) 80% 50% / 70% 3px no-repeat,#bfcaff36;
+  animation:pierWake 2.4s infinite alternate ease-in-out}
+@keyframes pierWake{from{background-position:-220% 50%}to{background-position:320% 50%}}
+#loading #loadTip{width:100%;margin:.7em 0 0;text-align:left;letter-spacing:.035em;line-height:1.77;
+  font:400 clamp(12px,min(1.17vw,2vh),18px)/1.77 system-ui;color:#d1d7e5}
+#loading #loadTip:empty,#loading.valley-interrupted :is(#loadTip,#loadCount){display:none}
+#loading.valley-interrupted{background:radial-gradient(ellipse at 40% 15%,#273956,#101831 72%)}
+#loading.valley-interrupted .pier-copy{margin:0;width:min(83vw,24rem)}
+#loading.valley-interrupted #loadmsg{text-align:center;margin:auto}
+#loading.valley-interrupted .retry-valley{display:flex;gap:15px;margin-top:16px}
+#loading.valley-interrupted .retry-valley button{min-width:91px;min-height:40px;border-radius:18px;background:#283453;border:1px solid #b7c5de9c;color:#e3edff}
+#loading.valley-interrupted .retry-valley button:first-child{color:#36294b;background:#ffe2a8}
+@media(max-aspect-ratio:1/1){
+  #loading.by-the-lake{background:linear-gradient(#0e123528,#0e16339e 43%,#0d1734f0 66%,#0e152dfc),
+    url("assets/rain-palace.webp") 23% 0 / auto 71% no-repeat,var(--ink)}
+  #loading.by-the-lake .pier-copy{margin:28vh 0 0;width:min(76vw,370px)}
+}
+@media(max-height:465px){
+  #loading h1{margin:.1em 0 .35em}
+  #loading .pier-badge{width:69px}
+  #loading progress{margin:.4em 0}
+  #loading #loadTip{margin-top:.33em;line-height:1.54}
+}
+@media(max-height:310px){
+  #loading.valley-interrupted .pier-badge{display:none}
+}
+@media(prefers-reduced-motion:reduce){
+  #loading .pier-boat,#loading progress:indeterminate{animation:none}
+}

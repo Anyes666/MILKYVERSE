@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="192" height="192" fill="white" fill-rule="evenodd">
+  <title>棱镜标记</title>
+  <path d="M50 8 91 74H9ZM50 31 30 64H70Z" opacity="1"/>
+  <g transform="translate(50 52) scale(1)">
+  <path d="M0 -11 Q1 -1 10 0 Q1 1 0 11 Q-1 1 -10 0 Q-1 -1 0 -11Z" opacity="1"/>
+  </g>
+  <path d="M8 38 24 33 18 43Z M74 32 87 16 91 24Z M25 81H75L50 91Z" opacity="0.75"/>
+</svg>

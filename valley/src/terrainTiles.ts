@@ -57,19 +57,34 @@ function mobileGroundIndices(w:Valley,colors:number[],left:number,top:number,spa
 
 export function terrainGeometry(w:Valley){
  const p:number[]=[],ii:number[]=[],col:number[]=[];const g=w.data.grid;
- const segs=w.data.paths.flatMap(path=>path.slice(1).map((b,j)=>[path[j],b]));
+ // The road weight reaches zero at 3.2 m. Only sample the expanded bounding
+ // box of each segment, keeping the original radial falloff at bends and ends.
+ const roads=new Float64Array(g.nx*g.nz);
+ const margin=3.2;
+ for(const path of w.data.paths)for(let n=1;n<path.length;n++){
+   const [ax,az]=path[n-1],[bx,bz]=path[n],dx=bx-ax,dz=bz-az;
+   const startX=Math.max(0,Math.ceil((Math.min(ax,bx)-margin-g.x)/g.step));
+   const endX=Math.min(g.nx-1,Math.floor((Math.max(ax,bx)+margin-g.x)/g.step));
+   const startZ=Math.max(0,Math.ceil((Math.min(az,bz)-margin-g.z)/g.step));
+   const endZ=Math.min(g.nz-1,Math.floor((Math.max(az,bz)+margin-g.z)/g.step));
+   const length2=dx*dx+dz*dz;
+   for(let j=startZ;j<=endZ;j++)for(let i=startX;i<=endX;i++){
+     const x=g.x+i*g.step-ax,z=g.z+j*g.step-az,k=j*g.nx+i;
+     const t=length2?clamp((x*dx+z*dz)/length2,0,1):0;
+     roads[k]=Math.max(roads[k],Math.min(1,(margin-Math.hypot(x-dx*t,z-dz*t))/2.7));
+   }
+ }
  for(let j=0;j<g.nz;j++)for(let i=0;i<g.nx;i++){
    const k=j*g.nx+i,x=g.x+i*g.step,z=g.z+j*g.step,y=g.heights[k]/100;
-   let road=999;for(const [a,b] of segs){const dx=b[0]-a[0],dz=b[1]-a[1],t=clamp(((x-a[0])*dx+(z-a[1])*dz)/(dx*dx+dz*dz),0,1);road=Math.min(road,Math.hypot(x-a[0]-dx*t,z-a[1]-dz*t));}
    const bank=z<Z(42)?clamp((waterY(z)+1.20-y)*.73,0,1):0;
-   col.push(clamp((3.2-road)/2.7,0,1),bank,0,1);p.push(x,y,-z);
+   col.push(roads[k],bank,0,1);p.push(x,y,-z);
    if(i<g.nx-1&&j<g.nz-1)ii.push(k,k+1,k+g.nx,k+1,k+g.nx+1,k+g.nx);
  }
  return {p,ii,col};
 }
 
 type Range={indexStart:number,indexCount:number};
-const span=48; // Must align with the six-cell patches in the distant mesh.
+const span=90; // Must align with the six-cell patches in the distant mesh.
 export function terrainLevels(w:Valley,full:number[],colors:number[]){
  const g=w.data.grid,dense=partitionTerrain(full,g.nx,g.nz,span);
  const extra:number[]=[];

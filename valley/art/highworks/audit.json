@@ -1,0 +1,123 @@
+{
+  "blender": "5.2.0 LTS",
+  "glb_bytes": 3441232,
+  "triangles": 83418,
+  "models": {
+    "GaleOrgan": {
+      "triangles": 39898,
+      "size_xyz_blender": [
+        7.467,
+        7.317,
+        16.247
+      ],
+      "bounds_gltf": [
+        [
+          -3.7951,
+          -1,
+          -3.6721
+        ],
+        [
+          3.6721,
+          15.247,
+          3.6445
+        ]
+      ],
+      "axis_mount_blender": [
+        0,
+        0,
+        0
+      ],
+      "radius_below_2m20": 3.2449,
+      "radius": 4.2834,
+      "gltf_vertices": 38176,
+      "degenerate_faces": 0
+    },
+    "GaleOrganLod": {
+      "triangles": 4796,
+      "size_xyz_blender": [
+        7.474,
+        7.39,
+        16.117
+      ],
+      "bounds_gltf": [
+        [
+          -3.7794,
+          -1,
+          -3.695
+        ],
+        [
+          3.695,
+          15.117,
+          3.695
+        ]
+      ],
+      "axis_mount_blender": [
+        0,
+        0,
+        0
+      ],
+      "radius_below_2m20": 3.18,
+      "radius": 4.266,
+      "gltf_vertices": 4900,
+      "degenerate_faces": 0
+    },
+    "MoonDome": {
+      "triangles": 33452,
+      "size_xyz_blender": [
+        6.991,
+        6.991,
+        16.598
+      ],
+      "bounds_gltf": [
+        [
+          -3.4957,
+          -1,
+          -3.4957
+        ],
+        [
+          3.4957,
+          15.598,
+          3.4957
+        ]
+      ],
+      "axis_mount_blender": [
+        0,
+        0,
+        0
+      ],
+      "radius_below_2m20": 3.249,
+      "radius": 3.7837,
+      "gltf_vertices": 33474,
+      "degenerate_faces": 0
+    },
+    "MoonDomeLod": {
+      "triangles": 5272,
+      "size_xyz_blender": [
+        6.715,
+        6.715,
+        16.598
+      ],
+      "bounds_gltf": [
+        [
+          -3.3575,
+          -1,
+          -3.3575
+        ],
+        [
+          3.3575,
+          15.598,
+          3.3575
+        ]
+      ],
+      "axis_mount_blender": [
+        0,
+        0,
+        0
+      ],
+      "radius_below_2m20": 3.1273,
+      "radius": 3.36,
+      "gltf_vertices": 5036,
+      "degenerate_faces": 0
+    }
+  }
+}

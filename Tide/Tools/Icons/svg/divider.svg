@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="128" viewBox="0 0 1024 128">
+  <title>归潮 · 听浪</title>
+  <defs>
+    <linearGradient id="gold" x1="0" x2="0" y2="1">
+      <stop stop-color="#f5d39a"/><stop offset=".4" stop-color="#fff5ce"/>
+      <stop offset=".65" stop-color="#efbe74"/><stop offset="1" stop-color="#b77b45"/>
+    </linearGradient>
+    <g id="side" fill="url(#gold)" stroke="#bd8c4b" stroke-opacity=".62" stroke-width="1.4" stroke-linejoin="round" paint-order="stroke">
+      <path d="M6 64 358 61Q397 61 434 71Q366 63 302 66Z"/>
+      <path d="M265 75C376 59 441 106 480 71C459 112 373 67 265 75Z"/>
+      <path d="M382 53C416 30 451 57 480 66C433 62 428 37 382 53Z"/>
+      <path d="M405 63Q438 49 464 71Q440 63 433 67Z"/>
+      <path d="M50 64 66 58 82 64 66 70Z M362 64 374 57 386 64 374 71Z"/>
+      <path d="M463 32Q466 47 478 49Q466 51 463 65Q460 51 448 49Q460 47 463 32Z"/>
+      <circle cx="452" cy="91" r="4"/>
+    </g>
+  </defs>
+  <use href="#side"/><use href="#side" transform="translate(1024 0) scale(-1 1)"/>
+  <path fill="url(#gold)" stroke="#bd8c4b" stroke-opacity=".65" stroke-width="1.5" stroke-linejoin="round" paint-order="stroke" fill-rule="evenodd" d="M512 5Q516 53 553 64Q518 74 512 123Q506 74 471 64Q508 53 512 5ZM512 40 497 64 512 88 527 64Z M512 54 518 64 512 74 506 64Z"/>
+</svg>

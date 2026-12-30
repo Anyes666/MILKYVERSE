@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1 -4 103 103" width="192" height="192" fill="white" fill-rule="evenodd">
+  <title>借道一程</title>
+  <path d="M9 24 55 31 60 46 44 50Z M23 73 34 60 18 57 66 46 72 32 90 35 79 41 71 56 55 60Z M50 65 69 61 87 77 56 76Z" opacity="1"/>
+  <path d="M14 86Q25 77 68 82L39 89Z M45 24 53 10 54 25Z" opacity="0.7"/>
+  <g transform="translate(24 13) scale(0.7)">
+  <path d="M0 -11 Q1 -1 10 0 Q1 1 0 11 Q-1 1 -10 0 Q-1 -1 0 -11Z" opacity="1"/>
+  </g>
+</svg>

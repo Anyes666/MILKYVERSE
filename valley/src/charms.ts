@@ -61,10 +61,12 @@ export class Relay {
     const e=g.combat.enemies(this.at,8)[0];if(!e)return;
     const id=this.owner;
     g.combat.beam(this.at,e,characters[id].color,.4);
-    if(id==='egg'){
+    if(id==='egg'||id==='dune'){
       g.combat.shieldHp=Math.max(g.combat.shieldHp,12);
       g.combat.shieldTime=Math.max(g.combat.shieldTime,2);
-    }else g.combat.element(id==='frog'?'water':id==='aban'?'prism':'wind',e,id);
+     }else if(id==='frog'||id==='brook')g.combat.element('water',e,id);
+    else if(id==='aban'||id==='luna')g.combat.element('prism',e,id);
+    else if(id==='mouse'||id==='gale')g.combat.element('wind',e,id);
     g.combat.hit(id,e,19,.16,true,false,this.at);
     g.sound('listenTone',e,'',id==='frog'?0:id==='mouse'?2:1);
   }

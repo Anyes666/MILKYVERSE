@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="192" height="192" fill="white" fill-rule="evenodd">
+  <title>借我躲一下</title>
+  <path d="M32 25A18 18 0 1 1 68 25H78L71 37H29L22 25ZM41 25H59A9 9 0 1 0 41 25Z M22 42H78L70 76H30ZM50 43Q48 57 34 59Q48 61 50 75Q52 61 66 59Q52 57 50 43Z M30 81H70L75 89H25Z" opacity="1"/>
+  <path d="M13 46.5l5 6.5 -5 6.5 -5 -6.5Z" opacity="1"/>
+  <g transform="translate(100 0) scale(-1 1)">
+  <path d="M13 46.5l5 6.5 -5 6.5 -5 -6.5Z" opacity="1"/>
+  </g>
+</svg>
