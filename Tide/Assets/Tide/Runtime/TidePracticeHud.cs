@@ -11,10 +11,10 @@ namespace Milk.Tide
         void ReservePracticeHud()
         {
             if(field.cast.Riding)return;
-            if(TrialActive||drill||Inside&&Range(pos,Area.spawn)<9||PracticeNearby||CanPreviewReturn)
-                busyTags.Add(Box(14,(tracked?163:98)+trayStep,440,GuideRetry?188:Inside&&!TrialActive?111:144));
-            if(GuardReady||GuardLock>0)busyTags.Add(Box(W-539,H-241,164,82));
-            if(TrialEchoAvailable||Zone==0&&CanBorrow)busyTags.Add(Box(W-571,H*.579f-81,260,68));
+            if(TrialActive||drill||Inside&&Range(pos,Area.spawn)<9||PracticeNearby)
+                busyTags.Add(new Rect(FitPart(PracticeBox,HudId.Task).position-Vector2.one*7,new Vector2(440,GuideRetry?188:Inside&&!TrialActive?111:144)*(.01f*GridItem(HudId.Task).size)));
+            if(GuardReady||GuardLock>0)ReservePart(HudId.Brace,BraceBox);
+            if(TrialEchoAvailable||Zone==0&&CanBorrow)ReservePart(HudId.Echo,EchoBox);
         }
         void WorkshopTags()
         {
@@ -50,9 +50,31 @@ namespace Milk.Tide
         }
         void PracticeHud()
         {
-            if(field.cast.Riding||vaulting)return;
+            if(!hudEditing&&(field.cast.Riding||vaulting))return;
+            using(HudPart(HudId.Task,PracticeBox)){
+                if(hudEditing)Button(PracticeBox,"任务与练习",Key.Sketch,0,"bird",false,18);
+                else PracticeDetails();
+            }
+            if(hudEditing||TrialEchoAvailable||PracticeNearby&&CanBorrow){
+                bool unlock=!hudEditing&&(Inside?TrialEchoHeld:shadow==trace.anchor);
+                string text=unlock?"松开借影":"借影";
+                using(HudPart(HudId.Echo,EchoBox))
+                    Button(EchoBox,(thumb?"":"R  ")+text,Key.Echo,0,"bird",!unlock,18);
+            }
+            if(hudEditing||GuardReady||GuardLock>.05f){
+                using var part=HudPart(HudId.Brace,BraceBox);
+                float x=BraceBox.center.x,y=BraceBox.center.y;
+                if(hudEditing||GuardReady){
+                    string label=hudEditing?"守印":(GuardArmed?"已守":"守印")+" "+GuardLeft.ToString("0.0");
+                    Button(Mid(x,y,156,54),(thumb?"":"G  ")+label,Key.Brace,0,"shield",GuardArmed,17);
+                    Fill(Mid(x,y+31,138,5),hudEditing?1:GuardLeft/3,Aqua);
+                }else Center(x,y,"守印  "+CeilToInt(GuardLock)+" 秒",18,Mist,true);
+            }
+        }
+        void PracticeDetails()
+        {
             bool near=PracticeNearby;
-            float left=24,top=(tracked?166:105)+trayStep;
+            float left=24,top=PracticeTop;
             string title=null,guide=null,stats=null;
             float gauge=-1;
             if(TrialActive){
@@ -69,8 +91,6 @@ namespace Milk.Tide
                     WaveLive?drillRound==0?"横扫将至，闪过红杠或去两侧绿板":"跟扫沿双红线打来，当心脚下的网":
                     "趁收势拆扣。桥的两边都有绿板可以绕行";
                 if(WaveLive)gauge=Clamp01(waveTime/TellDuration);
-            }else if(CanPreviewReturn&&(!near||WorkshopContact()==TaskPoint.None)){
-                Button(Box(left,top,269,55),book.usingOriginal?"沿用原队  ·  核对席位":"原队已带回  ·  查看席位",Key.Party,3,"swap",true,18);
             }else if(near){
                 var p=WorkshopContact();
                 if(pressing.anchor!=Press.None){
@@ -102,7 +122,7 @@ namespace Milk.Tide
                 }
                 if(markedSite==null&&AtOriginal&&!atTable&&!string.IsNullOrEmpty(goName)&&
                     (p!=TaskPoint.None||handPartner>=0))
-                    Button(Box(left,top+121,252,51),"原旅程  ·  "+SiteName(closest),Key.Sketch,9,"",false,16);
+                    Button(Box(left,top+121,252,51),"行记  ·  "+SiteName(closest),Key.Sketch,9,"",false,16);
             }
             if(!string.IsNullOrEmpty(title)){
                 float width=426;
@@ -126,18 +146,6 @@ namespace Milk.Tide
                 Left(left+50,top+153,"重试红旗  ·  "+direction+"  "+distance,17,Honey);
             }
             if(drill)Button(Box(25,top+133,156,48),"结束练习",Key.Sketch,10,"close",false,17);
-            if(TrialEchoAvailable||near&&CanBorrow){
-                bool unlock=Inside?TrialEchoHeld:shadow==trace.anchor;
-                string text=unlock?"松开借影":"借影";
-                Button(Mid(W-421,H*.579f-42,187,56),(thumb?"":"R  ")+text,Key.Echo,0,"bird",!unlock,18);
-            }
-            if(GuardReady){
-                float x=W-448,y=H-209;
-                Button(Mid(x,y,156,54),(thumb?"":"G  ")+(GuardArmed?"已守":"守印")+" "+GuardLeft.ToString("0.0"),Key.Brace,0,"shield",GuardArmed,17);
-                Fill(Mid(x,y+31,138,5),GuardLeft/3,Aqua);
-            }else if(GuardLock>.05f){
-                Center(W-449,H-211,"守印  "+CeilToInt(GuardLock)+" 秒",18,Mist,true);
-            }
         }
     }
 }

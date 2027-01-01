@@ -27,6 +27,7 @@ namespace Milk.Tide
     {
         public static void Run(Action<bool,string> check,TideRoster roster)
         {
+            TideArchiveChecks.Run(check);
             var p=TideBook.Project(new[]{12,0,19,1},19,out int first);
             check(p.SequenceEqual(new[]{12,22,19,21})&&first==2,"preserve original positions and lead");
             p=TideBook.Project(new[]{12,19,19,42},0,out first,id=>id==19);
@@ -53,6 +54,26 @@ namespace Milk.Tide
 
         static void VerifyWish(Action<bool,string> check)
         {
+            var journey=new TideWishLedger{sunny=2};
+            journey.legs[0]=8;journey.pending[0]=2;
+            check(journey.Valid()&&journey.Tickets==10&&journey.Quota==28,"pending reply has no bonus");
+            journey.pending[0]=0;journey.received[0]=2;
+            check(journey.Valid()&&journey.Tickets==11&&journey.Quota==34,"collected reply counted exactly once");
+            journey.rainChoices[0]=1;
+            check(journey.RainClear(12,2000)==5&&journey.RainClear(12,2400)==2&&journey.RainClear(20,3100)==5&&
+                  journey.Valid()&&journey.Tickets==26&&journey.Threads==6,"chapter and rain rewards follow saved evidence");
+            journey.First(20);
+            var draws=new Queue<int>(new[]{0,0,800,2800,2800,2800,2800,2800,2800,2800});
+            var live=journey.Invite(1,10,journey.wish.ToArray(),()=>draws.Dequeue(),size=>size-1);
+            check(live.rules==3&&live.results[0]==20&&live.results[1]==19&&journey.Valid()&&journey.Tickets==16&&journey.Misses==8,
+                "first hit targeted, next random without replacement");
+            check(journey.Invite(1,10,live.order,()=>throw new Exception("duplicate receipt"))==live&&journey.Tickets==16,"formal duplicate retry");
+            live.results[0]=18;
+            check(!journey.Valid(),"formal receipt must honor first target");
+            var imported=new TideWishLedger{sunny=1,legacy=new[]{13,-1,-2},olderGuests=1};
+            imported.wish.Remove(13);imported.invested[17]=imported.levels[17]=3;
+            check(imported.Valid()&&imported.Misses==2&&imported.Tickets==7&&imported.Threads==4&&
+                imported.Train(17,-1)&&!imported.Train(17,1),"legacy paid history and refund of bench investment");
             var a=TideWishLedger.Example(1);
             check(a.Valid()&&a.Quota==100&&a.Tickets==16&&a.Spent==7,"four stations plus original investment");
             check(a.Train(0,-1)&&a.Spent==5&&a.invested[0]==6&&!a.Train(0,1),"refund paid difference only");
@@ -118,6 +139,17 @@ namespace Milk.Tide
         }
         static void VerifyShelf(Action<bool,string> check)
         {
+            var live=new TideCompanyMemory();
+            check(TideBook.Open(live,1,out var startLive),"new journey for invitations");
+            var ledger=startLive.training;
+            ledger.sunny=1;
+            ledger.First(17);
+            ledger.Invite(1,10,ledger.wish.ToArray(),()=>9999);
+            check(startLive.Store(live,1)&&TideBook.Open(live,1,out var resume)&&
+                resume.training.Unread&&resume.training.Tickets==0&&resume.training.Owns(17)&&
+                resume.training.Last.results[9]==17,"resume saved tenth draw before dismissal");
+            check(TideBook.Open(live,2,out var separate)&&!separate.training.Owns(17)&&
+                separate.training.Paid==0,"formal receipt does not cross journeys");
             var shelf=new TideCompanyMemory();
             string old=TideBook.OldKey(1),key=TideBook.Key(1);
             var legacy=new TideBook{format=1,party=new[]{12,0,19,1},active=2,usingOriginal=true,
@@ -197,7 +229,8 @@ namespace Milk.Tide
         {
             TideCompanyChecks.Run(Verify,roster);
             var previous=book;
-            bool dirty=changed;
+            bool dirty=changed,inspecting=inspectBatch;
+            var randomState=UnityEngine.Random.state;
             var health=(float[])hp.Clone();var energy=(float[])power.Clone();
             var savedE=(float[])coolE.Clone();var savedQ=(float[])coolQ.Clone();
             try{
@@ -206,23 +239,36 @@ namespace Milk.Tide
                 Preview(0);Verify(selected==22,"resident excluded from in-game preview");
                 Cycle(-1);Verify(selected==20,"thirteen actor wraparound");
                 Dispatch(Key.Action,11);Preview(22);Dispatch(Key.Action,40);
-                Verify(book.Level(22)==1&&MaxLife(22)>roster.cards[22].hp,"training applied to practice");
-                Dispatch(Key.Action,12);Dispatch(Key.Action,33);Dispatch(Key.Action,51);
+                Verify(book.Level(22)==1&&MaxLife(22)>roster.cards[22].hp,"training applied to party");
+                inspectBatch=true;delayNote=0;
+                Dispatch(Key.Action,12);
+                Picture("wish-01-sunny",1440,810);
+                Verify(targets.Exists(t=>t.key==Key.Action&&t.value==57)&&!targets.Exists(t=>t.key==Key.Action&&t.value==51),"meet sunny before spending");
+                book.training.sunny=1;
+                Dispatch(Key.Action,12);Dispatch(Key.Action,33);
+                Verify(Sheet==book.training&&book.examples.Count==0,"old exercise shortcuts cannot replace the journey");
+                Dispatch(Key.Action,67);Dispatch(Key.Action,51);
                 Verify(Sheet.Tickets==10&&companyCount==10,"review order before charging");
+                Picture("wish-02-confirm",1440,810);
+                Verify(targets.Exists(t=>t.key==Key.Action&&t.value==52),"confirmation button visible");
+                UnityEngine.Random.InitState(4512);
                 Dispatch(Key.Action,52);Dispatch(Key.Action,52);
-                Verify(Sheet.Unread&&Sheet.Tickets==9&&Sheet.wish.Count==0&&book.active==0&&book.training.Tickets==0,"double click and team isolation");
+                Verify(Sheet.Unread&&Sheet.Paid<=10&&Sheet.Tickets==10-Sheet.Paid&&Sheet.Owns(20)&&book.active==0&&Sheet.orders.Count==1,"double click and team isolation");
+                Picture("wish-03-receipt",1440,810);
+                Verify(targets.Exists(t=>t.key==Key.Action&&t.value==55),"receipt and formation button");
                 Dispatch(Key.Action,54);Dispatch(Key.Action,56);
-                Verify(replayOrder&&!Sheet.Unread&&Sheet.Paid==20,"replay confirmed receipt without charging");
+                Verify(replayOrder&&!Sheet.Unread&&Sheet.orders.Count==1,"replay confirmed receipt without charging");
                 Dispatch(Key.Action,55);Dispatch(Key.Action,22);Choose();
-                Verify(page==Page.Play&&book.party[2]==20&&current==20&&book.Borrowed(2),"confirmed trial seat");
+                Verify(page==Page.Play&&book.party[2]==20&&current==20&&!book.Borrowed(2),"confirmed recruited seat");
                 Panel(Page.Party);Dispatch(Key.Action,23);Preview(20);Choose();
                 Verify(current==20&&book.party[3]==20&&book.party[2]==24&&book.Sane(),"swap occupied seats");
                 Debug.Log("TIDE QA company 13 members / v1 projection / three slots / dual backup / wish pity / refunds");
             }finally{
+                inspectBatch=inspecting;UnityEngine.Random.state=randomState;
                 if(page==Page.Party)Panel(Page.Play);
                 book=previous;changed=dirty;Array.Copy(health,hp,hp.Length);Equip(book.active,true);Trim(false);
                 Array.Copy(energy,power,power.Length);Array.Copy(savedE,coolE,coolE.Length);Array.Copy(savedQ,coolQ,coolQ.Length);
-                companySample=companyTab=companyCount=0;delayNote=0;
+                companyTab=companyCount=0;delayNote=0;
             }
         }
     }

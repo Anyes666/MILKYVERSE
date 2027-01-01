@@ -12,7 +12,7 @@ namespace Milk.Tide
         public int practice,suppers,hosts,ridgeFlags;
         public TideTrialRecord trials;
         public TideWishLedger training=new TideWishLedger();
-        // Example accounts are created only by choosing a labelled scenario.
+        // Archived examples are never displayed or used by the live journey.
         public List<TideWishLedger> examples=new List<TideWishLedger>();
         static readonly TideWishLedger[] Sources={new TideWishLedger(),TideWishLedger.Example(1),TideWishLedger.Example(2),TideWishLedger.Example(3)};
         static readonly TideWishLedger EarlierLastSeat=TideWishLedger.EarlierLastSeat();
@@ -25,7 +25,7 @@ namespace Milk.Tide
         {
             if(seat<0||seat>3)return false;
             int id=party[seat];
-            return usingOriginal?(seat>=originalOrder.Length||id!=originalOrder[seat]):id<21;
+            return usingOriginal?(seat>=originalOrder.Length||id!=originalOrder[seat]):!training.Owns(id);
         }
         static bool ValidSeats(int[] ids,int max)
         {
@@ -122,7 +122,7 @@ namespace Milk.Tide
                 for(int i=0;i<4;i++)if(party[i]!=expected[i])return false;
             }
             if(ridgeFlags<0||ridgeFlags>15||practice<0||practice>65535||hosts<0||hosts>4095||suppers<0||suppers>9999||trials!=null&&!trials.Sane())return false;
-            if(training==null||training.sample!=0||!training.Valid()||!training.SameEvidence(Sources[0])||examples==null||examples.Count>3)return false;
+            if(training==null||training.sample!=0||!training.Valid()||!JournalSane()||examples==null||examples.Count>3)return false;
             int seen=0;
             foreach(var example in examples){
                 if(example==null||example.sample<1||example.sample>3||(seen&(1<<example.sample))!=0||!example.Valid()||

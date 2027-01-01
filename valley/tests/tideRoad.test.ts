@@ -42,7 +42,7 @@ test('东岭只响应宽度内朝东的一次主动走过',()=>{
   assert.equal(crossesEast(x-.2,x+.05,z,true),false);
 });
 
-test('WebGL 交接转到对应旧槽，重新加载保留地点之外的参数',()=>{
+test('WebGL 只记旅程编号，移除旧跳转和测试参数',()=>{
   const source=readFileSync(new URL('../../Tide/Assets/Plugins/WebGL/TideRoad.jslib',import.meta.url),'utf8');
   const bridge:Record<string,(n?:number)=>void>={};
   const url=new URL('http://127.0.0.1:8765/game/tide/?journey=3&road=west&hold=%2b#pier');
@@ -54,9 +54,10 @@ test('WebGL 交接转到对应旧槽，重新加载保留地点之外的参数',
       history:{state:null,replaceState:(_:unknown,__:unknown,next:string)=>{rewritten=next;}},
       localStorage:{setItem:(key:string,value:string)=>remembered.set(key,value)}},
   });
-  bridge.TideWest(3);bridge.TideConsumeRoad();bridge.TideRememberJourney(3);bridge.TideRememberJourney(4);
-  assert.equal(destination,'http://127.0.0.1:8765/game/adventure.html?journey=3&fromPier=1');
-  assert.equal(rewritten,'/game/tide/?journey=3&hold=%2b#pier');
+  assert.deepEqual(Object.keys(bridge),['TideRememberJourney']);
+  bridge.TideRememberJourney(3);bridge.TideRememberJourney(4);
+  assert.equal(destination,'');
+  assert.equal(rewritten,'/game/tide/?journey=3');
   assert.equal(remembered.get('echo-valley.journey'),'3');
 });
 
@@ -64,7 +65,7 @@ test('Unity 浏览器无明确槽时沿用最近旅程，明确指定的槽不�
   const source=readFileSync(new URL('../../Tide/Tools/Desktop/launch.js',import.meta.url),'utf8');
   for(const [query,last,expected] of [
     ['', '3', '?journey=3'],
-    ['?journey=2&road=west&hold=%2b', '3', '?journey=2&road=west&hold=%2b'],
+    ['?journey=2&road=west&hold=%2b', '3', '?journey=2'],
     ['?journey=02', '3', '?journey=3'],
     ['?journey=2&journey=3', '3', '?journey=2'],
     ['?journey=%32', '3', '?journey=2'],
@@ -84,7 +85,7 @@ test('Unity 浏览器无明确槽时沿用最近旅程，明确指定的槽不�
     });
     assert.deepEqual(reads,['Build/manifest.json']);
     assert.equal(final.search,expected);
-    assert.equal(final.hash,'#pier');
+    assert.equal(final.hash,'');
   }
 });
 
@@ -93,4 +94,23 @@ test('Unity 桌面入口与加载页使用风起千屿',()=>{
   assert.match(desktop,/<title>风起千屿<\/title>/);
   assert.match(desktop,/<h1 id="game-title">风起千屿<\/h1>/);
   assert.match(desktop,/aria-label="风起千屿游戏画布"/);
+});
+
+test('历史静态入口只保留旅程编号，直接打开本地文件不运行旧游戏',()=>{
+  const template=readFileSync(new URL('../src/mainEntry.html',import.meta.url),'utf8').replaceAll('\r\n','\n');
+  for(const name of ['index.html','adventure.html']){
+    const html=readFileSync(new URL('../../game/'+name,import.meta.url),'utf8').replaceAll('\r\n','\n');
+    assert.equal(html,template);
+    assert.doesNotMatch(html,/journeyMenu|valley\.js|<canvas|<a\s/i);
+    const script=html.match(/<script>([^]*?)<\/script>/)![1];
+    for(const [scheme,query,expected] of [
+      ['https:','?event=rain&journey=2&legacy=1#test','https://host/game/tide/?journey=2'],
+      ['http:','?journey=4&trial=play','http://host/game/tide/'],
+      ['file:','?journey=1','']
+    ]){
+      let result='';
+      vm.runInNewContext(script,{URL,location:{protocol:scheme,href:scheme+'//host/game/'+name+query,replace:(url:string)=>{result=url;}}});
+      assert.equal(result,expected);
+    }
+  }
 });

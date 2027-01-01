@@ -21,6 +21,7 @@ function test(path,slot,suffix,blocked='',pref='1'){
  runInNewContext(plugin,ctx);
  const api=ctx.LibraryManager.library;
  api.TideRememberJourney(slot);
+ assert.deepEqual(Object.keys(api),["TideRememberJourney"]);
  assert.equal(url.search+url.hash,suffix);
  assert.equal(bag.get('echo-valley.journey'),blocked!='storage'&&[1,2,3].includes(slot)?String(slot):pref);
  const n=changes.length;
@@ -32,9 +33,10 @@ function test(path,slot,suffix,blocked='',pref='1'){
  }
 }
 test('?journey=1',3,'?journey=3');
-test('?road=west&journey=2&%6Aourney=1&v=%20%2f#camp',3,'?road=west&v=%20%2f&journey=3#camp');
+test('?road=west&journey=2&%6Aourney=1&v=%20%2f#camp',3,'?journey=3');
 test('?journey=2',1,'?journey=1','storage','2');
 test('?journey=1',3,'?journey=1','history');
-test('?tideMeasure=1',2,'?tideMeasure=1&journey=2');
+test('?tideMeasure=1',2,'?journey=2');
 for(const bad of [-1,0,4,3.5,'2',null])test('?journey=1',bad,'?journey=1');
-console.log('TIDE 11 journey URL and refresh cases passed');
+test('?fromPier=1&trial=play&legacy=1&event=home#journey',1,'?journey=1');
+console.log('TIDE 12 journey URL and refresh cases passed');

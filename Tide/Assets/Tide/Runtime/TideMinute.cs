@@ -87,7 +87,7 @@ namespace Milk.Tide
             var s=runningMinute;
             if(s==null)return;
             if(page==Page.Title||journey!=s.slot){ClearMinutes();return;}
-            if(field==null||page!=Page.Play||loading||west||fault!=""||
+            if(field==null||page!=Page.Play||loading||fault!=""||
                 (!Application.isFocused&&!Application.isBatchMode)){
                 s.Suspend();return;
             }
@@ -113,7 +113,7 @@ namespace Milk.Tide
         }
         void DrawMinuteBadge()
         {
-            if(runningMinute==null||page!=Page.Play||loading||west||minuteBadge==null)return;
+            if(runningMinute==null||page!=Page.Play||loading||minuteBadge==null)return;
             float x=W*.5f-(showStats?307:0);
             ColorRect(Mid(x,H-15,154,27),Dark(.93f),9);
             Center(x,H-15,minuteBadge,16,Honey);

@@ -10,7 +10,7 @@ namespace Milk.Tide
     [DefaultExecutionOrder(100)]
     public sealed partial class TideGame : MonoBehaviour
     {
-        enum Page { Title, Play, Party, Map, Settings, Glass, Photo, Down, Memo, Meter }
+        enum Page { Title, Play, Party, Map, Settings, Glass, Photo, Down, Memo, Meter, Journal, Layout }
         const float Step=1f/60f;
         static readonly string[] Region={"回响谷","纸风群岛","倒花城","无钟海"};
         static readonly string[] Portal={"纸门","花门","鲸门"};
@@ -111,9 +111,9 @@ namespace Milk.Tide
         TideLayout Area=>field.layout;
         int Zone=>field.number;
         int journey=1,gate=-1;
-        bool loading,saveAllowed,enabledAudio,reduced,smallEffects,west,northUp,changed,keysReady;
+        bool loading,saveAllowed,enabledAudio,reduced,smallEffects,northUp,changed,keysReady;
         string fault="",notice="",banner="",lastArea="";
-        float delayNote,delayBanner,fade,clock,debt,worldTime,autosave,nativeSkip,loadAmount;
+        float delayNote,delayBanner,fade,clock,debt,worldTime,autosave,loadAmount;
         float music=.60f,volume=.83f,ambience=.4f,calls=.8f,lookSpeed=1;
         int frameCap=60;
         Coroutine task;
@@ -167,27 +167,20 @@ namespace Milk.Tide
             if(!Checking)
 #endif
             chosen=PlayerPrefs.GetInt("Milk.Harbor.last",1);
-            bool returned=false;
-            string path=url.Split('#')[0];int q=path.IndexOf('?');bool slotSeen=false,roadSeen=false;
+            string path=url.Split('#')[0];int q=path.IndexOf('?');bool slotSeen=false;
             if(q>=0)foreach(string item in path.Substring(q+1).Split('&')){
                 string param=Uri.UnescapeDataString(item);
                 if(!slotSeen&&param.StartsWith("journey=")){
                     slotSeen=true;
                     if(int.TryParse(param.Substring(8),out int n)&&n>=1&&n<=3)chosen=n;
                 }
-                if(!roadSeen&&param.StartsWith("road=")){roadSeen=true;returned=param=="road=west";}
             }
-#if UNITY_ANDROID && !UNITY_EDITOR
-            int oldSlot=OldJourney();
-            if(oldSlot>0){chosen=oldSlot;returned=true;}
-#endif
 #if UNITY_EDITOR
             if(!Checking)
 #endif
             ReadOptions();
             SelectJourney(Clamp(chosen,1,3));
-            if(returned){page=Page.Play;west=true;}
-            else page=Page.Title;
+            page=Page.Title;
             loading=true;
         }
 
@@ -196,7 +189,6 @@ namespace Milk.Tide
             ApplyOptions();
             InitFrameMeasure();
             Application.lowMemory+=MemoryWarning;
-            nativeSkip=.15f;
             MeasureJourney("boot");task=StartCoroutine(Arrive(Shore.Pier));
 #if UNITY_EDITOR
             if(Checking)StartCoroutine(Survey());
@@ -206,6 +198,7 @@ namespace Milk.Tide
         void ReadOptions()
         {
             const string k="Milk.Harbor.";
+            liveGrid=ParseGrid(PlayerPrefs.GetString(HudPrefs,""));
             music=Clamp01(PlayerPrefs.GetFloat(k+"music",music));
             volume=Clamp01(PlayerPrefs.GetFloat(k+"sounds",volume));
             ambience=Clamp01(PlayerPrefs.GetFloat(k+"ambience",volume<=0f?0f:ambience));
@@ -280,13 +273,14 @@ namespace Milk.Tide
 #endif
         void SelectJourney(int n)
         {
-            LeaveHearth();ResetWorkshop();oldPartyPreviewUntil=0;journey=n;tracked=false;pin="";
+            LeaveHearth();ResetWorkshop();journey=n;tracked=false;pin="";
 #if UNITY_EDITOR
             if(Checking){if(qaShelf==null){saveAllowed=true;book=new TideBook();}else saveAllowed=TideBook.Open(qaShelf,n,out book);}
             else
 #endif
             saveAllowed=TideBook.Open(n,out book)&&WriteAccess;
             changed=false;FreshParty();
+            declineArchiveUntil=0;InspectArchive();
             if(field!=null){
                 Equip(book.active,true);
                 Trim(false);
@@ -339,13 +333,22 @@ namespace Milk.Tide
 #endif
             }catch(Exception){Note("本次旅程编号未能写入，请留意下次选档");}
         }
+        double declineArchiveUntil;
         void Begin()
         {
             if(loading||field==null)return;
+            if(ArchiveBusy){Note("正在核对这本旅程，请稍候再启程");return;}
+            if(CanImportArchive&&Time.unscaledTimeAsDouble>=declineArchiveUntil){
+                declineArchiveUntil=Time.unscaledTimeAsDouble+8;
+                Note("已有可接续的行记。再次点启程将跳过接续，新进度不能自动合并。",7);
+                return;
+            }
+            archiveDraft=null;ArchiveStatus="";declineArchiveUntil=0;
             MusicOn();page=Page.Play;Guard();fade=.38f;KeepSlot();
             ResetPlace(SavedSpot(Area),Area.yaw);RestoreGuide();nextSearch=0;ScanValley();sound.LandMusic(district);
             if(!WriteAccess)Note("本页只读。请关闭其他游戏页，用新版浏览器重新打开后再存档",7);
             else if(!saveAllowed)Note("这本手记暂时打不开。本次试游不会覆盖它",5);
+            else if(!tracked&&Range(pos,TableCenter)<15&&!book.journalIntro)Note("走近长桌坐下，翻开行记，看看第五只碗。",5.1f);
             else if((book.practice&1)==0&&!tracked&&Range(pos,TableCenter)<15)Note("红屋的窗扇总往下滑。沿纸燕去扣好窗销吧",5.1f);
             Announce(Region[Zone]+"  ·  "+LocalName);
             sound.Cue("discover");
@@ -413,26 +416,6 @@ namespace Milk.Tide
                 loadAmount=.93f+i*.014f;
                 yield return null;
             }
-            var chart=charts[(int)shore];
-            if(chart==null||!chart.paper){
-                chart=new TideChart();
-                var owner=(hub??arriving).root.GetComponent<TideArtLease>();
-                var steps=chart.Build(arriving.layout,owner);
-                slice=Time.realtimeSinceStartupAsDouble;
-                while(true){
-                    bool more=false;
-                    try{more=steps.MoveNext();}
-                    catch(Exception e){Debug.LogException(e);fail=true;}
-                    if(fail){FailTravel();yield break;}
-                    if(!more)break;
-                    if(Time.realtimeSinceStartupAsDouble-slice>.0055){
-                        yield return null;
-                        slice=Time.realtimeSinceStartupAsDouble;
-                    }
-                }
-                charts[(int)shore]=chart;
-            }
-            arriving.chart=chart;
             // Keep the scene private until the ledges, railings and
             // inspection decks are ready. Cancelling disposes their field.
             if(shore==Shore.Pier&&arriving.layout.valley){
@@ -458,19 +441,32 @@ namespace Milk.Tide
                 }
                 if(Time.realtimeSinceStartupAsDouble-slice>.0025)yield return null;
             }
-            var next=arriving;task=null;
-            bool homecoming=west;
-            try{
-                Land(next,homecoming?ReturnSpot(next.layout):next.layout.spawn,next.layout.yaw);
-            }catch(Exception e){Debug.LogException(e);field=hub;FailTravel();yield break;}
-            arriving=null;west=false;
-            if(next.zone==Shore.Pier)hub=next;
-            if(homecoming){
-                RestoreGuide();ScanValley();KeepSlot();
-#if UNITY_WEBGL && !UNITY_EDITOR
-                TideConsumeRoad();
-#endif
+            var chart=charts[(int)shore];
+            if(chart==null||!chart.paper){
+                chart=new TideChart();
+                var owner=(hub??arriving).root.GetComponent<TideArtLease>();
+                var steps=chart.Build(arriving.layout,owner);
+                slice=Time.realtimeSinceStartupAsDouble;
+                while(true){
+                    bool more=false;
+                    try{more=steps.MoveNext();}
+                    catch(Exception e){Debug.LogException(e);fail=true;}
+                    if(fail){FailTravel();yield break;}
+                    if(!more)break;
+                    if(Time.realtimeSinceStartupAsDouble-slice>.0055){
+                        yield return null;
+                        slice=Time.realtimeSinceStartupAsDouble;
+                    }
+                }
+                charts[(int)shore]=chart;
             }
+            arriving.chart=chart;
+            var next=arriving;task=null;
+            try{
+                Land(next,next.layout.spawn,next.layout.yaw);
+            }catch(Exception e){Debug.LogException(e);field=hub;FailTravel();yield break;}
+            arriving=null;
+            if(next.zone==Shore.Pier)hub=next;
             if(page!=Page.Title)Announce(Region[Zone]+"  ·  "+LocalName);
         }
         void FailTravel()
@@ -478,7 +474,7 @@ namespace Milk.Tide
             MeasureArrival("failed");
             task=null;
             if(hub!=null){ReturnHome();Note("路上起雾了，已退回原门外");}
-            else {Discard(arriving);arriving=null;west=false;page=Page.Title;loading=false;Guard();fault="回响谷加载失败，点此重试";}
+            else {Discard(arriving);arriving=null;page=Page.Title;loading=false;Guard();fault="回响谷加载失败，点此重试";}
         }
         static void Discard(Field old)
         {
@@ -517,7 +513,7 @@ namespace Milk.Tide
                 Note("门外落脚点还没存好，留在这里。检查存储后再穿门",4);
                 return;
             }
-            LeaveHearth();ResetWorkshop();oldPartyPreviewUntil=0;gate=i;loading=true;Guard();ClearEffects();delayNote=delayBanner=0;
+            LeaveHearth();ResetWorkshop();gate=i;loading=true;Guard();ClearEffects();delayNote=delayBanner=0;
             if(!saveAllowed)Note("只读试游，成绩只留在本次游戏中",3.4f);
             sound.Cue("portal");pivot.gameObject.SetActive(false);
             MeasureJourney(Portal[i]);task=StartCoroutine(Arrive((Shore)(i+1)));
@@ -631,6 +627,7 @@ namespace Milk.Tide
 #if UNITY_ANDROID && !UNITY_EDITOR
             if(stalls32!=null && stalls32.Active)stalls32.Begin();
 #endif
+            PollArchive();
             PlayFrame(Clamp(Time.unscaledDeltaTime,0,.1f),true);
 #if UNITY_ANDROID && !UNITY_EDITOR
             if(stalls32!=null && stalls32.Active)stalls32.Finish();
@@ -638,22 +635,21 @@ namespace Milk.Tide
         }
         void PlayFrame(float dt,bool humanInput)
         {
-            clock+=dt;fade=Max(0,fade-dt);delayNote-=dt;delayBanner-=dt;nativeSkip-=dt;
+            clock+=dt;fade=Max(0,fade-dt);delayNote-=dt;delayBanner-=dt;
             if((positionDelay-=dt)<=0){positionDelay=4;RecordHome();}
             if(changed&&(autosave-=dt)<=0)Save();
             if(humanInput)CollectInput(dt);
-            if(west&&field!=null&&!loading&&nativeSkip<=0)BackFromWest();
-            if(loading||field==null||west)return;
+            if(loading||field==null)return;
             if(page==Page.Play){
                 debt+=dt;
                 while(debt+.0000001f>=Step){
                     if(humanInput)cameraIdle+=Step;
                     debt-=Step;previousPos=pos;previousYaw=yaw;StepWorld(Step);ClearTaps();
-                    if(page!=Page.Play||loading||west)break;
+                    if(page!=Page.Play||loading)break;
                     AdvanceOrbit(Step);
                 }
             }else if(page==Page.Title){field.cast.Tick(dt,pos,reduced);}
-            if(loading||west)return;
+            if(loading)return;
             bool live=page==Page.Play;
             float play=live?dt:0;
             if(!live)debt=0;
@@ -699,7 +695,7 @@ namespace Milk.Tide
             TickFight(dt,true);
             if(page!=Page.Play)return;
             Drive(dt);
-            if(loading||west)return;
+            if(loading)return;
             TickWade(dt);
             if(wadeStep)sound.SplashFoot(pace);
             if(Zone==0){RidgeTick(dt);WorkshopTick(dt);if(page!=Page.Play||vaulting)return;}
@@ -712,7 +708,7 @@ namespace Milk.Tide
         }
         bool HasBossEncounter()
         {
-            if(field==null||page!=Page.Play||loading||west)return false;
+            if(field==null||page!=Page.Play||loading)return false;
             foreach(var foe in field.foes)
                 if(foe.boss&&foe.engaged&&foe.hp>0&&foe.mind!=Mind.Yield)return true;
             return false;
@@ -726,7 +722,6 @@ namespace Milk.Tide
 #endif
             }
             else if(returnAfterPause){returnAfterPause=false;if(Inside&&hub!=null){ReturnHome();Note("旅程恢复，已在原门外落脚");}}
-            else if(west&&field!=null&&!loading)BackFromWest();
         }
         void OnApplicationFocus(bool active)
         {

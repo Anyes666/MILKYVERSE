@@ -55,6 +55,7 @@ namespace Milk.Tide
             w.spawn=Point(3,-44);w.voidY=-54;w.yaw=0;
             w.fogStart=40;w.fogEnd=177;
             world.data=JsonUtility.FromJson<Catalogue>(Resources.Load<TextAsset>("OldValley/Journey").text);
+            TideJournal.Extend(world.data);
             var seen=new HashSet<Vector2>();
             foreach(var s in world.data.sites){
                 if(seen.Add(new Vector2(s.x,s.z)))world.distinct.Add(s);

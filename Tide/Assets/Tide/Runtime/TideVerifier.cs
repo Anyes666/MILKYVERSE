@@ -64,6 +64,7 @@ namespace Milk.Tide
             var tex=new Texture2D(w,h,TextureFormat.RGB24,false);
             try{
                 cam.targetTexture=rt;cam.aspect=(float)w/h;
+                if(inspectBatch)UpdateMetrics();
                 if(studio)StudioTick(0);
                 cam.Render();
                 RenderTexture.active=rt;
@@ -395,6 +396,7 @@ namespace Milk.Tide
                     Verify(playBatch!=null&&playBatch.Draws>0&&targets.Count>0,"panel actions "+page);
                 }
                 page=Page.Settings;Picture("01-panel-wide",2400,1080);
+                page=Page.Play;VerifyLayout();
             }finally{page=Page.Play;inspectBatch=false;}
             VerifyMinutes();
             Debug.Log($"TIDE QA hub spawn {pos}, camera {cam.transform.position}");
@@ -452,7 +454,7 @@ namespace Milk.Tide
                 yield return null;yield break;
             }
             VerifyWings();VerifyValley();VerifyMenus();
-            VerifyCraft();VerifyRidge();VerifyCompany();VerifyMotion();VerifyGuard();
+            VerifyCraft();VerifyRidge();VerifyCompany();VerifyJournal();VerifyMotion();VerifyGuard();
             foreach(var step in VerifyWorkshop())yield return step;
             foreach(var step in VerifyHearth())yield return step;
             var edgeQA=BoundarySurvey();while(edgeQA.MoveNext())yield return edgeQA.Current;

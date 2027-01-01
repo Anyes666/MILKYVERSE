@@ -2,23 +2,22 @@
 
 《风起千屿》是游戏正式名称。回响谷是主世界地名，寄往明天是本期体验版名称。
 
-## 寄往明天 1.3.0 体验版
+## 寄往明天 1.3.2 · 本机体验版
 
-[下载安卓测试包](https://github.com/Anyes666/MILKYVERSE/releases/download/fengqi-v1.3.0/Fengqi-Qianyu-1.3.0-Android.apk)　·　[下载电脑同步版](https://github.com/Anyes666/MILKYVERSE/releases/download/fengqi-v1.3.0/Fengqi-Qianyu-1.3.0-Desktop.zip)　·　[启动与地图复测](verification/valley/wind-thousand-isles-13/README.md)
+只从《风起千屿》的主世界启程。在营地长桌翻行记，查看回信，跟着地图前往下一站。回响谷和晾潮埠可直接步行往来。纸风群岛、倒花城、无钟海仍从三座门进入。
 
-电脑端请完整解压 Desktop.zip，双击「启动风起千屿.bat」。需要 Python 3.10 或更高版本，以及支持 WebGL 2 的浏览器。安卓端请下载 Android.apk。已有测试版请保留原存档。
-
-### 从源码运行
-
-- [Unity 工程](Tide/) 使用 6000.3.30f1。原谷网页源码在 [valley](valley/)，使用 Node.js 24，进入该目录后执行 `npm ci`、`npm test`、`npm run build`。
-- GitHub 自动生成的源码包不包含编译好的 Unity WebGL 大文件。可将同版 Desktop.zip 内的 `game/tide/Build/d98f77214ed80a6e` 目录复制到仓库相同位置，再运行根目录的启动脚本。自行构建 WebGL 后可执行 `python Tide/Tools/Desktop/install.py --source Tide/Builds/Web`。
-- 运行资源随当前体验版提供，第三方景物素材的授权范围尚待核实。原始制作素材、签名文件和个人存档未随本次版本上传。
+- 电脑完整解压后双击「启动风起千屿.bat」，需要 Python 3.10 或更高版本和支持 WebGL 2 的浏览器。安卓使用同版测试包。参见[操作和存档说明](Tide/Tools/Desktop/渠道试玩.txt)。
+- 点齿轮进入「旅行设置 → 自定义布局」。选中控件拖动，调整大小与不透明度后保存。支持撤销、逐项重置和还原全部。参见[双端实测](verification/valley/wind-thousand-isles-132/index.html)。
+- 跳跃默认收翼。离开高处并开始下落后，连续点两下跳跃键滑翔，单点收翼。平地连按不会起飞。
+- 同设备同槽的历史记录通过标题页接续。请保留原应用和浏览器数据。独立应用的私有数据无法跨包读取。
+- [Unity 工程](Tide/) 使用 6000.3.30f1。源码包不包含编译好的 Unity WebGL 大文件。自行构建后运行 `python Tide/Tools/Desktop/install.py --source Tide/Builds/Web`。网页版本的美术和剧情源保留在 `valley/` 供内容导出与历史验证。
+- 1.3.2 仅供本机体验，第三方素材的分发授权待核实。下文记录早期版本玩法与测试，不代表当前版本入口。
 
 ## 历史版本
 
 ### 潮游 1.1 · 安卓体验版
 
-[在安卓模拟器里玩](在安卓模拟器里玩回响谷.bat)　·　[安卓测试 APK](交付/奶家物语-回响谷-潮游1.1-安卓测试版.apk)　·　[在 Unity 里玩](在Unity里玩回响谷.bat)　·　[电脑同步包](交付/奶家物语-回响谷-潮游1.1-电脑同步版.zip)　·　[试玩与制作说明](Tide/README.md)
+[在安卓模拟器里玩](在安卓模拟器里玩回响谷.bat)　·　[在 Unity 里玩](在Unity里玩回响谷.bat)　·　[试玩与制作说明](Tide/README.md)
 
 从晾潮埠出发，过桥穿过纸门，或者向右沿溪找鲸门。沿无钟海的栈道向前，给驮星湾招手，等它低头就能登上鲸背。要回家，点左上「退出」就能回到原来的门外。穿过晾潮埠南侧的东岭旧道可以继续旧谷里的旅程。
 
@@ -28,9 +27,9 @@
 
 ## 旧谷 · 主世界 1.0
 
-**电脑浏览器版 · 主世界 1.0**　[本机进入山谷](http://127.0.0.1:8765/game/) · [第一次怎么玩](valley/主世界1.0试玩指南.md) · [本地验收](verification/valley/unified-1/README.md)
+**电脑浏览器版 · 主世界 1.0**　[第一次怎么玩](valley/主世界1.0试玩指南.md) · [本地验收](verification/valley/unified-1/README.md)
 
-从溪边的桌子出发。跟着金色标记敲响小屋的门，下次打开地图时，桥对岸等着你的可能就是那封没有写收件人的信。48 站故事、回响石与聚餐连成一条主线。按 M 找人，走到身边按 F。双击根目录的 **启动回响谷.bat** 就能启动本机服务。
+从溪边的桌子出发。跟着金色标记敲响小屋的门，下次打开地图时，桥对岸等着你的可能就是那封没有写收件人的信。48 站故事、回响石与聚餐连成一条主线。按 M 找人，走到身边按 F。
 
 ## 安卓历史版本
 

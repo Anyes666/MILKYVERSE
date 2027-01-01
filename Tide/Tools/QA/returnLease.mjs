@@ -32,9 +32,9 @@ async function run(query, lock) {
   }
   await done;
   assert.equal(ctx.tideWriteAccess,false);
-  const protectedReturn=location.searchParams.get('road')==='west' && lock!=='owner';
-  assert.deepEqual(starts,protectedReturn?[]:[lock==='owner']);
-  assert.deepEqual(errors,protectedReturn?[lock==='busy'?'另一页正在记录旅程':'浏览器暂时无法保存旅程']:[]);
+  // All links now open the same Unity title. Only the owner may save.
+  assert.deepEqual(starts,[lock==='owner']);
+  assert.deepEqual(errors,[]);
   assert.equal(location.search,query);
 }
 for(const lock of ['absent','throws','busy','owner']){

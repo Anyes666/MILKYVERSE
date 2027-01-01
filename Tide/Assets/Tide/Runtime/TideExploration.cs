@@ -130,7 +130,7 @@ namespace Milk.Tide
                 if(s.id==2002||s.id==2006){
                     foreach(int id in book.party)Heal(id,42);
                     sound.Cue("heal");Note("刚出锅的热牛奶  ·  全队恢复体力");
-                }else if(s.target!=Vector3.zero&&!raceOn)SetPoint(s.target,s.id==2001?"旧谷山口":s.name+"指的方向");
+                }else if(s.target!=Vector3.zero&&!raceOn)SetPoint(s.target,s.id==2001?"回响谷山口":s.name+"指的方向");
                 else Note(s.name+"  ·  "+verb);
                 return;
             }
@@ -180,13 +180,13 @@ namespace Milk.Tide
             nearby=grounded&&!markedTable?field.cast.Near(pos):null;
             string local=Zone==0&&!raceOn&&grounded?FieldAction():Zone==2?(RoseVerb()??PetalVerb()):Zone==1||Zone==3?CloudVerb():null;
             goName=local??(nearFoe!=null?(nearFoe.mind==Mind.Yield?"再战":"挑战")+"  ·  "+nearFoe.site.name:
-                   nearby!=null?SpotVerb(nearby):atStart?"巡游计时  ·  "+Races[Zone]:AtOriginal?(atTable?"长桌  ·  坐下":"原旅程 · "+SiteName(closest)):"");
+                   nearby!=null?SpotVerb(nearby):atStart?"巡游计时  ·  "+Races[Zone]:AtOriginal?(atTable?"长桌  ·  坐下":"行记 · "+SiteName(closest)):"");
             if(!tapUse||linger>0||!grounded||act>=0||InBattle&&nearFoe==null&&local==null)return;
             if(local!=null&&(Zone==0?UseFieldAction():Zone==2?(RoseUse()||PetalUse()):CloudUse())){linger=.20f;return;}
             if(nearFoe!=null)StartDuel(nearFoe);
             else if(nearby!=null)UseSpot(nearby);
             else if(atStart)StartRace();
-            else if(AtOriginal){if(atTable)OpenHearth();else GoWest();}
+            else if(AtOriginal){if(atTable)OpenHearth();else ReadHere();}
         }
     }
 }

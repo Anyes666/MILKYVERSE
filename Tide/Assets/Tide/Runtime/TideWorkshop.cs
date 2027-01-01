@@ -63,7 +63,7 @@ namespace Milk.Tide
         {
             if(page!=Page.Play||field==null||Zone!=0||HearthOpen||raceOn||field.cast.Riding||vaulting)return;
             if(n==8){int id=ClosestFriend();if(id>=0)GreetFriend(id);return;}
-            if(n==9){if(AtOriginal)GoWest();return;}
+            if(n==9){if(AtOriginal)ReadHere();return;}
             if(n==10){ResetDrill(true);return;}
             if(n<0||n>=PracticeNames.Length)return;
             SetPoint(PracticePosition(n),PracticeNames[n]);

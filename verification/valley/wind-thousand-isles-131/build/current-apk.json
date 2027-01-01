@@ -1,0 +1,12 @@
+{
+  "package": "game.milkwa.echovalley.tideunity",
+  "apkSha256": "bd3afcd91090ddd67c672bbbf0e8a1458509c48e54091e8ac496fb9783c57aad",
+  "version": "1.3.1",
+  "code": 31,
+  "bytes": 659105273,
+  "manifestActivity": "com.unity3d.player.UnityPlayerActivity",
+  "legacyWebEntries": 0,
+  "legacyDexBridge": false,
+  "signatureVerified": true,
+  "debugCertificate": true
+}

@@ -67,17 +67,33 @@ namespace Milk.Tide
             soundedBells=0;ridge.Sync(book.ridgeFlags,true);guideReady=false;localGrid=null;
             Physics.SyncTransforms();
         }
+        // Test the last supported foot, before a fall can replace it. The
+        // checkpoint may still be on an earlier span after sprinting or jumping.
+        bool FellOffRidge()
+        {
+            if(Zone!=0||pos.y>=-1.65f||pos.y>lastGround.y-.9f||!Area.valley)return false;
+            var p=lastGround;
+            if(p.y>=-.71f&&Ridge.OnBranch(p))return true;
+            // Match HomeValley.East's 5.4 m paths and square landings. Keep
+            // the first inclined span's lower end (the original pass) usable.
+            var coast=Area.valley.coast;
+            if(coast==null||p.x<coast[0].x||p.x>3||p.z>3||p.z< -59)return false;
+            for(int i=1;i<coast.Length-1;i++){
+                var a=coast[i-1];var b=coast[i];var line=Flat(b-a);
+                float t=Clamp01(Vector3.Dot(p-a,line)/line.sqrMagnitude);
+                var foot=Vector3.Lerp(a,b,t);
+                if(pos.y>=Min(a.y,b.y)-1)continue;
+                if(Abs(p.y-foot.y)<.12f&&Flat(p-foot).sqrMagnitude<=2.71f*2.71f||
+                   Abs(p.y-b.y)<.12f&&Abs(p.x-b.x)<=2.68f&&Abs(p.z-b.z)<=2.68f)return true;
+            }
+            return false;
+        }
         void RidgeTick(float dt)
         {
             if(Zone!=0||ridge==null)return;
             ridge.Sync(book.ridgeFlags,false);
             ridge.View(pos);
             MarketTick(dt);FrostTick(dt);
-            // The legacy valley floor runs below the inspection decks. A jump
-            // over the seaward rail must not strand the player on the seabed.
-            if(!grounded&&pos.y< -1.65f&&lastSafe.y>=-.7f&&Ridge.OnBranch(lastSafe)){
-                Recover(false);return;
-            }
             RingBells();
             if(pos.x< -102||pos.x> -32||pos.z>3||pos.z< -72)return;
             ridge.Animate(dt,Low);
@@ -154,7 +170,7 @@ namespace Milk.Tide
             }
             if(Range(pos,Ridge.Start)<10)Tag(Ridge.Fork+Up*1.58f,"东岭岔道",Honey,17,"flag");
             if(Range(pos,Ridge.Launch)<8&&pos.y>3)
-                Tag(Ridge.Touchdown+Up*1.2f,"起跳后再按跳跃 · 滑向双旗",Honey,16,"flag");
+                Tag(Ridge.Touchdown+Up*1.2f,"台沿起跳，下落时双击跳跃 · 滑向双旗",Honey,16,"flag");
         }
 
         // Outside the two original spans keep the established coast planner.
@@ -184,7 +200,7 @@ namespace Milk.Tide
             public static readonly string[] Use={"升起风旗","翻开旧印匣","放下检修桥","校准潮灯"};
             public static readonly string[] Used={"借风歇脚","看匣中印痕","看检修近路","再转一圈"};
             public static readonly string[] Results={
-                "旗子顺风了。上坡跳起再展翼，走低处也能到对岸。",
+                "旗子顺风了。在坡顶台沿起跳，下落时双击跳跃展翼。走低处也能到对岸。",
                 "旧印下压着一枚方销。带到桥头的检修轮试试。",
                 "方销咬住了齿轮。走窄桥，能抄近路到观潮台。",
                 "灯芯正对山口。回去时，沿着亮起的小灯认路。"};

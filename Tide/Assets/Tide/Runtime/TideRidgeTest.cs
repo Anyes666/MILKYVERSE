@@ -118,20 +118,61 @@ namespace Milk.Tide
             To(Ridge.Fork);To(Ridge.Start);
             // Jump, glide and land with ordinary gameplay inputs. Also test
             // the unassisted walk-off to the lower safety deck.
-            To(Ridge.Fork);To(V(-97,-.35f,-13.54f));To(V(-97,5,-25.7f));Photo("launch",180,18);
+            To(Ridge.Fork);To(V(-97,-.35f,-13.54f));To(V(-97,5,-27.42f));Photo("launch",180,18);
             camYaw=cameraYaw=180;tapJump=true;TickQA(16,Vector2.up);
-            tapJump=true;TickQA(65,Vector2.up);Verify(gliding,"ridge in flight");Picture("ridge-flight");
+            tapJump=true;TickQA(10,Vector2.up);
+            Verify(vertical<0&&pos.z< -28&&!gliding&&!GlidePrimed&&!wings.Visible,"ridge ascent tap discarded");
+            tapJump=true;TickQA(8,Vector2.up);
+            Verify(GlidePrimed&&!gliding&&!wings.Visible,"ridge first falling tap");
+            tapJump=true;TickQA(47,Vector2.up);
+            Verify(gliding&&wings.Visible&&wings.Glide==1,"ridge in flight");Picture("ridge-flight");
             for(int j=0;j<180&&!grounded;j++)TickQA(1,Vector2.up);
-            Verify(grounded&&!gliding&&pos.z< -36&&Abs(pos.y-2.4f)<.18f,"ridge wind landing");
+            Verify(grounded&&!gliding&&!wings.Visible&&pos.z< -36&&Abs(pos.y-2.4f)<.18f,"ridge wind landing");
             To(V(-97,2.4f,-45.53f));To(turn);To(V(-91.5f,-.65f,-35.9f));
             BeginRidge(Ridge.Launch,180);
-            TickQA(93,Vector2.up);
+            for(int j=0;j<93;j++){
+                TickQA(1,Vector2.up);
+                Verify(!gliding&&!wings.Visible&&!GlidePrimed,"unassisted descent "+j);
+            }
             Verify(grounded&&Abs(pos.y+.65f)<.13f&&pos.z< -28,"ridge early landing");
             var railJump=V(-56,1,-62.74f);
             BeginRidge(railJump,180);tapJump=true;TickQA(47,Vector2.up);
             Verify(!grounded&&pos.z< -64.3f,"ridge clears outer rail");
             TickQA(45);
             Verify(grounded&&SafeEdge(pos)&&Range(pos,railJump)<.2f,"ridge seaward recovery");
+            // Third main span, 70% along and 1.5 m toward the outer rail.
+            // PlayFrame exercises the fixed-step accumulator at lower render rates.
+            var start=V(-78.768f,.7f,-4.352f);
+            void OuterRail(float heading,int hz,bool jump,bool takeOver,bool fly=false){
+                BeginRidge(start,heading);TickQA(12);
+                Verify((lastSafe-start).magnitude<.06f,"main ridge checkpoint");
+                if(takeOver){SetPoint(Area.valley.coast[4],"东岭栈道");autoRun=true;}
+                if(jump)Dispatch(Key.Jump,0);
+                float low=pos.y,eyeLow=cam.transform.position.y,far=0,air=0;
+                bool beyond=false;
+                for(int frame=0;frame<hz*2;frame++){
+                    if(fly&&(frame==30||frame==38||frame==52))Dispatch(Key.Jump,0);
+                    move=Vector2.up;PlayFrame(1f/hz,false);
+                    bool sailing=fly&&frame>=38&&frame<52;
+                    Verify(gliding==sailing&&wings.Visible==sailing&&!autoRun,"main ridge manual control");
+                    low=Min(low,pos.y);eyeLow=Min(eyeLow,cam.transform.position.y);
+                    far=Max(far,Range(start,pos));air=Max(air,offTime);
+                    if(!grounded&&Range(start,pos)>1.48f&&!Ground(pos,.08f,13,out _)){
+                        if(!beyond&&hz==60&&!fly)Picture("ridge-main-over-rail");
+                        beyond=true;
+                    }
+                    if(beyond&&grounded)break;
+                }
+                Debug.Log($"TIDE RIDGE outer jump={jump} glide={fly} hz={hz} heading={heading} takeover={takeOver} beyond={beyond} low={low:F3} eye={eyeLow:F3} air={air:F3} far={far:F3} safe={lastSafe:F3} end={pos:F3}");
+                Verify(grounded&&low>=-1.65f&&eyeLow> -1.65f&&air<(fly?1.6f:1.3f),"ridge early guard body and camera");
+                if(jump)Verify(beyond&&SafeEdge(pos)&&(pos-start).magnitude<.08f&&!Occupied(pos),"ridge main rail returned to safe point");
+                else Verify(!beyond&&far<.65f&&air==0,"ridge outer rail blocks walking");
+            }
+            OuterRail(33.69f,60,false,false);
+            OuterRail(33.69f,60,true,false);
+            OuterRail(33.69f,20,true,false);
+            OuterRail(41,30,true,true);
+            OuterRail(33.69f,60,true,false,true);
             // Real map markers on the original plank and on the new quay.
             BeginRidge(Area.valley.coast[1],90);Trace(Ridge.Start);
             BeginRidge(Area.valley.coast[8],270);Trace(Ridge.End);
@@ -139,7 +180,7 @@ namespace Milk.Tide
             VerifyBellRoad();
             BeginRidge(Area.spawn,0);Trace(Ridge.Start);
             BeginRidge(V(0,0,-25),180);Trace(Ridge.End);
-            Debug.Log("TIDE RIDGE checked walking points="+marks+" fixtures=6 markers=5 double jump + early drop + reverse");
+            Debug.Log("TIDE RIDGE checked walking points="+marks+" fixtures=6 markers=5 double tap + early drop + main and branch recovery + reverse");
             book.ridgeFlags=before;RidgeLand();localGrid=null;guideReady=false;
             Guard();Calm();ResetTrail();ResetPlace(back,face);TickQA(3);
         }

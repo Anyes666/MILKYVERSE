@@ -111,7 +111,7 @@ namespace Milk.Tide
             }
             bool Feet(Vector3 expected)
             {
-                return page==Page.Play && !loading && !west && !field.cast.Riding && grounded &&
+                return page==Page.Play && !loading && !field.cast.Riding && grounded &&
                     !Occupied(pos) && Range(pos,expected)<.47f && Abs(pos.y-expected.y)<.22f &&
                     Ground(pos,.36f,.42f,out float surface) && Abs(surface-pos.y)<.09f;
             }

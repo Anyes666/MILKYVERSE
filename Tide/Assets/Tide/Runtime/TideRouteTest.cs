@@ -58,7 +58,7 @@ namespace Milk.Tide
                 if(pass==0&&Count<8)Miss("shells "+Count);
                 if(pass==1&&(raceOn||book.trails[Zone]!=1))Miss($"finish at check={check}");
                 Debug.Log($"TIDE QA course {Area.zone} {pass} collected={Count} best={book.bestTime[Zone]} gold={TimeGoal[Zone]*100}");
-                Verify(page==Page.Play&&!loading&&!west,"stayed on walking route");
+                Verify(page==Page.Play&&!loading,"stayed on walking route");
             }
             Calm();Guard();ResetTrail();FreshParty();ResetPlace(Area.spawn,Area.yaw);
         }
@@ -67,7 +67,7 @@ namespace Milk.Tide
             float initial=Range(goal,pos);
             int maxSteps=CeilToInt((initial/2.9f+2.3f)/Step);
             for(int k=0;k<maxSteps;k+=3){
-                if(loading||west||page!=Page.Play||pos.y<goal.y-13)return false;
+                if(loading||page!=Page.Play||pos.y<goal.y-13)return false;
                 Vector3 v=Flat(goal-pos);
                 if(v.magnitude<(running?.62f:.32f))return Abs(goal.y-pos.y)<.86f;
                 heldSprint=running&&v.magnitude>1.55f;
@@ -116,6 +116,7 @@ namespace Milk.Tide
                     if(!field.cast.Riding){Miss($"board {s.name}");continue;}
                     for(int j=0;j<CeilToInt(s.span*60+10)&&field.cast.Riding;j+=3){
                         TickQA(3,default,false);
+                        Verify(!wings.Visible&&!GlidePrimed,"personal wings stowed on transport "+s.id);
                         if(j==RoundToInt(s.span*10)*3)Picture("ride-"+s.id,960,540);
                     }
                     rideCount++;

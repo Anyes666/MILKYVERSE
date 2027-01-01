@@ -2,10 +2,12 @@
 import argparse
 import os
 from pathlib import Path
+import re
 import subprocess
 import time
 
-ROOT=Path(__file__).resolve().parents[3]
+from launch import RELEASE_VERSION, ROOT
+
 HOME=ROOT/'valley/node_modules/.tide/android'
 NAME='EchoTideQA'
 AVD=HOME/'avd'/(NAME+'.avd')
@@ -76,6 +78,10 @@ def main():
     check_device()
     require('package:'+APP in bridge('shell','pm','list','packages',APP).splitlines(),
             '专用模拟器内未安装风起千屿。请将交付目录里的风起千屿测试 APK 拖入模拟器安装。')
+    installed = bridge('shell', 'dumpsys', 'package', APP)
+    require(re.search(r'(?m)^\s*versionName=' + re.escape(RELEASE_VERSION) + r'\s*$', installed)
+            and re.search(r'(?m)^\s*versionCode=32\b', installed),
+            f'请先在专用模拟器中安装风起千屿 {RELEASE_VERSION} 测试包。')
     if a.check:
         print(NAME,APP,'已安装。')
         return

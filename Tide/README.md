@@ -1,4 +1,19 @@
-# 风起千屿　寄往明天 1.3.0 体验版
+# 风起千屿 · 寄往明天 1.3.2
+
+当前可玩入口只有 Unity 主世界。按 [操作说明](Tools/Desktop/渠道试玩.txt) 试玩，查看 [本次实测](../verification/valley/wind-thousand-isles-132/index.html) 与 [1.3.1 存档接续说明](../verification/valley/wind-thousand-isles-131/README.md)。版本码 32，电脑构建 `d36d9a97cbe591d4`，仅供本地测试。
+
+- 「旅行设置 → 自定义布局」可修改 21 组操作和显示控件，布局按本机保存。常规触控、轻量画质与电脑端共用布局计算，预览不触发战斗。调整后在真实设备上再确认手感。
+- 游戏图标原件为 [星柚与小满](Assets/Brand/StarCat.png)。Unity 构建脚本配置普通、圆形与自适应图标，电脑由装配脚本复制同一原图。角色参考为项目原设「蓝发星星猫」。
+
+- 营地长桌、现场的行记、回信、邀约和培养均留在主世界。三座门继续连接各自的地区，退出回到进入的门外。请从主世界继续开发。
+- 在根目录运行 `python -B Tide/Tools/Desktop/launch.py`，或双击「启动风起千屿.bat」。主世界服务只提供当前构建。浏览器接续旧档需同一用户资料、来源和旅程编号。旧档不回写。
+- 本轮用 Unity 6000.3.30f1 的独立副本运行 Play Mode、Android 和 WebGL。将 `Assets`、`Packages`、`ProjectSettings` 复制到各自空目录，排除 `Assets/StreamingAssets/game`、`Assets/Plugins/Android/OldValley.aar`、`Assets/Characters` 和这三项对应的 .meta。最后一项目录是本机未完成的模型工作区。保留原工程和原始素材。运行 `Milk.Tide.TideCheck.Run` 检查游戏，构建用 `Milk.Tide.TideBuild.Player`。包含旧网页的副本会拒绝打包。
+- 通过 `node Tide/Tools/Journal.mjs --check` 核对内容。电脑用 `python -B Tide/Tools/Desktop/install.py --source <WebGL副本>/Builds/Web` 装配。安卓用 `python -B valley/android/tideUnity.py --verify-apk <APK路径>` 检查。历史剧情回归由 `valley/tests/adventure_browser.py` 在临时端口运行，不接入玩家服务。
+
+<details>
+<summary>历史构建和旧版测试记录（不适用于 1.3.2）</summary>
+
+## 风起千屿　寄往明天 1.3.0 体验版
 
 [安卓测试包](https://github.com/Anyes666/MILKYVERSE/releases/download/fengqi-v1.3.0/Fengqi-Qianyu-1.3.0-Android.apk)　·　[电脑同步包](https://github.com/Anyes666/MILKYVERSE/releases/download/fengqi-v1.3.0/Fengqi-Qianyu-1.3.0-Desktop.zip)　·　[更名复测](../verification/valley/wind-thousand-isles-13/README.md)
 
@@ -79,3 +94,5 @@
 ```
 
 音源和烘焙顺序见[声音制作说明](Tools/Sound/README.md)。本机测试包沿用晾潮埠主题，加入地区配乐、旅伴台词和分层动作声。第三方素材仍待逐件核实改作和分发许可。没有发布、外发或正式签名。当前阶段到体验验收为止，等待用户确认后再按主线优先、支线后置继续。
+
+</details>

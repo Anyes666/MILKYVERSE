@@ -1,0 +1,20 @@
+Win64-hud02
+TIDE HUD pixels changed=140739 draws=2
+TIDE HUD map=9227 attack=7005
+TIDE HUD layout controls=21 drag resize opacity undo reset cancel touch circular-hit ok
+TIDE QA end=0 pass=7818
+
+Android-hud02
+TIDE ICON Legacy sizes=6 layers=1
+TIDE ICON Round (API 25) sizes=6 layers=1
+TIDE ICON Adaptive (API 26) sizes=6 layers=2
+TIDE BUILD Android Succeeded 1525409639 bytes, 00:02:48.2141309
+
+WebGL-hud02
+TIDE BUILD WebGL Succeeded 615714157 bytes, 00:03:32.0286771
+
+test132
+ℹ tests 1260
+ℹ pass 1260
+ℹ fail 0
+ℹ skipped 0

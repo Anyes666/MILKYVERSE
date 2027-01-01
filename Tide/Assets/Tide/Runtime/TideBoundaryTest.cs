@@ -16,8 +16,8 @@ namespace Milk.Tide
                 int start=book.active;book.suppers=3;Remember();
                 Verify(Save()&&shelf.pages.Count>1,"scratch first snapshot");
                 var footing=lastSafe;int before=shelf.writes;
-                lastSafe=Vector3.up*1900;GoWest();lastSafe=footing;
-                Verify(!west&&notice=="本次无法保存，已留在原地"&&!changed&&shelf.writes==before,
+                lastSafe=Vector3.up*1900;ReadHere();lastSafe=footing;
+                Verify(page==Page.Play&&notice=="本次无法保存，已留在原地"&&!changed&&shelf.writes==before,
                     "bad last foothold blocks original journey even if book is clean");
                 Verify(TideBook.Open(shelf,3,out var stale),"second in-memory writer");
                 bool attempted=false,clobbered=false;

@@ -27,6 +27,43 @@ namespace Milk.Tide
         bool Low=>smallEffects||reduced;
         float TravelFactor=>rush>0?1.17f:railBoost>.0001f?1.15f:1;
         TideWings wings;
+        // A level jump peaks at 1.19 m. Do not count that height towards the
+        // drop. Probe below both takeoff and current feet, including steep faces.
+        const float GlideClearance=2f;
+        const int GlideTapSteps=18; // 0.30 seconds at 60 fixed steps/s
+        int glideTapLeft;
+        bool GlidePrimed=>glideTapLeft>0;
+        void ClearGlideTap()=>glideTapLeft=0;
+        void JumpInput()
+        {
+            if(grounded||gliding||vertical>=0||stunned>0||controlLock>0)ClearGlideTap();
+            if(stunned>0||controlLock>0)return;
+            if(gliding){
+                if(tapJump)gliding=false;
+                return;
+            }
+            if(!tapJump&&!GlidePrimed)return;
+            float depth=GlideClearance+Max(0,pos.y-lastGround.y);
+            bool high=!grounded&&vertical<0&&!Physics.Raycast(pos+Up*.06f,Vector3.down,
+                depth+.06f,Walkable,QueryTriggerInteraction.Ignore);
+            if(!high){
+                ClearGlideTap();
+                if(tapJump&&permitJump>0&&evade<=0&&act<0){
+                    permitJump=-1;vertical=6.65f;grounded=false;expressLeft=0;
+                    sound.Cue("jump");
+                }
+                return;
+            }
+            if(runFuel<=6){
+                ClearGlideTap();
+                if(tapJump)Note("体力不足，无法滑翔",1.3f);
+                return;
+            }
+            if(!tapJump){glideTapLeft--;return;}
+            if(!GlidePrimed){glideTapLeft=GlideTapSteps;return;}
+            ClearGlideTap();
+            gliding=true;permitJump=-1;sound.Cue("glide");
+        }
         static bool Ground(Vector3 p,float rise,float depth,out float top)
         {
             top=p.y;
@@ -62,7 +99,7 @@ namespace Milk.Tide
             pos=location;nextSearch=0;closest=null;atTable=markedTable=false;
             if(Ground(pos,.63f,1.12f,out float height))pos.y=height;
             lastGround=lastSafe=previousPos=pos;previousYaw=heading;
-            grounded=true;gliding=waitRelease=false;
+            grounded=true;gliding=waitRelease=false;ClearGlideTap();
             yaw=lastYaw=camYaw=cameraYaw=heading;orbitReady=false;orbitEnemy=null;
             nearFocus=nearHeight=nearFov=0;camPitch=cameraTilt=11.5f;boom=cameraZoom;aisleLift=0;rimTime=-1;
             carry=velocity=impulse=wish=Vector3.zero;
@@ -128,14 +165,7 @@ namespace Milk.Tide
             var drive=wish.sqrMagnitude>.02f;
             if(drive)expressLeft=0;
 
-            if(tapJump&&stunned<=0&&controlLock<=0){
-                if(permitJump>0&&evade<=0&&act<0){
-                    permitJump=-1;vertical=6.65f;grounded=false;gliding=false;expressLeft=0;
-                    sound.Cue("jump");
-                }else if(!grounded&&offTime>.15f&&runFuel>6){
-                    gliding=!gliding;if(gliding)sound.Cue("glide");
-                }
-            }
+            JumpInput();
             bool dash=evade>0;
             bool sprint=drive&&(heldSprint||autoRun&&tracked)&&!walking&&!waitRelease&&act<0&&grounded&&!dash;
             float pressure=InverseLerp(.13f,1,input.magnitude);
@@ -187,7 +217,7 @@ namespace Milk.Tide
                         landing=.23f;
                         if(!Low&&!waterLanding)field.beacon.Pulse(new Vector3(step.x,surface+.03f,step.z),Hero.Tint,Min(.91f,offTime*.69f));
                     }
-                    step.y=surface;vertical=offTime=0;grounded=true;gliding=false;
+                    step.y=surface;vertical=offTime=0;grounded=true;gliding=false;ClearGlideTap();
                 }else step.y+=fall;
                 // A horizontal sweep alone cannot detect a descent into a
                 // short jamb or the lip of a gallery, nor a rising head.
@@ -206,7 +236,7 @@ namespace Milk.Tide
                 }
             }
             pos=step;
-            if(pos.y<Area.voidY||offTime>8.5f){Recover(false);return;}
+            if(pos.y<Area.voidY||offTime>8.5f||FellOffRidge()){Recover(false);return;}
             if(grounded){
                 stable+=dt;lastGround=pos;
                 if(stable>.29f&&SafeEdge(pos)){lastSafe=pos;stable=0;}
@@ -253,7 +283,7 @@ namespace Milk.Tide
             pose.Tick(dt,v,heading,grounded,gliding,anim,t,span);
             HearthPose(dt);WorkshopPose();
             if(!wings)wings=Child("风叶翼",pivot).AddComponent<TideWings>();
-            wings.Present(body,Hero.id,dt,renderClock,!grounded&&!vaulting,gliding,field.cast.Riding,Low);
+            wings.Present(body,Hero.id,dt,renderClock,gliding&&!grounded&&!vaulting&&!field.cast.Riding,Low);
         }
         void Emote(string clip,float span)
         {
@@ -262,6 +292,7 @@ namespace Milk.Tide
         }
         void RideTick(float dt,bool was)
         {
+            ClearGlideTap();
             var travel=field.cast;
             bool flying=travel.Pose=="Glide";
             grounded=!flying;gliding=flying;
@@ -534,46 +565,6 @@ namespace Milk.Tide
         }
 #if UNITY_WEBGL && !UNITY_EDITOR
         [DllImport("__Internal")] static extern void TideRememberJourney(int slot);
-        [DllImport("__Internal")] static extern void TideConsumeRoad();
 #endif
-#if UNITY_ANDROID && !UNITY_EDITOR
-        static int OldJourney()
-        {
-            try{
-                using(var player=new AndroidJavaClass("com.unity3d.player.UnityPlayer"))
-                using(var activity=player.GetStatic<AndroidJavaObject>("currentActivity"))
-                using(var bridge=new AndroidJavaClass("game.milkwa.echovalley.OldValley")){
-                    int n=bridge.CallStatic<int>("takeReturnedJourney",activity);
-                    return n>=1&&n<=3?n:0;
-                }
-            }catch(System.Exception e){Debug.LogWarning("Old journey unavailable: "+e.GetType().Name);return 0;}
-        }
-#endif
-        void GoWest()
-        {
-            Guard();
-            if(!saveAllowed||!RecordHome(exact:true)||!Save()){Note("本次无法保存，已留在原地",4.5f);return;}
-            if(!OpenLegacy(journey,pos-HomeValley.Offset,atTable?"camp":closest.id)){
-#if UNITY_EDITOR
-                Note("原旅程对话可在安卓和电脑同步版继续",4);
-#else
-                Note("暂时无法继续原旅程，已留在原地",4);
-#endif
-                return;
-            }
-            MeasureAddress("out",atTable?"camp":closest.id);
-            sound.StopForTravel();west=true;nativeSkip=5;
-        }
-        void BackFromWest()
-        {
-            west=false;
-#if UNITY_ANDROID && !UNITY_EDITOR
-            int n=OldJourney();
-            if(n>0&&n!=journey){Calm();SelectJourney(n);KeepSlot();}
-#endif
-            ResetTrail();ResetPlace(ReturnSpot(Area),0);RestoreGuide();
-            Guard();fade=.38f;nextSearch=0;ScanValley();Announce("回响谷  ·  "+LocalName);
-            if(enabledAudio){sound.StartMusic();sound.LandMusic(district);}
-        }
     }
 }

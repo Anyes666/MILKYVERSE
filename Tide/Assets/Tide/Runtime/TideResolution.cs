@@ -36,7 +36,7 @@ namespace Milk.Tide
 #if UNITY_ANDROID && !UNITY_EDITOR
             ConfigureTarget();
 #endif
-            if(cam&&field!=null&&!sceneCovered&&!west&&page!=Page.Party&&page!=Page.Glass)
+            if(cam&&field!=null&&!sceneCovered&&page!=Page.Party&&page!=Page.Glass)
                 field.cast.PrepareView(cam,page==Page.Photo);
         }
 #if UNITY_ANDROID && !UNITY_EDITOR
@@ -47,7 +47,7 @@ namespace Milk.Tide
             if(!smallEffects||Screen.height<=800||Screen.width<Screen.height){
                 ReleasePicture();return;
             }
-            bool active=page==Page.Play&&!west&&!loading&&field!=null;
+            bool active=page==Page.Play&&!loading&&field!=null;
             if(!active){
                 if(cam.targetTexture==lightPicture)cam.targetTexture=null;
                 return;

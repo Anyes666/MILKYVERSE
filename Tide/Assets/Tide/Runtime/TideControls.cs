@@ -10,11 +10,11 @@ namespace Milk.Tide
         {
             None,Start,Slot,Exit,Close,Party,Map,Options,Album,Picture,Hit,Jump,Dash,Skill,Burst,Switch,Use,Lock,Walk,
             Pick,Choose,Action,Prev,Next,Vista,Idle,Rotate,Track,Clear,CancelRace,Music,Sound,Ambience,Calls,Speed,Motion,Level,Frame,
-            Charm,Recover,Again,Hint,Focus,Home,BackTitle,Stats,Center,Lineup,GuideRun,Echo,Brace,Hearth,Sketch,OpenMeter,TestMinute,MinutePage,Prints,PrintScore,PrintRoute
+            Charm,Recover,Again,Hint,Focus,Home,BackTitle,Stats,Center,Lineup,GuideRun,Echo,Brace,Hearth,Sketch,OpenMeter,TestMinute,MinutePage,Prints,PrintScore,PrintRoute,Journal,Archive,EditHud
         }
         struct TouchArea
         {
-            public Rect rect;public Key key;public int value;
+            public Rect rect;public Key key;public int value;public bool circle;
         }
         readonly List<TouchArea> targets=new List<TouchArea>(160);
         int stick=-101,pan=-101,press=-101,dasher=-101,pinch=-101;
@@ -27,17 +27,24 @@ namespace Milk.Tide
         Vector2 GuiPoint(Vector2 s)=>new Vector2((s.x-offsetX)/scale,(UiH-s.y-offsetY)/scale);
         void Hot(Rect r,Key key,int value=0)
         {
-            targets.Add(new TouchArea{key=key,value=value,rect=r});
+            if(hudEditing&&key!=Key.Exit)return;
+            targets.Add(new TouchArea{key=key,value=value,rect=HudRect(r),
+                circle=hudTransform.zoom>0&&hudTransform.id==HudId.Map});
         }
         TouchArea At(Vector2 pt)
         {
-            for(int i=targets.Count-1;i>=0;--i)if(targets[i].rect.Contains(pt))return targets[i];
+            for(int i=targets.Count-1;i>=0;--i){
+                var t=targets[i];
+                if(t.rect.Contains(pt)&&(!t.circle||(pt-t.rect.center).sqrMagnitude<=t.rect.width*t.rect.width*.25f))
+                    return t;
+            }
             return default;
         }
         void ClearTaps(){tapJump=tapDash=tapUse=tapEcho=false;}
         void Guard()
         {
-            keysReady=false;ClearTaps();ClearFightInput();
+            ReleaseLayoutPointer(true);
+            keysReady=false;ClearGlideTap();ClearTaps();ClearFightInput();
             move=head=Vector2.zero;heldSprint=autoRun=mouseLook=false;
             stick=pan=press=dasher=pinch=-101;
             debt=0;targets.Clear();orbitReady=false;orbitEnemy=null;
@@ -80,15 +87,16 @@ namespace Milk.Tide
             if(fault!=""){
                 fault="";loading=true;task=StartCoroutine(Arrive(Shore.Pier));return;
             }
-            if(field==null||west)return;
+            if(field==null)return;
+            if(hudEditing){LayoutDown(id,pt);return;}
             if(a.key!=Key.None){
                 if(a.key==Key.Hit){press=id;PressStrike();}
                 else if(a.key==Key.Dash){dasher=id;tapDash=true;}
                 else Dispatch(a.key,a.value);
                 return;
             }
-            if(!HearthOpen&&page==Page.Play&&touch&&pt.x<W*.45f&&pt.y>H*.32f&&!field.cast.Riding){
-                if(stick==-101){stick=id;origin=pt;head=Vector2.zero;}
+            if(!HearthOpen&&page==Page.Play&&!field.cast.Riding&&StickTouch(pt,touch)){
+                if(stick==-101)BeginStick(id,pt);
                 return;
             }
             if(HearthOpen)return;
@@ -100,9 +108,10 @@ namespace Milk.Tide
         }
         void PointerMove(int id,Vector2 pt)
         {
+            if(hudEditing){LayoutMove(id,pt);return;}
             if(id==stick){
                 var d=pt-origin;
-                head=Vector2.ClampMagnitude(new Vector2(d.x,-d.y)/74f,1);
+                head=Vector2.ClampMagnitude(new Vector2(d.x,-d.y)/(.74f*GridItem(HudId.Stick).size),1);
             }
             if(pinch!=-101&&(id==pan||id==pinch)){
                 float before=Vector2.Distance(prior,other);
@@ -118,6 +127,8 @@ namespace Milk.Tide
         }
         void PointerUp(int id,bool cancelled)
         {
+            if(hudEditing){if(layoutFinger==id)ReleaseLayoutPointer(cancelled);return;}
+            if(cancelled){tapJump=false;ClearGlideTap();}
             if(id==stick){head=Vector2.zero;stick=-101;}
             if(id==pan){pan=pinch;prior=other;pinch=-101;}
             else if(id==pinch)pinch=-101;
@@ -162,7 +173,10 @@ namespace Milk.Tide
                 if(t.phase==TouchPhase.Began){
                     thumb=true;MusicOn();PointerDown(t.fingerId,pt,true);
                 }else if(t.phase==TouchPhase.Moved||t.phase==TouchPhase.Stationary)PointerMove(t.fingerId,pt);
-                else PointerUp(t.fingerId,t.phase==TouchPhase.Canceled);
+                else{
+                    if(hudEditing&&t.phase==TouchPhase.Ended)LayoutMove(t.fingerId,pt);
+                    PointerUp(t.fingerId,t.phase==TouchPhase.Canceled);
+                }
             }
             if(Input.touchCount==0){
                 if(Input.GetMouseButtonDown(0)){MusicOn();PointerDown(-1,pointer,false);}
@@ -170,7 +184,7 @@ namespace Milk.Tide
                     if(!loading){mouseLook=true;mouse=pointer;}
                 }
                 if(Input.GetMouseButton(0))PointerMove(-1,pointer);
-                if(Input.GetMouseButtonUp(0))PointerUp(-1,false);
+                if(Input.GetMouseButtonUp(0)){if(hudEditing)LayoutMove(-1,pointer);PointerUp(-1,false);}
                 if(mouseLook){
                     if(Input.GetMouseButton(1)||Input.GetMouseButton(2)){Drag(pointer-mouse);mouse=pointer;}
                     else mouseLook=false;
@@ -178,7 +192,7 @@ namespace Milk.Tide
                 float scroll=Input.mouseScrollDelta.y;
                 if(Abs(scroll)>.01f)Zoom(Sign(scroll));
             }
-            if(loading||west)return;
+            if(loading)return;
             if(!keysReady){
                 if(page==Page.Play){
                     move=head.magnitude<.11f?Vector2.zero:head;
@@ -188,6 +202,7 @@ namespace Milk.Tide
             }
             if(Input.anyKeyDown)MusicOn();
             bool Down(KeyCode k)=>Input.GetKeyDown(k);
+            if(hudEditing){LayoutKeys();return;}
             if(page==Page.Title){
                 if(Down(KeyCode.Return)||Down(KeyCode.Space)){
                     if(fault.Length>0){fault="";loading=true;task=StartCoroutine(Arrive(Shore.Pier));}
@@ -196,6 +211,7 @@ namespace Milk.Tide
                 return;
             }
             if(page==Page.Down){if(Down(KeyCode.Return))Revive();return;}
+            if(page==Page.Journal){JournalKeys();return;}
             if(page==Page.Map&&mapSearching)return;
             if(HearthOpen){HearthKeys();return;}
             if(Down(KeyCode.C)){Panel(Page.Party);return;}
@@ -251,6 +267,8 @@ namespace Milk.Tide
         }
         void Back()
         {
+            if(hudEditing){LeaveLayout(false);return;}
+            if(page==Page.Journal){CloseJournal();return;}
             if(page==Page.Title||page==Page.Down)return;
             if(page==Page.Play){
                 if(HearthOpen){LeaveHearth();return;}
@@ -265,16 +283,21 @@ namespace Milk.Tide
         {
             if(k!=Key.Skill&&k!=Key.Burst&&k!=Key.Jump&&k!=Key.Use)sound.Cue("click");
             switch(k){
+                case Key.Journal:if(page==Page.Journal)JournalChoice(n);break;
+                case Key.Archive:
+                    if(page==Page.Title&&n==journey&&CanImportArchive)ImportArchive();
+                    break;
                 case Key.Start:Begin();break;
                 case Key.Slot:SelectJourney(n);break;
                 case Key.Close:Back();break;
                 case Key.Exit:ReturnHome();break;
                 case Key.Party:
                     Panel(Page.Party);
-                    if(n==3&&page==Page.Party&&book.HasOriginal){companyTab=3;oldPartyPreviewUntil=0;}
+                    if(n==3&&page==Page.Party&&book.HasOriginal){companyTab=3;}
                     break;
                 case Key.Map:Panel(Page.Map);break;
                 case Key.Options:Panel(Page.Settings);break;
+                case Key.EditHud:if(page==Page.Settings)OpenLayout();break;
                 case Key.Album:printIndex=-1;Panel(Page.Memo);break;
                 case Key.Prints:SelectPrint(n);break;
                 case Key.PrintScore:PrintPage(n);break;

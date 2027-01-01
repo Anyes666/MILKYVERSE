@@ -67,7 +67,7 @@ namespace Milk.Tide
                 }
                 int stars=book.Total,met=book.met.Count,vistas=book.vistas.Count;
                 Dispatch(Key.Use,0);TickQA(1);
-                Verify(!loading&&!Inside&&page==Page.Play&&!west,"frost kept in game "+id);
+                Verify(!loading&&!Inside&&page==Page.Play,"frost kept in game "+id);
                 Verify(book.Total==stars&&book.met.Count==met&&book.vistas.Count==vistas,"frost writes old game "+id);
                 actions++;
             }

@@ -48,7 +48,7 @@ namespace Milk.Tide
         void RoadStart(string key,string title,Vector3 dest,string mode)
         {
             road=new RoadLeg{key=key,title=title,start=pos,goal=dest,mode=mode};
-            road.Require(Zone==0&&!Inside&&!loading&&!west&&page==Page.Play&&grounded&&!Occupied(pos),"origin");
+            road.Require(Zone==0&&!Inside&&!loading&&page==Page.Play&&grounded&&!Occupied(pos),"origin");
             road.Require(velocity.sqrMagnitude<.001f,"moving-start");
         }
         bool RoadView()
@@ -66,7 +66,7 @@ namespace Milk.Tide
             heldSprint=sprint;move=input;cameraIdle+=Step;
             PlayFrame(Step,false);
             road.frames++;roadTicks++;
-            if(loading||Inside||west||page!=Page.Play){
+            if(loading||Inside||page!=Page.Play){
                 road.Require(false,"scene-change");
                 return;
             }
@@ -107,7 +107,7 @@ namespace Milk.Tide
         }
         void RoadRest(int n)
         {
-            for(int i=0;i<n&&page==Page.Play&&!Inside&&!loading&&!west;i++)RoadTick();
+            for(int i=0;i<n&&page==Page.Play&&!Inside&&!loading;i++)RoadTick();
         }
         void RoadStop()
         {
@@ -144,7 +144,7 @@ namespace Milk.Tide
             road.Require(road.wall==0,"capsule-overlap");
             road.Require(road.maxXZ<.16f&&road.maxY<=.421f,"step-discontinuity");
             road.Require(road.minBoom>=.57f&&road.visible==road.checkedViews,"camera");
-            road.Require(Zone==0&&!Inside&&!loading&&!west&&page==Page.Play,"unexpected-navigation");
+            road.Require(Zone==0&&!Inside&&!loading&&page==Page.Play,"unexpected-navigation");
             bool success=road.issues.Length==0;
             if(!success)roadFails++;
             else passed++;
@@ -187,7 +187,7 @@ namespace Milk.Tide
             road.Require(guideValid,"no-guide");
             int budget=CeilToInt(60*(15+(Range(pos,road.goal)+guideLine.Count)*.6f));
             int n=0;
-            for(;n<budget&&autoRun&&tracked&&page==Page.Play&&!Inside&&!west&&!loading;n++){
+            for(;n<budget&&autoRun&&tracked&&page==Page.Play&&!Inside&&!loading;n++){
                 RoadTick();
                 // Keep scenery streamers current along a long journey. Logic runs at
                 // 60 Hz and this is deliberately not an FPS measurement.
@@ -254,7 +254,7 @@ namespace Milk.Tide
             if(a.kind=="story")road.Require(road.pinKey==10001+a.number,"station-key");
             var twin=Array.Find(Area.valley.data.sites,s=>s!=a&&s.x==a.x&&s.z==a.z);
             bool Chosen(HomeValley.Address site)=>!atTable&&AtOriginal&&closest==site&&markedSite==site&&
-                goName=="原旅程 · "+SiteName(site);
+                goName=="行记 · "+SiteName(site);
             road.Require(Chosen(a),"wrong-action");
             if(twin!=null){
                 road.other=twin.id;
@@ -269,14 +269,13 @@ namespace Milk.Tide
             road.picked=closest?.id;
             road.prompt=goName;
             var p=pos-HomeValley.Offset;
-            var envelope=new OldSite{slot=journey,site=a.id,x=p.x,y=p.y,z=p.z};
-            road.envelope=NearOldSite(envelope,journey)&&!NearOldSite(envelope,1);
-            road.Require(road.envelope,"legacy-envelope");
+            road.envelope=(p-new Vector3(a.x,a.y,a.z)).sqrMagnitude<=AddressReach*AddressReach;
+            road.Require(road.envelope,"within-reach");
             if(Chosen(a)){
-                Dispatch(Key.Use,0);RoadTick();road.response=notice;
-                // The Editor build reaches GoWest, validates and saves locally, then
-                // reports that the original application only runs in a player.
-                road.Require(!west&&notice=="原旅程对话可在安卓和电脑同步版继续"&&closest==a,"F");
+                Dispatch(Key.Use,0);PlayFrame(Step,false);road.response=page.ToString();
+                road.Require(page==Page.Journal&&closest==a&&field==hub,"F opens site in this world");
+                if(page==Page.Journal)CloseJournal();
+                road.Require(page==Page.Play,"leave site");
                 road.saved=TideBook.Open(qaShelf,journey,out var copy)&&copy.inValley&&
                     (copy.safeSpot-pos).sqrMagnitude<.0004f;
                 road.Require(road.saved,"checkpoint");
@@ -302,12 +301,12 @@ namespace Milk.Tide
             road.Require(supper==HearthState.Sitting&&seatBlend>.89f,"chair");
             RoadPhoto("sit-"+roadCount);
             var rule=pos-HomeValley.Offset;
-            var e=new OldSite{slot=journey,site="camp",x=CampRule.x,y=CampRule.y,z=CampRule.z,
-                fromTable=true,returnPoint=rule};
-            road.envelope=BesideTable(rule)&&NearOldSite(e,journey)&&!NearOldSite(e,1);
+            road.envelope=BesideTable(rule);
             road.Require(road.envelope&&Landing(pos,out _),"table-return");
-            Dispatch(Key.Hearth,3);RoadRest(2);road.response=notice;
-            road.Require(!west&&!HearthOpen&&notice=="原旅程对话可在安卓和电脑同步版继续","camp-legacy");
+            Dispatch(Key.Hearth,3);road.response=page.ToString();
+            road.Require(page==Page.Journal&&!HearthOpen&&field==hub,"camp-journal");
+            if(page==Page.Journal)CloseJournal();
+            road.Require(page==Page.Play,"leave table");
             road.saved=TideBook.Open(qaShelf,journey,out var copy)&&copy.inValley&&
                 (copy.safeSpot-pos).sqrMagnitude<.0004f;
             road.Require(road.saved,"camp-checkpoint");
@@ -462,7 +461,8 @@ namespace Milk.Tide
             Verify(Area.valley.data.plots.Select(p=>p.index).OrderBy(n=>n).SequenceEqual(Enumerable.Range(1,48)),"48 ward models");
             var story=catalogue.Where(a=>a.kind=="story").OrderBy(a=>a.number).ToArray();
             var groups=catalogue.GroupBy(a=>(a.x,a.z)).ToArray();
-            Verify(catalogue.Length==141&&catalogue.Select(a=>a.id).Distinct().Count()==141&&groups.Length==119&&
+            Verify(catalogue.Count(a=>a.kind!="supper")==141&&catalogue.Count(a=>a.kind=="supper")==5&&
+                catalogue.Select(a=>a.id).Distinct().Count()==146&&groups.Length==124&&
                 groups.Count(g=>g.Count()==2)==22&&story.Select(a=>a.number).SequenceEqual(Enumerable.Range(1,48)),
                 "141 old keys, 119 locations, 22 pairs, 48 stations");
             Verify(catalogue.All(a=>(a.Point-HomeValley.Offset-new Vector3(a.x,a.y,a.z)).sqrMagnitude<.00000001f),"one transform");

@@ -185,7 +185,7 @@ namespace Milk.Tide
 #if UNITY_EDITOR
             if(Checking&&meterSegment.Length==0)return;
 #endif
-            if ((!Application.isFocused&&!Application.isBatchMode) || field == null || loading || west || page != Page.Play || fault != "")
+            if ((!Application.isFocused&&!Application.isBatchMode) || field == null || loading || page != Page.Play || fault != "")
             {
                 EndFrameWindow("interrupted");
                 return;

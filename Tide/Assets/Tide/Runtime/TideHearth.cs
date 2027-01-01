@@ -6,8 +6,7 @@ namespace Milk.Tide
 {
     public sealed partial class TideGame
     {
-        // Local meals never write to the 48-station story. The original
-        // adventure is only opened explicitly, with its own return ticket.
+        // Sharing a meal and reading the journal are distinct, explicit actions.
         enum HearthState { Away, Approach, Sitting, Sharing, Leaving }
         HearthState supper;
         bool HearthOpen=>supper!=HearthState.Away;
@@ -29,7 +28,7 @@ namespace Milk.Tide
             "你看，碗的把手。那晚我紧紧抱住它，以为自己坐在船里。",
             "他说，筷子再短也够给你夹最后一颗丸子。啊……我那时只有这么高。",
             "补了五针。四个小手印，最底下还有一只很大的。"};
-        static readonly string[] OldFriends={"奶蛙","阿鼠","奶蛋","阿班","绯灯","泠汐","逐羽","栗芽枝","汀半弦","霜绒扣","砂砾","月眠"};
+        static readonly string[] OldFriends={"池咚咚","巷尾阿鼠","壳团团","斑小棱","绯灯","泠汐","逐羽","栗芽枝","汀半弦","霜绒扣","砂砾","月眠"};
         static readonly string[] Greetings={
             "这碗给你。先吹一吹，里面那颗丸子可烫了。","有封没写地址的信？放在桌角，我替你看着。",
             "你听，轻轻碰一下，这个碗会唱两声。","我把桌脚垫好了。你来试试，还晃吗？",
@@ -206,7 +205,7 @@ namespace Milk.Tide
                 lastSafe=lastGround=pos;
                 supper=HearthState.Sitting;supperClock=0;seatRig.Clear();
                 foreach(var t in body.GetComponentsInChildren<Transform>(true))seatRig[t.name]=t;
-                SelectGuest(0);tableTitle="溪边长桌";tableLine="分汤能恢复体力。选「原旅程」继续聚餐和回信，离开后回到这张桌边。";
+                SelectGuest(0);tableTitle="溪边长桌";tableLine="分汤能恢复体力。翻开行记，看看大家的回信和下一站。";
                 sound.Cue("click");
             }
             bool leaving=supper==HearthState.Leaving;
@@ -255,7 +254,7 @@ namespace Milk.Tide
                 sound.Cue("discover");
             }else if(n==3){
                 CloseMeal();ScanValley();atTable=BesideTable(pos-HomeValley.Offset);
-                if(atTable)GoWest();else Note("靠近桌沿再翻开原来的旅程");
+                if(atTable)ReadHere();else Note("靠近桌沿再翻开行记");
                 return;
             }
             HoldPiece(n==2?memoryPage:n==0?4:-1);
@@ -313,7 +312,7 @@ namespace Milk.Tide
             if(Input.GetKeyDown(KeyCode.L))HearthChoice(3);
             if(Input.GetKeyDown(KeyCode.Space))HearthChoice(4);
         }
-        static readonly string[] Dine={"分汤","交谈","翻旧物","原旅程","起身"};
+        static readonly string[] Dine={"分汤","交谈","翻旧物","翻行记","起身"};
         static readonly string[] DiningKeys={"F","C","R","L","空格"};
         void HearthHud()
         {

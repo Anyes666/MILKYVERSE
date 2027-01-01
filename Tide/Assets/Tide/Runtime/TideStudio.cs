@@ -151,7 +151,7 @@ namespace Milk.Tide
         void SwitchLineup()
         {
             if(page!=Page.Party)return;
-            if(!book.HasOriginal){Note("在营地长桌进入原旅程，保存并返回即可同步",4);return;}
+            if(!book.HasOriginal){Note("这本旅程还没有保存过的阵容",4);return;}
             if(!book.SetOriginal(!book.usingOriginal,hp)){
                 Note("队员还在休息，请先恢复体力");return;
             }
@@ -164,7 +164,7 @@ namespace Milk.Tide
             if(!TideBook.CanPlay(selected)||companyTab!=0)return;
             if(hp[selected]<=0){Note("这位旅伴还在休息，回到场上稍候片刻");return;}
             int already=System.Array.IndexOf(book.party,selected);
-            if(already<0&&book.usingOriginal){Note("正式队仅供沿用，请切回试用队再替换");return;}
+            if(already<0&&book.usingOriginal){Note("请切回自选队后更换旅伴");return;}
             if(SwapToSeat(already)){
                 book.party[already]=book.party[companySeat];
                 already=-1;
@@ -173,7 +173,7 @@ namespace Milk.Tide
             Equip(already>=0?already:companySeat,true);
             Remember();Panel(Page.Play);sound.Cue("swap");
             field.beacon.Pulse(pos+Up*.38f,Hero.Tint,.89f);
-            Note(Hero.display+(book.Borrowed(book.active)?"  ·  练习试用，不改变原旅程":"  ·  已出场"));
+            Note(Hero.display+(book.Borrowed(book.active)?"  ·  试用中 · 邀约后可培养":"  ·  已出场"));
         }
         void OpenGlass()
         {
@@ -225,7 +225,7 @@ namespace Milk.Tide
                 float height=Lerp(size*.456f,card.faceY-.049f,targetZoom);
                 float distance=Max(1.95f,size*2.45f);
                 cam.fieldOfView=Rad2Deg*2*Atan(extent/(2*distance));
-                float center=Lerp(0,card.faceX,targetZoom)-extent*(offsetX+W*.5f*scale-Screen.width*.5f)/Max(1,Screen.height);
+                float center=Lerp(0,card.faceX,targetZoom)-extent*(offsetX+W*.5f*scale-UiW*.5f)/Max(1,UiH);
                 cam.transform.position=new Vector3(center,height+.064f*size,-distance);
                 cam.transform.LookAt(new Vector3(center,height,0));
             }else{

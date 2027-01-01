@@ -9,7 +9,7 @@ namespace Milk.Tide
     {
         struct Item
         {
-            public Rect box, source;
+            public Rect box, source, disc;
             public Texture2D image;
             public Color32 tint;
             public float radius, angle, shadow;
@@ -92,9 +92,9 @@ namespace Milk.Tide
             items.Add(new Item { box = box, image = image, tint = tint, angle = angle, pivot = pivot, source = source,
                 radius = Mathf.Min(radius, Mathf.Min(box.width, box.height) * .5f) });
         }
-        public void Region(Rect box,Texture2D image,Rect source)
+        public void Region(Rect box,Texture2D image,Rect source,Color tint,Rect disc=default)
         {
-            items.Add(new Item{box=box,image=image,source=source,tint=Color.white});
+            items.Add(new Item{box=box,image=image,source=source,tint=tint,disc=disc,radius=disc.width*.5f});
         }
         public void Text(Rect box, string value, int size, Color tint, TextAnchor anchor, float shadow, bool wrap)
         {
@@ -166,8 +166,12 @@ namespace Milk.Tide
                     u=item.source.x+u*item.source.width;
                     v=item.source.y+v*item.source.height;
                 }
-                Vertex(point, item.tint, new Vector4(u,v,slot,item.radius),
-                    new Vector4(x,y,half.x,half.y));
+                // Cropped chart layers share the same round mask, even if
+                // only a sliver of a layer overlaps the compass.
+                var bounds = item.disc.width > 0
+                    ? new Vector4(point.x-item.disc.center.x,point.y-item.disc.center.y,item.radius,item.radius)
+                    : new Vector4(x,y,half.x,half.y);
+                Vertex(point, item.tint, new Vector4(u,v,slot,item.radius), bounds);
             }
         }
         void Flush()

@@ -1,0 +1,47 @@
+
+Win64-check3
+TIDE ORIGINAL access=146 failed=0
+TIDE RIDGE outer jump=False glide=False hz=60 heading=33.69 takeover=False beyond=False low=0.700 eye=3.076 air=0.000 far=0.525 safe=(-78.477, 0.700, -3.915) end=(-78.477, 0.700, -3.915)
+TIDE RIDGE outer jump=True glide=False hz=60 heading=33.69 takeover=False beyond=True low=-1.648 eye=0.480 air=1.000 far=2.950 safe=(-78.768, 0.700, -4.352) end=(-78.768, 0.700, -4.352)
+TIDE RIDGE outer jump=True glide=False hz=20 heading=33.69 takeover=False beyond=True low=-1.648 eye=0.334 air=1.000 far=2.950 safe=(-78.768, 0.700, -4.352) end=(-78.768, 0.700, -4.352)
+TIDE RIDGE outer jump=True glide=False hz=30 heading=41 takeover=True beyond=True low=-1.648 eye=0.403 air=1.000 far=2.949 safe=(-78.768, 0.700, -4.352) end=(-78.768, 0.700, -4.352)
+TIDE RIDGE outer jump=True glide=True hz=60 heading=33.69 takeover=False beyond=True low=-1.544 eye=0.762 air=1.300 far=4.432 safe=(-78.768, 0.700, -4.352) end=(-78.768, 0.700, -4.352)
+TIDE QA end=0 pass=7780
+
+Win64-hz
+TIDE QA pacing syntheticHz=60 inputFrames=994 logicSteps=994 walk=1.5703 run=3.0820 sprint=5.7542 apex=1.1944 landingByStep=44 contactStep=24 damage=44.8400 cooldownAt1s=7.0167 cooledByStep=482 midpoints=0
+TIDE QA pacing syntheticHz=30 inputFrames=497 logicSteps=994 walk=1.5703 run=3.0820 sprint=5.7542 apex=1.1944 landingByStep=44 contactStep=24 damage=44.8400 cooldownAt1s=7.0167 cooledByStep=482 midpoints=0
+TIDE QA pacing syntheticHz=120 inputFrames=1988 logicSteps=994 walk=1.5703 run=3.0820 sprint=5.7542 apex=1.1944 landingByStep=44 contactStep=24 damage=44.8400 cooldownAt1s=7.0167 cooledByStep=482 midpoints=23
+TIDE QA end=0 pass=5379
+
+Win64-routes
+TIDE ROAD summary section=sites legs=149 failed=0 metres=12153.21 ticks=158245 shelf=2294
+TIDE QA end=0 pass=633
+
+Android-final
+TIDE BUILD Android Succeeded 1521460343 bytes, 00:02:02.5391578
+
+WebGL-final
+TIDE BUILD WebGL Succeeded 615618472 bytes, 00:02:45.1401824
+
+test3
+ℹ tests 1260
+ℹ pass 1260
+ℹ fail 0
+ℹ skipped 0
+
+journey
+JOURNEY 575.5500000000105 0.12199924709697833
+
+journey--explore
+JOURNEY 1689.416666666695 0.07377299856952495
+
+journey--all
+JOURNEY 2363.2166666667085 0.06288039607032711
+
+legacyqa
+496.578 family-verified [4.35, 1.03, -40.37] table 
+496.594 expedition-verified [4.35, 1.03, -40.37] table 
+
+fixture
+12.25 fixture-started [3, 1.03, -44] camp 

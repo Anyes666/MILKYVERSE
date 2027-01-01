@@ -88,22 +88,22 @@ namespace Milk.Tide
             if(layer)layer.enabled=false;
         }
 
-        internal void Present(GameObject actor,string id,float dt,float time,bool airborne,bool glide,bool riding,bool quiet)
+        internal void Present(GameObject actor,string id,float dt,float time,bool glide,bool quiet)
         {
             if(!layer)return;
-            if(riding){Hide();return;}
-            if(!airborne&&spread==0)return;
+            if(!glide){
+                if(layer.enabled||spread>0)Hide();
+                return;
+            }
             if(wearer!=actor)Fit(actor,id);
             if(!left||!right){Hide();return;}
             transform.localPosition=transform.parent.InverseTransformPoint((left.position+right.position)*.5f)+seat;
-            if(airborne&&spread==0&&!shoulderRig)spread=.36f;
-            spread=Mathf.MoveTowards(spread,airborne?1:0,dt*(airborne?(shoulderRig?6.7f:5.4f):6.5f));
-            sail=Mathf.MoveTowards(sail,glide?1:0,dt*5);
+            if(spread==0&&!shoulderRig)spread=.36f;
+            spread=Mathf.MoveTowards(spread,1,dt*(shoulderRig?6.7f:5.4f));
+            sail=Mathf.MoveTowards(sail,1,dt*5);
             layer.enabled=spread>0;
             float opening=Mathf.SmoothStep(0,1,spread);
             // Let the spar roll with the shoulder line instead of the input yaw.
-            // Fold to the harness gradually. The very first rendered jump step
-            // reveals the small folded bundle before the tips spread.
             if(shoulderRig)
             {
                 var line=transform.parent.InverseTransformVector(right.position-left.position);

@@ -24,12 +24,8 @@ function selectDefaultJourney() {
   let last;
   try { last = localStorage.getItem("echo-valley.journey"); } catch { /* Use the first journey. */ }
   const slot = valid(requested) ? requested : valid(last) ? last : "1";
-  if (entries.length === 1 && url.search.slice(1).split("&").includes("journey=" + slot)) return;
-  const fields = url.search.slice(1).split("&").filter(field => field && !new URLSearchParams(field).has("journey"));
-  fields.push("journey=" + slot);
-  const search = "?" + fields.join("&");
-  if (url.search === search) return;
-  history.replaceState(history.state, "", url.pathname + search + url.hash);
+  const search = "?journey=" + slot;
+  if (url.search !== search || url.hash) history.replaceState(history.state, "", url.pathname + search);
 }
 
 function showError(heading, guidance, detail = "") {
@@ -97,7 +93,7 @@ async function start() {
     const response = await fetch("Build/manifest.json", { cache: "no-store" });
     if (!response.ok) throw new Error("Build/manifest.json · HTTP " + response.status);
     build = await response.json();
-    if (!/^[a-f0-9]{16}$/.test(build.revision) || build.format !== 1) {
+    if (!/^[a-f0-9]{16}$/.test(build.revision) || build.format !== 1 || build.version !== "1.3.2") {
       throw new Error("无法识别构建清单。");
     }
   } catch (error) {
@@ -144,22 +140,12 @@ async function enterWithSaveLease() {
   // Unity preferences file. A second window may play but must not flush a
   // stale copy over the first. The lifetime is the actual page, not a timer.
   globalThis.tideWriteAccess = false;
-  if (location.protocol === "file:") return start();
-  // A legacy return carries the party and the exact site in a one-shot record
-  // on this tab. Starting Unity in read-only mode would consume that record.
-  const returning = new URL(location.href).searchParams.get("road") === "west";
-  function withoutWriter(busy) {
-    if (!returning) return start();
-    showError(busy ? "另一页正在记录旅程" : "浏览器暂时无法保存旅程",
-      busy ? "请保留本页，先在另一游戏页保存并关闭它。回到这里，在离开原旅程后十分钟内点「重新加载」，带回队伍和落脚点。"
-           : "请保留本页，确认浏览器允许本机保存并支持 Web Locks，再点「重新加载」。原旅程的进度仍在原来的旅程编号下。");
-  }
-  if (!globalThis.navigator?.locks?.request) return withoutWriter(false);
+  if (location.protocol === "file:" || !globalThis.navigator?.locks?.request) return start();
   let launched = false;
   try {
     await navigator.locks.request("milkwa-tide-player-v2", {ifAvailable:true}, async lease => {
       launched = true;
-      if (!lease) return withoutWriter(true);
+      if (!lease) return start();
       globalThis.tideWriteAccess = true;
       let release;
       const hold = new Promise(done => { release = done; });
@@ -174,7 +160,7 @@ async function enterWithSaveLease() {
       if (!failureDisplayed) await hold;
     });
   } catch (error) {
-    if (!launched) return withoutWriter(false);
+    if (!launched) return start();
     showError("暂时无法开始旅程", "关闭其他游戏标签后重新加载。", errorText(error));
   }
 }

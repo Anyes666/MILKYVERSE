@@ -66,7 +66,15 @@ namespace Milk.Tide
             // leaving the table or selecting another marker.
             markedTable=atTable&&pin==Camp&&(tracked||markedTable)&&(mark-pos).sqrMagnitude<12;
         }
-        static string SiteName(HomeValley.Address s)=>s.kind=="story"?s.number+" · "+s.name:s.name;
+        static string JourneyNames(string text)
+        {
+            if(string.IsNullOrEmpty(text))return text;
+            return text.Replace("奶鼠·阿鼠","巷尾阿鼠").Replace("奶蛙","池咚咚").Replace("奶蛋","壳团团")
+                .Replace("阿斑","斑小棱").Replace("阿班","斑小棱").Replace("栗芽枝","栗芽").Replace("栗芽","栗芽枝")
+                .Replace("鸣弦","汀半弦").Replace("雪绒","霜绒扣").Replace("伊芙琳","岑时苒")
+                .Replace("月见里澪","汐原澪").Replace("瑟琳娜","凛栖枝");
+        }
+        static string SiteName(HomeValley.Address s)=>(s.kind=="story"?s.number+" · ":"")+JourneyNames(s.name);
         void AddValleyPins(){
             pins.Add((Camp,TableApproach(),10000));
             int firstNewPin=pins.Count;
@@ -75,7 +83,7 @@ namespace Milk.Tide
             pins.Add(("观潮台",new Vector3(-40,1,-64),34_102));
             int added=pins.Count-firstNewPin;
             foreach(var s in Area.valley.data.sites)if(s.kind=="story")pins.Add((SiteName(s),s.Point,10001+s.number));
-            foreach(var s in Area.valley.data.sites)if(s.kind!="story")pins.Add((s.name,s.Point,10100+pins.Count-added));
+            foreach(var s in Area.valley.data.sites)if(s.kind!="story")pins.Add((SiteName(s),s.Point,10100+pins.Count-added));
             pins.Add((PracticeNames[3],Brake,34003));
         }
         void ValleyTags(){

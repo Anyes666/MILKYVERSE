@@ -1,0 +1,25 @@
+versionCode=31 minSdk=26 targetSdk=36
+versionName=1.3.1
+Initial boot: PID 3021 signal 9 at 03:45:31.197. Cause unknown. Relaunch interactive session PID 4329.
+TIDE shore Pier x=-497 z=-312 slot=1
+Relaunch 1
+Status: ok
+LaunchState: COLD
+TotalTime: 568
+TIDE shore Pier x=-497 z=-312 slot=1
+PID 5782 ready
+PID 5782 stable
+Relaunch 2
+Status: ok
+LaunchState: COLD
+TotalTime: 398
+TIDE shore Pier x=-497 z=-312 slot=1
+PID 5961 ready
+PID 5961 stable
+Relaunch 3
+Status: ok
+LaunchState: COLD
+TotalTime: 345
+TIDE shore Pier x=-497 z=-312 slot=1
+PID 6126 ready
+PID 6126 stable

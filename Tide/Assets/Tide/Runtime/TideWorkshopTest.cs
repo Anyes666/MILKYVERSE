@@ -153,7 +153,7 @@ namespace Milk.Tide
             try{
                 book=new TideBook();Calm();ResetTrail();FreshParty();Equip(0,true);Guard();
                 StandAt(Area.spawn,Area.yaw);Verify(atTable&&goName.Contains("长桌"),"local meal at camp "+goName);
-                yield return null;PracticeShot("08-camp");tapUse=true;TickQA(1);Verify(HearthOpen&&!west,"seat without transfer");
+                yield return null;PracticeShot("08-camp");tapUse=true;TickQA(1);Verify(HearthOpen&&page==Page.Play,"seat without transfer");
                 float step=0;
                 for(int i=0;i<245&&supper==HearthState.Approach;i++){
                     var origin=pos;TickQA(1);step=Max(step,Range(origin,pos));
@@ -165,10 +165,37 @@ namespace Milk.Tide
                 TickQA(77);Verify(book.suppers==1&&hp[current]==MaxLife(current),"meal once");
                 HearthChoice(1);TickQA(28);Verify(book.hosts!=0,"meal talk");
                 for(int i=0;i<Speakers.Length;i++){
-                    HearthChoice(2);TickQA(20);Verify(companion==Speakers[i]&&memoryPage==i&&!west,"old memory "+i);
+                    HearthChoice(2);TickQA(20);Verify(companion==Speakers[i]&&memoryPage==i&&page==Page.Play,"old memory "+i);
                 }
                 yield return null;PracticeShot("11-memory");HearthChoice(4);TickQA(44);
-                Verify(!HearthOpen&&seatBlend==0&&!Occupied(pos)&&!west,"meal leave");
+                Verify(!HearthOpen&&seatBlend==0&&!Occupied(pos)&&page==Page.Play,"meal leave");
+                StandAt(Area.spawn,Area.yaw);
+                tapUse=true;TickQA(1);
+                for(int n=0;n<270&&supper==HearthState.Approach;n++)TickQA(1);
+                TickQA(58);
+                var originalField=field;
+                Dispatch(Key.Hearth,3);
+                Verify(page==Page.Journal&&!HearthOpen&&field==originalField&&journalButtons.Count>0,"table opens journal in place");
+                int startAction=journalRevision;
+                inspectBatch=true;
+                try{
+                    Picture("journal-01-home",1440,810);
+                    Dispatch(Key.Journal,startAction);
+                    Verify(book.journalIntro&&book.JournalGoal()=="story-1"&&page==Page.Journal,"first address revealed");
+                    Dispatch(Key.Journal,startAction);
+                    Verify(page==Page.Journal&&!tracked,"stale click ignored");
+                    Dispatch(Key.Journal,journalRevision);
+                    Verify(page==Page.Play&&tracked&&field==originalField,"route begins without scene change");
+                    ResetTrail();
+                    var first=JournalAddress("story-1");
+                    StandAt(first.Point,0);
+                    Verify(AtOriginal&&closest==first,"first letter within reach");
+                    ReadHere();
+                    Verify(page==Page.Journal&&field==originalField,"story opens without scene change");
+                    Picture("journal-02-first",1440,810);
+                    Back();
+                    Verify(page==Page.Play&&field==originalField,"leave letter in place");
+                }finally{inspectBatch=false;}
                 int met=0;
                 for(int i=0;i<12;i++){
                     var home=neighbours[i].home;

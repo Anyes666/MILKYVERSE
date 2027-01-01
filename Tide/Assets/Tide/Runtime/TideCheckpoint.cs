@@ -28,20 +28,9 @@ namespace Milk.Tide
         {
             return book.inValley&&Landing(book.safeSpot,out var safe)?safe:layout.spawn;
         }
-        Vector3 ReturnSpot(TideLayout layout)
-        {
-            if(ReturningPosition(journey,out var p)){
-                if(Landing(p+HomeValley.Offset,out var safe))return safe;
-                for(int ring=1;ring<=4;ring++)for(int i=0;i<12;i++){
-                    var t=p+Ahead(i*30)*(.42f*ring);
-                    if(Landing(HomeValley.Point(t.x,t.z),out safe))return safe;
-                }
-            }
-            return book.inValley?SavedSpot(layout):new Vector3(0,0,-21);
-        }
         bool RecordHome(int doorway=-1,bool exact=false)
         {
-            if(!saveAllowed||loading||west||Inside||field==null||field!=hub||page==Page.Title)return false;
+            if(!saveAllowed||loading||Inside||field==null||field!=hub||page==Page.Title)return false;
             var p=doorway<0?lastSafe:GateLanding(doorway);
             if(!Landing(p,out var safe)||doorway>=0&&Range(p,TideLayout.Gates[doorway])>9)return false;
             // Coalesce nearby autosaves, but keep the last stable foothold on a handoff.
@@ -53,7 +42,7 @@ namespace Milk.Tide
         void RestoreGuide()
         {
             tracked=book.guide&&ValidHome(book.destination)&&!string.IsNullOrEmpty(book.waypoint)&&book.waypoint.Length<=80;
-            if(tracked){mark=book.destination;pin=book.waypoint;}
+            if(tracked){mark=book.destination;pin=JourneyNames(book.waypoint);}
         }
     }
 }

@@ -16,13 +16,23 @@ namespace Milk.Tide
         {
             busyTags.Clear();
             if(!field.cast.Riding){
-                busyTags.Add(Box(W-244,98,275,324));
-                busyTags.Add(Box(W-435,H-300,458,325));
-                if(thumb)busyTags.Add(Box(0,H-261,291,275));
-            }
-            if(tracked&&!InBattle&&!field.cast.Riding)busyTags.Add(Box(22,94+trayStep,167,65));
+                ReservePart(HudId.Team,TeamBox); ReservePart(HudId.Life,LifeBox);
+                ReservePart(HudId.Hit,Mid(W-133,H-136,120,120));
+                ReservePart(HudId.Skill,Mid(W-276,H-103,92,92));
+                ReservePart(HudId.Burst,Mid(W-386,H-103,91,91));
+                ReservePart(HudId.Dash,Mid(W-216,H-241,76,76));
+                ReservePart(HudId.Jump,Mid(W-79,H-254,75,75));
+                if(Nearest(pos,16)!=null||locked!=null)ReservePart(HudId.Lock,Mid(W-320,H-218,55,55));
+                if(DisplayPad){ReservePart(HudId.Stick,StickBox);ReservePart(HudId.Walk,WalkBox);}
+            }else ReservePart(HudId.Use,Box(W-313,H-121,277,64));
+            ReservePart(HudId.Map,MiniBox);ReservePart(HudId.Region,DistrictBox);
+            ReservePart(HudId.Camera,Mid(W-198,54,57,57));ReservePart(HudId.Party,Mid(W-126,54,57,57));
+            ReservePart(HudId.Options,Mid(W-54,54,57,57));
+            if(Inside)busyTags.Add(Box(14,0,exitEdge,exitY+exitHeight+6));
+            if(CanFollow)ReservePart(HudId.Follow,FollowBox);
+            if(HasPoint&&!TrialActive&&!InBattle)ReservePart(HudId.Distance,DistanceBox);
             if(delayBanner>0)busyTags.Add(Mid(W*.5f,118,490,70));
-            if(goName.Length>0&&!InBattle)busyTags.Add(Mid(W-421,H*.579f+30,320,70));
+            if(goName.Length>0&&!InBattle)ReservePart(HudId.Use,UseBox);
             if(!Project(pos+Up*Hero.height,out Vector2 headAt))return;
             Vector2 feet=FromCamera(cam.WorldToViewportPoint(pos));
             float width=Clamp(Abs(feet.y-headAt.y)*.55f,77,317);
@@ -103,19 +113,27 @@ namespace Milk.Tide
                         s.name,s.type==Site.Wildlife?Aqua:Milk,17,s.id==LensId[Zone]?"camera":s.type==Site.Whale?"whale":"");
                 }
             }
-            if(HasPoint){
-                var goal=AimPoint;float d=Range(raceOn?goal:mark,pos);
+            if(HasPoint&&!TrialActive&&!InBattle){
+                var goal=AimPoint;
+                bool step=!raceOn&&guideValid&&Range(goal,mark)>.7f;
+                string level=Abs(goal.y-pos.y)<1.5f?"":goal.y>pos.y?" · 往上":" · 往下";
+                string distance=CeilToInt(Range(goal,pos))+" m"+level;
                 Vector3 target=goal+Up*1.8f;
-                bool visible=Project(target,out var dot)&&dot.x>W*.14&&dot.x<W*.83&&dot.y>131&&dot.y<H*.8;
+                bool visible=Project(target,out var dot)&&dot.y>131&&dot.y<H*.8&&
+                    FitsTag(Mid(dot.x,dot.y,44,47))&&!Physics.Linecast(cam.transform.position,target,Walls);
                 if(visible){
-                    Glyph(dot.x,dot.y+Sin(clock*3)*3,45,"flag",Honey);
-                    Tag(target+Up*.77f,AimName+"   "+CeilToInt(d)+" m",Honey,17);
+                    busyTags.Add(Mid(dot.x,dot.y,44,47));
+                    Glyph(dot.x,dot.y+Sin(clock*3)*2,36,"flag",Honey);
+                    Tag(target+Up*.77f,(step?"下一段":AimName)+"   "+distance,Honey,17);
                 }else {
                     float theta=DeltaAngle(camYaw,Heading(goal-pos))*Deg2Rad;
                     float x=W*.5f+W*.273f*Sin(theta),y=H*.454f-H*.227f*Cos(theta);
-                    ColorRect(Mid(x,y,66,66),Dark(.65f),33);
-                    Glyph(x,y,43,"compass",Honey,theta*Rad2Deg-40);
-                    Center(x,y+50,CeilToInt(d)+" m",18,Honey,true);
+                    var cue=Mid(x,y,206,45);
+                    if(FitsTag(cue)){
+                        ColorRect(cue,Dark(.87f),20);
+                        Glyph(cue.x+24,y,30,"compass",Honey,theta*Rad2Deg-40);
+                        Center(x+16,y,(step?"下一段 ":"目标 ")+distance,16,Honey);
+                    }
                 }
             }
         }
@@ -125,7 +143,7 @@ namespace Milk.Tide
                 float dist=Range(pos,a.Feet);if(dist>(a.boss?26:16))continue;
                 if(a.mind==Mind.Yield)continue;
                 if(a.boss&&a.engaged){
-                    float left=(Inside?exitEdge+46:56)+232;
+                    float left=DistrictBox.xMax+18;
                     float width=Clamp(W-left-246,220,521),x=Max(W*.5f,left+width*.5f);
                     ColorRect(Mid(x,69,width,92),Dark(.73f),17);
                     Center(x,44,a.site.name+(a.phase2?"  ·  涨潮":""),width<320?19:24,Milk);
@@ -183,94 +201,131 @@ namespace Milk.Tide
         {
             if(HearthOpen){HearthHud();return;}
             ReserveHud();ReservePracticeHud();BattleHud();TrialSigns();WorldTags();WorkshopDial();
-            float mapStart=Inside?exitEdge+46:56;
-            RoundKey(mapStart,54,62,"map",Key.Map);
-            var tab=Box(mapStart+39,24,180,61);ColorRect(tab,Dark(.61f),16);
-            Left(tab.x+17,43,Region[Zone],20,Milk);
-            Left(tab.x+17,69,LocalName,15,Mist);
-            Glyph(tab.xMax-45,54,31,"star",Honey);Center(tab.xMax-21,54,Count.ToString(),19,Honey);
-            Hot(tab,Key.Map);
-            if(tracked&&!InBattle&&!field.cast.Riding)
-                Button(Box(25,100+trayStep,157,52),(thumb?"":"T  ")+(autoRun?"停止":"跟路"),Key.GuideRun,0,"flag",autoRun,19);
-            RoundKey(W-54,54,57,"options",Key.Options);
-            RoundKey(W-126,54,57,"party",Key.Party);
-            RoundKey(W-198,54,57,"camera",Key.Picture);
-            if(raceOn){
+            FieldButtons();
+            if(showControls)HelpBar();
+        }
+
+        void PartyStrip()
+        {
+            using var strip=HudPart(HudId.Team,TeamBox);
+            float x=W-51;
+            for(int i=0;i<4;i++){
+                int num=book.party[i];
+                var c=roster.cards[num];
+                float y=129+i*66;
+                bool active=i==book.active;
+                float health=hp[num]/MaxLife(num);
+                // Each portrait is the visual anchor. No large opaque team cards.
+                var row=Box(x-122,y-29,149,58);
+                FadeArea(Box(x-125,y-22,124,45),shadeRight,Dark(active?.78f:.66f));
+                if(IsOver(Key.Switch,i))ColorRect(row,Alpha(Milk,.13f),28);
+                var label=Box(x-119,y-20,84,27);
+                Txt(label,c.display,Min(active?18:17,83f/Max(1,c.display.Length)),active?Honey:Milk,TextAnchor.MiddleRight,true);
+                bool borrowed=book.Borrowed(i);
+                float bar=borrowed?39:66;
+                if(borrowed)Txt(Box(x-119,y+2,38,20),"试用",13,Honey,TextAnchor.MiddleRight,true);
+                ColorRect(Box(x-36-bar,y+9,bar+2,7),Dark(.69f),3.5f);
+                Fill(Box(x-35-bar,y+10,bar,5),health,health<.3f?Salmon:active?Aqua:Mist);
+                Head(Mid(x,y,active?50:45,active?50:45),num,active);
+                if(!thumb){
+                    SpotDot(new Vector2(x+17,y+16),10,active?Honey:Milk);
+                    Center(x+17,y+15,(i+1).ToString(),14,Night);
+                }
+                Hot(row,Key.Switch,i);
+            }
+        }
+        void FieldButtons()
+        {
+            MiniMap();
+            if(raceOn&&!hudEditing){
                 var timeBox=Mid(W*.5f,53,265,62);ColorRect(timeBox,Dark(.76f),31);
                 Glyph(timeBox.x+32,53,36,"flag",Honey);
                 Center(W*.5f+12,52,raceTime.ToString("0.0")+" s     "+(check+1)+" / "+Courses[Zone].Length,24,Milk);
             }
-            if(!field.cast.Riding)for(int i=0;i<4;i++){
-                var num=book.party[i];var c=roster.cards[num];
-                float y=142+i*78;float x=W-54;
-                bool active=i==book.active;
-                var r=Box(x-154,y-28,172,56);
-                FadeArea(r,shadeRight,Dark(active?.84f:.53f));
-                var label=Box(x-183,y-24,135,31);Txt(label,c.display,active?21:18,active?Honey:Milk,TextAnchor.MiddleRight,true);
-                Fill(Box(x-123,y+14,80,5),hp[num]/MaxLife(num),active?Aqua:Mist);
-                if(book.Borrowed(i))Txt(Box(x-199,y+4,70,25),"试用借位",15,Honey,TextAnchor.MiddleRight,true);
-                Head(Mid(x,y,active?64:55,active?64:55),num,active);
-                if(!thumb){
-                    ColorRect(Mid(x+21,y+21,24,24),Milk,7);Center(x+21,y+20,(i+1).ToString(),15,Night);
-                }
-                Hot(Box(x-151,y-34,192,68),Key.Switch,i);
-            }
-            if(!field.cast.Riding){
+            if(!field.cast.Riding||hudEditing){
+                PartyStrip();
                 float x=W-133,y=H-136;
-                Disc(x,y,120,Key.Hit,"attack",thumb?"":"J",charging?Honey:Milk);
-                Disc(x-143,y+33,92,Key.Skill,"icon-"+Hero.id,"E",Hero.Tint,SkillFollowup?0:coolE[current]);
-                Disc(x-253,y+33,91,Key.Burst,"burst","Q",power[current]>=Hero.cost?Honey:Milk,coolQ[current],power[current]<Hero.cost);
-                Fill(Mid(x-253,y+89,72,5),power[current]/Hero.cost,Honey);
-                Disc(x-83,y-105,76,Key.Dash,"dash","Shift",Milk,evadeDelay>.12f?evadeDelay:0);
-                Disc(x+54,y-118,75,Key.Jump,gliding?"glide":"jump","空格",Milk);
-                if(Nearest(pos,16)!=null||locked!=null)RoundKey(x-187,y-82,55,"lock",Key.Lock,0,locked!=null);
-                if(charging){
-                    Fill(Mid(x,y-76,96,6),heldTime/.47f,Honey);
-                    Center(x,y-91,"松开蓄力",17,Honey,true);
+                using(HudPart(HudId.Hit,Mid(x,y,120,120))){
+                    Disc(x,y,120,Key.Hit,"attack",thumb?"":"J",charging?Honey:Milk);
+                    if(charging){
+                        float side=HudPoint(new Vector2(x,y-109)).y<8?1:-1;
+                        Fill(Mid(x,y+side*76,96,6),heldTime/.47f,Honey);
+                        Center(x,y+side*91,"松开蓄力",17,Honey,true);
+                    }
                 }
-                if(goName.Length>0&&(!InBattle||TrialActive||TrainingBattle)){
-                    float w=Max(218,goName.Length*20+91);
-                    Button(Box(W-421-w*.51f,H*.579f,w,60),(thumb?"":"F  ")+goName,Key.Use,0,"interact",true,19);
+                using(HudPart(HudId.Skill,Mid(x-143,y+33,92,92)))
+                    Disc(x-143,y+33,92,Key.Skill,"icon-"+Hero.id,"E",Hero.Tint,SkillFollowup?0:coolE[current]);
+                using(HudPart(HudId.Burst,Mid(x-253,y+33,91,91))){
+                    Disc(x-253,y+33,91,Key.Burst,"burst","Q",power[current]>=Hero.cost?Honey:Milk,coolQ[current],power[current]<Hero.cost);
+                    Fill(Mid(x-253,y+89,72,5),power[current]/Hero.cost,Honey);
                 }
+                using(HudPart(HudId.Dash,Mid(x-83,y-105,76,76)))
+                    Disc(x-83,y-105,76,Key.Dash,"dash","Shift",Milk,evadeDelay>.12f?evadeDelay:0);
+                using(HudPart(HudId.Jump,Mid(x+54,y-118,75,75))){
+                    Disc(x+54,y-118,75,Key.Jump,gliding?"glide":"jump","空格",GlidePrimed?Honey:Milk);
+                    if(GlidePrimed){
+                        float side=HudPoint(new Vector2(x+54,y-196)).y<8?1:-1;
+                        var ready=Mid(x+54,y-118+side*60,117,31);
+                        ColorRect(ready,Dark(.89f),12);Txt(ready,"再按开翼",17,Honey);
+                    }
+                }
+                if(hudEditing||Nearest(pos,16)!=null||locked!=null)
+                    using(HudPart(HudId.Lock,Mid(x-187,y-82,55,55)))
+                        RoundKey(x-187,y-82,55,"lock",Key.Lock,0,locked!=null);
+                if(hudEditing||goName.Length>0&&(!InBattle||TrialActive||TrainingBattle))
+                    using(HudPart(HudId.Use,UseBox))
+                        Button(UseBox,(thumb?"":"F  ")+(hudEditing?"交互":goName),Key.Use,0,"interact",true,19);
+                PlayerVitals();MovementPad();
             }else{
-                Button(Box(W-246,H-121,209,64),"中途下船",Key.Use,0,"leave",true);
-                Fill(Mid(W*.5f,H-70,336,9),field.cast.Progress,Aqua);
+                string stop=field.cast.Vehicle==1896?"结束乘鲸 · 回登乘处":"结束乘坐";
+                var stopBox=Box(W-313,H-121,277,64);
+                using(HudPart(HudId.Use,stopBox))Button(stopBox,stop,Key.Use,0,"leave",true);
+                using(HudPart(HudId.Life,LifeBox))Fill(Mid(W*.5f,H-70,336,9),field.cast.Progress,Aqua);
             }
-            if(!field.cast.Riding){
-                float m=W*.5f;
-                var r=Mid(m,H-60,370,42);
-                ColorRect(r,Dark(.685f),20);
-                Left(r.x+20,H-62,Hero.display,18,Milk);
-                Fill(Box(r.x+116,H-67,192,13),hp[current]/MaxLife(current),hp[current]>.3f*MaxLife(current)?Aqua:Salmon);
-                if(ActiveWard>0)Fill(Box(r.x+116,H-75,192,5),ActiveWard/75,Honey);
-                Center(r.x+334,H-62,CeilToInt(hp[current]).ToString(),16,Milk);
-                if(runFuel<99.95f||heldSprint)Fill(Mid(m,H-30,214,5),runFuel/100,Honey);
-                if(ActiveWard>0)Glyph(r.x-24,H-60,32,"shield",Honey);
-                if(thumb||stick!=-101){
-                    Vector2 pad=stick!=-101?origin:new Vector2(169,H-170);
+            PracticeHud();
+            using(HudPart(HudId.Camera,Mid(W-198,54,57,57)))RoundKey(W-198,54,57,"camera",Key.Picture);
+            using(HudPart(HudId.Party,Mid(W-126,54,57,57)))RoundKey(W-126,54,57,"party",Key.Party);
+            using(HudPart(HudId.Options,Mid(W-54,54,57,57)))RoundKey(W-54,54,57,"options",Key.Options);
+        }
+        void PlayerVitals()
+        {
+            using var part=HudPart(HudId.Life,LifeBox);
+            float m=W*.5f;
+            var r=Mid(m,H-60,370,42);
+            ColorRect(r,Dark(.685f),20);
+            Left(r.x+20,H-62,Hero.display,18,Milk);
+            Fill(Box(r.x+116,H-67,192,13),hp[current]/MaxLife(current),hp[current]>.3f*MaxLife(current)?Aqua:Salmon);
+            if(ActiveWard>0)Fill(Box(r.x+116,H-75,192,5),ActiveWard/75,Honey);
+            Center(r.x+334,H-62,CeilToInt(hp[current]).ToString(),16,Milk);
+            if(runFuel<99.95f||heldSprint||hudEditing)Fill(Mid(m,H-30,214,5),runFuel/100,Honey);
+            if(ActiveWard>0)Glyph(r.x-24,H-60,32,"shield",Honey);
+        }
+        void MovementPad()
+        {
+            if(DisplayPad){
+                using(HudPart(HudId.Stick,StickBox)){
+                    Vector2 pad=stick!=-101&&!CustomStick?origin:StickBox.center;
                     SpotDot(pad,103,Dark(.25f));SpotDot(pad,85,Alpha(Mist,.24f));SpotDot(pad,81,Dark(.31f));
                     var dot=pad+new Vector2(head.x,-head.y)*69;
                     SpotDot(dot,39,Alpha(Milk,.84f));SpotDot(dot,27,Alpha(Aqua,.66f));
-                    RoundKey(63,H-58,57,"run",Key.Walk,0,walking);
-                }else{
-                    string line=walking?"X  切换跑步":"W A S D  移动     右键拖动视角";
-                    if(heldSprint)line="疾跑中    ·    空格起跳";
-                    FadeArea(Box(-6,H-120,426,120),shadeLeft,Dark(.64f));
-                    Left(24,H-80,line,18,Milk,true);
-                    Left(24,H-45,"C  队伍     M  地图     H  操作",17,Milk,true);
                 }
+                using(HudPart(HudId.Walk,WalkBox))RoundKey(63,H-58,57,"run",Key.Walk,0,walking);
+            }else{
+                string line=walking?"X  切换跑步":"W A S D  移动     右键拖动视角";
+                if(heldSprint)line="疾跑中    ·    空格起跳";
+                FadeArea(Box(-6,H-120,426,120),shadeLeft,Dark(.64f));
+                Left(24,H-80,line,18,Milk,true);
+                Left(24,H-45,"C  队伍     M  地图     H  操作",17,Milk,true);
             }
-            PracticeHud();
-            if(showControls)HelpBar();
         }
         void HelpBar()
         {
             float x=W*.5f,y=H*.46f;
             Plate(Mid(x,y,610,370),Dark(.94f),24);
             Center(x,y-135,"旅途操作",27,Honey);
-            var lines=thumb?new[]{"左侧拖动移动，右侧拖动转向","轻推慢走，长按双箭头疾跑，轻点闪避","腾空后再按跳跃滑翔，再按一次收翼","连续点按普攻可连击，按住后松开蓄力","金色键交互，借影留住动作，守印挡下一击","点击右侧头像换人，右上角编队"}:
-                new[]{"W A S D  移动      右键拖动  环顾      滚轮  远近","X  走跑切换      Shift  闪避或疾跑      T  自动跑","空格  跳跃或滑翔       F  交互或下船       Y  回正","J 或左键  三击，按住后松开蓄力       U  重击","E  战技       Q  爆发       L  锁定       1–4  换人","R  借影     G  守印     C  队伍     M  地图     P  留影"};
-            for(int i=0;i<lines.Length;i++)Center(x,y-72+i*39,lines[i],19,Milk);
+            var lines=thumb?new[]{"拖动摇杆移动，空白处转向","轻推慢走，长按双箭头疾跑，轻点闪避","平地只能跳。高处下落后，空中再连点两下跳跃开翼","滑翔时单点跳跃收翼。点小地图可展开路线","连续点按普攻可连击，按住后松开蓄力","金色键交互，借影留住动作，守印挡下一击","点击头像换人，队伍图标可编队"}:
+                new[]{"W A S D  移动      右键拖动  环顾      滚轮  远近","X  走跑切换      Shift  闪避或疾跑      T  跟路","空格  跳跃或收翼       F  交互或结束乘坐       Y  回正","平地只能跳。高处下落后，空中再连按两下空格开翼","J 或左键  三击，按住后松开蓄力       U  重击","E  战技       Q  爆发       L  锁定       1–4  换人","R  借影     G  守印     C  队伍     M  地图     P  留影"};
+            for(int i=0;i<lines.Length;i++)Center(x,y-86+i*37,lines[i],19,Milk);
             RoundKey(x+260,y-143,45,"close",Key.Hint);
         }
     }

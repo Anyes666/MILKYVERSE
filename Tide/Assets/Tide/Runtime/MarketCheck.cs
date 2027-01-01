@@ -55,7 +55,7 @@ namespace Milk.Tide
             {
                 Verify(MarketStop()==index&&goName==MarketVerb(),"F target "+index+" expected "+MarketVerb()+" got "+goName);
                 Dispatch(Key.Use,0);TickQA(1);
-                Verify(page==Page.Play&&!loading&&!west,"F stayed in game "+index);
+                Verify(page==Page.Play&&!loading,"F stayed in game "+index);
             }
             void SaveLog()=>File.WriteAllLines(Path.Combine(Proof,folder,"walk.csv"),list);
             int bad=0;
@@ -73,7 +73,9 @@ namespace Milk.Tide
                     if(k==32||k==55||k==119)Row(id+"-"+k,start,trapped);
                 }
                 bool safe=trapped==0&&grounded&&minHeight>=start.y-1.19f&&Abs(pos.y-start.y)<1.7f&&Range(pos,start)<12&&page==Page.Play;
-                if(sail>0)Verify(flew,"glide input "+id);
+                // These presses occur during ascent or at most once after
+                // the apex. Keep probing the same lips with ordinary jumps.
+                Verify(!flew&&!wings.Visible,"no glide from ascent taps "+id);
                 if(!safe)bad++;
                 Debug.Log($"TIDE MARKET edge {id} ok={safe} inside={trapped} low={minHeight:F3} high={top:F3} end={pos:F3} air={flew}");
             }

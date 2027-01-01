@@ -19,6 +19,12 @@ namespace Milk.Tide
             var origin = new Vector3(400, 80, -160);
             floor.transform.position = origin - Up * .1f;
             floor.AddComponent<BoxCollider>().size = new Vector3(24, .2f, 24);
+            foreach (float height in new[] { 1.5f, 5f })
+            {
+                var ledge = floor.AddComponent<BoxCollider>();
+                ledge.center = new Vector3(height > 2 ? 6 : -6, height, 0);
+                ledge.size = new Vector3(2, .2f, 2);
+            }
             Physics.SyncTransforms();
 
             try
@@ -48,7 +54,7 @@ namespace Milk.Tide
                             PlayFrame(dt, false);
                             inputFrames++;
                             int advanced = i * 60 / hz;
-                            Verify(page == Page.Play && !loading && !west && window == counter &&
+                            Verify(page == Page.Play && !loading && window == counter &&
                                 counter.logicSteps - start == advanced, $"pacing {hz} frame {inputFrames} steps");
                             observe?.Invoke(i, advanced);
                         }
@@ -83,6 +89,7 @@ namespace Milk.Tide
                     int landedBy = 0;
                     Run(60, (frame, step) =>
                     {
+                        Verify(!gliding&&!GlidePrimed&&!wings.Visible,$"pacing {hz} level jump stays folded");
                         if (hz == 120 && frame == 1)
                             Verify(tapJump && grounded && pos == jumpStart, "pacing 120 retains jump on half step");
                         if (step == 0 || step % 2 != 0) return;
@@ -92,6 +99,40 @@ namespace Milk.Tide
                     });
                     Verify(landedBy == 44 && Abs(apex - 1.194f) < .012f && grounded &&
                         Abs(pos.y - origin.y) < .001f, $"pacing {hz} jump apex={apex:F5} landedBy={landedBy}");
+
+                    // Walk off two ledges using the same input. Keep the
+                    // high ledge's second press across the 120 Hz half-step.
+                    foreach (bool high in new[] { false, true })
+                    {
+                        ResetPlace(origin + new Vector3(high ? 6 : -6, high ? 5 : 1.5f, .7f), 0);
+                        move = Vector2.up;
+                        Run(16);
+                        Verify(!grounded && vertical < 0 && !wings.Visible, $"pacing {hz} free fall");
+                        Dispatch(Key.Jump, 0);
+                        Run(8);
+                        Verify(!gliding && !wings.Visible && GlidePrimed == high, $"pacing {hz} first tap high={high}");
+                        Dispatch(Key.Jump, 0);
+                        Run(2);
+                        Verify(!GlidePrimed && gliding == high && wings.Visible == high, $"pacing {hz} double tap high={high}");
+                        if (high) Dispatch(Key.Jump, 0);
+                        Run(50);
+                        Verify(grounded && !gliding && !wings.Visible && Abs(pos.y - origin.y) < .001f,
+                            $"pacing {hz} ledge landing high={high}");
+                    }
+
+                    ResetPlace(origin + new Vector3(-6, 1.5f, .7f), 0);
+                    move = Vector2.up;
+                    Dispatch(Key.Jump, 0);
+                    Run(24);
+                    Verify(pos.y - origin.y > 2 && vertical < 0, $"pacing {hz} short ledge jump apex");
+                    Dispatch(Key.Jump, 0);
+                    Run(6);
+                    Verify(!GlidePrimed && !wings.Visible, $"pacing {hz} jump height excluded from drop");
+                    Dispatch(Key.Jump, 0);
+                    Run(4);
+                    Verify(!gliding && !wings.Visible, $"pacing {hz} short ledge double tap");
+                    Run(30);
+                    Verify(grounded && Abs(pos.y - origin.y) < .001f, $"pacing {hz} short ledge jump landing");
 
                     ResetPlace(origin, 350);
                     cameraYaw = camYaw = 10;

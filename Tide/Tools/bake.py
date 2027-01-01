@@ -79,6 +79,7 @@ def build_font():
         font.save(cached)
     font=TTFont(cached)
     alphabet=''.join(p.read_text(encoding='utf-8-sig') for p in list((PROJECT/'Assets/Tide/Runtime').glob('*.cs'))+[PROJECT/'景物表.tsv',OUT/'TideRoster.json',OUT/'OldValley/Journey.json'])
+    alphabet += ''.join(p.read_text(encoding='utf-8-sig') for p in OUT.rglob('Journal*.json'))
     alphabet += '一二三四五六七八九十百千万壹贰叁「」『』。，、！……？（）【】～－＋，诶~⇧↑↓←→·－−×÷°％·▶◆◇★☆✓▸！0123456789 '
     subsetter=subset.Subsetter()
     subsetter.populate(unicodes=sorted(set(map(ord,alphabet)).union(range(32,127))))

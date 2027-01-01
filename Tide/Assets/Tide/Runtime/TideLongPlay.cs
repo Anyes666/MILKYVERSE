@@ -239,7 +239,7 @@ namespace Milk.Tide
             if(jump)r.discontinuities++;
             bool drawn=body&&body.activeInHierarchy&&field.root.activeInHierarchy&&cam.cullingMask!=0;
             bool hud=hudFrame==Time.frameCount&&playBatch!=null&&playBatch.Draws>0;
-            if(!hud||!drawn||Time.frameCount!=trace.frame+1||interval<=0||loading||west||page!=Page.Play)r.badFrames++;
+            if(!hud||!drawn||Time.frameCount!=trace.frame+1||interval<=0||loading||page!=Page.Play)r.badFrames++;
             trace.frame=Time.frameCount;
             int engaged=0;
             bool boss=false;
@@ -341,10 +341,10 @@ namespace Milk.Tide
                             double now=Time.realtimeSinceStartupAsDouble;
                             LongSample(trace,path,now,now-last,dt,from,face,actor,stick,sprint);
                             last=now;
-                            if(page!=Page.Play||loading||west||fault!="")break;
+                            if(page!=Page.Play||loading||fault!="")break;
                         }
                         r.termination=page==Page.Down?"defeat":
-                            page!=Page.Play||loading||west||fault!=""?"interrupted":"complete";
+                            page!=Page.Play||loading||fault!=""?"interrupted":"complete";
                     }finally{
                         // Keep the entire attempted segment on a failed route or
                         // managed exception. A failure never triggers a retry.
@@ -362,7 +362,7 @@ namespace Milk.Tide
                         Debug.Log($"TIDE LONG defeat={id} invalid=true afterSample=Again position={pos}");
                         yield return null;
                     }
-                    Verify(page==Page.Play&&!loading&&!west&&fault=="","long replay interrupted "+id);
+                    Verify(page==Page.Play&&!loading&&fault=="","long replay interrupted "+id);
                 }
                 Verify(failed==0&&(!formal||serial==48),"long replay invalid segments "+failed);
                 File.WriteAllText(Path.Combine(dir,"complete.txt"),serial.ToString());

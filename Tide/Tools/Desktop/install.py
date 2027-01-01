@@ -1,4 +1,4 @@
-"""Assemble Unity's local desktop page without changing the old game entry."""
+"""Assemble the Unity main-world desktop release."""
 
 import argparse
 from hashlib import sha256
@@ -8,18 +8,21 @@ import re
 from shutil import copyfile
 import tempfile
 
+from launch import APP_ICON, FILES, RELEASE_VERSION, SAFE_NAME
+
 
 HERE = Path(__file__).resolve().parent
 TIDE = HERE.parents[1]
 ROOT = TIDE.parent
-FILES = {
-    "loader": ".loader.js",
-    "data": ".data",
-    "framework": ".framework.js",
-    "code": ".wasm",
-}
-SAFE_NAME = re.compile(r"[A-Za-z0-9_-][A-Za-z0-9_.-]*\Z")
+ICON_SOURCE = TIDE / "Assets/Brand/StarCat.png"
 LOADER_SUFFIX = FILES["loader"]
+LEGACY_FRAMEWORK_MARKERS = (b"../adventure.html", b"TideOpenLegacy", b"TideWest:", b"milk.tide.link.")
+
+
+def require_main_world(artifacts):
+    framework = artifacts["framework"].read_bytes()
+    if any(marker in framework for marker in LEGACY_FRAMEWORK_MARKERS):
+        raise ValueError("Unity WebGL 构建仍含旧网页入口，请重新构建主世界。")
 
 
 def unity_artifacts(source):
@@ -51,7 +54,12 @@ def unity_artifacts(source):
         if stream.read(4) != b"\x00asm":
             raise ValueError(f"文件不是未压缩的 WebAssembly：{artifacts['code']}")
     version = re.search(r'\bproductVersion\s*:\s*["\']([^"\']+)["\']', index)
-    return artifacts, version[1] if version else "1.1.0"
+    if not version or version[1] != RELEASE_VERSION:
+        raise ValueError(f"需要风起千屿 {RELEASE_VERSION} 主世界的 Unity WebGL 构建。")
+    if (source / "StreamingAssets/game").exists():
+        raise ValueError("Unity WebGL 构建仍内置旧网页资源，请重新构建主世界。")
+    require_main_world(artifacts)
+    return artifacts, version[1]
 
 
 def digest(path):
@@ -88,6 +96,7 @@ def install_shell(destination):
         "launch/launch.css": HERE / "launch.css",
         "launch/launch.js": HERE / "launch.js",
         "launch/pier.jpg": HERE / "pier.jpg",
+        APP_ICON: ICON_SOURCE,
         "launch/crest.png": TIDE / "Assets/Resources/HudArt/crest.png",
         "launch/divider.png": TIDE / "Assets/Resources/HudArt/divider.png",
     }
@@ -143,8 +152,6 @@ def install(source, destination, *, shell_only=False):
     if manifest is not None:
         payload = json.dumps(manifest, ensure_ascii=False, indent=2) + "\n"
         atomic_write(destination / "Build/manifest.json", payload.encode("utf-8"))
-        road = {"format": 1, "revision": manifest["revision"]}
-        atomic_write(destination / "road.json", (json.dumps(road) + "\n").encode("utf-8"))
     return manifest
 
 

@@ -51,6 +51,11 @@ const styleParts=await Promise.all(['valley.css','duet.css','pack.css','office.c
 await writeFile(new URL('valley.css',output),styleParts.join('\n').trimEnd()+'\n');
 for(const path of ['title.css','journeyMenu.js'])await copyFile(new URL('src/'+path,import.meta.url),new URL(path,output));
 for(const [entry,resources] of [['index.html',['title.css','journeyMenu.js']],['adventure.html',['runtime/valley.js','valley.css']]]){
+  // The public directory must never gain a second playable entry on rebuild.
+  if(!preview){
+    await copyFile(new URL('src/mainEntry.html',import.meta.url),new URL(entry,output));
+    continue;
+  }
   let html=await readFile(new URL('src/'+entry,import.meta.url),'utf8');
   for(const path of [...resources,'assets/portrait-frog.webp']){
     const digest=createHash('sha256').update(await readFile(new URL(path,output))).digest('hex').slice(0,12);

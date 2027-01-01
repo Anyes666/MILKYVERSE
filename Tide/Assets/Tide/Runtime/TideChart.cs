@@ -5,14 +5,16 @@ using static UnityEngine.Mathf;
 
 namespace Milk.Tide
 {
-    // Project exactly the same top surfaces as the movement controller. Both
-    // the camera and the map keep north fixed. One texture per visited area.
+    // Project the movement controller's top surfaces. North is fixed on the
+    // chart even when the camera turns. Only the hub has additional layers.
     sealed class TideChart
     {
         int N=512;
         public Texture2D paper { get; private set; }
         Vector3 mid,home;
         Texture2D settlement,lanes;
+        readonly ResourceRequest[] details=new ResourceRequest[4];
+        readonly Texture2D[] tiles=new Texture2D[4];
         float span;
         public Vector3 focus;
         public float zoom=1;
@@ -31,24 +33,102 @@ namespace Milk.Tide
             zoom=Clamp(zoom*factor,1,settlement?24:6);
             focus=anchor;Move(default,1);
         }
-        public void Paint(Rect screen,TideHudBatch batch)
+        // Keep the point under the previous midpoint under the new one,
+        // even when the zoom limit truncates a pinch or scroll step.
+        public void ZoomAt(float factor,Rect screen,Vector2 before,Vector2 after)
         {
-            void Layer(Texture2D tex,Vector3 center,float w,float h)
+            Vector3 Offset(Vector2 p)=>new Vector3(p.x-screen.center.x,0,screen.center.y-p.y)*(Span/screen.width);
+            var anchor=focus+Offset(before);
+            zoom=Clamp(zoom*factor,1,settlement?24:6);
+            focus=anchor-Offset(after);
+            Move(default,1);
+        }
+        // Separate viewports let the running compass follow the player
+        // without overwriting the focus, zoom or drag state of the atlas.
+        public readonly struct View
+        {
+            public readonly Vector3 center;
+            public readonly float width;
+            public View(Vector3 at,float span){center=at;width=span;}
+            public Vector2 Place(Vector3 p,Rect r)=>new Vector2(
+                r.center.x+(p.x-center.x)*r.width/width,r.center.y-(p.z-center.z)*r.height/width);
+        }
+        public View Atlas=>new View(focus,Span);
+        // IMGUI has no circular mask for an arbitrary source UV rectangle.
+        // Join adjacent scanlines with identical limits in the fallback path.
+        public static void DiscLayer(Rect disc,TideHudBatch batch,Rect dst,Texture2D tex,Rect uv,Color tint,Material mask)
+        {
+            if(dst.width<=0||dst.height<=0||tint.a<=.003f)return;
+            if(batch!=null){batch.Region(dst,tex,uv,tint,disc);return;}
+            if(mask&&uv.width>0&&uv.height>0){
+                // Light mode uses the native screen, not the reduced scene target.
+                // Recover the disc-relative pixel from each clipped tile's UVs.
+                float u=dst.width/uv.width,v=dst.height/uv.height;
+                mask.SetVector("_Placement",new Vector4(u,-v,dst.x-disc.center.x-uv.x*u,dst.yMax-disc.center.y+uv.y*v));
+                mask.SetVector("_DiscTint",tint);mask.SetFloat("_Radius",disc.width*.5f);
+                Graphics.DrawTexture(dst,tex,uv,0,0,0,0,Color.white,mask);
+                return;
+            }
+            var old=GUI.color;
+            GUI.color=old*tint;
+            try{
+                var c=disc.center;
+                float radius=disc.width*.5f,top=dst.y,left=0,right=0;
+                int first=Max(0,FloorToInt(dst.y-disc.y));
+                int last=Min(RoundToInt(disc.height),CeilToInt(dst.yMax-disc.y));
+                for(int i=first;i<=last;i++){
+                    float y=disc.y+i,dy=y+.5f-c.y;
+                    float dx=Sqrt(Max(0,radius*radius-dy*dy));
+                    float x0=Max(dst.x,Round(c.x-dx)),x1=Min(dst.xMax,Round(c.x+dx));
+                    if(i<last&&x0==left&&x1==right)continue;
+                    float bottom=Min(y,dst.yMax);
+                    if(right>left&&bottom>top){
+                        var strip=Rect.MinMaxRect(left,top,right,bottom);
+                        float u=uv.width/dst.width,v=uv.height/dst.height;
+                        GUI.DrawTextureWithTexCoords(strip,tex,new Rect(uv.x+(left-dst.x)*u,
+                            uv.y+(dst.yMax-bottom)*v,strip.width*u,strip.height*v));
+                    }
+                    top=Max(dst.y,y);left=x0;right=x1;
+                }
+            }finally{GUI.color=old;}
+        }
+
+        public void Paint(Rect screen,TideHudBatch batch)=>Paint(screen,batch,Atlas,Color.white,true);
+        public void Paint(Rect screen,TideHudBatch batch,View view,Color tint,bool fine=false,Material mask=null)
+        {
+            void Layer(Texture2D tex,Vector3 center,float w,float h,int tile=-1)
             {
-                Vector2 c=Place(center,screen);
-                float sw=w*screen.width/Span,sh=h*screen.height/Span;
+                Vector2 c=view.Place(center,screen);
+                float sw=w*screen.width/view.width,sh=h*screen.height/view.width;
                 float x=c.x-sw*.5f,y=c.y-sh*.5f;
                 var dst=Rect.MinMaxRect(Max(x,screen.x),Max(y,screen.y),
                     Min(x+sw,screen.xMax),Min(y+sh,screen.yMax));
                 if(dst.width<=0||dst.height<=0)return;
+                if(tile>=0&&!tex){
+                    if(details[tile]==null)details[tile]=Resources.LoadAsync<Texture2D>("OldValley/TideDetail"+tile);
+                    if(!details[tile].isDone)return;
+                    tiles[tile]=tex=details[tile].asset as Texture2D;
+                    if(!tex)return;
+                }
                 var uv=new Rect((dst.x-x)/sw,1-(dst.yMax-y)/sh,dst.width/sw,dst.height/sh);
-                if(batch!=null)batch.Region(dst,tex,uv);
+                if(!fine)DiscLayer(screen,batch,dst,tex,uv,tint,mask);
+                else if(batch!=null)batch.Region(dst,tex,uv,tint);
                 else GUI.DrawTextureWithTexCoords(dst,tex,uv);
             }
             if(settlement){
                 var center=HomeValley.Offset+new Vector3(0,0,214);
                 Layer(paper,center,1040,1060);
-                Layer(lanes,center,1040,1060);
+                // survey-valley.webp spans [-260,260] × [-100,474] in the
+                // original valley. Quadrants run NW, NE, SW, SE, north up.
+                if(fine&&screen.width/view.width>2.8f){
+                    for(int i=0;i<4;i++){
+                        var at=HomeValley.Offset+new Vector3((i%2)*260-130,0,330.5f-(i/2)*287);
+                        Layer(tiles[i],at,260,287,i);
+                    }
+                }
+                // The coarse baked network is several metres wide. Switch to
+                // the authored centre lines at close range to preserve roofs.
+                if(!fine||view.width>220)Layer(lanes,center,1040,1060);
                 Layer(settlement,mid,1/unit,1/unit);
             }else Layer(paper,mid,1/unit,1/unit);
         }
@@ -83,7 +163,7 @@ namespace Milk.Tide
         readonly Color32[] ink=new Color32[12];
 
         public Vector2 Place(Vector3 v, Rect r)
-            =>new Vector2(r.center.x+(v.x-focus.x)/Span*r.width,r.center.y-(v.z-focus.z)/Span*r.height);
+            =>Atlas.Place(v,r);
         Vector2 Pixel(Vector3 v)=>new Vector2((.5f+(v.x-mid.x)*unit)*N,(.5f+(v.z-mid.z)*unit)*N);
 
         // Built once per fixed shoreline, before a practice bridge or other
@@ -104,7 +184,7 @@ namespace Milk.Tide
             }
             // Include both hillside loops and maintain at least the original
             // 3.44 texels/metre in the harbour. The old atlas never moves.
-            if(area.valley){N=640;min=new Vector3(-106,0,-108);max=new Vector3(59,0,66);}
+            if(area.valley){N=1024;min=new Vector3(-106,0,-108);max=new Vector3(59,0,66);}
             mid=(min+max)*.5f;
             unit=(area.valley?.956f:.848f)/Max(max.x-min.x,max.z-min.z,10);
             span=area.valley?1140:1/unit;
@@ -120,6 +200,9 @@ namespace Milk.Tide
                 if(layer!=8&&layer!=9)continue;
                 if(area.valley&&col.bounds.max.x< -112)continue;
                 Transform t=col.transform;
+                // The two drawbridge states are authored together. Only
+                // show the usable shortcut from the active slot at draw time.
+                if(area.valley&&t.parent!=area.root&&t.parent&&t.parent.name.StartsWith("检修 · "))continue;
                 if(col is BoxCollider b){
                     Vector3 r=t.right*(b.size.x*.5f),f=t.forward*(b.size.z*.5f);
                     Vector3 p=t.TransformPoint(b.center)+t.up*(b.size.y*.5f);

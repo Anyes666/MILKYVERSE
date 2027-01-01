@@ -1,8 +1,4 @@
-"""Generate the offline OldValley Android library and Unity StreamingAssets.
-
-Run python -B valley/android/tideUnity.py after building game/. No Unity,
-standalone APK, keystore, Gradle configuration or release pipeline is involved.
-"""
+"""Verify the Unity main-world APK or prepare an isolated legacy test build."""
 import argparse
 import json
 from pathlib import Path
@@ -19,6 +15,10 @@ from tide import ACTIVITY, ANDROID, JAR, ROOT, SRC, TOOLS, VALLEY, WORK, run, we
 ASSETS = VALLEY.parent / 'Tide/Assets'
 PLUGIN = ASSETS / 'Plugins/Android/OldValley.aar'
 STREAMING = ASSETS / 'StreamingAssets/game'
+PRODUCT_PACKAGE = web.PACKAGE + '.tideunity'
+PRODUCT_VERSION = '1.3.2'
+PRODUCT_CODE = 32
+UNITY_ACTIVITY = 'com.unity3d.player.UnityPlayerActivity'
 BRIDGE = """package game.milkwa.echovalley;
 
 import android.app.Activity;
@@ -325,7 +325,7 @@ def stage(game, work, hashes, aar):
                 runtimeSha256=hashes['runtime/valley.js'], aarSha256=web.file_digest(PLUGIN))
 
 
-def verify_apk(apk, hashes):
+def verify_legacy_apk(apk, hashes):
     """Verify Unity merged the activity/bridge and kept every old game byte."""
     badging = subprocess.check_output([TOOLS / 'aapt.exe', 'dump', 'badging', apk]).decode('utf8', errors='replace')
     match = re.search(r"^package: name='([^']+)'", badging, re.MULTILINE)
@@ -355,20 +355,64 @@ def verify_apk(apk, hashes):
                 runtimeSha256=hashes['runtime/valley.js'], manifestActivity=ACTIVITY)
 
 
+def verify_apk(apk):
+    """Reject the old web runtime and platform bridge from a player APK."""
+    badging = subprocess.check_output([TOOLS / 'aapt.exe', 'dump', 'badging', apk]).decode('utf8', errors='replace')
+    version = re.search(r"^package: name='([^']+)'.*?versionCode='(\d+)'.*?versionName='([^']+)'", badging, re.MULTILINE)
+    web.require(version is not None and version.groups() == (PRODUCT_PACKAGE, str(PRODUCT_CODE), PRODUCT_VERSION),
+                f'Expected the Unity main-world application, version {PRODUCT_VERSION} ({PRODUCT_CODE})')
+    launchers = re.findall(r"^launchable-activity: name='([^']+)'", badging, re.MULTILINE)
+    web.require(launchers == [UNITY_ACTIVITY], 'Expected a single Unity launcher activity')
+    tree = subprocess.check_output([TOOLS / 'aapt.exe', 'dump', 'xmltree', apk, 'AndroidManifest.xml']).decode('utf8', errors='replace')
+    web.require('ValleyActivity' not in tree and 'OldValley' not in tree, 'Legacy Android bridge in manifest')
+    markers = (
+        b'Lgame/milkwa/echovalley/OldValley;', b'Lgame/milkwa/echovalley/ValleyActivity;',
+        b'/game/return-to-pier', b'window.valleyBack()', b'window.valleyLeavePier',
+    )
+    with ZipFile(apk) as package:
+        entries = package.namelist()
+        disallowed = []
+        for name in entries:
+            lower = name.lower().rstrip('/')
+            if (lower == 'assets/game' or lower.startswith('assets/game/')
+                    or re.search(r'/streamingassets/game(?:/|$)', lower)
+                    or lower.endswith(('/runtime/valley.js', '/journeymenu.js', '/adventure.html', '/oldvalley.aar'))):
+                disallowed.append(name)
+        web.require(not disallowed, 'Legacy resources in the Unity APK: ' + ', '.join(disallowed[:10]))
+        dex_files = [name for name in entries if re.fullmatch(r'classes\d*\.dex', name)]
+        web.require(bool(dex_files), 'Unity APK has no classes.dex')
+        for name in dex_files:
+            data = package.read(name)
+            web.require(not any(marker in data for marker in markers), 'Legacy Android bridge in ' + name)
+    certificate = subprocess.check_output(
+        ['java', '-jar', TOOLS / 'lib/apksigner.jar', 'verify', '--print-certs', apk]
+    ).decode('utf8', errors='replace')
+    debug_certificate = bool(re.search(r'^Signer #\d+ certificate DN: .*\bCN=Android Debug\b', certificate, re.MULTILINE))
+    return dict(package=PRODUCT_PACKAGE, apkSha256=web.file_digest(apk), version=PRODUCT_VERSION,
+                code=PRODUCT_CODE, bytes=Path(apk).stat().st_size, manifestActivity=UNITY_ACTIVITY,
+                legacyWebEntries=0, legacyDexBridge=False, signatureVerified=True, debugCertificate=debug_certificate)
+
+
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--before', action='store_true', help='Use the pre-change build for initial integration')
+    parser.add_argument('--legacy-dev', action='store_true', help='Use legacy development resources and checks')
+    parser.add_argument('--before', action='store_true', help='Use the historical legacy reference build')
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument('--check', action='store_true', help='Validate inputs and compile in scratch without importing')
-    mode.add_argument('--verify-apk', type=Path, help='Compare a local Unity APK against game/ without importing')
+    mode.add_argument('--verify-apk', type=Path, help='Verify the APK has only the Unity main-world player')
     args = parser.parse_args()
+    if not args.legacy_dev:
+        if not args.verify_apk or args.before or args.check:
+            parser.error('Use --verify-apk for the main world, or --legacy-dev for the isolated old build.')
+        print(json.dumps(verify_apk(args.verify_apk)))
+        sys.exit(0)
     game = (ROOT / 'before/game' if args.before else VALLEY.parent / 'game').resolve()
     WORK.mkdir(parents=True, exist_ok=True)
     with TemporaryDirectory(dir=WORK, prefix='unity-') as tmp:
         working = Path(tmp)
         files = old_files(game)
         if args.verify_apk:
-            print(json.dumps(verify_apk(args.verify_apk, files)))
+            print(json.dumps(verify_legacy_apk(args.verify_apk, files)))
         elif args.check:
             aar = library(working)
             print(len(files), 'old valley resources checked', web.file_digest(aar))

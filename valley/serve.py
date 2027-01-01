@@ -175,10 +175,19 @@ def same_build(port, directory):
 
 def run():
     p = argparse.ArgumentParser()
-    p.add_argument('--port', type=int, default=8765)
+    p.add_argument('--port', type=int)
     p.add_argument('--host', default='127.0.0.1')
     p.add_argument('--open', action='store_true')
     a = p.parse_args()
+    launcher = HERE.parent / 'Tide/Tools/Desktop/launch.py'
+    if launcher.is_file():
+        if a.host not in ('127.0.0.1', 'localhost'):
+            p.error('主世界只在本机地址提供服务。')
+        sys.path.insert(0, str(launcher.parent))
+        from launch import run_player
+        return run_player(launcher.parents[3] / 'game', 8765 if a.port is None else a.port, a.open)
+    if a.port is None:
+        a.port = 8765
     url = 'http://127.0.0.1:' + str(a.port) + '/game/'
     if not (DEFAULT / 'index.html').exists():
         raise SystemExit('请先完整解压游戏，再运行启动脚本。')

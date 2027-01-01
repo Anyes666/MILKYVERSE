@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>风起千屿</title>
+<link rel="icon" type="image/png" href="tide/launch/star-cat.png">
+<style>body{background:#102c36;color:#fff4d1;font:18px/1.8 system-ui;text-align:center;margin:20vh auto;padding:0 1em}h1{letter-spacing:.18em}</style>
+<h1>风起千屿</h1>
+<p>电脑上请完整解压后，双击「启动风起千屿.bat」。</p>
+<script>
+if (location.protocol === "http:" || location.protocol === "https:") {
+  const target = new URL("./tide/", location.href);
+  const slot = new URL(location.href).searchParams.get("journey");
+  if (["1","2","3"].includes(slot)) target.searchParams.set("journey", slot);
+  location.replace(target.href);
+}
+</script>
+</html>

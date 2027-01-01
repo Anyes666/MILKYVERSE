@@ -1,4 +1,4 @@
-"""Drive the shipped adventure in a fresh Chrome context, using ordinary keyboard and mouse inputs."""
+"""Regression-test the archived adventure in a disposable, loopback-only test context."""
 import hashlib
 import json
 import math
@@ -695,5 +695,33 @@ def main():
             browser.close()
 
 
+def run_isolated():
+    import functools
+    import sys
+    import threading
+    global ORIGIN
+    sys.path.insert(0, str(ROOT / 'valley'))
+    from serve import GameFiles, ValleyServer
+
+    # Only this test process serves the old template. Never point tests at a
+    # running player's port, and never restore an old HTML page under game/.
+    class Fixture(GameFiles):
+        def translate_path(self, path):
+            if urlsplit(path).path == '/game/adventure.html':
+                return str(ROOT / 'valley/src/adventure.html')
+            return super().translate_path(path)
+
+    handler = functools.partial(Fixture, directory=str(ROOT / 'game'))
+    with ValleyServer(('127.0.0.1', 0), handler) as server:
+        ORIGIN = f'http://127.0.0.1:{server.server_port}/game/'
+        worker = threading.Thread(target=server.serve_forever, daemon=True)
+        worker.start()
+        try:
+            main()
+        finally:
+            server.shutdown()
+            worker.join()
+
+
 if __name__ == '__main__':
-    main()
+    run_isolated()

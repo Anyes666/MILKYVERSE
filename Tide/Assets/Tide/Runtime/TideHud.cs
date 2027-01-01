@@ -107,7 +107,13 @@ namespace Milk.Tide
             RefreshDensity();
             Rect inset=inspectBatch&&cam&&cam.targetTexture?new Rect(0,0,UiW,UiH):Screen.safeArea;
             if(inset.width<8||inset.height<8)inset=new Rect(0,0,UiW,UiH);
-            scale=Max(.1f,Min(inset.width/1360f,inset.height/770f));
+            var nextScale=Max(.1f,Min(inset.width/1360f,inset.height/770f));
+            if(scale>0&&(scale!=nextScale||offsetX!=inset.x||offsetY!=UiH-inset.yMax||
+                Abs(W-inset.width/nextScale)>.1f||Abs(H-inset.height/nextScale)>.1f)){
+                ReleaseLayoutPointer(true);targets.Clear();hudOrder.Clear();
+                if(stick!=-101){stick=-101;move=head=Vector2.zero;}
+            }
+            scale=nextScale;
             offsetX=inset.x;offsetY=UiH-inset.yMax;
             W=inset.width/scale;H=inset.height/scale;
         }
@@ -135,6 +141,7 @@ namespace Milk.Tide
             Camera.onPostRender-=FinishHud;
             ReleasePicture();
             playBatch?.Dispose();
+            if(chartMask)Destroy(chartMask);
             foreach(var tex in new[]{shadeLeft,shadeRight,shadeDown,shadeUp})if(tex)Destroy(tex);
             Time.timeScale=1;
         }
@@ -153,6 +160,7 @@ namespace Milk.Tide
         static Rect Shift(Rect r,float x,float y)=>Box(r.x+x,r.y+y,r.width,r.height);
         void ColorRect(Rect r,Color c,float radius=0)
         {
+            r=HudRect(r);c=HudTint(c);radius=HudLength(radius);
             if(c.a<=.003f||r.width<=.05f||r.height<=.05f)return;
             if(drawing!=null){drawing.Quad(Px(r),null,c,radius*scale);return;}
             GUI.DrawTexture(Px(r),Texture2D.whiteTexture,ScaleMode.StretchToFill,true,0,c,0,radius*scale);
@@ -160,6 +168,7 @@ namespace Milk.Tide
         void SpotDot(Vector2 center,float r,Color c)=>ColorRect(Mid(center.x,center.y,r*2,r*2),c,r);
         void FadeArea(Rect r,Texture2D t,Color c)
         {
+            r=HudRect(r);c=HudTint(c);
             if(drawing!=null){drawing.Quad(Px(r),t,c);return;}
             GUI.DrawTexture(Px(r),t,ScaleMode.StretchToFill,true,0,c,0,0);
         }
@@ -174,6 +183,7 @@ namespace Milk.Tide
         }
         void Image(Rect r,string asset,Color c,float radius=0)
         {
+            r=HudRect(r);c=HudTint(c);radius=HudLength(radius);
             if(c.a<=.01f)return;
             Texture2D t=Icon(asset,out var uv);
             if(!t)return;
@@ -185,11 +195,11 @@ namespace Milk.Tide
             if(angle==0){Image(Mid(x,y,size,size),asset,c);return;}
             if(drawing!=null){
                 var tex=Icon(asset,out var uv);
-                if(tex&&c.a>.01f)drawing.Quad(Px(Mid(x,y,size,size)),tex,c,0,angle,new Vector2(offsetX+x*scale,offsetY+y*scale),uv);
+                if(tex&&c.a>.01f)drawing.Quad(Px(HudRect(Mid(x,y,size,size))),tex,HudTint(c),0,angle,HudPivot(x,y),uv);
                 return;
             }
             var matrix=GUI.matrix;
-            GUIUtility.RotateAroundPivot(angle,new Vector2(offsetX+x*scale,offsetY+y*scale));
+            GUIUtility.RotateAroundPivot(angle,HudPivot(x,y));
             Image(Mid(x,y,size,size),asset,c);
             GUI.matrix=matrix;
         }
@@ -197,12 +207,12 @@ namespace Milk.Tide
         {
             Vector2 d=b-a;
             if(drawing!=null){
-                drawing.Quad(Px(Box(a.x,a.y-thickness*.5f,d.magnitude,thickness)),null,tint,thickness*.5f*scale,
-                    Atan2(d.y,d.x)*Rad2Deg,new Vector2(offsetX+a.x*scale,offsetY+a.y*scale));
+                drawing.Quad(Px(HudRect(Box(a.x,a.y-thickness*.5f,d.magnitude,thickness))),null,HudTint(tint),HudLength(thickness)*.5f*scale,
+                    Atan2(d.y,d.x)*Rad2Deg,HudPivot(a.x,a.y));
                 return;
             }
             var matrix=GUI.matrix;
-            GUIUtility.RotateAroundPivot(Atan2(d.y,d.x)*Rad2Deg,new Vector2(offsetX+a.x*scale,offsetY+a.y*scale));
+            GUIUtility.RotateAroundPivot(Atan2(d.y,d.x)*Rad2Deg,HudPivot(a.x,a.y));
             ColorRect(Box(a.x,a.y-thickness*.5f,d.magnitude,thickness),tint,thickness*.5f);
             GUI.matrix=matrix;
         }
@@ -218,6 +228,7 @@ namespace Milk.Tide
         }
         void Txt(Rect r,string value,float size,Color c,TextAnchor anchor=TextAnchor.MiddleCenter,bool shadow=false,bool wrap=false)
         {
+            r=HudRect(r);c=HudTint(c);size=HudLength(size);
             if(string.IsNullOrEmpty(value)||c.a<.01f)return;
             if(drawing!=null){
                 drawing.Text(Px(r),value,Max(9,RoundToInt(size*scale)),c,anchor,shadow?Max(1,scale*1.8f):0,wrap);
@@ -246,7 +257,13 @@ namespace Milk.Tide
             bool hot=IsOver(key,v);
             var text=light?Night:Milk;
             Plate(r,light?(hot?Milk:Honey):hot?Ink:Dark(.91f),r.height*.43f);
-            if(icon!="")Glyph(r.center.x-label.Length*size*.5f-6,r.center.y,Min(37,r.height*.63f),icon,text);
+            if(icon!=""){
+                float dia=Min(37,r.height*.63f);
+                float advance=0;
+                foreach(char ch in label)advance+=size*(ch<128?(ch==' '?.34f:.63f):1);
+                float gx=Max(r.x+dia*.5f+8,r.center.x-advance*.5f-8);
+                Glyph(gx,r.center.y,dia,icon,text);
+            }
             Txt(Shift(r,icon==""?0:16,-1),label,size,text);
             Hot(r,key,v);
         }
@@ -271,7 +288,7 @@ namespace Milk.Tide
             Image(r,"Heads/"+card.id,Snow,r.height*.5f);
         }
         int hudFrame=-1;
-        bool BatchReady=>playBatch!=null&&!west&&fault==""&&
+        bool BatchReady=>playBatch!=null&&fault==""&&
             (loading||field!=null);
 #if UNITY_EDITOR
         bool inspectBatch;
@@ -310,15 +327,17 @@ namespace Milk.Tide
         }
         void DrawHud()
         {
-            if(loading||fault!=""||west)DrawLoad();
+            if(loading||fault!="")DrawLoad();
             else if(field!=null){
                 switch(page){
                     case Page.Title:DrawTitle();break;
+                    case Page.Journal:JournalHud();break;
                     case Page.Play:PlayHud();break;
                     case Page.Party:PartyHud();break;
                     case Page.Glass:GlassHud();break;
                     case Page.Map:MapHud();break;
                     case Page.Settings:SettingsHud();break;
+                    case Page.Layout:LayoutHud();break;
                     case Page.Memo:MemoHud();break;
                     case Page.Meter:MinutePage();break;
                     case Page.Photo:PhotoHud();break;
@@ -331,7 +350,7 @@ namespace Milk.Tide
                 }
                 if(delayNote>0){
                     float f=Min(1,delayNote*4);
-                    float y=HearthOpen?H-193:page==Page.Play?H*.735f:H-138;
+                    float y=page==Page.Title?H*.14f:HearthOpen?H-193:page==Page.Play?H*.735f:H-138;
                     float w=Min(820,Max(198,notice.Length*21+66));
                     ColorRect(Mid(W*.5f,y,w,44),Dark(.79f*f),22);
                     Center(W*.5f,y,notice,19,Alpha(Milk,f));
@@ -341,6 +360,7 @@ namespace Milk.Tide
             if(Inside){
                 Button(Box(22,exitY,exitWidth,exitHeight),"退出 · 回门外",Key.Exit,0,"leave",true,19);
             }
+            if(hudEditing)return;
             DrawMinuteBadge();
             if(showStats&&field!=null){
                 string label=FrameDisplay();
@@ -352,10 +372,10 @@ namespace Milk.Tide
             Cover(Night);
             Bleed(Box(0,0,W,H),shadeUp,new Color(.09f,.49f,.53f,.7f));
             Image(Mid(W*.5f,H*.386f,328,246),"crest",Snow);
-            string name=fault!=""?fault:west?"继续原旅程":Inside?Region[gate+1]:ProductTitle;
+            string name=fault!=""?fault:Inside?Region[gate+1]:ProductTitle;
             Center(W*.5f,H*.62f,name,33,Milk);
             if(fault==""){
-                Fill(Mid(W*.5f,H*.71f,372,5),west?.88f:loadAmount,Honey);
+                Fill(Mid(W*.5f,H*.71f,372,5),loadAmount,Honey);
                 Center(W*.5f,H*.79f,Inside?"穿过潮光，随时可返回原门外":"海风正穿过风车叶片",18,Mist);
             }
         }
@@ -368,14 +388,20 @@ namespace Milk.Tide
             Center(x,y-18,ProductTitle,72,Milk,true);
             Image(Mid(x,y+34,396,49),"divider",Snow);
             Center(x,y+88,"寄 往 明 天",35,Honey,true);
-            Button(Mid(x,y+208,324,75),"启程",Key.Start,0,"play",true,29);
+            Button(Mid(x,y+208,324,75),CanImportArchive&&Time.unscaledTimeAsDouble<declineArchiveUntil?"跳过接续，启程":"启程",Key.Start,0,"play",true,27);
             for(int j=0;j<3;j++){
                 var r=Mid(x+(j-1)*115,y+290,105,48);
                 ColorRect(r,Dark(journey==j+1?.88f:.42f),24);
                 Txt(r,"旅程 "+(j+1),18,journey==j+1?Honey:Milk);
                 Hot(r,Key.Slot,j+1);
             }
-            Txt(Box(W-450,H-55,422,37),"体验版 1.3.0  ·  手机表现待验证",17,Alpha(Milk,.9f),TextAnchor.MiddleRight,true);
+            if(!string.IsNullOrEmpty(ArchiveStatus)){
+                float ax=W*.75f,ay=H*.72f;
+                ColorRect(Mid(ax,ay,W*.415f,CanImportArchive?155:76),Dark(.75f),21);
+                Txt(Mid(ax,ay-(CanImportArchive?35:0),W*.39f,60),ArchiveStatus,17,Milk);
+                if(CanImportArchive)Button(Mid(ax,ay+29,295,53),"接续到旅程 "+journey,Key.Archive,journey,"check",true,20);
+            }
+            Txt(Box(W-450,H-55,422,37),"体验版 1.3.2",17,Alpha(Milk,.9f),TextAnchor.MiddleRight,true);
         }
     }
 }

@@ -65,7 +65,7 @@ namespace Milk.Tide
         }
         void VerifyValley(){
             var map=Area.valley;
-            Verify(map&&map.data.sites.Length==141&&map.distinct.Count==119&&map.data.plots.Length==48,"original addresses");
+            Verify(map&&map.data.sites.Length==146&&map.distinct.Count==124&&map.data.plots.Length==48,"original addresses and five dinner stops");
             var failures=0;var access=0;
             foreach(var site in map.data.sites){
                 bool ok=false;

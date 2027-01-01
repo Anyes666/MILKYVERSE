@@ -1,0 +1,11 @@
+{
+  "/": "/game/tide/",
+  "/game/": "/game/tide/",
+  "/game/adventure.html?legacy=1&journey=3": "/game/tide/?journey=3",
+  "/adventure.html?trial=play": "/game/tide/",
+  "/index.html?event=home": "/game/tide/",
+  "/game/tide/?fromPier=1&view=nature": "/game/tide/",
+  "/game/tide/?road=west&journey=2": "/game/tide/?journey=2",
+  "/game/runtime/valley.js": 404,
+  "/runtime/valley.js": 404
+}

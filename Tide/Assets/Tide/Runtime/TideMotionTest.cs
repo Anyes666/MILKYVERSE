@@ -567,6 +567,8 @@ namespace Milk.Tide
         IEnumerator MotionField(string dir,bool full)
         {
             int original=current,mask=0;
+            var from=pos;var facingBefore=yaw;
+            ResetPlace(new Vector3(-97,2.646f,-20.6f),180);
             bool glideSeen=false,foldSeen=false,relaySeen=false;
             int combo=0;
             var grip=new GripTrace(body,Hero.id);
@@ -577,14 +579,14 @@ namespace Milk.Tide
             contacts.WriteLine("code,tick,time,mark,errorSteps");
             using var log=new StreamWriter(Path.Combine(dir,"field.csv"));
             log.WriteLine("frame,hero,x,y,z,yaw,speed,grounded,span,sail,act,age,mark,fired");
-            // The continuous field take starts at rest, reverses direction,
-            // then follows the original forward course without a teleport.
+            // One continuous take. Run up the ridge, jump off its lip, open
+            // after the apex and deliberately fold over the lower platform.
             for(int i=-60;i<300;i++)
             {
                 walking=i>=-33&&i<18;heldSprint=i>=37&&i<53;
                 var input=i< -33?Vector2.zero:i< -17?Vector2.left:i<0?Vector2.right:
-                          i<52||i>=277?Vector2.up:Vector2.zero;
-                if(i==66||i==76||i==99)tapJump=true;
+                          i<52||i>=66&&i<83||i>=277?Vector2.up:Vector2.zero;
+                if(i==66||i==79||i==83||i==97)tapJump=true;
                 if(i>=124&&combo<3&&(combo==0||act<0||fired&&CanCut)&&queued<0){AskMove(0);combo++;}
                 if(i==187)AskMove(3);
                 if(i==216)AskMove(4);
@@ -611,8 +613,12 @@ namespace Milk.Tide
                     hands.WriteLine(FormattableString.Invariant($"{i},{act},{age:F4},{markTime:F4},{l.x:F4},{l.y:F4},{l.z:F4},{r.x:F4},{r.y:F4},{r.z:F4}"));
                 }
 
-                glideSeen|=gliding;
-                foldSeen|=grounded&&wings.Visible;
+                if(i>=66&&i<83)Verify(!gliding&&!wings.Visible,"motion launch stowed");
+                if(i==79)Verify(GlidePrimed,"motion first falling tap");
+                if(i==83)Verify(gliding&&wings.Visible,"motion second falling tap");
+                if(i==97)Verify(!grounded&&!gliding&&!wings.Visible,"motion manual fold");
+                glideSeen|=gliding&&wings.Visible&&wings.Glide==1;
+                foldSeen|=glideSeen&&grounded&&!wings.Visible&&Abs(pos.y+.65f)<.1f;
                 log.WriteLine(FormattableString.Invariant($"{i},{current},{pos.x:F4},{pos.y:F4},{pos.z:F4},{yaw:F3},{pace:F3},{grounded},{wings.Span:F3},{wings.Glide:F3},{act},{age:F4},{markTime:F4},{fired}"));
                 if(!full&&i%5!=0)continue;
                 string file=Path.Combine(dir,i<0?$"lead_{i+60:D4}.jpg":$"field_{i:D4}.jpg");
@@ -625,6 +631,7 @@ namespace Milk.Tide
             File.AppendAllText(Path.Combine(dir,"grip.csv"),"field,"+grip.Record()+"\n");
             Verify(grip.error<=.001f,"field prop grip "+original);
             Verify(glideSeen&&foldSeen&&current!=original&&mask==63&&relaySeen,"motion jump glide combo swap");
+            ResetPlace(from,facingBefore);
         }
     }
 }

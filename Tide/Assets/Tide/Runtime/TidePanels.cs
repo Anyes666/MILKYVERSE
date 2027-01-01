@@ -74,7 +74,13 @@ namespace Milk.Tide
             Cover(Night);
             Bleed(Box(0,0,W,H),shadeLeft,new Color(.07f,.32f,.36f,.47f));
             Top((Area.valley?"回响谷":Region[Zone])+"  /  路线");
-            float left=W*.337f,y=H*.496f,edge=Min(H-211,W*.55f);
+            if(journalPin>=0){
+                string goal=mapEntries[journalPin].title;
+                var jump=Box(300,26,Min(479,W*.51f-200),51);
+                Button(jump,"当前目标 · "+goal,Key.Track,-9,"flag",true,Min(18,(jump.width-66)/(goal.Length+7)));
+            }
+            float left=W*.337f,top=Inside?Max(102,exitY+exitHeight+12):102;
+            float edge=Min(H-top-109,W*.55f),y=Max(H*.496f,top+edge*.5f);
             var square=Mid(left,y,edge,edge);
             ColorRect(Wide(square,5),Alpha(Milk,.24f),9);
             ColorRect(square,Night);
@@ -82,7 +88,7 @@ namespace Milk.Tide
             MapPan(square);
             chart.Paint(Px(square),drawing);
             Vector2 Place(Vector3 p)=>chart.Place(p,square);
-            MapTrails(square);
+            MapTrails(square,chart.Atlas);
             Glyph(square.xMax-38,square.y+30,25,"compass",Honey,-40);
             Center(square.xMax-38,square.y+53,"北",15,Honey,true);
             Vector2 you=Place(pos);
@@ -111,7 +117,7 @@ namespace Milk.Tide
                 if(!square.Contains(Place(pins[i].pos)))continue;
                 SpotDot(dot,18,Dark(.91f));SpotDot(dot,15,IsOver(Key.Track,i)?Milk:Honey);
                 Center(dot.x,dot.y,(n+1).ToString(),17,Night);
-                Hot(Mid(dot.x,dot.y,42,42),Key.Track,i);
+                Hot(Mid(dot.x,dot.y,42,42),Key.Track,!samePlaceOnly&&mapSites.ContainsKey(pins[i].id)?-100-i:i);
             }
             if(Wide(square,-8).Contains(you)){
                 SpotDot(you,16,Ink);Glyph(you.x,you.y,39,"compass",Aqua,yaw-40);
@@ -123,32 +129,40 @@ namespace Milk.Tide
             Button(Box(left-14,bottom,119,49),"我的位置",Key.Track,-8,size:18);
             Center(left+192,bottom+24,chart.zoom.ToString("0.0")+" ×   拖动平移",16,Mist);
             float x0=W*.623f,width=Min(480,W-x0-38);
-            string hint=mapQuery+(mapSearching?Input.compositionString+"│":"");
+            string hint=samePlaceOnly?"此处事项 · 清除返回全区":mapQuery+(mapSearching?Input.compositionString+"│":"");
             if(hint.Length>16)hint="…"+hint.Substring(hint.Length-15);
-            Button(MapSearchBox(),hint.Length==0?"搜索地点、分区或站号":hint,Key.Track,-5,light:mapSearching,size:18);
+            Button(MapSearchBox(),hint.Length==0?"搜索地点、旧名、分区或站号":hint,Key.Track,-5,light:mapSearching,size:18);
             Button(Box(x0+width-80,88,80,51),"清除",Key.Track,-6,size:17);
             RoundKey(x0+24,174,44,"back",Key.Track,-7);
             RoundKey(x0+width-24,174,44,"play",Key.Track,-4);
-            Center(x0+width*.5f,174,mapRegions[mapRegion]+"   ·   "+pins.Count+" 处",20,Honey);
+            Center(x0+width*.5f,174,mapRegions[mapRegion]+"   ·   "+pins.Count+" 项   ·   水平直距",18,Honey);
             if(pins.Count==0)Center(x0+width*.5f,329,"没有匹配地点，试试清除筛选",18,Mist);
             for(int j=0;j<total;j++){
                 int index=pinPage*6+j;
                 var r=Box(x0,209+j*59,width,51);var item=pins[index];
-                ColorRect(r,IsOver(Key.Track,index)?Ink:Alpha(Mist,.11f),15);
+                bool current=journalPin>=0&&item.id==mapEntries[journalPin].id;
+                ColorRect(r,IsOver(Key.Track,index)?Ink:current?Alpha(Honey,.21f):Alpha(Mist,.11f),15);
                 SpotDot(new Vector2(r.x+28,r.center.y),16,Honey);Center(r.x+28,r.center.y,(j+1).ToString(),17,Ink);
                 string title=item.title;
                 if(Area.zone==Shore.City)title=(item.pos.y>=4?"上街 · ":"下街 · ")+title;
-                float textSize=Min(19,(width-156)/Max(1,title.Length));
-                Left(r.x+56,r.center.y,title,textSize,Milk);
-                Txt(Box(r.xMax-96,r.y,81,51),CeilToInt(Vector3.Distance(pos,item.pos))+" m",17,Mist,TextAnchor.MiddleRight);
+                bool shared=!samePlaceOnly&&sharedPlaces.Contains(item.id);
+                float room=width-(shared?212:155);
+                float textSize=Min(19,room/Max(1,title.Length));
+                bool hasNote=mapNotes.TryGetValue(item.id,out string note)&&!string.IsNullOrEmpty(note);
+                Left(r.x+52,r.center.y-(hasNote?10:0),title,textSize,Milk);
+                if(hasNote)Left(r.x+52,r.center.y+11,note,Min(16,room/note.Length),current?Honey:Aqua);
+                Txt(Box(r.xMax-92-(shared?64:0),r.y,81,51),CeilToInt(Range(pos,item.pos))+" m",17,Mist,TextAnchor.MiddleRight);
                 Hot(r,Key.Track,index);
+                if(shared)Button(Box(r.xMax-65,r.y+3,61,45),"同址",Key.Track,-100-index,size:16);
             }
             if(pins.Count>0){
                 RoundKey(x0+29,596,47,"back",Key.Prev);
                 Center(x0+width*.5f,596,(pinPage+1)+"  /  "+((pins.Count+5)/6),19,Mist);
                 RoundKey(x0+width-29,596,47,"play",Key.Next);
             }
-            string status=HasPoint?(guideValid?"橙线 · ":"方向 · ")+(raceOn?AimName:pin):
+            string status=TrialActive?"练习中可查本区，左上角可回门外":
+                samePlaceOnly?"点列表中的一项开始引路，抵达后再交互":
+                HasPoint?(guideValid?"橙线 · ":"方向 · ")+(raceOn?AimName:pin):
                 Area.zone==Shore.City?"金线上街，青线下街。选择地点开始引路":
                 Inside?"选择地点开始引路，左上角可随时回到门外":"选择地点开始引路，到晾潮埠后亲自穿门";
             Center(x0+width*.5f,646,status,17,Mist);
@@ -177,7 +191,7 @@ namespace Milk.Tide
             Button(Box(x+314,y+307,255,59),smallEffects?"画质  ·  轻量":"画质  ·  精细",Key.Level);
             Button(Box(x+33,y+389,256,59),FrameLabel,Key.Frame);
             Button(Box(x+314,y+389,255,59),showStats?"关闭帧率显示":"显示帧率",Key.Stats);
-            Left(x+36,y+494,"旅程 "+journey+"    ·    仅保存在本机",17,Mist);
+            Button(Box(x+33,y+468,256,55),"自定义布局",Key.EditHud,0,"compass",true,20);
             Button(Box(x+314,y+468,255,55),runningMinute!=null?"自测中  ·  查看进度":minutes.Count>0?"60 秒自测  ·  查看":"60 秒自测",Key.OpenMeter,0,"",false,19);
             float c=x+850;
             Button(Mid(c,y+40,361,68),"继续游玩",Key.Close,0,"play",true,24);
